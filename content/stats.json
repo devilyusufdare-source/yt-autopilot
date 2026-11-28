@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-11-28T21:43:58+00:00",
+  "updated_at": "2026-11-28T22:16:03+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 99,
     "channel_views": 139112,
-    "video_count": 493
+    "video_count": 494
   },
   "diagnosis": {
     "not_public": [
       "https://youtube.com/shorts/OYTACydfvcs",
-      "https://youtube.com/shorts/GHvAByu3rmM"
+      "https://youtube.com/shorts/kM5hMhxNNK8"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/OYTACydfvcs"
+      "https://youtube.com/shorts/kM5hMhxNNK8"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/OYTACydfvcs"
+      "https://youtube.com/shorts/kM5hMhxNNK8"
     ]
   },
   "retention": {
@@ -93,8 +93,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 493,
-  "total_views": 140686,
+  "total_videos": 494,
+  "total_views": 140694,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -107,8 +107,8 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 378,
-      "avg_views": 308,
+      "videos": 379,
+      "avg_views": 307,
       "best_views": 1507
     },
     "human body": {
@@ -139,8 +139,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 477,
-      "avg_views": 281,
+      "videos": 478,
+      "avg_views": 280,
       "over_1500": 3
     },
     "punch": {
@@ -151,8 +151,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 407,
-      "avg_views": 252
+      "videos": 408,
+      "avg_views": 251
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -10553,7 +10553,7 @@
       "hook": "A cow in Austria uses a tool. And she knows which end to hold.",
       "published_at": "2026-11-27T00:50:12Z",
       "privacy": "public",
-      "views": 779,
+      "views": 780,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/1s6S1orvGio",
@@ -10693,7 +10693,7 @@
       "hook": "This fly flies exactly once in its life. Then it throws its wings away.",
       "published_at": "2026-11-27T02:50:00Z",
       "privacy": "public",
-      "views": 447,
+      "views": 448,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/-hNPmwMTw5A",
@@ -10805,7 +10805,7 @@
       "hook": "One bird lives on a diet that's almost all bone.",
       "published_at": "2026-11-28T00:00:37Z",
       "privacy": "public",
-      "views": 337,
+      "views": 338,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/vlqZ1u35Z04"
@@ -10829,7 +10829,7 @@
       "hook": "Some wolves don't chase their dinner. They wait for it.",
       "published_at": "2026-11-28T00:30:01Z",
       "privacy": "public",
-      "views": 623,
+      "views": 624,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/GxA5nIc9oX4"
@@ -10937,7 +10937,7 @@
       "hook": "The world's ugliest animal doesn't actually look like that.",
       "published_at": "2026-11-28T01:00:07Z",
       "privacy": "public",
-      "views": 927,
+      "views": 925,
       "likes": 8,
       "comments": 1,
       "url": "https://youtube.com/shorts/a65XwMJytsQ"
@@ -10989,7 +10989,7 @@
       "hook": "This bug bites people on the face at night. The bite isn't what makes you sick.",
       "published_at": "2026-11-28T01:20:38Z",
       "privacy": "public",
-      "views": 918,
+      "views": 917,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/1iiZqlQloIQ"
@@ -11117,7 +11117,7 @@
       "hook": "This owl decorates its front door with something disgusting.",
       "published_at": "2026-11-28T09:30:12Z",
       "privacy": "public",
-      "views": 653,
+      "views": 651,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/IgHCa-uduDU"
@@ -11151,14 +11151,14 @@
       "subscribers_gained": 0
     },
     "OYTACydfvcs": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT29S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -11173,6 +11173,30 @@
       "likes": 0,
       "comments": 0,
       "url": "https://youtube.com/shorts/OYTACydfvcs"
+    },
+    "kM5hMhxNNK8": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Every Night This Fish Wraps Itself in a Bubble of Its Own Slime",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Every night, this fish wraps itself in a bubble.",
+      "published_at": "2026-11-28T22:15:54Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/kM5hMhxNNK8"
     },
     "1o5TYYjytTo": {
       "upload_status": "processed",
@@ -12933,7 +12957,7 @@
       "hook": "For water voles, hiding in a burrow always worked. Until this hunter arrived.",
       "published_at": "2026-11-28T19:20:14Z",
       "privacy": "public",
-      "views": 42,
+      "views": 51,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/4aq6-aXFTNo"
@@ -13063,11 +13087,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "When meerkats attack this lizard, it bites itself.",
-      "published_at": "2026-11-28T21:42:50Z",
-      "privacy": "private",
+      "published_at": "2026-11-28T22:10:31Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/GHvAByu3rmM"
     },
     "rf0TPyQvKzA": {
