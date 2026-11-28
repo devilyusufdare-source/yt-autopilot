@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-11-28T21:04:57+00:00",
+  "updated_at": "2026-11-28T21:56:27+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 24,
     "channel_views": 24012,
-    "video_count": 164
+    "video_count": 165
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/D0iST595z5s"
+      "https://youtube.com/shorts/dTCTepcozMc"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/D0iST595z5s"
+      "https://youtube.com/shorts/dTCTepcozMc"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/D0iST595z5s"
+      "https://youtube.com/shorts/dTCTepcozMc"
     ]
   },
   "retention": {
@@ -90,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 165,
-  "total_views": 24245,
+  "total_videos": 166,
+  "total_views": 24343,
   "by_topic": {
     "earth": {
       "videos": 17,
@@ -100,7 +100,7 @@
     },
     "space": {
       "videos": 49,
-      "avg_views": 116,
+      "avg_views": 118,
       "best_views": 1281
     },
     "society": {
@@ -109,8 +109,8 @@
       "best_views": 1012
     },
     "animals": {
-      "videos": 20,
-      "avg_views": 264,
+      "videos": 21,
+      "avg_views": 253,
       "best_views": 1428
     },
     "body": {
@@ -126,14 +126,14 @@
   },
   "by_style": {
     "classic": {
-      "videos": 165,
+      "videos": 166,
       "avg_views": 147,
       "over_1500": 0
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 164,
+      "videos": 165,
       "avg_views": 141
     },
     "en-US-EricNeural": {
@@ -4563,7 +4563,7 @@
       "hook": "What if you swallow eight spiders a year in your sleep? Even the story behind it is fake.",
       "published_at": "2026-11-26T23:50:09Z",
       "privacy": "public",
-      "views": 603,
+      "views": 635,
       "likes": 16,
       "comments": 1,
       "url": "https://youtube.com/shorts/QYdHwik4kG0",
@@ -4639,7 +4639,7 @@
       "hook": "What if you tried to open a plane door at 35,000 feet? You'd lose to the air.",
       "published_at": "2026-11-27T21:00:36Z",
       "privacy": "public",
-      "views": 14,
+      "views": 16,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/c0mSsz00mDQ"
@@ -4765,6 +4765,30 @@
       "url": "https://youtube.com/shorts/rm2Im05mPp4"
     },
     "D0iST595z5s": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT37S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If the Sun Were Blue?",
+      "topic": "space",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if the Sun were blue? It would look stunning. Nobody would ever get to see it.",
+      "published_at": "2026-11-28T21:30:23Z",
+      "privacy": "public",
+      "views": 64,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/D0iST595z5s"
+    },
+    "dTCTepcozMc": {
       "upload_status": "uploaded",
       "rejection_reason": null,
       "made_for_kids": false,
@@ -4776,17 +4800,17 @@
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
-      "title": "What If the Sun Were Blue?",
-      "topic": "space",
+      "title": "What If You Could Climb Walls Like a Gecko?",
+      "topic": "animals",
       "style": "classic",
       "voice": "en-US-AndrewNeural",
-      "hook": "What if the Sun were blue? It would look stunning. Nobody would ever get to see it.",
-      "published_at": "2026-11-28T21:04:53Z",
+      "hook": "What if you could climb walls like a gecko? Sticky hands wouldn't come close to enough.",
+      "published_at": "2026-11-28T21:56:22Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/D0iST595z5s"
+      "url": "https://youtube.com/shorts/dTCTepcozMc"
     }
   }
 }
