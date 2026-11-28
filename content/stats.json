@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-11-28T22:46:30+00:00",
+  "updated_at": "2026-11-28T23:51:50+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 99,
     "channel_views": 139112,
-    "video_count": 495
+    "video_count": 496
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/kM5hMhxNNK8",
+      "https://youtube.com/shorts/eidkqWJJDzA",
       "https://youtube.com/shorts/jCZuNsfKzjE"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/jCZuNsfKzjE"
+      "https://youtube.com/shorts/eidkqWJJDzA"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/jCZuNsfKzjE"
+      "https://youtube.com/shorts/eidkqWJJDzA"
     ]
   },
   "retention": {
@@ -41,7 +41,7 @@
       {
         "title": "A Vulture Hit a Passenger Jet at 37,000 Feet (Highest Bird Ever)",
         "avg_view_percent": 626.7,
-        "views": 35
+        "views": 34
       },
       {
         "title": "The Fastest Shark Sometimes Ends Up Inside the Fishing Boat",
@@ -93,8 +93,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 495,
-  "total_views": 140788,
+  "total_videos": 496,
+  "total_views": 140796,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -112,8 +112,8 @@
       "best_views": 1507
     },
     "human body": {
-      "videos": 10,
-      "avg_views": 384,
+      "videos": 11,
+      "avg_views": 349,
       "best_views": 1384
     },
     "history": {
@@ -139,8 +139,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 479,
-      "avg_views": 280,
+      "videos": 480,
+      "avg_views": 279,
       "over_1500": 3
     },
     "punch": {
@@ -151,8 +151,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 409,
-      "avg_views": 251
+      "videos": 410,
+      "avg_views": 250
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -5325,7 +5325,7 @@
       "hook": "A vulture hit a passenger jet at 37,000 feet.",
       "published_at": "2026-10-22T16:40:17Z",
       "privacy": "public",
-      "views": 35,
+      "views": 34,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/WXZ7kpLm8Bc",
@@ -8461,10 +8461,34 @@
       "hook": "Six American flags stand on the Moon. None has any colour left.",
       "published_at": "2026-11-28T02:40:12Z",
       "privacy": "public",
-      "views": 258,
+      "views": 259,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/Ug9-r7Udzfc"
+    },
+    "eidkqWJJDzA": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Every Blue-Eyed Person on Earth Shares One Ancestor",
+      "topic": "human body",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Everyone with blue eyes is related.",
+      "published_at": "2026-11-28T23:51:40Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/eidkqWJJDzA"
     },
     "-bqtL8ZVsbw": {
       "upload_status": "processed",
@@ -10469,7 +10493,7 @@
       "hook": "Wolves grabbed a newborn bison calf. Then the herd turned around.",
       "published_at": "2026-11-26T03:40:28Z",
       "privacy": "public",
-      "views": 1013,
+      "views": 1015,
       "likes": 8,
       "comments": 1,
       "url": "https://youtube.com/shorts/WwM1elNJYko",
@@ -10553,7 +10577,7 @@
       "hook": "A cow in Austria uses a tool. And she knows which end to hold.",
       "published_at": "2026-11-27T00:50:12Z",
       "privacy": "public",
-      "views": 779,
+      "views": 780,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/1s6S1orvGio",
@@ -10637,7 +10661,7 @@
       "hook": "On one island, young monkeys started stealing babies, and they don't eat them.",
       "published_at": "2026-11-27T02:15:35Z",
       "privacy": "public",
-      "views": 520,
+      "views": 522,
       "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/vekm1K42Fr8",
@@ -10693,7 +10717,7 @@
       "hook": "This fly flies exactly once in its life. Then it throws its wings away.",
       "published_at": "2026-11-27T02:50:00Z",
       "privacy": "public",
-      "views": 448,
+      "views": 451,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/-hNPmwMTw5A",
@@ -10805,7 +10829,7 @@
       "hook": "One bird lives on a diet that's almost all bone.",
       "published_at": "2026-11-28T00:00:37Z",
       "privacy": "public",
-      "views": 339,
+      "views": 338,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/vlqZ1u35Z04"
@@ -11093,7 +11117,7 @@
       "hook": "Lizards and doves ignore these birds overhead. That's a mistake.",
       "published_at": "2026-11-28T03:10:30Z",
       "privacy": "public",
-      "views": 534,
+      "views": 533,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/lyhjfpvAhx4"
@@ -11117,7 +11141,7 @@
       "hook": "This owl decorates its front door with something disgusting.",
       "published_at": "2026-11-28T09:30:12Z",
       "privacy": "public",
-      "views": 726,
+      "views": 727,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/IgHCa-uduDU"
@@ -11191,11 +11215,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Every night, this fish wraps itself in a bubble.",
-      "published_at": "2026-11-28T22:15:54Z",
-      "privacy": "private",
+      "published_at": "2026-11-28T23:00:32Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/kM5hMhxNNK8"
     },
     "1o5TYYjytTo": {
@@ -11227,14 +11251,14 @@
       "subscribers_gained": 0
     },
     "jCZuNsfKzjE": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT28S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -11857,7 +11881,7 @@
       "hook": "A shark's tracking tag suddenly got warm, deep underwater.",
       "published_at": "2026-11-24T02:50:09Z",
       "privacy": "public",
-      "views": 509,
+      "views": 510,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/lYnIq7kMPdg",
@@ -12585,7 +12609,7 @@
       "hook": "The planets closest to Earth, on average. Venus doesn't win.",
       "published_at": "2026-11-27T10:30:37Z",
       "privacy": "public",
-      "views": 231,
+      "views": 230,
       "likes": 2,
       "comments": 2,
       "url": "https://youtube.com/shorts/-0FIGaAgCXg"
@@ -12881,7 +12905,7 @@
       "hook": "Some chimpanzees make weapons, and it isn't the big males.",
       "published_at": "2026-11-27T22:10:31Z",
       "privacy": "public",
-      "views": 8,
+      "views": 7,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/3IMQEB2rmEY"
@@ -12981,7 +13005,7 @@
       "hook": "For water voles, hiding in a burrow always worked. Until this hunter arrived.",
       "published_at": "2026-11-28T19:20:14Z",
       "privacy": "public",
-      "views": 64,
+      "views": 66,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/4aq6-aXFTNo"
