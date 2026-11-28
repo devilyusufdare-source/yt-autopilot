@@ -1,37 +1,37 @@
 {
-  "updated_at": "2026-11-28T19:11:44+00:00",
+  "updated_at": "2026-11-28T21:04:57+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 24,
     "channel_views": 24012,
-    "video_count": 163
+    "video_count": 164
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/rm2Im05mPp4"
+      "https://youtube.com/shorts/D0iST595z5s"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/rm2Im05mPp4"
+      "https://youtube.com/shorts/D0iST595z5s"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/rm2Im05mPp4"
+      "https://youtube.com/shorts/D0iST595z5s"
     ]
   },
   "retention": {
-    "videos_with_data": 147,
-    "avg_view_percent": 56.1,
+    "videos_with_data": 152,
+    "avg_view_percent": 55.4,
     "by_topic": {
-      "earth": 60.7,
-      "space": 58.1,
-      "society": 48.4,
-      "animals": 47.5,
-      "body": 47.3,
+      "earth": 60.4,
+      "space": 57.8,
+      "society": 47.9,
+      "animals": 47.6,
+      "body": 45.9,
       "technology": 75.8
     },
     "best": [
@@ -78,20 +78,20 @@
         "views": 12
       },
       {
+        "title": "What If You Never Flossed?",
+        "avg_view_percent": 11.1,
+        "views": 17
+      },
+      {
         "title": "What If Earth Were 5% Closer to the Sun? The Oceans Would Leak Into Space",
         "avg_view_percent": 13.6,
         "views": 5
-      },
-      {
-        "title": "What If You Swam in a Pool on the Moon? You Could Leap Like a Dolphin",
-        "avg_view_percent": 13.7,
-        "views": 7
       }
     ]
   },
   "retention_note": null,
-  "total_videos": 164,
-  "total_views": 24186,
+  "total_videos": 165,
+  "total_views": 24245,
   "by_topic": {
     "earth": {
       "videos": 17,
@@ -99,8 +99,8 @@
       "best_views": 1177
     },
     "space": {
-      "videos": 48,
-      "avg_views": 119,
+      "videos": 49,
+      "avg_views": 116,
       "best_views": 1281
     },
     "society": {
@@ -110,13 +110,13 @@
     },
     "animals": {
       "videos": 20,
-      "avg_views": 262,
+      "avg_views": 264,
       "best_views": 1428
     },
     "body": {
       "videos": 44,
       "avg_views": 105,
-      "best_views": 925
+      "best_views": 926
     },
     "technology": {
       "videos": 23,
@@ -126,15 +126,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 164,
+      "videos": 165,
       "avg_views": 147,
       "over_1500": 0
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 163,
-      "avg_views": 142
+      "videos": 164,
+      "avg_views": 141
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -193,7 +193,7 @@
     {
       "title": "What If You Never Cleaned Your Belly Button?",
       "topic": "body",
-      "views": 925,
+      "views": 926,
       "hook": "What if you never cleaned your belly button? You'd be growing a tiny rainforest."
     },
     {
@@ -3611,7 +3611,7 @@
       "hook": "What if a tree were the only one for 250 miles? Somebody still drove into it.",
       "published_at": "2026-11-22T10:50:07Z",
       "privacy": "public",
-      "views": 16,
+      "views": 17,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/1kSlgoBaYOE",
@@ -3784,7 +3784,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/rnrf8cSlOmc",
       "avg_view_seconds": 24.0,
-      "avg_view_percent": 56.6,
+      "avg_view_percent": 56.7,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4092,7 +4092,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/uA4BiNGtBCI",
       "avg_view_seconds": 32.0,
-      "avg_view_percent": 72.8,
+      "avg_view_percent": 74.1,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4287,8 +4287,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/gMwEXEowZOI",
-      "avg_view_seconds": 4.0,
-      "avg_view_percent": 14.7,
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 34.2,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4315,8 +4315,8 @@
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/8Xl382-MJ4E",
-      "avg_view_seconds": 31.0,
-      "avg_view_percent": 95.3,
+      "avg_view_seconds": 29.0,
+      "avg_view_percent": 90.1,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4339,12 +4339,12 @@
       "hook": "What if you drank way too much water, too fast? The danger isn't your stomach. It's your brain.",
       "published_at": "2026-11-25T12:10:30Z",
       "privacy": "public",
-      "views": 35,
+      "views": 36,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/U_iEQTGWVEA",
-      "avg_view_seconds": 11.0,
-      "avg_view_percent": 32.6,
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 34.7,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4367,12 +4367,12 @@
       "hook": "What if you never cleaned your belly button? You'd be growing a tiny rainforest.",
       "published_at": "2026-11-25T21:10:16Z",
       "privacy": "public",
-      "views": 925,
+      "views": 926,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/xMq0LUr2j1E",
-      "avg_view_seconds": 18.0,
-      "avg_view_percent": 53.8,
+      "avg_view_seconds": 16.0,
+      "avg_view_percent": 50.0,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4399,8 +4399,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/eZLgnXtnC-M",
-      "avg_view_seconds": 11.0,
-      "avg_view_percent": 37.6,
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 34.1,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4427,8 +4427,8 @@
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/3PQcUd6U0Ss",
-      "avg_view_seconds": 17.0,
-      "avg_view_percent": 43.8,
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 38.5,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4454,7 +4454,11 @@
       "views": 108,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/Derj2NcilJM"
+      "url": "https://youtube.com/shorts/Derj2NcilJM",
+      "avg_view_seconds": 8.0,
+      "avg_view_percent": 22.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "PGj37PnyEsQ": {
       "upload_status": "processed",
@@ -4478,7 +4482,11 @@
       "views": 17,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/PGj37PnyEsQ"
+      "url": "https://youtube.com/shorts/PGj37PnyEsQ",
+      "avg_view_seconds": 4.0,
+      "avg_view_percent": 11.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "0qQEEjVGGAY": {
       "upload_status": "processed",
@@ -4502,7 +4510,11 @@
       "views": 42,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/0qQEEjVGGAY"
+      "url": "https://youtube.com/shorts/0qQEEjVGGAY",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 43.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "UqxuPkg__aU": {
       "upload_status": "processed",
@@ -4523,10 +4535,14 @@
       "hook": "What if you never changed your socks? Your feet sweat more than you think.",
       "published_at": "2026-11-26T23:00:11Z",
       "privacy": "public",
-      "views": 137,
+      "views": 139,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/UqxuPkg__aU"
+      "url": "https://youtube.com/shorts/UqxuPkg__aU",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 32.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "QYdHwik4kG0": {
       "upload_status": "processed",
@@ -4550,7 +4566,11 @@
       "views": 603,
       "likes": 16,
       "comments": 1,
-      "url": "https://youtube.com/shorts/QYdHwik4kG0"
+      "url": "https://youtube.com/shorts/QYdHwik4kG0",
+      "avg_view_seconds": 17.0,
+      "avg_view_percent": 49.2,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "Iq7-jW3DjlY": {
       "upload_status": "processed",
@@ -4595,7 +4615,7 @@
       "hook": "What if you only slept six hours every night? You wouldn't feel the worst part.",
       "published_at": "2026-11-27T12:00:24Z",
       "privacy": "public",
-      "views": 80,
+      "views": 83,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/EnixXZPVbnI"
@@ -4643,7 +4663,7 @@
       "hook": "What if the five-second rule were true? Scientists tested it 2,560 times.",
       "published_at": "2026-11-27T22:40:13Z",
       "privacy": "public",
-      "views": 143,
+      "views": 145,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/cqEk2mJ1q_U"
@@ -4667,8 +4687,8 @@
       "hook": "What if a swarm of angry bees chased you? Jumping into water is the worst move.",
       "published_at": "2026-11-27T23:30:27Z",
       "privacy": "public",
-      "views": 554,
-      "likes": 5,
+      "views": 601,
+      "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/-KTGbFYQcu4"
     },
@@ -4721,6 +4741,30 @@
       "url": "https://youtube.com/shorts/z-HvsyDyddE"
     },
     "rm2Im05mPp4": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT38S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If You Swallowed a Watermelon Seed?",
+      "topic": "body",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if you swallowed a watermelon seed? The old warning says it sprouts. Your gut disagrees.",
+      "published_at": "2026-11-28T19:40:20Z",
+      "privacy": "public",
+      "views": 2,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/rm2Im05mPp4"
+    },
+    "D0iST595z5s": {
       "upload_status": "uploaded",
       "rejection_reason": null,
       "made_for_kids": false,
@@ -4732,17 +4776,17 @@
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
-      "title": "What If You Swallowed a Watermelon Seed?",
-      "topic": "body",
+      "title": "What If the Sun Were Blue?",
+      "topic": "space",
       "style": "classic",
       "voice": "en-US-AndrewNeural",
-      "hook": "What if you swallowed a watermelon seed? The old warning says it sprouts. Your gut disagrees.",
-      "published_at": "2026-11-28T19:11:40Z",
+      "hook": "What if the Sun were blue? It would look stunning. Nobody would ever get to see it.",
+      "published_at": "2026-11-28T21:04:53Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/rm2Im05mPp4"
+      "url": "https://youtube.com/shorts/D0iST595z5s"
     }
   }
 }
