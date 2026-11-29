@@ -1,27 +1,26 @@
 {
-  "updated_at": "2026-11-29T20:55:35+00:00",
+  "updated_at": "2026-11-29T21:43:17+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 104,
     "channel_views": 145906,
-    "video_count": 505
+    "video_count": 507
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/24qxYOwBGaU",
-      "https://youtube.com/shorts/vBD7Hv2bn1U"
+      "https://youtube.com/shorts/8QXs84Q0To8"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/vBD7Hv2bn1U"
+      "https://youtube.com/shorts/8QXs84Q0To8"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/vBD7Hv2bn1U"
+      "https://youtube.com/shorts/8QXs84Q0To8"
     ]
   },
   "retention": {
@@ -93,8 +92,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 505,
-  "total_views": 147187,
+  "total_videos": 506,
+  "total_views": 147266,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -107,7 +106,7 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 389,
+      "videos": 390,
       "avg_views": 315,
       "best_views": 1507
     },
@@ -139,7 +138,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 489,
+      "videos": 490,
       "avg_views": 287,
       "over_1500": 3
     },
@@ -151,8 +150,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 419,
-      "avg_views": 260
+      "videos": 420,
+      "avg_views": 259
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -11273,7 +11272,7 @@
       "hook": "Every night, this fish wraps itself in a bubble.",
       "published_at": "2026-11-28T23:00:32Z",
       "privacy": "public",
-      "views": 7,
+      "views": 8,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/kM5hMhxNNK8"
@@ -11433,7 +11432,7 @@
       "hook": "The scariest thing on this sandy seafloor is the part you can't see.",
       "published_at": "2026-11-29T01:00:18Z",
       "privacy": "public",
-      "views": 882,
+      "views": 883,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/ebW8zQk3rk4"
@@ -11513,7 +11512,7 @@
       "hook": "This spider's best escape is to stop running and turn into a wheel.",
       "published_at": "2026-11-29T04:30:09Z",
       "privacy": "public",
-      "views": 966,
+      "views": 967,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/LWoLu-iwcPw"
@@ -11565,7 +11564,7 @@
       "hook": "A cougar turned up where none had been confirmed in over a century.",
       "published_at": "2026-11-29T09:20:25Z",
       "privacy": "public",
-      "views": 945,
+      "views": 950,
       "likes": 15,
       "comments": 1,
       "url": "https://youtube.com/shorts/prVQhmUE3lA"
@@ -11727,22 +11726,22 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Most insects fear spider webs. One spider walks in on purpose.",
-      "published_at": "2026-11-29T20:53:20Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-11-29T21:20:26Z",
+      "privacy": "public",
+      "views": 2,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/24qxYOwBGaU"
     },
     "vBD7Hv2bn1U": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT28S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -11751,8 +11750,8 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "This octopus is invisible, except for three things it can't hide.",
-      "published_at": "2026-11-29T20:55:24Z",
-      "privacy": "private",
+      "published_at": "2026-11-29T21:40:10Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -11785,6 +11784,30 @@
       "avg_view_percent": 34.2,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "8QXs84Q0To8": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "On a Desert Beach, Hyenas Crack Seal Pups' Skulls With One Bite",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "In one African desert, the top predator hunts on the beach.",
+      "published_at": "2026-11-29T21:43:07Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/8QXs84Q0To8"
     },
     "n1zH-Jpia10": {
       "upload_status": "processed",
@@ -12589,7 +12612,7 @@
       "hook": "A bumblebee digs a hole, climbs in, and buries itself. It didn't choose to.",
       "published_at": "2026-11-26T05:30:19Z",
       "privacy": "public",
-      "views": 39,
+      "views": 38,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/uXXLUZsGuvM",
@@ -13437,7 +13460,7 @@
       "hook": "The biggest rattlesnake on Earth met a cat. The cat walked away.",
       "published_at": "2026-11-29T20:00:30Z",
       "privacy": "public",
-      "views": 7,
+      "views": 47,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/nU5Xo3gU-Hk"
@@ -13461,7 +13484,7 @@
       "hook": "The gentlest ape on Earth. Five of them turned on one male.",
       "published_at": "2026-11-29T19:40:19Z",
       "privacy": "public",
-      "views": 20,
+      "views": 50,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Bk5aUYJHBrQ"
