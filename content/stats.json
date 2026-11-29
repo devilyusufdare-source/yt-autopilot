@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-11-29T22:21:55+00:00",
+  "updated_at": "2026-11-29T23:08:40+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 104,
     "channel_views": 145906,
-    "video_count": 508
+    "video_count": 509
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/2Wdlnbm_PSU",
+      "https://youtube.com/shorts/HNC2CY0WkgA",
       "https://youtube.com/shorts/hYRWisCQ6lQ"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/hYRWisCQ6lQ"
+      "https://youtube.com/shorts/HNC2CY0WkgA"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/hYRWisCQ6lQ"
+      "https://youtube.com/shorts/HNC2CY0WkgA"
     ]
   },
   "retention": {
@@ -93,8 +93,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 508,
-  "total_views": 147347,
+  "total_videos": 509,
+  "total_views": 147479,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -113,7 +113,7 @@
     },
     "human body": {
       "videos": 12,
-      "avg_views": 353,
+      "avg_views": 354,
       "best_views": 1384
     },
     "history": {
@@ -122,8 +122,8 @@
       "best_views": 1115
     },
     "space": {
-      "videos": 34,
-      "avg_views": 280,
+      "videos": 35,
+      "avg_views": 272,
       "best_views": 1513
     },
     "technology": {
@@ -139,8 +139,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 492,
-      "avg_views": 286,
+      "videos": 493,
+      "avg_views": 285,
       "over_1500": 3
     },
     "punch": {
@@ -151,7 +151,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 422,
+      "videos": 423,
       "avg_views": 258
     },
     "en-US-BrianNeural": {
@@ -5381,7 +5381,7 @@
       "hook": "Songbirds migrate at night to avoid hawks. Something else is waiting.",
       "published_at": "2026-11-07T12:10:31Z",
       "privacy": "public",
-      "views": 25,
+      "views": 26,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/_tgT8z8IjDw",
@@ -8489,7 +8489,7 @@
       "hook": "Everyone with blue eyes is related.",
       "published_at": "2026-11-29T00:20:06Z",
       "privacy": "public",
-      "views": 399,
+      "views": 401,
       "likes": 8,
       "comments": 1,
       "url": "https://youtube.com/shorts/eidkqWJJDzA"
@@ -8875,11 +8875,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "In 1822 a shotgun blew open a man's side. The hole never closed.",
-      "published_at": "2026-11-29T22:19:34Z",
-      "privacy": "private",
+      "published_at": "2026-11-29T22:50:29Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/2Wdlnbm_PSU"
     },
     "NVnYPd0MFVQ": {
@@ -10609,7 +10609,7 @@
       "hook": "A cow in Austria uses a tool. And she knows which end to hold.",
       "published_at": "2026-11-27T00:50:12Z",
       "privacy": "public",
-      "views": 782,
+      "views": 783,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/1s6S1orvGio",
@@ -11005,6 +11005,30 @@
       "avg_view_percent": 51.3,
       "shares": 0,
       "subscribers_gained": 1
+    },
+    "HNC2CY0WkgA": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "The 5 Longest Spacewalks Ever, Ranked (#1 Isn't American)",
+      "topic": "space",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "The longest spacewalk ever lasted over nine hours. NASA doesn't hold the record.",
+      "published_at": "2026-11-29T23:08:30Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/HNC2CY0WkgA"
     },
     "a65XwMJytsQ": {
       "upload_status": "processed",
@@ -11753,7 +11777,7 @@
       "hook": "Most insects fear spider webs. One spider walks in on purpose.",
       "published_at": "2026-11-29T21:20:26Z",
       "privacy": "public",
-      "views": 4,
+      "views": 43,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/24qxYOwBGaU"
@@ -11835,14 +11859,14 @@
       "url": "https://youtube.com/shorts/8QXs84Q0To8"
     },
     "hYRWisCQ6lQ": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT30S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -13249,7 +13273,7 @@
       "hook": "Fish on this reef have nowhere to hide. Not even inside the rock.",
       "published_at": "2026-11-28T20:00:13Z",
       "privacy": "public",
-      "views": 27,
+      "views": 30,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/17dTBYLsArE"
@@ -13273,7 +13297,7 @@
       "hook": "For water voles, hiding in a burrow always worked. Until this hunter arrived.",
       "published_at": "2026-11-28T19:20:14Z",
       "privacy": "public",
-      "views": 253,
+      "views": 256,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/4aq6-aXFTNo"
@@ -13457,7 +13481,7 @@
       "hook": "Six hundred venomous snakes lived on one small island. Their food fell from the sky.",
       "published_at": "2026-11-29T04:10:21Z",
       "privacy": "public",
-      "views": 1092,
+      "views": 1123,
       "likes": 11,
       "comments": 1,
       "url": "https://youtube.com/shorts/k-4t-9VRt5Q"
@@ -13509,7 +13533,7 @@
       "hook": "The biggest rattlesnake on Earth met a cat. The cat walked away.",
       "published_at": "2026-11-29T20:00:30Z",
       "privacy": "public",
-      "views": 75,
+      "views": 102,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/nU5Xo3gU-Hk"
@@ -13533,7 +13557,7 @@
       "hook": "The gentlest ape on Earth. Five of them turned on one male.",
       "published_at": "2026-11-29T19:40:19Z",
       "privacy": "public",
-      "views": 79,
+      "views": 104,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/Bk5aUYJHBrQ"
