@@ -1,27 +1,26 @@
 {
-  "updated_at": "2026-11-28T23:51:50+00:00",
+  "updated_at": "2026-11-29T00:38:24+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 99,
     "channel_views": 139112,
-    "video_count": 496
+    "video_count": 498
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/eidkqWJJDzA",
-      "https://youtube.com/shorts/jCZuNsfKzjE"
+      "https://youtube.com/shorts/ebW8zQk3rk4"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/eidkqWJJDzA"
+      "https://youtube.com/shorts/ebW8zQk3rk4"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/eidkqWJJDzA"
+      "https://youtube.com/shorts/ebW8zQk3rk4"
     ]
   },
   "retention": {
@@ -41,7 +40,7 @@
       {
         "title": "A Vulture Hit a Passenger Jet at 37,000 Feet (Highest Bird Ever)",
         "avg_view_percent": 626.7,
-        "views": 34
+        "views": 35
       },
       {
         "title": "The Fastest Shark Sometimes Ends Up Inside the Fishing Boat",
@@ -93,8 +92,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 496,
-  "total_views": 140796,
+  "total_videos": 497,
+  "total_views": 140823,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -107,13 +106,13 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 380,
-      "avg_views": 307,
+      "videos": 381,
+      "avg_views": 306,
       "best_views": 1507
     },
     "human body": {
       "videos": 11,
-      "avg_views": 349,
+      "avg_views": 350,
       "best_views": 1384
     },
     "history": {
@@ -139,7 +138,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 480,
+      "videos": 481,
       "avg_views": 279,
       "over_1500": 3
     },
@@ -151,8 +150,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 410,
-      "avg_views": 250
+      "videos": 411,
+      "avg_views": 249
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -1517,7 +1516,7 @@
       "hook": "You'd expect a whale to win this one. It doesn't even come close.",
       "published_at": "2026-11-02T12:50:22Z",
       "privacy": "public",
-      "views": 12,
+      "views": 14,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/u3uqa1Xy358",
@@ -5325,7 +5324,7 @@
       "hook": "A vulture hit a passenger jet at 37,000 feet.",
       "published_at": "2026-10-22T16:40:17Z",
       "privacy": "public",
-      "views": 34,
+      "views": 35,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/WXZ7kpLm8Bc",
@@ -6417,7 +6416,7 @@
       "hook": "This animal drinks alcohol at night and stays sober.",
       "published_at": "2026-11-17T02:40:40Z",
       "privacy": "public",
-      "views": 104,
+      "views": 106,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/JbZTIQHiuT0",
@@ -8467,14 +8466,14 @@
       "url": "https://youtube.com/shorts/Ug9-r7Udzfc"
     },
     "eidkqWJJDzA": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT36S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -8483,11 +8482,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Everyone with blue eyes is related.",
-      "published_at": "2026-11-28T23:51:40Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-11-29T00:20:06Z",
+      "privacy": "public",
+      "views": 4,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/eidkqWJJDzA"
     },
     "-bqtL8ZVsbw": {
@@ -10661,7 +10660,7 @@
       "hook": "On one island, young monkeys started stealing babies, and they don't eat them.",
       "published_at": "2026-11-27T02:15:35Z",
       "privacy": "public",
-      "views": 522,
+      "views": 520,
       "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/vekm1K42Fr8",
@@ -10829,7 +10828,7 @@
       "hook": "One bird lives on a diet that's almost all bone.",
       "published_at": "2026-11-28T00:00:37Z",
       "privacy": "public",
-      "views": 338,
+      "views": 339,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/vlqZ1u35Z04"
@@ -10853,7 +10852,7 @@
       "hook": "Some wolves don't chase their dinner. They wait for it.",
       "published_at": "2026-11-28T00:30:01Z",
       "privacy": "public",
-      "views": 624,
+      "views": 625,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/GxA5nIc9oX4"
@@ -10933,7 +10932,7 @@
       "hook": "Chimpanzees nearly emptied a forest of monkeys. It took teamwork.",
       "published_at": "2026-11-21T00:20:14Z",
       "privacy": "public",
-      "views": 948,
+      "views": 950,
       "likes": 12,
       "comments": 1,
       "url": "https://youtube.com/shorts/T16pVAdMJmQ",
@@ -11117,7 +11116,7 @@
       "hook": "Lizards and doves ignore these birds overhead. That's a mistake.",
       "published_at": "2026-11-28T03:10:30Z",
       "privacy": "public",
-      "views": 533,
+      "views": 534,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/lyhjfpvAhx4"
@@ -11141,7 +11140,7 @@
       "hook": "This owl decorates its front door with something disgusting.",
       "published_at": "2026-11-28T09:30:12Z",
       "privacy": "public",
-      "views": 727,
+      "views": 736,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/IgHCa-uduDU"
@@ -11267,11 +11266,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "This snake is surrounded by water, and dying of thirst.",
-      "published_at": "2026-11-28T22:46:21Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-11-29T00:00:39Z",
+      "privacy": "public",
+      "views": 4,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/jCZuNsfKzjE"
     },
     "qR2EsU5H4ZM": {
@@ -11357,6 +11356,30 @@
       "avg_view_percent": 40.4,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "ebW8zQk3rk4": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "This Fish Buries Itself in Sand and Keeps a 50-Volt Shock in Its Head",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "The scariest thing on this sandy seafloor is the part you can't see.",
+      "published_at": "2026-11-29T00:38:14Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/ebW8zQk3rk4"
     },
     "COLUcCiSS2c": {
       "upload_status": "processed",
@@ -12329,7 +12352,7 @@
       "hook": "This dolphin hunts fish all day, but never eats them.",
       "published_at": "2026-11-26T02:15:13Z",
       "privacy": "public",
-      "views": 962,
+      "views": 960,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/U7uT6bTCo2Y",
@@ -12609,7 +12632,7 @@
       "hook": "The planets closest to Earth, on average. Venus doesn't win.",
       "published_at": "2026-11-27T10:30:37Z",
       "privacy": "public",
-      "views": 230,
+      "views": 231,
       "likes": 2,
       "comments": 2,
       "url": "https://youtube.com/shorts/-0FIGaAgCXg"
@@ -12905,7 +12928,7 @@
       "hook": "Some chimpanzees make weapons, and it isn't the big males.",
       "published_at": "2026-11-27T22:10:31Z",
       "privacy": "public",
-      "views": 7,
+      "views": 8,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/3IMQEB2rmEY"
@@ -12981,7 +13004,7 @@
       "hook": "Fish on this reef have nowhere to hide. Not even inside the rock.",
       "published_at": "2026-11-28T20:00:13Z",
       "privacy": "public",
-      "views": 0,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/17dTBYLsArE"
