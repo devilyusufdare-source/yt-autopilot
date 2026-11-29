@@ -1,26 +1,27 @@
 {
-  "updated_at": "2026-11-29T21:43:17+00:00",
+  "updated_at": "2026-11-29T22:21:55+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 104,
     "channel_views": 145906,
-    "video_count": 507
+    "video_count": 508
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/8QXs84Q0To8"
+      "https://youtube.com/shorts/2Wdlnbm_PSU",
+      "https://youtube.com/shorts/hYRWisCQ6lQ"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/8QXs84Q0To8"
+      "https://youtube.com/shorts/hYRWisCQ6lQ"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/8QXs84Q0To8"
+      "https://youtube.com/shorts/hYRWisCQ6lQ"
     ]
   },
   "retention": {
@@ -92,8 +93,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 506,
-  "total_views": 147266,
+  "total_videos": 508,
+  "total_views": 147347,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -106,13 +107,13 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 390,
-      "avg_views": 315,
+      "videos": 391,
+      "avg_views": 314,
       "best_views": 1507
     },
     "human body": {
-      "videos": 11,
-      "avg_views": 385,
+      "videos": 12,
+      "avg_views": 353,
       "best_views": 1384
     },
     "history": {
@@ -138,8 +139,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 490,
-      "avg_views": 287,
+      "videos": 492,
+      "avg_views": 286,
       "over_1500": 3
     },
     "punch": {
@@ -150,8 +151,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 420,
-      "avg_views": 259
+      "videos": 422,
+      "avg_views": 258
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -5380,7 +5381,7 @@
       "hook": "Songbirds migrate at night to avoid hawks. Something else is waiting.",
       "published_at": "2026-11-07T12:10:31Z",
       "privacy": "public",
-      "views": 26,
+      "views": 25,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/_tgT8z8IjDw",
@@ -8857,6 +8858,30 @@
       "shares": 0,
       "subscribers_gained": 0
     },
+    "2Wdlnbm_PSU": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT43S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "A Man Lived 58 Years With a Hole Into His Stomach. His Doctor Used It",
+      "topic": "human body",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "In 1822 a shotgun blew open a man's side. The hole never closed.",
+      "published_at": "2026-11-29T22:19:34Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/2Wdlnbm_PSU"
+    },
     "NVnYPd0MFVQ": {
       "upload_status": "processed",
       "rejection_reason": null,
@@ -10780,7 +10805,7 @@
       "hook": "A hippo can weigh over two tons. When it runs, it leaves the ground.",
       "published_at": "2026-11-27T03:20:07Z",
       "privacy": "public",
-      "views": 926,
+      "views": 928,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/l4uoo9tjBLw",
@@ -10836,7 +10861,7 @@
       "hook": "The five biggest sharks alive. The great white doesn't even make the top three.",
       "published_at": "2026-11-29T02:15:26Z",
       "privacy": "public",
-      "views": 822,
+      "views": 838,
       "likes": 9,
       "comments": 1,
       "url": "https://youtube.com/shorts/UKxLzRPk0Ag"
@@ -11564,7 +11589,7 @@
       "hook": "A cougar turned up where none had been confirmed in over a century.",
       "published_at": "2026-11-29T09:20:25Z",
       "privacy": "public",
-      "views": 950,
+      "views": 951,
       "likes": 15,
       "comments": 1,
       "url": "https://youtube.com/shorts/prVQhmUE3lA"
@@ -11728,7 +11753,7 @@
       "hook": "Most insects fear spider webs. One spider walks in on purpose.",
       "published_at": "2026-11-29T21:20:26Z",
       "privacy": "public",
-      "views": 2,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/24qxYOwBGaU"
@@ -11752,9 +11777,9 @@
       "hook": "This octopus is invisible, except for three things it can't hide.",
       "published_at": "2026-11-29T21:40:10Z",
       "privacy": "public",
-      "views": 0,
+      "views": 3,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/vBD7Hv2bn1U"
     },
     "Ns_EX-TGGOM": {
@@ -11786,14 +11811,14 @@
       "subscribers_gained": 0
     },
     "8QXs84Q0To8": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT26S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -11802,12 +11827,36 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "In one African desert, the top predator hunts on the beach.",
-      "published_at": "2026-11-29T21:43:07Z",
+      "published_at": "2026-11-29T22:10:09Z",
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/8QXs84Q0To8"
+    },
+    "hYRWisCQ6lQ": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "A Blind Newborn Bird Kills Its Nest-Mates With a Hook on Its Beak",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This chick is blind, naked and a few days old. It's already a killer.",
+      "published_at": "2026-11-29T22:21:44Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/8QXs84Q0To8"
+      "url": "https://youtube.com/shorts/hYRWisCQ6lQ"
     },
     "n1zH-Jpia10": {
       "upload_status": "processed",
@@ -12612,7 +12661,7 @@
       "hook": "A bumblebee digs a hole, climbs in, and buries itself. It didn't choose to.",
       "published_at": "2026-11-26T05:30:19Z",
       "privacy": "public",
-      "views": 38,
+      "views": 39,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/uXXLUZsGuvM",
@@ -13460,7 +13509,7 @@
       "hook": "The biggest rattlesnake on Earth met a cat. The cat walked away.",
       "published_at": "2026-11-29T20:00:30Z",
       "privacy": "public",
-      "views": 47,
+      "views": 75,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/nU5Xo3gU-Hk"
@@ -13484,8 +13533,8 @@
       "hook": "The gentlest ape on Earth. Five of them turned on one male.",
       "published_at": "2026-11-29T19:40:19Z",
       "privacy": "public",
-      "views": 50,
-      "likes": 1,
+      "views": 79,
+      "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/Bk5aUYJHBrQ"
     },
