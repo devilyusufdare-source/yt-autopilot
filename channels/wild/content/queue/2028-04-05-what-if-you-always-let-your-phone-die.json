@@ -1,0 +1,61 @@
+{
+  "format": "whatif",
+  "id": "2028-04-05-what-if-you-always-let-your-phone-die",
+  "topic": "technology",
+  "subject": "dead phone battery",
+  "title": "What If You Always Let Your Phone Die?",
+  "scenes": [
+    {
+      "text": "What if you always let your phone die before charging? Zero percent isn't actually empty.",
+      "keywords": "phone battery dead"
+    },
+    {
+      "text": "At 0 percent, many phones still hold back a little charge to protect data and keep the clock running.",
+      "keywords": "phone low battery warning"
+    },
+    {
+      "text": "Switched off, the battery slowly drains itself. Over several months, it can sink to about 2.5 volts per cell.",
+      "keywords": "phone in drawer"
+    },
+    {
+      "text": "At that point, a protection circuit cuts the battery off, and a regular charger often can't wake it.",
+      "keywords": "phone charger plugged in"
+    },
+    {
+      "text": "That's why Apple says to store devices at about 50 percent and top them up every six months.",
+      "keywords": "phone charging on table"
+    },
+    {
+      "text": "So the danger isn't hitting zero. It's leaving a dead phone in a drawer for months.",
+      "keywords": "old phones in drawer"
+    }
+  ],
+  "description": "What if you always let your phone die? Phones keep a small reserve at \"0%\", but a battery left empty keeps self-discharging; Battery University says months of storage can drop it to about 2.5 V per cell, when the protection circuit shuts it off.\nApple warns a device stored fully discharged can fall into a deep discharge state and stop holding a charge, and recommends storing at about 50%.\nWhat should we run through next?",
+  "tags": [
+    "what if",
+    "science explained",
+    "what would happen",
+    "shorts facts",
+    "phone battery",
+    "battery life",
+    "lithium ion",
+    "dead phone",
+    "charging",
+    "phone tips",
+    "tech facts"
+  ],
+  "hashtags": [
+    "#shorts",
+    "#whatif",
+    "#tech",
+    "#battery"
+  ],
+  "sources": [
+    "https://batteryuniversity.com/article/bu-802c-how-low-can-a-battery-be-discharged",
+    "https://www.apple.com/me/batteries/maximizing-performance/",
+    "https://gizmodo.com/why-your-phone-battery-dies-when-it-still-has-juice-1784408492"
+  ],
+  "thumbnail_text": "ALWAYS AT 0%?",
+  "priority": 0,
+  "first_comment": "Be honest: what percent are you at right now? What gadget habit should we run through next?"
+}
