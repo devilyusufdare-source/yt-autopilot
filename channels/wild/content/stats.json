@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-11-29T21:58:47+00:00",
+  "updated_at": "2026-11-30T08:57:55+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 24,
-    "channel_views": 25152,
-    "video_count": 170
+    "channel_views": 26478,
+    "video_count": 171
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/aWptIU56KNg"
+      "https://youtube.com/shorts/APHW67OYRHg"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/aWptIU56KNg"
+      "https://youtube.com/shorts/APHW67OYRHg"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/aWptIU56KNg"
+      "https://youtube.com/shorts/APHW67OYRHg"
     ]
   },
   "retention": {
@@ -90,17 +90,17 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 171,
-  "total_views": 26428,
+  "total_videos": 172,
+  "total_views": 27057,
   "by_topic": {
     "earth": {
-      "videos": 17,
-      "avg_views": 281,
+      "videos": 18,
+      "avg_views": 266,
       "best_views": 1179
     },
     "space": {
       "videos": 50,
-      "avg_views": 134,
+      "avg_views": 135,
       "best_views": 1281
     },
     "society": {
@@ -110,35 +110,35 @@
     },
     "animals": {
       "videos": 21,
-      "avg_views": 269,
+      "avg_views": 270,
       "best_views": 1428
     },
     "body": {
       "videos": 48,
-      "avg_views": 112,
-      "best_views": 939
+      "avg_views": 124,
+      "best_views": 944
     },
     "technology": {
       "videos": 23,
       "avg_views": 88,
-      "best_views": 1047
+      "best_views": 1048
     }
   },
   "by_style": {
     "classic": {
-      "videos": 171,
-      "avg_views": 155,
+      "videos": 172,
+      "avg_views": 157,
       "over_1500": 0
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 170,
-      "avg_views": 149
+      "videos": 171,
+      "avg_views": 152
     },
     "en-US-EricNeural": {
       "videos": 1,
-      "avg_views": 1047
+      "avg_views": 1048
     }
   },
   "top_videos": [
@@ -157,7 +157,7 @@
     {
       "title": "What If You Raised a Chimp With Your Baby? In 1931 a Scientist Did",
       "topic": "animals",
-      "views": 1225,
+      "views": 1226,
       "hook": "What if you raised a chimp alongside your baby? In 1931 a psychologist did. It backfired."
     },
     {
@@ -175,7 +175,7 @@
     {
       "title": "What If We Launched Our Nuclear Waste Into the Sun?",
       "topic": "technology",
-      "views": 1047,
+      "views": 1048,
       "hook": "What if we launched nuclear waste into the Sun? It's harder than leaving the solar system."
     },
     {
@@ -193,14 +193,14 @@
     {
       "title": "What If You Never Cleaned Your Belly Button?",
       "topic": "body",
-      "views": 939,
+      "views": 944,
       "hook": "What if you never cleaned your belly button? You'd be growing a tiny rainforest."
     },
     {
-      "title": "What If the Earth Were Actually Flat? It Would Last About an Hour",
-      "topic": "earth",
-      "views": 907,
-      "hook": "What if the Earth were actually flat? You'd have about an hour to enjoy it."
+      "title": "What If the Sun's Core Switched Off?",
+      "topic": "space",
+      "views": 909,
+      "hook": "What if the Sun's core stopped making energy tonight? The sky wouldn't change at all."
     }
   ],
   "videos": {
@@ -783,7 +783,7 @@
       "hook": "What if we launched nuclear waste into the Sun? It's harder than leaving the solar system.",
       "published_at": "2026-10-31T02:40:35Z",
       "privacy": "public",
-      "views": 1047,
+      "views": 1048,
       "likes": 11,
       "comments": 1,
       "url": "https://youtube.com/shorts/FJ7GavEjUw8",
@@ -867,7 +867,7 @@
       "hook": "What if it rained diamonds? Deep inside Neptune and Uranus, scientists think it does.",
       "published_at": "2026-10-31T19:10:39Z",
       "privacy": "public",
-      "views": 11,
+      "views": 12,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/ZzVBYBDzKGA",
@@ -2155,7 +2155,7 @@
       "hook": "What if every police officer in a city walked out at once? Montreal tried it. Sixteen hours.",
       "published_at": "2026-11-08T21:00:01Z",
       "privacy": "public",
-      "views": 11,
+      "views": 13,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/BN6tRrVJNQs",
@@ -2351,7 +2351,7 @@
       "hook": "What if a new skyscraper could fall over in a storm? In 1978, one in Manhattan could.",
       "published_at": "2026-11-04T19:30:19Z",
       "privacy": "public",
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/6sP4tb9hKiw",
@@ -3443,7 +3443,7 @@
       "hook": "What if you raised a chimp alongside your baby? In 1931 a psychologist did. It backfired.",
       "published_at": "2026-11-21T18:50:10Z",
       "privacy": "public",
-      "views": 1225,
+      "views": 1226,
       "likes": 21,
       "comments": 1,
       "url": "https://youtube.com/shorts/hAffA8OTw7w",
@@ -4087,7 +4087,7 @@
       "hook": "What if you lost a tooth and simply grew another? A trial in Japan is testing that.",
       "published_at": "2026-11-23T23:30:38Z",
       "privacy": "public",
-      "views": 80,
+      "views": 83,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/uA4BiNGtBCI",
@@ -4367,7 +4367,7 @@
       "hook": "What if you never cleaned your belly button? You'd be growing a tiny rainforest.",
       "published_at": "2026-11-25T21:10:16Z",
       "privacy": "public",
-      "views": 939,
+      "views": 944,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/xMq0LUr2j1E",
@@ -4395,7 +4395,7 @@
       "hook": "What if you never stopped growing? Your own size would turn against you.",
       "published_at": "2026-11-25T23:10:38Z",
       "privacy": "public",
-      "views": 110,
+      "views": 111,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/eZLgnXtnC-M",
@@ -4451,7 +4451,7 @@
       "hook": "What if you never wore deodorant? Your sweat wouldn't be the problem. It barely smells at all.",
       "published_at": "2026-11-26T09:20:11Z",
       "privacy": "public",
-      "views": 109,
+      "views": 111,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Derj2NcilJM",
@@ -4535,7 +4535,7 @@
       "hook": "What if you never changed your socks? Your feet sweat more than you think.",
       "published_at": "2026-11-26T23:00:11Z",
       "privacy": "public",
-      "views": 143,
+      "views": 142,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/UqxuPkg__aU",
@@ -4563,7 +4563,7 @@
       "hook": "What if you swallow eight spiders a year in your sleep? Even the story behind it is fake.",
       "published_at": "2026-11-26T23:50:09Z",
       "privacy": "public",
-      "views": 660,
+      "views": 662,
       "likes": 16,
       "comments": 1,
       "url": "https://youtube.com/shorts/QYdHwik4kG0",
@@ -4647,7 +4647,7 @@
       "hook": "What if you tried to open a plane door at 35,000 feet? You'd lose to the air.",
       "published_at": "2026-11-27T21:00:36Z",
       "privacy": "public",
-      "views": 30,
+      "views": 31,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/c0mSsz00mDQ",
@@ -4675,7 +4675,7 @@
       "hook": "What if the five-second rule were true? Scientists tested it 2,560 times.",
       "published_at": "2026-11-27T22:40:13Z",
       "privacy": "public",
-      "views": 168,
+      "views": 169,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/cqEk2mJ1q_U",
@@ -4703,7 +4703,7 @@
       "hook": "What if a swarm of angry bees chased you? Jumping into water is the worst move.",
       "published_at": "2026-11-27T23:30:27Z",
       "privacy": "public",
-      "views": 685,
+      "views": 690,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/-KTGbFYQcu4",
@@ -4755,7 +4755,7 @@
       "hook": "What if your dog ate your chocolate? Nothing might happen for hours. That's the trap.",
       "published_at": "2026-11-28T11:20:15Z",
       "privacy": "public",
-      "views": 8,
+      "views": 12,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/z-HvsyDyddE"
@@ -4779,8 +4779,8 @@
       "hook": "What if you swallowed a watermelon seed? The old warning says it sprouts. Your gut disagrees.",
       "published_at": "2026-11-28T19:40:20Z",
       "privacy": "public",
-      "views": 651,
-      "likes": 6,
+      "views": 702,
+      "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/rm2Im05mPp4"
     },
@@ -4803,8 +4803,8 @@
       "hook": "What if the Sun were blue? It would look stunning. Nobody would ever get to see it.",
       "published_at": "2026-11-28T21:30:23Z",
       "privacy": "public",
-      "views": 108,
-      "likes": 2,
+      "views": 113,
+      "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/D0iST595z5s"
     },
@@ -4827,7 +4827,7 @@
       "hook": "What if you could climb walls like a gecko? Sticky hands wouldn't come close to enough.",
       "published_at": "2026-11-28T22:20:39Z",
       "privacy": "public",
-      "views": 223,
+      "views": 233,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/dTCTepcozMc"
@@ -4851,7 +4851,7 @@
       "hook": "What if the Sun's core stopped making energy tonight? The sky wouldn't change at all.",
       "published_at": "2026-11-29T11:30:21Z",
       "privacy": "public",
-      "views": 903,
+      "views": 909,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/jro1kxDNM-o"
@@ -4875,7 +4875,7 @@
       "hook": "What if you bit your nails every day? Up to three in ten people already do.",
       "published_at": "2026-11-29T11:50:36Z",
       "privacy": "public",
-      "views": 51,
+      "views": 82,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/FAlJPhGydSA"
@@ -4899,7 +4899,7 @@
       "hook": "What if you always reheated rice that sat out overnight? The microwave can't save it.",
       "published_at": "2026-11-29T21:00:25Z",
       "privacy": "public",
-      "views": 0,
+      "views": 62,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/V_1pSrgI-Eg"
@@ -4923,12 +4923,36 @@
       "hook": "What if you always took your phone to the toilet? The problem isn't the germs.",
       "published_at": "2026-11-29T21:50:16Z",
       "privacy": "public",
-      "views": 4,
+      "views": 191,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/pfEaDU2lqrc"
     },
     "aWptIU56KNg": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT36S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If You Always Drank Soda Instead of Water?",
+      "topic": "body",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if you always drank soda instead of water? You'd stay hydrated. That's not the problem.",
+      "published_at": "2026-11-29T22:30:27Z",
+      "privacy": "public",
+      "views": 248,
+      "likes": 4,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/aWptIU56KNg"
+    },
+    "APHW67OYRHg": {
       "upload_status": "uploaded",
       "rejection_reason": null,
       "made_for_kids": null,
@@ -4940,17 +4964,17 @@
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
-      "title": "What If You Always Drank Soda Instead of Water?",
-      "topic": "body",
+      "title": "What If Earth's Oceans Disappeared?",
+      "topic": "earth",
       "style": "classic",
       "voice": "en-US-AndrewNeural",
-      "hook": "What if you always drank soda instead of water? You'd stay hydrated. That's not the problem.",
-      "published_at": "2026-11-29T21:58:44Z",
+      "hook": "What if Earth's oceans disappeared overnight? Losing the beaches is the least of it.",
+      "published_at": "2026-11-30T08:57:51Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/aWptIU56KNg"
+      "url": "https://youtube.com/shorts/APHW67OYRHg"
     }
   }
 }
