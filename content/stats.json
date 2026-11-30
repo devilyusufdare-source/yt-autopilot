@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-11-30T01:20:54+00:00",
+  "updated_at": "2026-11-30T01:56:40+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 104,
     "channel_views": 145906,
-    "video_count": 512
+    "video_count": 513
   },
   "diagnosis": {
     "not_public": [
       "https://youtube.com/shorts/V3W20ZyvvBw",
-      "https://youtube.com/shorts/gm-QMoIknF8"
+      "https://youtube.com/shorts/YK6cJsk-y4s"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/gm-QMoIknF8"
+      "https://youtube.com/shorts/YK6cJsk-y4s"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/gm-QMoIknF8"
+      "https://youtube.com/shorts/YK6cJsk-y4s"
     ]
   },
   "retention": {
@@ -93,8 +93,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 512,
-  "total_views": 147682,
+  "total_videos": 513,
+  "total_views": 147793,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -107,7 +107,7 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 394,
+      "videos": 395,
       "avg_views": 312,
       "best_views": 1507
     },
@@ -139,7 +139,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 496,
+      "videos": 497,
       "avg_views": 284,
       "over_1500": 3
     },
@@ -151,8 +151,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 426,
-      "avg_views": 257
+      "videos": 427,
+      "avg_views": 256
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -8489,7 +8489,7 @@
       "hook": "Everyone with blue eyes is related.",
       "published_at": "2026-11-29T00:20:06Z",
       "privacy": "public",
-      "views": 400,
+      "views": 408,
       "likes": 8,
       "comments": 1,
       "url": "https://youtube.com/shorts/eidkqWJJDzA"
@@ -10525,7 +10525,7 @@
       "hook": "Wolves grabbed a newborn bison calf. Then the herd turned around.",
       "published_at": "2026-11-26T03:40:28Z",
       "privacy": "public",
-      "views": 1042,
+      "views": 1048,
       "likes": 8,
       "comments": 1,
       "url": "https://youtube.com/shorts/WwM1elNJYko",
@@ -11025,7 +11025,7 @@
       "hook": "The longest spacewalk ever lasted over nine hours. NASA doesn't hold the record.",
       "published_at": "2026-11-30T00:00:31Z",
       "privacy": "public",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/HNC2CY0WkgA"
@@ -11321,7 +11321,7 @@
       "hook": "Every night, this fish wraps itself in a bubble.",
       "published_at": "2026-11-28T23:00:32Z",
       "privacy": "public",
-      "views": 8,
+      "views": 10,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/kM5hMhxNNK8"
@@ -11373,7 +11373,7 @@
       "hook": "This snake is surrounded by water, and dying of thirst.",
       "published_at": "2026-11-29T00:00:39Z",
       "privacy": "public",
-      "views": 840,
+      "views": 841,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/jCZuNsfKzjE"
@@ -11777,8 +11777,8 @@
       "hook": "Most insects fear spider webs. One spider walks in on purpose.",
       "published_at": "2026-11-29T21:20:26Z",
       "privacy": "public",
-      "views": 136,
-      "likes": 0,
+      "views": 175,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/24qxYOwBGaU"
     },
@@ -11929,7 +11929,7 @@
       "hook": "One bite from this snake could kill about a hundred people. Its recorded death toll is zero.",
       "published_at": "2026-11-30T00:30:17Z",
       "privacy": "public",
-      "views": 36,
+      "views": 72,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/1dqC5UGGw1k"
@@ -12015,14 +12015,14 @@
       "subscribers_gained": 0
     },
     "gm-QMoIknF8": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT26S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -12031,12 +12031,36 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "This wasp gets caught breaking in. It doesn't fight back.",
-      "published_at": "2026-11-30T01:20:45Z",
+      "published_at": "2026-11-30T01:50:16Z",
+      "privacy": "public",
+      "views": 2,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/gm-QMoIknF8"
+    },
+    "YK6cJsk-y4s": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "This Snail Doesn't Hide From Beetles. It Clubs Them With Its Shell",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Most snails hide when attacked. This one fights back.",
+      "published_at": "2026-11-30T01:56:30Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/gm-QMoIknF8"
+      "url": "https://youtube.com/shorts/YK6cJsk-y4s"
     },
     "C-B8qGMgpYU": {
       "upload_status": "processed",
@@ -13553,7 +13577,7 @@
       "hook": "Six hundred venomous snakes lived on one small island. Their food fell from the sky.",
       "published_at": "2026-11-29T04:10:21Z",
       "privacy": "public",
-      "views": 1123,
+      "views": 1133,
       "likes": 11,
       "comments": 1,
       "url": "https://youtube.com/shorts/k-4t-9VRt5Q"
@@ -13605,8 +13629,8 @@
       "hook": "The biggest rattlesnake on Earth met a cat. The cat walked away.",
       "published_at": "2026-11-29T20:00:30Z",
       "privacy": "public",
-      "views": 126,
-      "likes": 1,
+      "views": 132,
+      "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/nU5Xo3gU-Hk"
     },
