@@ -1,0 +1,60 @@
+{
+  "format": "whatif",
+  "id": "2028-03-22-what-if-you-left-the-fridge-open-to-cool-off",
+  "topic": "technology",
+  "subject": "open refrigerator",
+  "title": "What If You Left the Fridge Open to Cool Your Kitchen?",
+  "scenes": [
+    {
+      "text": "What if you opened the fridge to cool your kitchen? The room gets hotter.",
+      "keywords": "open refrigerator"
+    },
+    {
+      "text": "For a moment, cold air spills out and you feel it on your legs.",
+      "keywords": "open refrigerator"
+    },
+    {
+      "text": "But a fridge doesn't make cold. It pumps heat out of the box and dumps it from coils on the back.",
+      "keywords": "refrigerator coils"
+    },
+    {
+      "text": "With the door open, the inside never gets cold, so the motor runs nonstop.",
+      "keywords": "kitchen"
+    },
+    {
+      "text": "And no machine is perfect. Its electricity turns into heat too, so more heat comes out the back than goes in the front.",
+      "keywords": "refrigerator"
+    },
+    {
+      "text": "Leave it open all day and the kitchen ends up warmer. That's why an air conditioner keeps its hot side outside the window.",
+      "keywords": "air conditioner window"
+    }
+  ],
+  "description": "What if you left the fridge open to cool your kitchen? A refrigerator is a heat pump: it moves heat from inside to the coils on the back.\nBecause it isn't perfectly efficient, the electricity it uses also becomes heat, so more heat is dumped into the room than is removed. With the door open the motor runs constantly and the room warms up.\nWhat should we run through next?",
+  "tags": [
+    "what if",
+    "science explained",
+    "what would happen",
+    "shorts facts",
+    "refrigerator",
+    "fridge",
+    "thermodynamics",
+    "heat pump",
+    "physics",
+    "air conditioner",
+    "kitchen science"
+  ],
+  "hashtags": [
+    "#shorts",
+    "#whatif",
+    "#physics",
+    "#science"
+  ],
+  "sources": [
+    "https://van.physics.illinois.edu/ask/listing/1790",
+    "https://www.askamathematician.com/2012/10/q-does-opening-a-refrigerator-cool-down-the-room/"
+  ],
+  "thumbnail_text": "FRIDGE OPEN = HOTTER ROOM",
+  "priority": 5,
+  "first_comment": "Did you ever try this as a kid? What household myth should we run through next?"
+}
