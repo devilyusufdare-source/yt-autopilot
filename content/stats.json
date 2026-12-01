@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T08:32:40+00:00",
+  "updated_at": "2026-12-01T08:57:21+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
@@ -11,17 +11,18 @@
   "diagnosis": {
     "not_public": [
       "https://youtube.com/shorts/6AKpf5OpC5o",
-      "https://youtube.com/shorts/7n2_rA1vUaM"
+      "https://youtube.com/shorts/7n2_rA1vUaM",
+      "https://youtube.com/shorts/EETdzQ5jh5s"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/7n2_rA1vUaM"
+      "https://youtube.com/shorts/EETdzQ5jh5s"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/7n2_rA1vUaM"
+      "https://youtube.com/shorts/EETdzQ5jh5s"
     ]
   },
   "retention": {
@@ -93,8 +94,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 527,
-  "total_views": 155533,
+  "total_videos": 528,
+  "total_views": 155711,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -107,7 +108,7 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 408,
+      "videos": 409,
       "avg_views": 320,
       "best_views": 1507
     },
@@ -139,7 +140,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 511,
+      "videos": 512,
       "avg_views": 291,
       "over_1500": 3
     },
@@ -151,7 +152,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 441,
+      "videos": 442,
       "avg_views": 266
     },
     "en-US-BrianNeural": {
@@ -1041,7 +1042,7 @@
       "hook": "A bird that learned a trick film directors use, and it works on mates.",
       "published_at": "2026-11-03T21:20:30Z",
       "privacy": "public",
-      "views": 51,
+      "views": 52,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/L4uQ8K8FaRU",
@@ -9073,7 +9074,7 @@
       "hook": "On 27 December 2004, a blast from halfway across the galaxy hit Earth.",
       "published_at": "2026-12-01T03:30:35Z",
       "privacy": "public",
-      "views": 89,
+      "views": 97,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/YkWm10PcQzM"
@@ -11445,8 +11446,8 @@
       "hook": "Polar bears don't make this list. Number one is barely visible to your eye.",
       "published_at": "2026-12-01T05:10:22Z",
       "privacy": "public",
-      "views": 281,
-      "likes": 8,
+      "views": 317,
+      "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/DiUXmN1HIoA"
     },
@@ -11933,7 +11934,7 @@
       "hook": "In one African desert, the top predator hunts on the beach.",
       "published_at": "2026-11-29T22:10:09Z",
       "privacy": "public",
-      "views": 9,
+      "views": 10,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/8QXs84Q0To8"
@@ -12293,7 +12294,7 @@
       "hook": "These spiders should eat each other. They share one web.",
       "published_at": "2026-12-01T00:50:36Z",
       "privacy": "public",
-      "views": 699,
+      "views": 738,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/X9etiBJPXEs"
@@ -12373,7 +12374,7 @@
       "hook": "These wolves ate all their island's deer. They didn't starve.",
       "published_at": "2026-12-01T05:30:01Z",
       "privacy": "public",
-      "views": 115,
+      "views": 125,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/cjywKxp6wa8"
@@ -12481,7 +12482,7 @@
       "hook": "Male beetles in Australia keep choosing the wrong partner. It's made of glass.",
       "published_at": "2026-12-01T06:40:12Z",
       "privacy": "public",
-      "views": 39,
+      "views": 55,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/594DmZPTkxc"
@@ -12533,7 +12534,7 @@
       "hook": "The spider in your bathroom corner hunts redbacks.",
       "published_at": "2026-12-01T07:00:26Z",
       "privacy": "public",
-      "views": 63,
+      "views": 112,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/2b2AuzoEgFo"
@@ -12611,7 +12612,7 @@
       "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/J1tIh3MCfsk"
     },
     "6AKpf5OpC5o": {
@@ -12639,14 +12640,14 @@
       "url": "https://youtube.com/shorts/6AKpf5OpC5o"
     },
     "7n2_rA1vUaM": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT28S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -12661,6 +12662,30 @@
       "likes": 0,
       "comments": 0,
       "url": "https://youtube.com/shorts/7n2_rA1vUaM"
+    },
+    "EETdzQ5jh5s": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "A Pike Hits 25 G When It Strikes. Ducks Aren't Safe",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Ducks on this lake have a predator under the surface.",
+      "published_at": "2026-12-01T08:57:10Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/EETdzQ5jh5s"
     },
     "MvTzV6WNdAA": {
       "upload_status": "processed",
@@ -12709,7 +12734,7 @@
       "hook": "Baby geese jump off a four-hundred-foot cliff.",
       "published_at": "2026-10-29T21:20:18Z",
       "privacy": "public",
-      "views": 127,
+      "views": 125,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/N-Lb2WZv0VA",
@@ -14017,7 +14042,7 @@
       "hook": "This spider is half an inch long. It eats mammals.",
       "published_at": "2026-12-01T00:30:26Z",
       "privacy": "public",
-      "views": 888,
+      "views": 886,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/CSItqxYC0Os"
@@ -14069,7 +14094,7 @@
       "hook": "These ants lived for years with nothing to eat.",
       "published_at": "2026-12-01T04:00:17Z",
       "privacy": "public",
-      "views": 291,
+      "views": 313,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/nJPNEKD7ztE"
