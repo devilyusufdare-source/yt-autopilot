@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-01T03:09:06+00:00",
+  "updated_at": "2026-12-01T04:42:16+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 105,
     "channel_views": 152488,
-    "video_count": 519
+    "video_count": 521
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/YkWm10PcQzM",
-      "https://youtube.com/shorts/nJPNEKD7ztE"
+      "https://youtube.com/shorts/DiUXmN1HIoA",
+      "https://youtube.com/shorts/cjywKxp6wa8"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/nJPNEKD7ztE"
+      "https://youtube.com/shorts/cjywKxp6wa8"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/nJPNEKD7ztE"
+      "https://youtube.com/shorts/cjywKxp6wa8"
     ]
   },
   "retention": {
@@ -93,8 +93,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 519,
-  "total_views": 153561,
+  "total_videos": 521,
+  "total_views": 153925,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -107,8 +107,8 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 400,
-      "avg_views": 322,
+      "videos": 402,
+      "avg_views": 321,
       "best_views": 1507
     },
     "human body": {
@@ -139,8 +139,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 503,
-      "avg_views": 292,
+      "videos": 505,
+      "avg_views": 291,
       "over_1500": 3
     },
     "punch": {
@@ -151,7 +151,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 433,
+      "videos": 435,
       "avg_views": 266
     },
     "en-US-BrianNeural": {
@@ -9071,11 +9071,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "On 27 December 2004, a blast from halfway across the galaxy hit Earth.",
-      "published_at": "2026-12-01T03:07:03Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-01T03:30:35Z",
+      "privacy": "public",
+      "views": 9,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/YkWm10PcQzM"
     },
     "g-p2zANZcwg": {
@@ -10777,7 +10777,7 @@
       "hook": "This fly flies exactly once in its life. Then it throws its wings away.",
       "published_at": "2026-11-27T02:50:00Z",
       "privacy": "public",
-      "views": 458,
+      "views": 459,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/-hNPmwMTw5A",
@@ -11249,7 +11249,7 @@
       "hook": "Lizards and doves ignore these birds overhead. That's a mistake.",
       "published_at": "2026-11-28T03:10:30Z",
       "privacy": "public",
-      "views": 538,
+      "views": 537,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/lyhjfpvAhx4",
@@ -11425,6 +11425,30 @@
       "avg_view_percent": 37.3,
       "shares": 0,
       "subscribers_gained": 1
+    },
+    "DiUXmN1HIoA": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT37S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "The 5 Animals That Survive the Deepest Cold, Ranked (#1 Is Tiny)",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Polar bears don't make this list. Number one is barely visible to your eye.",
+      "published_at": "2026-12-01T04:40:37Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/DiUXmN1HIoA"
     },
     "qR2EsU5H4ZM": {
       "upload_status": "processed",
@@ -11669,7 +11693,7 @@
       "hook": "A cougar turned up where none had been confirmed in over a century.",
       "published_at": "2026-11-29T09:20:25Z",
       "privacy": "public",
-      "views": 1163,
+      "views": 1166,
       "likes": 17,
       "comments": 1,
       "url": "https://youtube.com/shorts/prVQhmUE3lA"
@@ -11833,7 +11857,7 @@
       "hook": "Most insects fear spider webs. One spider walks in on purpose.",
       "published_at": "2026-11-29T21:20:26Z",
       "privacy": "public",
-      "views": 944,
+      "views": 952,
       "likes": 11,
       "comments": 1,
       "url": "https://youtube.com/shorts/24qxYOwBGaU"
@@ -11985,7 +12009,7 @@
       "hook": "One bite from this snake could kill about a hundred people. Its recorded death toll is zero.",
       "published_at": "2026-11-30T00:30:17Z",
       "privacy": "public",
-      "views": 992,
+      "views": 994,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/1dqC5UGGw1k"
@@ -12009,7 +12033,7 @@
       "hook": "This tiny frog carries enough poison to kill about ten people. In a zoo, it's harmless.",
       "published_at": "2026-11-30T02:15:37Z",
       "privacy": "public",
-      "views": 185,
+      "views": 186,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/V3W20ZyvvBw"
@@ -12089,7 +12113,7 @@
       "hook": "This wasp gets caught breaking in. It doesn't fight back.",
       "published_at": "2026-11-30T01:50:16Z",
       "privacy": "public",
-      "views": 984,
+      "views": 985,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/gm-QMoIknF8"
@@ -12269,8 +12293,8 @@
       "hook": "These spiders should eat each other. They share one web.",
       "published_at": "2026-12-01T00:50:36Z",
       "privacy": "public",
-      "views": 204,
-      "likes": 3,
+      "views": 372,
+      "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/X9etiBJPXEs"
     },
@@ -12329,6 +12353,30 @@
       "avg_view_percent": 35.2,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "cjywKxp6wa8": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Wolves Wiped Out Every Deer on Their Island, Then Hunted Sea Otters",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "These wolves ate all their island's deer. They didn't starve.",
+      "published_at": "2026-12-01T04:42:08Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/cjywKxp6wa8"
     },
     "A3ygi0TEdM4": {
       "upload_status": "processed",
@@ -12461,7 +12509,7 @@
       "hook": "This larva kills termites without biting first.",
       "published_at": "2026-11-24T12:00:05Z",
       "privacy": "public",
-      "views": 8,
+      "views": 10,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/1kZFpfwsvaY",
@@ -13497,7 +13545,7 @@
       "hook": "Fish on this reef have nowhere to hide. Not even inside the rock.",
       "published_at": "2026-11-28T20:00:13Z",
       "privacy": "public",
-      "views": 39,
+      "views": 42,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/17dTBYLsArE",
@@ -13721,7 +13769,7 @@
       "hook": "Six hundred venomous snakes lived on one small island. Their food fell from the sky.",
       "published_at": "2026-11-29T04:10:21Z",
       "privacy": "public",
-      "views": 1230,
+      "views": 1231,
       "likes": 12,
       "comments": 1,
       "url": "https://youtube.com/shorts/k-4t-9VRt5Q",
@@ -13801,7 +13849,7 @@
       "hook": "The gentlest ape on Earth. Five of them turned on one male.",
       "published_at": "2026-11-29T19:40:19Z",
       "privacy": "public",
-      "views": 197,
+      "views": 199,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/Bk5aUYJHBrQ"
@@ -13825,8 +13873,8 @@
       "hook": "This spider is half an inch long. It eats mammals.",
       "published_at": "2026-12-01T00:30:26Z",
       "privacy": "public",
-      "views": 353,
-      "likes": 4,
+      "views": 492,
+      "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/CSItqxYC0Os"
     },
@@ -13859,14 +13907,14 @@
       "subscribers_gained": 0
     },
     "nJPNEKD7ztE": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT26S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -13875,11 +13923,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "These ants lived for years with nothing to eat.",
-      "published_at": "2026-12-01T03:08:55Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-01T04:00:17Z",
+      "privacy": "public",
+      "views": 25,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/nJPNEKD7ztE"
     },
     "VTw9ctTNLLw": {
