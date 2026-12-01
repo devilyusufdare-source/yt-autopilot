@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T19:58:50+00:00",
+  "updated_at": "2026-12-01T00:28:21+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
@@ -9,24 +9,31 @@
     "video_count": 173
   },
   "diagnosis": {
-    "not_public": [],
+    "not_public": [
+      "https://youtube.com/shorts/zrKcbb0JFXM",
+      "https://youtube.com/shorts/hr1kIGqcboU"
+    ],
     "made_for_kids": [],
-    "not_processed": [],
+    "not_processed": [
+      "https://youtube.com/shorts/hr1kIGqcboU"
+    ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": []
+    "sd_only": [
+      "https://youtube.com/shorts/hr1kIGqcboU"
+    ]
   },
   "retention": {
-    "videos_with_data": 157,
-    "avg_view_percent": 55.6,
+    "videos_with_data": 162,
+    "avg_view_percent": 56.1,
     "by_topic": {
-      "earth": 60.1,
-      "space": 57.8,
-      "society": 47.7,
-      "animals": 49.1,
-      "body": 47.2,
-      "technology": 74.5
+      "earth": 60.5,
+      "space": 57.9,
+      "society": 47.8,
+      "animals": 52.3,
+      "body": 47.7,
+      "technology": 73.8
     },
     "best": [
       {
@@ -40,6 +47,11 @@
         "views": 25
       },
       {
+        "title": "What If Every Dog on Earth Vanished?",
+        "avg_view_percent": 179.4,
+        "views": 44
+      },
+      {
         "title": "What If the Sky Went Black at Noon? It Did in 1780, and People Thought It Was the End",
         "avg_view_percent": 156.4,
         "views": 9
@@ -48,11 +60,6 @@
         "title": "What If an Astronaut Let Go of the Ship? In 1984 One Did, on Purpose",
         "avg_view_percent": 155.6,
         "views": 220
-      },
-      {
-        "title": "What If You Could Visit a Neutron Star?",
-        "avg_view_percent": 99.4,
-        "views": 76
       }
     ],
     "worst": [
@@ -67,11 +74,6 @@
         "views": 5
       },
       {
-        "title": "What If You Drank a Cup of Bacteria to Prove a Point? It Won a Nobel",
-        "avg_view_percent": 10.7,
-        "views": 12
-      },
-      {
         "title": "What If Earth Were 5% Closer to the Sun? The Oceans Would Leak Into Space",
         "avg_view_percent": 13.6,
         "views": 5
@@ -80,17 +82,22 @@
         "title": "What If You Swam in a Pool on the Moon? You Could Leap Like a Dolphin",
         "avg_view_percent": 13.7,
         "views": 7
+      },
+      {
+        "title": "What If a Computer Said Five Nukes Were Coming? In 1983 One Did",
+        "avg_view_percent": 14.0,
+        "views": 8
       }
     ]
   },
   "retention_note": null,
-  "total_videos": 173,
-  "total_views": 27256,
+  "total_videos": 175,
+  "total_views": 27293,
   "by_topic": {
     "earth": {
       "videos": 18,
-      "avg_views": 266,
-      "best_views": 1179
+      "avg_views": 267,
+      "best_views": 1180
     },
     "space": {
       "videos": 51,
@@ -103,14 +110,14 @@
       "best_views": 1012
     },
     "animals": {
-      "videos": 21,
-      "avg_views": 271,
+      "videos": 22,
+      "avg_views": 259,
       "best_views": 1428
     },
     "body": {
-      "videos": 48,
-      "avg_views": 128,
-      "best_views": 952
+      "videos": 49,
+      "avg_views": 126,
+      "best_views": 954
     },
     "technology": {
       "videos": 23,
@@ -120,15 +127,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 173,
-      "avg_views": 158,
+      "videos": 175,
+      "avg_views": 156,
       "over_1500": 0
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 172,
-      "avg_views": 152
+      "videos": 174,
+      "avg_views": 151
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -157,7 +164,7 @@
     {
       "title": "What If the Siberian Traps Erupted Again?",
       "topic": "earth",
-      "views": 1179,
+      "views": 1180,
       "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano."
     },
     {
@@ -187,7 +194,7 @@
     {
       "title": "What If You Never Cleaned Your Belly Button?",
       "topic": "body",
-      "views": 952,
+      "views": 954,
       "hook": "What if you never cleaned your belly button? You'd be growing a tiny rainforest."
     },
     {
@@ -670,7 +677,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/tbvnEMmFn7Y",
       "avg_view_seconds": 23.0,
-      "avg_view_percent": 57.1,
+      "avg_view_percent": 56.4,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -1001,12 +1008,12 @@
       "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano.",
       "published_at": "2026-10-30T02:40:39Z",
       "privacy": "public",
-      "views": 1179,
+      "views": 1180,
       "likes": 17,
       "comments": 1,
       "url": "https://youtube.com/shorts/ZUqekDSPv74",
       "avg_view_seconds": 29.0,
-      "avg_view_percent": 80.2,
+      "avg_view_percent": 80.3,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -1085,7 +1092,7 @@
       "hook": "What if an animal frozen for 46,000 years came back to life? One did.",
       "published_at": "2026-11-02T02:40:20Z",
       "privacy": "public",
-      "views": 65,
+      "views": 66,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/Z0QgS6RgYvM",
@@ -1846,7 +1853,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/3pXCccgL-0I",
       "avg_view_seconds": 23.0,
-      "avg_view_percent": 51.5,
+      "avg_view_percent": 51.4,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -2489,8 +2496,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/rZvHcmJwADY",
-      "avg_view_seconds": 27.0,
-      "avg_view_percent": 62.2,
+      "avg_view_seconds": 29.0,
+      "avg_view_percent": 67.5,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -3833,8 +3840,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/z5Wsjl7ctCY",
-      "avg_view_seconds": 4.0,
-      "avg_view_percent": 10.7,
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 34.6,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -3889,8 +3896,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/ZXSQJcWswoE",
-      "avg_view_seconds": 19.0,
-      "avg_view_percent": 45.6,
+      "avg_view_seconds": 18.0,
+      "avg_view_percent": 43.8,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -3913,7 +3920,7 @@
       "hook": "What if a disease could be wiped out with no vaccine and no drug? One nearly was.",
       "published_at": "2026-11-23T08:40:05Z",
       "privacy": "public",
-      "views": 36,
+      "views": 37,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/0ENjWrNbpz4",
@@ -4086,7 +4093,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/uA4BiNGtBCI",
       "avg_view_seconds": 33.0,
-      "avg_view_percent": 75.4,
+      "avg_view_percent": 76.5,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4310,7 +4317,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/8Xl382-MJ4E",
       "avg_view_seconds": 29.0,
-      "avg_view_percent": 89.3,
+      "avg_view_percent": 89.4,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4361,7 +4368,7 @@
       "hook": "What if you never cleaned your belly button? You'd be growing a tiny rainforest.",
       "published_at": "2026-11-25T21:10:16Z",
       "privacy": "public",
-      "views": 952,
+      "views": 954,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/xMq0LUr2j1E",
@@ -4417,12 +4424,12 @@
       "hook": "What if you never opened a window? The oxygen wouldn't run out. Your breath would pile up.",
       "published_at": "2026-11-25T23:50:34Z",
       "privacy": "public",
-      "views": 29,
+      "views": 31,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/3PQcUd6U0Ss",
-      "avg_view_seconds": 13.0,
-      "avg_view_percent": 33.7,
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 39.3,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4449,8 +4456,8 @@
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Derj2NcilJM",
-      "avg_view_seconds": 9.0,
-      "avg_view_percent": 26.9,
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 28.1,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4505,8 +4512,8 @@
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/0qQEEjVGGAY",
-      "avg_view_seconds": 15.0,
-      "avg_view_percent": 42.0,
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 38.8,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4533,8 +4540,8 @@
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/UqxuPkg__aU",
-      "avg_view_seconds": 10.0,
-      "avg_view_percent": 29.7,
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 32.8,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4557,12 +4564,12 @@
       "hook": "What if you swallow eight spiders a year in your sleep? Even the story behind it is fake.",
       "published_at": "2026-11-26T23:50:09Z",
       "privacy": "public",
-      "views": 663,
+      "views": 666,
       "likes": 16,
       "comments": 1,
       "url": "https://youtube.com/shorts/QYdHwik4kG0",
       "avg_view_seconds": 17.0,
-      "avg_view_percent": 47.4,
+      "avg_view_percent": 47.3,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -4589,8 +4596,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Iq7-jW3DjlY",
-      "avg_view_seconds": 28.0,
-      "avg_view_percent": 76.2,
+      "avg_view_seconds": 66.0,
+      "avg_view_percent": 179.4,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4617,8 +4624,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/EnixXZPVbnI",
-      "avg_view_seconds": 14.0,
-      "avg_view_percent": 51.7,
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 55.4,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4646,7 +4653,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/c0mSsz00mDQ",
       "avg_view_seconds": 15.0,
-      "avg_view_percent": 49.2,
+      "avg_view_percent": 48.5,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4697,12 +4704,12 @@
       "hook": "What if a swarm of angry bees chased you? Jumping into water is the worst move.",
       "published_at": "2026-11-27T23:30:27Z",
       "privacy": "public",
-      "views": 690,
+      "views": 689,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/-KTGbFYQcu4",
-      "avg_view_seconds": 16.0,
-      "avg_view_percent": 50.8,
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 46.9,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4728,7 +4735,11 @@
       "views": 76,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/RynvKIPJrNo"
+      "url": "https://youtube.com/shorts/RynvKIPJrNo",
+      "avg_view_seconds": 22.0,
+      "avg_view_percent": 61.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "z-HvsyDyddE": {
       "upload_status": "processed",
@@ -4752,7 +4763,11 @@
       "views": 12,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/z-HvsyDyddE"
+      "url": "https://youtube.com/shorts/z-HvsyDyddE",
+      "avg_view_seconds": 16.0,
+      "avg_view_percent": 41.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "rm2Im05mPp4": {
       "upload_status": "processed",
@@ -4773,10 +4788,14 @@
       "hook": "What if you swallowed a watermelon seed? The old warning says it sprouts. Your gut disagrees.",
       "published_at": "2026-11-28T19:40:20Z",
       "privacy": "public",
-      "views": 799,
+      "views": 800,
       "likes": 7,
       "comments": 1,
-      "url": "https://youtube.com/shorts/rm2Im05mPp4"
+      "url": "https://youtube.com/shorts/rm2Im05mPp4",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 31.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "D0iST595z5s": {
       "upload_status": "processed",
@@ -4800,7 +4819,11 @@
       "views": 114,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/D0iST595z5s"
+      "url": "https://youtube.com/shorts/D0iST595z5s",
+      "avg_view_seconds": 23.0,
+      "avg_view_percent": 62.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "dTCTepcozMc": {
       "upload_status": "processed",
@@ -4821,10 +4844,14 @@
       "hook": "What if you could climb walls like a gecko? Sticky hands wouldn't come close to enough.",
       "published_at": "2026-11-28T22:20:39Z",
       "privacy": "public",
-      "views": 247,
+      "views": 248,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/dTCTepcozMc"
+      "url": "https://youtube.com/shorts/dTCTepcozMc",
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 25.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "jro1kxDNM-o": {
       "upload_status": "processed",
@@ -4869,8 +4896,8 @@
       "hook": "What if you bit your nails every day? Up to three in ten people already do.",
       "published_at": "2026-11-29T11:50:36Z",
       "privacy": "public",
-      "views": 93,
-      "likes": 1,
+      "views": 94,
+      "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/FAlJPhGydSA"
     },
@@ -4893,7 +4920,7 @@
       "hook": "What if you always reheated rice that sat out overnight? The microwave can't save it.",
       "published_at": "2026-11-29T21:00:25Z",
       "privacy": "public",
-      "views": 71,
+      "views": 75,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/V_1pSrgI-Eg"
@@ -4917,8 +4944,8 @@
       "hook": "What if you always took your phone to the toilet? The problem isn't the germs.",
       "published_at": "2026-11-29T21:50:16Z",
       "privacy": "public",
-      "views": 191,
-      "likes": 1,
+      "views": 196,
+      "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/pfEaDU2lqrc"
     },
@@ -4941,8 +4968,8 @@
       "hook": "What if you always drank soda instead of water? You'd stay hydrated. That's not the problem.",
       "published_at": "2026-11-29T22:30:27Z",
       "privacy": "public",
-      "views": 282,
-      "likes": 5,
+      "views": 296,
+      "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/aWptIU56KNg"
     },
@@ -4965,8 +4992,8 @@
       "hook": "What if Earth's oceans disappeared overnight? Losing the beaches is the least of it.",
       "published_at": "2026-11-30T09:30:29Z",
       "privacy": "public",
-      "views": 10,
-      "likes": 0,
+      "views": 11,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/APHW67OYRHg"
     },
@@ -4989,10 +5016,58 @@
       "hook": "What if you stood on the Moon and looked up at Earth? It would never move.",
       "published_at": "2026-11-30T13:30:16Z",
       "privacy": "public",
-      "views": 7,
+      "views": 8,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/erQm-_8v0OY"
+    },
+    "zrKcbb0JFXM": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT33S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If You Kept a Goldfish in a Bowl?",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if you kept a goldfish in a bowl? The bowl isn't too small yet.",
+      "published_at": "2026-12-01T00:27:01Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/zrKcbb0JFXM"
+    },
+    "hr1kIGqcboU": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If You Ate the Apple Seeds?",
+      "topic": "body",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if you ate the apple seeds? They do contain cyanide. That's not the twist.",
+      "published_at": "2026-12-01T00:28:18Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/hr1kIGqcboU"
     }
   }
 }
