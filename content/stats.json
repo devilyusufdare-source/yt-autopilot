@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-01T00:05:46+00:00",
+  "updated_at": "2026-12-01T03:09:06+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 105,
     "channel_views": 152488,
-    "video_count": 517
+    "video_count": 519
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/X9etiBJPXEs",
-      "https://youtube.com/shorts/CSItqxYC0Os"
+      "https://youtube.com/shorts/YkWm10PcQzM",
+      "https://youtube.com/shorts/nJPNEKD7ztE"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/X9etiBJPXEs"
+      "https://youtube.com/shorts/nJPNEKD7ztE"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/X9etiBJPXEs"
+      "https://youtube.com/shorts/nJPNEKD7ztE"
     ]
   },
   "retention": {
@@ -30,7 +30,7 @@
     "by_topic": {
       "psychology": 68.5,
       "science": 58.6,
-      "animals": 53.9,
+      "animals": 54.0,
       "human body": 82.5,
       "history": 55.2,
       "space": 63.0,
@@ -73,7 +73,7 @@
       {
         "title": "An Insect Declared Extinct Was Found Alive on One Bush, 80 Years Later",
         "avg_view_percent": 11.3,
-        "views": 15
+        "views": 18
       },
       {
         "title": "These Birds Carry Burning Sticks to Start New Fires, on Purpose",
@@ -93,8 +93,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 517,
-  "total_views": 152949,
+  "total_videos": 519,
+  "total_views": 153561,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -107,8 +107,8 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 399,
-      "avg_views": 321,
+      "videos": 400,
+      "avg_views": 322,
       "best_views": 1507
     },
     "human body": {
@@ -122,8 +122,8 @@
       "best_views": 1115
     },
     "space": {
-      "videos": 35,
-      "avg_views": 274,
+      "videos": 36,
+      "avg_views": 267,
       "best_views": 1513
     },
     "technology": {
@@ -139,7 +139,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 501,
+      "videos": 503,
       "avg_views": 292,
       "over_1500": 3
     },
@@ -151,7 +151,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 431,
+      "videos": 433,
       "avg_views": 266
     },
     "en-US-BrianNeural": {
@@ -7821,8 +7821,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/xN4pLHNtTGY",
-      "avg_view_seconds": 15.0,
-      "avg_view_percent": 48.2,
+      "avg_view_seconds": 18.0,
+      "avg_view_percent": 55.2,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -9054,6 +9054,30 @@
       "shares": 0,
       "subscribers_gained": 0
     },
+    "YkWm10PcQzM": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT42S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "In 2004, Something Halfway Across the Galaxy Hit Earth's Atmosphere",
+      "topic": "space",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "On 27 December 2004, a blast from halfway across the galaxy hit Earth.",
+      "published_at": "2026-12-01T03:07:03Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/YkWm10PcQzM"
+    },
     "g-p2zANZcwg": {
       "upload_status": "processed",
       "rejection_reason": null,
@@ -9437,7 +9461,7 @@
       "hook": "An extinct insect was hiding under one bush.",
       "published_at": "2026-11-12T02:15:22Z",
       "privacy": "public",
-      "views": 15,
+      "views": 18,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/ARZlms2aigY",
@@ -10814,7 +10838,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/l4uoo9tjBLw",
       "avg_view_seconds": 9.0,
-      "avg_view_percent": 33.1,
+      "avg_view_percent": 33.0,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -10893,7 +10917,7 @@
       "hook": "One bird lives on a diet that's almost all bone.",
       "published_at": "2026-11-28T00:00:37Z",
       "privacy": "public",
-      "views": 346,
+      "views": 347,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/vlqZ1u35Z04",
@@ -11057,7 +11081,7 @@
       "hook": "The world's ugliest animal doesn't actually look like that.",
       "published_at": "2026-11-28T01:00:07Z",
       "privacy": "public",
-      "views": 940,
+      "views": 941,
       "likes": 8,
       "comments": 1,
       "url": "https://youtube.com/shorts/a65XwMJytsQ",
@@ -11113,7 +11137,7 @@
       "hook": "This bug bites people on the face at night. The bite isn't what makes you sick.",
       "published_at": "2026-11-28T01:20:38Z",
       "privacy": "public",
-      "views": 948,
+      "views": 945,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/1iiZqlQloIQ",
@@ -11197,7 +11221,7 @@
       "hook": "In Asia's forests, hunters whistle to each other. They aren't human.",
       "published_at": "2026-11-28T02:15:21Z",
       "privacy": "public",
-      "views": 868,
+      "views": 866,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/hSVl0GvMFhU",
@@ -11589,7 +11613,7 @@
       "hook": "This spider's best escape is to stop running and turn into a wheel.",
       "published_at": "2026-11-29T04:30:09Z",
       "privacy": "public",
-      "views": 967,
+      "views": 968,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/LWoLu-iwcPw",
@@ -11885,7 +11909,7 @@
       "hook": "In one African desert, the top predator hunts on the beach.",
       "published_at": "2026-11-29T22:10:09Z",
       "privacy": "public",
-      "views": 6,
+      "views": 9,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/8QXs84Q0To8"
@@ -11961,7 +11985,7 @@
       "hook": "One bite from this snake could kill about a hundred people. Its recorded death toll is zero.",
       "published_at": "2026-11-30T00:30:17Z",
       "privacy": "public",
-      "views": 953,
+      "views": 992,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/1dqC5UGGw1k"
@@ -12089,7 +12113,7 @@
       "hook": "Most snails hide when attacked. This one fights back.",
       "published_at": "2026-11-30T02:40:00Z",
       "privacy": "public",
-      "views": 573,
+      "views": 574,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/YK6cJsk-y4s"
@@ -12137,7 +12161,7 @@
       "hook": "Pumas avoid each other. On one beach, they keep meeting.",
       "published_at": "2026-11-30T10:30:24Z",
       "privacy": "public",
-      "views": 133,
+      "views": 134,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/pjFee-iVTQ0"
@@ -12227,14 +12251,14 @@
       "subscribers_gained": 0
     },
     "X9etiBJPXEs": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT28S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -12243,11 +12267,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "These spiders should eat each other. They share one web.",
-      "published_at": "2026-12-01T00:05:34Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
+      "published_at": "2026-12-01T00:50:36Z",
+      "privacy": "public",
+      "views": 204,
+      "likes": 3,
+      "comments": 1,
       "url": "https://youtube.com/shorts/X9etiBJPXEs"
     },
     "siGA3-PQ2IY": {
@@ -12353,7 +12377,7 @@
       "hook": "A shark's tracking tag suddenly got warm, deep underwater.",
       "published_at": "2026-11-24T02:50:09Z",
       "privacy": "public",
-      "views": 510,
+      "views": 513,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/lYnIq7kMPdg",
@@ -13025,7 +13049,7 @@
       "hook": "Kenya's lions are losing their hunts to an ant.",
       "published_at": "2026-11-26T22:20:01Z",
       "privacy": "public",
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/EW_CJCY07xc",
@@ -13697,7 +13721,7 @@
       "hook": "Six hundred venomous snakes lived on one small island. Their food fell from the sky.",
       "published_at": "2026-11-29T04:10:21Z",
       "privacy": "public",
-      "views": 1228,
+      "views": 1230,
       "likes": 12,
       "comments": 1,
       "url": "https://youtube.com/shorts/k-4t-9VRt5Q",
@@ -13753,7 +13777,7 @@
       "hook": "The biggest rattlesnake on Earth met a cat. The cat walked away.",
       "published_at": "2026-11-29T20:00:30Z",
       "privacy": "public",
-      "views": 299,
+      "views": 301,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/nU5Xo3gU-Hk"
@@ -13777,7 +13801,7 @@
       "hook": "The gentlest ape on Earth. Five of them turned on one male.",
       "published_at": "2026-11-29T19:40:19Z",
       "privacy": "public",
-      "views": 195,
+      "views": 197,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/Bk5aUYJHBrQ"
@@ -13799,11 +13823,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "This spider is half an inch long. It eats mammals.",
-      "published_at": "2026-12-01T00:03:53Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
+      "published_at": "2026-12-01T00:30:26Z",
+      "privacy": "public",
+      "views": 353,
+      "likes": 4,
+      "comments": 1,
       "url": "https://youtube.com/shorts/CSItqxYC0Os"
     },
     "VAHBFzaup4g": {
@@ -13833,6 +13857,30 @@
       "avg_view_percent": 26.9,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "nJPNEKD7ztE": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Ants Trapped in a Nuclear Bunker Survived Years by Eating Their Dead",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "These ants lived for years with nothing to eat.",
+      "published_at": "2026-12-01T03:08:55Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/nJPNEKD7ztE"
     },
     "VTw9ctTNLLw": {
       "upload_status": "processed",
