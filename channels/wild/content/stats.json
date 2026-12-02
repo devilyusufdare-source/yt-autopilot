@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T09:34:34+00:00",
+  "updated_at": "2026-12-02T11:54:26+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
@@ -10,18 +10,17 @@
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/GQv544NHMS4",
-      "https://youtube.com/shorts/6Ff3znxgges"
+      "https://youtube.com/shorts/F-eNDnS4K0I"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/6Ff3znxgges"
+      "https://youtube.com/shorts/F-eNDnS4K0I"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/6Ff3znxgges"
+      "https://youtube.com/shorts/F-eNDnS4K0I"
     ]
   },
   "retention": {
@@ -91,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 181,
-  "total_views": 29184,
+  "total_videos": 182,
+  "total_views": 29271,
   "by_topic": {
     "earth": {
       "videos": 18,
@@ -111,12 +110,12 @@
     },
     "animals": {
       "videos": 23,
-      "avg_views": 276,
+      "avg_views": 279,
       "best_views": 1429
     },
     "body": {
-      "videos": 53,
-      "avg_views": 136,
+      "videos": 54,
+      "avg_views": 134,
       "best_views": 969
     },
     "technology": {
@@ -127,14 +126,14 @@
   },
   "by_style": {
     "classic": {
-      "videos": 181,
+      "videos": 182,
       "avg_views": 161,
       "over_1500": 0
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 180,
+      "videos": 181,
       "avg_views": 156
     },
     "en-US-EricNeural": {
@@ -1176,7 +1175,7 @@
       "hook": "What if one fish was added to Africa's biggest lake? Hundreds of species disappeared.",
       "published_at": "2026-11-02T19:30:30Z",
       "privacy": "public",
-      "views": 109,
+      "views": 110,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/V1bjB6HEpF8",
@@ -4536,7 +4535,7 @@
       "hook": "What if you never changed your socks? Your feet sweat more than you think.",
       "published_at": "2026-11-26T23:00:11Z",
       "privacy": "public",
-      "views": 144,
+      "views": 145,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/UqxuPkg__aU",
@@ -5060,7 +5059,7 @@
       "hook": "What if you kept a goldfish in a bowl? The bowl isn't too small yet.",
       "published_at": "2026-12-01T00:50:28Z",
       "privacy": "public",
-      "views": 628,
+      "views": 676,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/zrKcbb0JFXM"
@@ -5108,8 +5107,8 @@
       "hook": "What if you got a tattoo? Your body starts a fight it can never win.",
       "published_at": "2026-12-01T04:30:02Z",
       "privacy": "public",
-      "views": 909,
-      "likes": 7,
+      "views": 910,
+      "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/5mVeq80C7As"
     },
@@ -5156,7 +5155,7 @@
       "hook": "What if you sneezed with your eyes open? The famous warning is wrong.",
       "published_at": "2026-12-01T17:00:23Z",
       "privacy": "public",
-      "views": 12,
+      "views": 14,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/DNQLz8tSBDM"
@@ -5180,7 +5179,7 @@
       "hook": "What if you hit snooze every single morning? You might wake up sharper.",
       "published_at": "2026-12-01T21:00:07Z",
       "privacy": "public",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 2,
       "url": "https://youtube.com/shorts/fmsYKZytQFs"
@@ -5202,14 +5201,38 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if you tried to tickle yourself right now? Your brain cancels it before it starts.",
-      "published_at": "2026-12-02T09:32:53Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-02T10:00:07Z",
+      "privacy": "public",
+      "views": 12,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/GQv544NHMS4"
     },
     "6Ff3znxgges": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT37S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If You Never Cleaned the Litter Box?",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if you never cleaned your cat's litter box? The smell is the least of it.",
+      "published_at": "2026-12-02T10:20:30Z",
+      "privacy": "public",
+      "views": 21,
+      "likes": 3,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/6Ff3znxgges"
+    },
+    "F-eNDnS4K0I": {
       "upload_status": "uploaded",
       "rejection_reason": null,
       "made_for_kids": null,
@@ -5221,17 +5244,17 @@
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
-      "title": "What If You Never Cleaned the Litter Box?",
-      "topic": "animals",
+      "title": "What If You Never Popped Your Ears on a Plane?",
+      "topic": "body",
       "style": "classic",
       "voice": "en-US-AndrewNeural",
-      "hook": "What if you never cleaned your cat's litter box? The smell is the least of it.",
-      "published_at": "2026-12-02T09:34:29Z",
+      "hook": "What if you never popped your ears on a plane? Takeoff isn't the problem. Landing is.",
+      "published_at": "2026-12-02T11:54:21Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/6Ff3znxgges"
+      "url": "https://youtube.com/shorts/F-eNDnS4K0I"
     }
   }
 }
