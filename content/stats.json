@@ -1,27 +1,28 @@
 {
-  "updated_at": "2026-12-02T14:32:26+00:00",
+  "updated_at": "2026-12-02T15:06:32+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 110,
     "channel_views": 160718,
-    "video_count": 541
+    "video_count": 542
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/IexbByoaz2o",
-      "https://youtube.com/shorts/akaS9Q2fe00"
+      "https://youtube.com/shorts/NHg3v75Ecy4",
+      "https://youtube.com/shorts/akaS9Q2fe00",
+      "https://youtube.com/shorts/nVBNBStywnI"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/akaS9Q2fe00"
+      "https://youtube.com/shorts/nVBNBStywnI"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/akaS9Q2fe00"
+      "https://youtube.com/shorts/nVBNBStywnI"
     ]
   },
   "retention": {
@@ -93,8 +94,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 541,
-  "total_views": 163892,
+  "total_videos": 543,
+  "total_views": 164368,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -107,7 +108,7 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 419,
+      "videos": 420,
       "avg_views": 332,
       "best_views": 1507
     },
@@ -117,8 +118,8 @@
       "best_views": 1384
     },
     "history": {
-      "videos": 22,
-      "avg_views": 95,
+      "videos": 23,
+      "avg_views": 91,
       "best_views": 1115
     },
     "space": {
@@ -139,7 +140,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 525,
+      "videos": 527,
       "avg_views": 299,
       "over_1500": 3
     },
@@ -151,7 +152,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 455,
+      "videos": 457,
       "avg_views": 276
     },
     "en-US-BrianNeural": {
@@ -3421,7 +3422,7 @@
       "hook": "One island lost fifteen million crabs. The killers were ants.",
       "published_at": "2026-11-12T22:20:12Z",
       "privacy": "public",
-      "views": 7,
+      "views": 8,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/5JchxYrXcH0",
@@ -5829,7 +5830,7 @@
       "hook": "One meal turns these tadpoles into cannibals.",
       "published_at": "2026-11-16T08:50:22Z",
       "privacy": "public",
-      "views": 156,
+      "views": 157,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/d2tLlNejRRM",
@@ -9515,11 +9516,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "On one planet, the mountains are capped with metal snow.",
-      "published_at": "2026-12-02T14:30:16Z",
-      "privacy": "private",
+      "published_at": "2026-12-02T15:00:04Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/IexbByoaz2o"
     },
     "t0vTFy2UXeE": {
@@ -11918,7 +11919,7 @@
       "published_at": "2026-11-29T21:20:26Z",
       "privacy": "public",
       "views": 996,
-      "likes": 12,
+      "likes": 13,
       "comments": 1,
       "url": "https://youtube.com/shorts/24qxYOwBGaU",
       "avg_view_seconds": 15.0,
@@ -12145,6 +12146,30 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Fi3sPi_UNk0"
+    },
+    "NHg3v75Ecy4": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT37S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "The 5 Tallest Ancient Wonders, Ranked (Only #1 Still Stands)",
+      "topic": "history",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Six of the Seven Wonders are gone. The tallest is the only one still standing.",
+      "published_at": "2026-12-02T15:04:31Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/NHg3v75Ecy4"
     },
     "wzYEu-w7Ww0": {
       "upload_status": "processed",
@@ -12853,7 +12878,7 @@
       "hook": "This insect can go three years without pooping.",
       "published_at": "2026-12-02T09:20:35Z",
       "privacy": "public",
-      "views": 1054,
+      "views": 1032,
       "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/UrQxsM6WwD0"
@@ -12989,7 +13014,7 @@
       "hook": "Baby birds kept dying in one Brazilian field. The killer was tiny.",
       "published_at": "2026-12-02T09:50:37Z",
       "privacy": "public",
-      "views": 982,
+      "views": 983,
       "likes": 11,
       "comments": 1,
       "url": "https://youtube.com/shorts/QSlYGUEMdYA"
@@ -13014,7 +13039,7 @@
       "published_at": "2026-12-02T12:00:08Z",
       "privacy": "public",
       "views": 725,
-      "likes": 7,
+      "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/3C999xm7NUA"
     },
@@ -13093,7 +13118,7 @@
       "hook": "Yellowstone's cougars changed their whole diet because of one thief.",
       "published_at": "2026-12-02T12:30:24Z",
       "privacy": "public",
-      "views": 84,
+      "views": 197,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/vyqmj2Kxye0"
@@ -13117,8 +13142,8 @@
       "hook": "This snake eats frogs coated in deadly poison. Most of them live.",
       "published_at": "2026-12-02T13:30:13Z",
       "privacy": "public",
-      "views": 8,
-      "likes": 0,
+      "views": 168,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/F_yxY-ylII8"
     },
@@ -13225,8 +13250,8 @@
       "hook": "A fly can kill a toad without ever biting it.",
       "published_at": "2026-12-02T13:00:13Z",
       "privacy": "public",
-      "views": 256,
-      "likes": 1,
+      "views": 477,
+      "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/LUMGoOZeYH0"
     },
@@ -13249,7 +13274,7 @@
       "hook": "Spiders that hide in the dark start walking toward the light.",
       "published_at": "2026-12-02T13:50:14Z",
       "privacy": "public",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/GJeubPUOYVQ"
@@ -13279,14 +13304,14 @@
       "url": "https://youtube.com/shorts/3ivnFsjvEB0"
     },
     "akaS9Q2fe00": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT29S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -13329,6 +13354,30 @@
       "avg_view_percent": 39.3,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "nVBNBStywnI": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Birds Eat Stick Insect Eggs. Up to 1 in 5 Comes Out Intact",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Getting eaten by a bird may be how this insect travels.",
+      "published_at": "2026-12-02T15:06:21Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/nVBNBStywnI"
     },
     "O2zL5iipSFs": {
       "upload_status": "processed",
