@@ -1,28 +1,21 @@
 {
-  "updated_at": "2026-12-03T13:21:40+00:00",
+  "updated_at": "2026-12-03T15:09:03+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 114,
     "channel_views": 167357,
-    "video_count": 549
+    "video_count": 551
   },
   "diagnosis": {
-    "not_public": [
-      "https://youtube.com/shorts/aN2pcfNjOkY",
-      "https://youtube.com/shorts/3JMGu8xct2Y"
-    ],
+    "not_public": [],
     "made_for_kids": [],
-    "not_processed": [
-      "https://youtube.com/shorts/3JMGu8xct2Y"
-    ],
+    "not_processed": [],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": [
-      "https://youtube.com/shorts/3JMGu8xct2Y"
-    ]
+    "sd_only": []
   },
   "retention": {
     "videos_with_data": 512,
@@ -94,7 +87,7 @@
   },
   "retention_note": null,
   "total_videos": 549,
-  "total_views": 167607,
+  "total_views": 167890,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -152,7 +145,7 @@
   "by_voice": {
     "en-US-AndrewNeural": {
       "videos": 463,
-      "avg_views": 279
+      "avg_views": 280
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -12093,7 +12086,7 @@
       "hook": "One bite from this snake could kill about a hundred people. Its recorded death toll is zero.",
       "published_at": "2026-11-30T00:30:17Z",
       "privacy": "public",
-      "views": 1023,
+      "views": 1025,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/1dqC5UGGw1k",
@@ -12905,7 +12898,7 @@
       "hook": "This insect can go three years without pooping.",
       "published_at": "2026-12-02T09:20:35Z",
       "privacy": "public",
-      "views": 1064,
+      "views": 1065,
       "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/UrQxsM6WwD0"
@@ -13041,7 +13034,7 @@
       "hook": "Baby birds kept dying in one Brazilian field. The killer was tiny.",
       "published_at": "2026-12-02T09:50:37Z",
       "privacy": "public",
-      "views": 1098,
+      "views": 1100,
       "likes": 12,
       "comments": 1,
       "url": "https://youtube.com/shorts/QSlYGUEMdYA"
@@ -13169,7 +13162,7 @@
       "hook": "This snake eats frogs coated in deadly poison. Most of them live.",
       "published_at": "2026-12-02T13:30:13Z",
       "privacy": "public",
-      "views": 174,
+      "views": 175,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/F_yxY-ylII8"
@@ -13277,7 +13270,7 @@
       "hook": "A fly can kill a toad without ever biting it.",
       "published_at": "2026-12-02T13:00:13Z",
       "privacy": "public",
-      "views": 927,
+      "views": 928,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/LUMGoOZeYH0"
@@ -13349,7 +13342,7 @@
       "hook": "There's a depth where fish stop existing. One lives right there.",
       "published_at": "2026-12-02T15:20:13Z",
       "privacy": "public",
-      "views": 625,
+      "views": 628,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/akaS9Q2fe00"
@@ -13425,7 +13418,7 @@
       "hook": "A whale seen off Colombia turned up next in Africa.",
       "published_at": "2026-12-02T17:00:12Z",
       "privacy": "public",
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/FHllyuPXvZ8"
@@ -13553,7 +13546,7 @@
       "hook": "Nearly seven hundred years ago, a traveller wrote about flying leeches.",
       "published_at": "2026-12-02T19:00:16Z",
       "privacy": "public",
-      "views": 12,
+      "views": 15,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/t_6y3isI7fk"
@@ -14747,10 +14740,10 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "The biggest animal that ever lived has no enemies. Except one.",
-      "published_at": "2026-12-03T13:20:12Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
+      "published_at": "2026-12-03T13:50:02Z",
+      "privacy": "public",
+      "views": 269,
+      "likes": 2,
       "comments": 0,
       "url": "https://youtube.com/shorts/aN2pcfNjOkY"
     },
@@ -14783,14 +14776,14 @@
       "subscribers_gained": 0
     },
     "3JMGu8xct2Y": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT28S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -14799,8 +14792,8 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "This eagle's chicks get dinner by pulling it out of their parent's throat.",
-      "published_at": "2026-12-03T13:21:28Z",
-      "privacy": "private",
+      "published_at": "2026-12-03T14:10:29Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
       "comments": 0,
