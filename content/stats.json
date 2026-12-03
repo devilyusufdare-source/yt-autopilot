@@ -1,27 +1,28 @@
 {
-  "updated_at": "2026-12-03T16:34:14+00:00",
+  "updated_at": "2026-12-03T17:33:38+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 115,
     "channel_views": 167357,
-    "video_count": 553
+    "video_count": 554
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/3glD8_1pTnU",
+      "https://youtube.com/shorts/9v25MDXm9NY",
+      "https://youtube.com/shorts/gij3sfD6xXw",
       "https://youtube.com/shorts/_WGgiL9O45k"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/3glD8_1pTnU"
+      "https://youtube.com/shorts/gij3sfD6xXw"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/3glD8_1pTnU"
+      "https://youtube.com/shorts/gij3sfD6xXw"
     ]
   },
   "retention": {
@@ -93,8 +94,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 553,
-  "total_views": 168124,
+  "total_videos": 555,
+  "total_views": 168108,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -107,8 +108,8 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 428,
-      "avg_views": 334,
+      "videos": 430,
+      "avg_views": 333,
       "best_views": 1507
     },
     "human body": {
@@ -139,8 +140,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 537,
-      "avg_views": 300,
+      "videos": 539,
+      "avg_views": 299,
       "over_1500": 3
     },
     "punch": {
@@ -151,8 +152,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 467,
-      "avg_views": 278
+      "videos": 469,
+      "avg_views": 277
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -957,7 +958,7 @@
       "hook": "This animal looks like a guinea pig. Its closest cousins are elephants.",
       "published_at": "2026-10-26T18:00:13Z",
       "privacy": "public",
-      "views": 55,
+      "views": 54,
       "likes": 2,
       "comments": 2,
       "url": "https://youtube.com/shorts/LCa_cpMsZOQ",
@@ -9521,7 +9522,7 @@
       "hook": "On one planet, the mountains are capped with metal snow.",
       "published_at": "2026-12-02T15:00:04Z",
       "privacy": "public",
-      "views": 88,
+      "views": 86,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/IexbByoaz2o"
@@ -10493,7 +10494,7 @@
       "hook": "A wild cat in Spain does something no carnivore was ever seen doing.",
       "published_at": "2026-11-25T06:20:38Z",
       "privacy": "public",
-      "views": 49,
+      "views": 55,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/otgPu858_iI",
@@ -10857,7 +10858,7 @@
       "hook": "This fly flies exactly once in its life. Then it throws its wings away.",
       "published_at": "2026-11-27T02:50:00Z",
       "privacy": "public",
-      "views": 463,
+      "views": 464,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/-hNPmwMTw5A",
@@ -10969,7 +10970,7 @@
       "hook": "The five biggest sharks alive. The great white doesn't even make the top three.",
       "published_at": "2026-11-29T02:15:26Z",
       "privacy": "public",
-      "views": 843,
+      "views": 844,
       "likes": 9,
       "comments": 1,
       "url": "https://youtube.com/shorts/UKxLzRPk0Ag",
@@ -12305,7 +12306,7 @@
       "hook": "Most snails hide when attacked. This one fights back.",
       "published_at": "2026-11-30T02:40:00Z",
       "privacy": "public",
-      "views": 581,
+      "views": 582,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/YK6cJsk-y4s",
@@ -12427,14 +12428,14 @@
       "subscribers_gained": 0
     },
     "3glD8_1pTnU": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT31S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -12443,11 +12444,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "One organ can wait a day and a half on ice. The heart isn't even close.",
-      "published_at": "2026-12-03T16:34:03Z",
-      "privacy": "private",
+      "published_at": "2026-12-03T17:00:23Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/3glD8_1pTnU"
     },
     "HS8O59SC0rc": {
@@ -13089,7 +13090,7 @@
       "hook": "Baby birds kept dying in one Brazilian field. The killer was tiny.",
       "published_at": "2026-12-02T09:50:37Z",
       "privacy": "public",
-      "views": 1103,
+      "views": 1107,
       "likes": 12,
       "comments": 1,
       "url": "https://youtube.com/shorts/QSlYGUEMdYA"
@@ -13113,7 +13114,7 @@
       "hook": "Scientists hid cameras to catch lobsters killing urchins. Something else showed up.",
       "published_at": "2026-12-02T12:00:08Z",
       "privacy": "public",
-      "views": 914,
+      "views": 912,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/3C999xm7NUA"
@@ -13601,10 +13602,34 @@
       "hook": "Nearly seven hundred years ago, a traveller wrote about flying leeches.",
       "published_at": "2026-12-02T19:00:16Z",
       "privacy": "public",
-      "views": 13,
+      "views": 15,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/t_6y3isI7fk"
+    },
+    "9v25MDXm9NY": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT30S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "A Killer Was Hiding Inside the World's Favourite Lab Insect",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "A killer was hiding inside the world's favourite lab insect.",
+      "published_at": "2026-12-03T17:31:16Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/9v25MDXm9NY"
     },
     "pC9hsHVWFZc": {
       "upload_status": "processed",
@@ -13633,6 +13658,30 @@
       "avg_view_percent": 60.5,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "gij3sfD6xXw": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Clownfish Survive Heatwaves by Getting Smaller, as Couples",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Some adult clownfish got smaller. On purpose.",
+      "published_at": "2026-12-03T17:33:28Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/gij3sfD6xXw"
     },
     "anjtwli9-Gg": {
       "upload_status": "processed",
@@ -14797,7 +14846,7 @@
       "hook": "The biggest animal that ever lived has no enemies. Except one.",
       "published_at": "2026-12-03T13:50:02Z",
       "privacy": "public",
-      "views": 438,
+      "views": 420,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/aN2pcfNjOkY"
@@ -14849,8 +14898,8 @@
       "hook": "This eagle's chicks get dinner by pulling it out of their parent's throat.",
       "published_at": "2026-12-03T14:10:29Z",
       "privacy": "public",
-      "views": 50,
-      "likes": 2,
+      "views": 40,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/3JMGu8xct2Y"
     },
@@ -14873,9 +14922,9 @@
       "hook": "After her crime, this bird makes the sound of a killer.",
       "published_at": "2026-12-03T16:30:18Z",
       "privacy": "public",
-      "views": 0,
+      "views": 2,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/lRQHlGkhBCM"
     },
     "PXVQE8MFDkM": {
