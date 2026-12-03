@@ -1,37 +1,31 @@
 {
-  "updated_at": "2026-12-03T16:57:34+00:00",
+  "updated_at": "2026-12-03T21:25:42+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 24,
     "channel_views": 29626,
-    "video_count": 188
+    "video_count": 187
   },
   "diagnosis": {
-    "not_public": [
-      "https://youtube.com/shorts/Ryl4VwXdY78"
-    ],
+    "not_public": [],
     "made_for_kids": [],
-    "not_processed": [
-      "https://youtube.com/shorts/Ryl4VwXdY78"
-    ],
+    "not_processed": [],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": [
-      "https://youtube.com/shorts/Ryl4VwXdY78"
-    ]
+    "sd_only": []
   },
   "retention": {
-    "videos_with_data": 172,
-    "avg_view_percent": 55.5,
+    "videos_with_data": 175,
+    "avg_view_percent": 56.0,
     "by_topic": {
-      "earth": 60.7,
-      "space": 57.8,
-      "society": 47.8,
-      "animals": 50.9,
-      "body": 47.2,
+      "earth": 59.9,
+      "space": 57.6,
+      "society": 53.4,
+      "animals": 51.6,
+      "body": 48.4,
       "technology": 73.2
     },
     "best": [
@@ -91,7 +85,7 @@
   },
   "retention_note": null,
   "total_videos": 189,
-  "total_views": 29706,
+  "total_views": 29763,
   "by_topic": {
     "earth": {
       "videos": 18,
@@ -105,8 +99,8 @@
     },
     "society": {
       "videos": 15,
-      "avg_views": 125,
-      "best_views": 1012
+      "avg_views": 127,
+      "best_views": 1013
     },
     "animals": {
       "videos": 24,
@@ -134,7 +128,7 @@
   "by_voice": {
     "en-US-AndrewNeural": {
       "videos": 188,
-      "avg_views": 152
+      "avg_views": 153
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -193,7 +187,7 @@
     {
       "title": "What If You Never Replaced Your Kitchen Sponge?",
       "topic": "society",
-      "views": 1012,
+      "views": 1013,
       "hook": "What if you never threw out your kitchen sponge? Cleaning it wouldn't save you."
     },
     {
@@ -1012,7 +1006,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/ZUqekDSPv74",
       "avg_view_seconds": 29.0,
-      "avg_view_percent": 80.1,
+      "avg_view_percent": 80.0,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -1179,8 +1173,8 @@
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/V1bjB6HEpF8",
-      "avg_view_seconds": 23.0,
-      "avg_view_percent": 60.7,
+      "avg_view_seconds": 22.0,
+      "avg_view_percent": 60.3,
       "shares": 1,
       "subscribers_gained": 0
     },
@@ -1461,14 +1455,14 @@
       "url": "https://youtube.com/shorts/QjtKVCNRiJM"
     },
     "Ryl4VwXdY78": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT41S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -1477,9 +1471,9 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if planes ran on nuclear reactors? The US built one, and flew it with the reactor running.",
-      "published_at": "2026-12-03T16:57:30Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-03T17:20:07Z",
+      "privacy": "public",
+      "views": 1,
       "likes": 0,
       "comments": 0,
       "url": "https://youtube.com/shorts/Ryl4VwXdY78"
@@ -2063,7 +2057,7 @@
       "hook": "What if you shrank to the size of an ant? The first thing you'd lose is your eyesight.",
       "published_at": "2026-11-14T00:50:20Z",
       "privacy": "public",
-      "views": 20,
+      "views": 23,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/gtcyMkEqArY",
@@ -3971,8 +3965,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/0ENjWrNbpz4",
-      "avg_view_seconds": 30.0,
-      "avg_view_percent": 66.6,
+      "avg_view_seconds": 29.0,
+      "avg_view_percent": 64.3,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4140,7 +4134,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/uA4BiNGtBCI",
       "avg_view_seconds": 34.0,
-      "avg_view_percent": 77.5,
+      "avg_view_percent": 78.7,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4195,8 +4189,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/qDc5aUNOZlk",
-      "avg_view_seconds": 14.0,
-      "avg_view_percent": 28.1,
+      "avg_view_seconds": 24.0,
+      "avg_view_percent": 46.4,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4359,7 +4353,7 @@
       "hook": "What if you never threw out your kitchen sponge? Cleaning it wouldn't save you.",
       "published_at": "2026-11-25T09:30:17Z",
       "privacy": "public",
-      "views": 1012,
+      "views": 1013,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/8Xl382-MJ4E",
@@ -4420,7 +4414,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/xMq0LUr2j1E",
       "avg_view_seconds": 16.0,
-      "avg_view_percent": 49.7,
+      "avg_view_percent": 49.5,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4448,7 +4442,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/eZLgnXtnC-M",
       "avg_view_seconds": 10.0,
-      "avg_view_percent": 33.8,
+      "avg_view_percent": 35.2,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4471,7 +4465,7 @@
       "hook": "What if you never opened a window? The oxygen wouldn't run out. Your breath would pile up.",
       "published_at": "2026-11-25T23:50:34Z",
       "privacy": "public",
-      "views": 32,
+      "views": 33,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/3PQcUd6U0Ss",
@@ -4583,7 +4577,7 @@
       "hook": "What if you never changed your socks? Your feet sweat more than you think.",
       "published_at": "2026-11-26T23:00:11Z",
       "privacy": "public",
-      "views": 146,
+      "views": 147,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/UqxuPkg__aU",
@@ -4807,12 +4801,12 @@
       "hook": "What if your dog ate your chocolate? Nothing might happen for hours. That's the trap.",
       "published_at": "2026-11-28T11:20:15Z",
       "privacy": "public",
-      "views": 22,
+      "views": 23,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/z-HvsyDyddE",
-      "avg_view_seconds": 10.0,
-      "avg_view_percent": 25.8,
+      "avg_view_seconds": 7.0,
+      "avg_view_percent": 19.6,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4924,7 +4918,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/jro1kxDNM-o",
       "avg_view_seconds": 19.0,
-      "avg_view_percent": 51.5,
+      "avg_view_percent": 51.4,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4952,7 +4946,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/FAlJPhGydSA",
       "avg_view_seconds": 12.0,
-      "avg_view_percent": 31.3,
+      "avg_view_percent": 31.0,
       "shares": 1,
       "subscribers_gained": 0
     },
@@ -5036,7 +5030,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/aWptIU56KNg",
       "avg_view_seconds": 17.0,
-      "avg_view_percent": 48.8,
+      "avg_view_percent": 48.3,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -5063,8 +5057,8 @@
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/APHW67OYRHg",
-      "avg_view_seconds": 24.0,
-      "avg_view_percent": 67.7,
+      "avg_view_seconds": 19.0,
+      "avg_view_percent": 54.2,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5091,8 +5085,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/erQm-_8v0OY",
-      "avg_view_seconds": 22.0,
-      "avg_view_percent": 71.6,
+      "avg_view_seconds": 19.0,
+      "avg_view_percent": 61.9,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5119,8 +5113,8 @@
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/zrKcbb0JFXM",
-      "avg_view_seconds": 12.0,
-      "avg_view_percent": 39.4,
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 43.8,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5147,8 +5141,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/hr1kIGqcboU",
-      "avg_view_seconds": 11.0,
-      "avg_view_percent": 36.1,
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 46.0,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5171,12 +5165,12 @@
       "hook": "What if you got a tattoo? Your body starts a fight it can never win.",
       "published_at": "2026-12-01T04:30:02Z",
       "privacy": "public",
-      "views": 920,
+      "views": 919,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/5mVeq80C7As",
-      "avg_view_seconds": 16.0,
-      "avg_view_percent": 49.0,
+      "avg_view_seconds": 18.0,
+      "avg_view_percent": 56.7,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5202,7 +5196,11 @@
       "views": 34,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/PILo9gjoMGk"
+      "url": "https://youtube.com/shorts/PILo9gjoMGk",
+      "avg_view_seconds": 26.0,
+      "avg_view_percent": 81.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "DNQLz8tSBDM": {
       "upload_status": "processed",
@@ -5226,7 +5224,11 @@
       "views": 22,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/DNQLz8tSBDM"
+      "url": "https://youtube.com/shorts/DNQLz8tSBDM",
+      "avg_view_seconds": 17.0,
+      "avg_view_percent": 55.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "fmsYKZytQFs": {
       "upload_status": "processed",
@@ -5247,10 +5249,14 @@
       "hook": "What if you hit snooze every single morning? You might wake up sharper.",
       "published_at": "2026-12-01T21:00:07Z",
       "privacy": "public",
-      "views": 8,
+      "views": 9,
       "likes": 0,
       "comments": 2,
-      "url": "https://youtube.com/shorts/fmsYKZytQFs"
+      "url": "https://youtube.com/shorts/fmsYKZytQFs",
+      "avg_view_seconds": 39.0,
+      "avg_view_percent": 115.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "GQv544NHMS4": {
       "upload_status": "processed",
@@ -5295,7 +5301,7 @@
       "hook": "What if you never cleaned your cat's litter box? The smell is the least of it.",
       "published_at": "2026-12-02T10:20:30Z",
       "privacy": "public",
-      "views": 100,
+      "views": 104,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/6Ff3znxgges"
@@ -5319,7 +5325,7 @@
       "hook": "What if you never popped your ears on a plane? Takeoff isn't the problem. Landing is.",
       "published_at": "2026-12-02T12:20:27Z",
       "privacy": "public",
-      "views": 17,
+      "views": 18,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/F-eNDnS4K0I"
@@ -5343,7 +5349,7 @@
       "hook": "What if you never cleaned your watch band? It's touching your skin right now.",
       "published_at": "2026-12-02T13:30:23Z",
       "privacy": "public",
-      "views": 30,
+      "views": 40,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/3B1Ma83uLSc"
@@ -5391,7 +5397,7 @@
       "hook": "What if a platypus stung you? It looks harmless, and morphine barely touched the pain.",
       "published_at": "2026-12-03T15:00:03Z",
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/0ojpghLzrjM"
@@ -5415,7 +5421,7 @@
       "hook": "What if Earth were shaped like a donut? Physics allows it, if it spins wildly fast.",
       "published_at": "2026-12-03T14:30:03Z",
       "privacy": "public",
-      "views": 11,
+      "views": 20,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/BPTrif8JdI8"
@@ -5439,7 +5445,7 @@
       "hook": "What if everyone peed in the pool? That chlorine smell you know is the clue.",
       "published_at": "2026-12-03T16:30:11Z",
       "privacy": "public",
-      "views": 0,
+      "views": 24,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/H1RXlqdjLnE"
