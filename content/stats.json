@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T22:07:40+00:00",
+  "updated_at": "2026-12-03T22:15:26+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
@@ -13,15 +13,11 @@
       "https://youtube.com/shorts/Z8me2QNyWHE"
     ],
     "made_for_kids": [],
-    "not_processed": [
-      "https://youtube.com/shorts/Z8me2QNyWHE"
-    ],
+    "not_processed": [],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": [
-      "https://youtube.com/shorts/Z8me2QNyWHE"
-    ]
+    "sd_only": []
   },
   "retention": {
     "videos_with_data": 518,
@@ -93,7 +89,7 @@
   },
   "retention_note": null,
   "total_videos": 563,
-  "total_views": 168627,
+  "total_views": 168576,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -107,7 +103,7 @@
     },
     "animals": {
       "videos": 437,
-      "avg_views": 329,
+      "avg_views": 328,
       "best_views": 1507
     },
     "human body": {
@@ -7536,7 +7532,7 @@
       "hook": "This owl brings live snakes home to its chicks. Not as food.",
       "published_at": "2026-11-18T03:30:33Z",
       "privacy": "public",
-      "views": 388,
+      "views": 387,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/ELTlAcIa1Rs",
@@ -11192,7 +11188,7 @@
       "hook": "The world's ugliest animal doesn't actually look like that.",
       "published_at": "2026-11-28T01:00:07Z",
       "privacy": "public",
-      "views": 941,
+      "views": 942,
       "likes": 8,
       "comments": 1,
       "url": "https://youtube.com/shorts/a65XwMJytsQ",
@@ -12476,7 +12472,7 @@
       "hook": "One organ can wait a day and a half on ice. The heart isn't even close.",
       "published_at": "2026-12-03T17:00:23Z",
       "privacy": "public",
-      "views": 4,
+      "views": 0,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/3glD8_1pTnU"
@@ -12892,7 +12888,7 @@
       "hook": "Four out of five adult crabeater seals carry the same scars.",
       "published_at": "2026-12-01T09:00:00Z",
       "privacy": "public",
-      "views": 6,
+      "views": 7,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/6AKpf5OpC5o",
@@ -13140,7 +13136,7 @@
       "hook": "Baby birds kept dying in one Brazilian field. The killer was tiny.",
       "published_at": "2026-12-02T09:50:37Z",
       "privacy": "public",
-      "views": 1147,
+      "views": 1131,
       "likes": 13,
       "comments": 1,
       "url": "https://youtube.com/shorts/QSlYGUEMdYA"
@@ -13244,7 +13240,7 @@
       "hook": "Yellowstone's cougars changed their whole diet because of one thief.",
       "published_at": "2026-12-02T12:30:24Z",
       "privacy": "public",
-      "views": 232,
+      "views": 234,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/vyqmj2Kxye0"
@@ -13268,7 +13264,7 @@
       "hook": "This snake eats frogs coated in deadly poison. Most of them live.",
       "published_at": "2026-12-02T13:30:13Z",
       "privacy": "public",
-      "views": 180,
+      "views": 178,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/F_yxY-ylII8"
@@ -13652,7 +13648,7 @@
       "hook": "Nearly seven hundred years ago, a traveller wrote about flying leeches.",
       "published_at": "2026-12-02T19:00:16Z",
       "privacy": "public",
-      "views": 16,
+      "views": 17,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/t_6y3isI7fk"
@@ -13676,7 +13672,7 @@
       "hook": "A killer was hiding inside the world's favourite lab insect.",
       "published_at": "2026-12-03T18:20:15Z",
       "privacy": "public",
-      "views": 11,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/9v25MDXm9NY"
@@ -13728,7 +13724,7 @@
       "hook": "Some adult clownfish got smaller. On purpose.",
       "published_at": "2026-12-03T19:00:22Z",
       "privacy": "public",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/gij3sfD6xXw"
@@ -13752,7 +13748,7 @@
       "hook": "A snail lost its eye. A month later, it was back.",
       "published_at": "2026-12-03T20:00:35Z",
       "privacy": "public",
-      "views": 1,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/IKkIiHPikXg"
@@ -13990,14 +13986,14 @@
       "url": "https://youtube.com/shorts/rO5OfPiGK_4"
     },
     "Z8me2QNyWHE": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT28S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -15120,7 +15116,7 @@
       "hook": "This eagle's chicks get dinner by pulling it out of their parent's throat.",
       "published_at": "2026-12-03T14:10:29Z",
       "privacy": "public",
-      "views": 124,
+      "views": 128,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/3JMGu8xct2Y"
@@ -15144,7 +15140,7 @@
       "hook": "After her crime, this bird makes the sound of a killer.",
       "published_at": "2026-12-03T16:30:18Z",
       "privacy": "public",
-      "views": 62,
+      "views": 32,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/lRQHlGkhBCM"
