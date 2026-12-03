@@ -1,21 +1,28 @@
 {
-  "updated_at": "2026-12-03T15:09:03+00:00",
+  "updated_at": "2026-12-03T15:22:20+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
-    "subscribers": 114,
+    "subscribers": 115,
     "channel_views": 167357,
     "video_count": 551
   },
   "diagnosis": {
-    "not_public": [],
+    "not_public": [
+      "https://youtube.com/shorts/qQMofjotrME",
+      "https://youtube.com/shorts/lRQHlGkhBCM"
+    ],
     "made_for_kids": [],
-    "not_processed": [],
+    "not_processed": [
+      "https://youtube.com/shorts/qQMofjotrME"
+    ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": []
+    "sd_only": [
+      "https://youtube.com/shorts/qQMofjotrME"
+    ]
   },
   "retention": {
     "videos_with_data": 512,
@@ -86,8 +93,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 549,
-  "total_views": 167890,
+  "total_videos": 551,
+  "total_views": 168070,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -95,12 +102,12 @@
       "best_views": 364
     },
     "science": {
-      "videos": 33,
-      "avg_views": 206,
+      "videos": 34,
+      "avg_views": 200,
       "best_views": 1648
     },
     "animals": {
-      "videos": 426,
+      "videos": 427,
       "avg_views": 335,
       "best_views": 1507
     },
@@ -132,8 +139,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 533,
-      "avg_views": 302,
+      "videos": 535,
+      "avg_views": 301,
       "over_1500": 3
     },
     "punch": {
@@ -144,8 +151,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 463,
-      "avg_views": 280
+      "videos": 465,
+      "avg_views": 279
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -9519,6 +9526,30 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/IexbByoaz2o"
     },
+    "qQMofjotrME": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "A Candle Flame Makes 1.5 Million Diamonds a Second, Then Burns Them",
+      "topic": "science",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Every candle you've ever lit was making diamonds.",
+      "published_at": "2026-12-03T15:22:09Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/qQMofjotrME"
+    },
     "t0vTFy2UXeE": {
       "upload_status": "processed",
       "rejection_reason": null,
@@ -12638,7 +12669,7 @@
       "hook": "Male beetles in Australia keep choosing the wrong partner. It's made of glass.",
       "published_at": "2026-12-01T06:40:12Z",
       "privacy": "public",
-      "views": 600,
+      "views": 605,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/594DmZPTkxc",
@@ -14742,9 +14773,9 @@
       "hook": "The biggest animal that ever lived has no enemies. Except one.",
       "published_at": "2026-12-03T13:50:02Z",
       "privacy": "public",
-      "views": 269,
-      "likes": 2,
-      "comments": 0,
+      "views": 427,
+      "likes": 5,
+      "comments": 1,
       "url": "https://youtube.com/shorts/aN2pcfNjOkY"
     },
     "Zl1SdlXN0H0": {
@@ -14794,10 +14825,34 @@
       "hook": "This eagle's chicks get dinner by pulling it out of their parent's throat.",
       "published_at": "2026-12-03T14:10:29Z",
       "privacy": "public",
+      "views": 17,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/3JMGu8xct2Y"
+    },
+    "lRQHlGkhBCM": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT31S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "A Cuckoo Sneaks Her Egg Into a Nest in 10 Seconds, Then Fakes a Hawk",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "After her crime, this bird makes the sound of a killer.",
+      "published_at": "2026-12-03T15:20:07Z",
+      "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/3JMGu8xct2Y"
+      "url": "https://youtube.com/shorts/lRQHlGkhBCM"
     },
     "PXVQE8MFDkM": {
       "upload_status": "processed",
