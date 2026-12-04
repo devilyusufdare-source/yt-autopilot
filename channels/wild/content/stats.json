@@ -1,39 +1,39 @@
 {
-  "updated_at": "2026-12-04T19:59:41+00:00",
+  "updated_at": "2026-12-04T21:35:54+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 24,
     "channel_views": 29833,
-    "video_count": 189
+    "video_count": 191
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/V7PcgA8NCo8",
-      "https://youtube.com/shorts/jB-heJLkQ9A"
+      "https://youtube.com/shorts/oEstoKmHPy4",
+      "https://youtube.com/shorts/XIOUHqTsKtE"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/V7PcgA8NCo8"
+      "https://youtube.com/shorts/XIOUHqTsKtE"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/V7PcgA8NCo8"
+      "https://youtube.com/shorts/XIOUHqTsKtE"
     ]
   },
   "retention": {
-    "videos_with_data": 175,
-    "avg_view_percent": 56.0,
+    "videos_with_data": 180,
+    "avg_view_percent": 55.5,
     "by_topic": {
       "earth": 59.9,
       "space": 57.6,
-      "society": 53.4,
+      "society": 52.6,
       "animals": 51.6,
-      "body": 48.4,
-      "technology": 73.2
+      "body": 47.9,
+      "technology": 71.2
     },
     "best": [
       {
@@ -91,12 +91,12 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 191,
-  "total_views": 29859,
+  "total_videos": 193,
+  "total_views": 29867,
   "by_topic": {
     "earth": {
-      "videos": 18,
-      "avg_views": 268,
+      "videos": 19,
+      "avg_views": 254,
       "best_views": 1189
     },
     "space": {
@@ -105,13 +105,13 @@
       "best_views": 1282
     },
     "society": {
-      "videos": 15,
-      "avg_views": 128,
+      "videos": 16,
+      "avg_views": 120,
       "best_views": 1013
     },
     "animals": {
       "videos": 25,
-      "avg_views": 267,
+      "avg_views": 268,
       "best_views": 1429
     },
     "body": {
@@ -127,15 +127,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 191,
-      "avg_views": 156,
+      "videos": 193,
+      "avg_views": 155,
       "over_1500": 0
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 190,
-      "avg_views": 152
+      "videos": 192,
+      "avg_views": 150
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -1013,7 +1013,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/ZUqekDSPv74",
       "avg_view_seconds": 29.0,
-      "avg_view_percent": 80.0,
+      "avg_view_percent": 79.9,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -1486,14 +1486,14 @@
       "url": "https://youtube.com/shorts/Ryl4VwXdY78"
     },
     "V7PcgA8NCo8": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT43S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -1502,12 +1502,36 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if you tried to outrun a grizzly bear? Running is the one thing that guarantees a chase.",
-      "published_at": "2026-12-04T19:59:35Z",
+      "published_at": "2026-12-04T20:30:28Z",
+      "privacy": "public",
+      "views": 3,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/V7PcgA8NCo8"
+    },
+    "oEstoKmHPy4": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT48S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Country Abolished Its Army? Costa Rica Did in 1948",
+      "topic": "society",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a country simply abolished its army? One did, and it still has no army today.",
+      "published_at": "2026-12-04T21:33:54Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/V7PcgA8NCo8"
+      "url": "https://youtube.com/shorts/oEstoKmHPy4"
     },
     "9VFV9DgN8Kw": {
       "upload_status": "processed",
@@ -1536,6 +1560,30 @@
       "avg_view_percent": 48.9,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "XIOUHqTsKtE": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If We Flooded Part of the Sahara? The Plan Needed 213 Nukes",
+      "topic": "earth",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if we flooded part of the Sahara with the sea? Egypt nearly did, with 213 nuclear bombs.",
+      "published_at": "2026-12-04T21:35:48Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/XIOUHqTsKtE"
     },
     "UjmJgcGGgIc": {
       "upload_status": "processed",
@@ -2568,8 +2616,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/rZvHcmJwADY",
-      "avg_view_seconds": 29.0,
-      "avg_view_percent": 67.5,
+      "avg_view_seconds": 31.0,
+      "avg_view_percent": 71.5,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -3521,7 +3569,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/hAffA8OTw7w",
       "avg_view_seconds": 19.0,
-      "avg_view_percent": 53.7,
+      "avg_view_percent": 53.6,
       "shares": 0,
       "subscribers_gained": 2
     },
@@ -4164,8 +4212,8 @@
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/uA4BiNGtBCI",
-      "avg_view_seconds": 34.0,
-      "avg_view_percent": 78.7,
+      "avg_view_seconds": 33.0,
+      "avg_view_percent": 75.8,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4445,7 +4493,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/xMq0LUr2j1E",
       "avg_view_seconds": 16.0,
-      "avg_view_percent": 49.5,
+      "avg_view_percent": 49.1,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4473,7 +4521,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/eZLgnXtnC-M",
       "avg_view_seconds": 10.0,
-      "avg_view_percent": 35.2,
+      "avg_view_percent": 34.4,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5061,7 +5109,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/aWptIU56KNg",
       "avg_view_seconds": 17.0,
-      "avg_view_percent": 48.3,
+      "avg_view_percent": 48.7,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -5140,12 +5188,12 @@
       "hook": "What if you kept a goldfish in a bowl? The bowl isn't too small yet.",
       "published_at": "2026-12-01T00:50:28Z",
       "privacy": "public",
-      "views": 845,
+      "views": 847,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/zrKcbb0JFXM",
-      "avg_view_seconds": 14.0,
-      "avg_view_percent": 43.8,
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 41.5,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5172,8 +5220,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/hr1kIGqcboU",
-      "avg_view_seconds": 14.0,
-      "avg_view_percent": 46.0,
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 48.7,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5201,7 +5249,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/5mVeq80C7As",
       "avg_view_seconds": 18.0,
-      "avg_view_percent": 56.7,
+      "avg_view_percent": 56.4,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5228,8 +5276,8 @@
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/PILo9gjoMGk",
-      "avg_view_seconds": 26.0,
-      "avg_view_percent": 81.2,
+      "avg_view_seconds": 21.0,
+      "avg_view_percent": 65.3,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5256,8 +5304,8 @@
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/DNQLz8tSBDM",
-      "avg_view_seconds": 17.0,
-      "avg_view_percent": 55.1,
+      "avg_view_seconds": 19.0,
+      "avg_view_percent": 60.3,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5284,8 +5332,8 @@
       "likes": 0,
       "comments": 2,
       "url": "https://youtube.com/shorts/fmsYKZytQFs",
-      "avg_view_seconds": 39.0,
-      "avg_view_percent": 115.6,
+      "avg_view_seconds": 35.0,
+      "avg_view_percent": 105.4,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5311,7 +5359,11 @@
       "views": 74,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/GQv544NHMS4"
+      "url": "https://youtube.com/shorts/GQv544NHMS4",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 34.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "6Ff3znxgges": {
       "upload_status": "processed",
@@ -5335,7 +5387,11 @@
       "views": 111,
       "likes": 5,
       "comments": 1,
-      "url": "https://youtube.com/shorts/6Ff3znxgges"
+      "url": "https://youtube.com/shorts/6Ff3znxgges",
+      "avg_view_seconds": 20.0,
+      "avg_view_percent": 54.3,
+      "shares": 2,
+      "subscribers_gained": 0
     },
     "F-eNDnS4K0I": {
       "upload_status": "processed",
@@ -5359,7 +5415,11 @@
       "views": 18,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/F-eNDnS4K0I"
+      "url": "https://youtube.com/shorts/F-eNDnS4K0I",
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 40.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "3B1Ma83uLSc": {
       "upload_status": "processed",
@@ -5380,10 +5440,14 @@
       "hook": "What if you never cleaned your watch band? It's touching your skin right now.",
       "published_at": "2026-12-02T13:30:23Z",
       "privacy": "public",
-      "views": 60,
+      "views": 58,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/3B1Ma83uLSc"
+      "url": "https://youtube.com/shorts/3B1Ma83uLSc",
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 27.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "qPieqBWtKhM": {
       "upload_status": "processed",
@@ -5407,7 +5471,11 @@
       "views": 7,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/qPieqBWtKhM"
+      "url": "https://youtube.com/shorts/qPieqBWtKhM",
+      "avg_view_seconds": 18.0,
+      "avg_view_percent": 52.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "0ojpghLzrjM": {
       "upload_status": "processed",
@@ -5452,7 +5520,7 @@
       "hook": "What if Earth were shaped like a donut? Physics allows it, if it spins wildly fast.",
       "published_at": "2026-12-03T14:30:03Z",
       "privacy": "public",
-      "views": 35,
+      "views": 41,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/BPTrif8JdI8"
@@ -5476,7 +5544,7 @@
       "hook": "What if everyone peed in the pool? That chlorine smell you know is the clue.",
       "published_at": "2026-12-03T16:30:11Z",
       "privacy": "public",
-      "views": 38,
+      "views": 37,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/H1RXlqdjLnE"
@@ -5498,11 +5566,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if you forgot to water your Christmas tree? It quietly turns into kindling.",
-      "published_at": "2026-12-04T19:57:24Z",
-      "privacy": "private",
+      "published_at": "2026-12-04T21:00:16Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/jB-heJLkQ9A"
     }
   }
