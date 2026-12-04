@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-04T21:35:54+00:00",
+  "updated_at": "2026-12-04T22:14:22+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 24,
     "channel_views": 29833,
-    "video_count": 191
+    "video_count": 192
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/oEstoKmHPy4",
-      "https://youtube.com/shorts/XIOUHqTsKtE"
+      "https://youtube.com/shorts/XIOUHqTsKtE",
+      "https://youtube.com/shorts/T2X67q3FBNE"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/XIOUHqTsKtE"
+      "https://youtube.com/shorts/T2X67q3FBNE"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/XIOUHqTsKtE"
+      "https://youtube.com/shorts/T2X67q3FBNE"
     ]
   },
   "retention": {
@@ -91,13 +91,13 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 193,
-  "total_views": 29867,
+  "total_videos": 194,
+  "total_views": 29885,
   "by_topic": {
     "earth": {
       "videos": 19,
       "avg_views": 254,
-      "best_views": 1189
+      "best_views": 1190
     },
     "space": {
       "videos": 52,
@@ -105,8 +105,8 @@
       "best_views": 1282
     },
     "society": {
-      "videos": 16,
-      "avg_views": 120,
+      "videos": 17,
+      "avg_views": 113,
       "best_views": 1013
     },
     "animals": {
@@ -127,15 +127,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 193,
-      "avg_views": 155,
+      "videos": 194,
+      "avg_views": 154,
       "over_1500": 0
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 192,
-      "avg_views": 150
+      "videos": 193,
+      "avg_views": 149
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -164,7 +164,7 @@
     {
       "title": "What If the Siberian Traps Erupted Again?",
       "topic": "earth",
-      "views": 1189,
+      "views": 1190,
       "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano."
     },
     {
@@ -1008,7 +1008,7 @@
       "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano.",
       "published_at": "2026-10-30T02:40:39Z",
       "privacy": "public",
-      "views": 1189,
+      "views": 1190,
       "likes": 17,
       "comments": 1,
       "url": "https://youtube.com/shorts/ZUqekDSPv74",
@@ -1504,7 +1504,7 @@
       "hook": "What if you tried to outrun a grizzly bear? Running is the one thing that guarantees a chase.",
       "published_at": "2026-12-04T20:30:28Z",
       "privacy": "public",
-      "views": 3,
+      "views": 20,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/V7PcgA8NCo8"
@@ -1526,11 +1526,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if a country simply abolished its army? One did, and it still has no army today.",
-      "published_at": "2026-12-04T21:33:54Z",
-      "privacy": "private",
+      "published_at": "2026-12-04T22:00:36Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/oEstoKmHPy4"
     },
     "9VFV9DgN8Kw": {
@@ -1562,14 +1562,14 @@
       "subscribers_gained": 0
     },
     "XIOUHqTsKtE": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT48S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -1640,6 +1640,30 @@
       "avg_view_percent": 35.6,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "T2X67q3FBNE": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Country Banned Alcohol? America Tried It for 13 Years",
+      "topic": "society",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a country banned alcohol overnight? America did in 1920. It ended with the government poisoning drinks.",
+      "published_at": "2026-12-04T22:14:17Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/T2X67q3FBNE"
     },
     "r3cUPK9Raeo": {
       "upload_status": "processed",
