@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-04T22:46:56+00:00",
+  "updated_at": "2026-12-04T23:55:45+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 116,
     "channel_views": 169259,
-    "video_count": 570
+    "video_count": 572
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/3V9l3dqbMG4",
+      "https://youtube.com/shorts/JwVcRJq2hPA",
       "https://youtube.com/shorts/HD2YPg2RcVY",
-      "https://youtube.com/shorts/_n1OaOURUPU"
+      "https://youtube.com/shorts/6-BT93c7WpU"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/_n1OaOURUPU"
+      "https://youtube.com/shorts/JwVcRJq2hPA"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/_n1OaOURUPU"
+      "https://youtube.com/shorts/JwVcRJq2hPA"
     ]
   },
   "retention": {
@@ -94,8 +94,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 571,
-  "total_views": 170373,
+  "total_videos": 573,
+  "total_views": 171396,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -103,13 +103,13 @@
       "best_views": 364
     },
     "science": {
-      "videos": 34,
-      "avg_views": 201,
+      "videos": 35,
+      "avg_views": 196,
       "best_views": 1648
     },
     "animals": {
-      "videos": 444,
-      "avg_views": 327,
+      "videos": 445,
+      "avg_views": 328,
       "best_views": 1507
     },
     "human body": {
@@ -129,7 +129,7 @@
     },
     "technology": {
       "videos": 11,
-      "avg_views": 106,
+      "avg_views": 113,
       "best_views": 286
     },
     "games": {
@@ -140,7 +140,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 555,
+      "videos": 557,
       "avg_views": 295,
       "over_1500": 3
     },
@@ -152,8 +152,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 485,
-      "avg_views": 272
+      "videos": 487,
+      "avg_views": 273
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -9554,7 +9554,7 @@
       "hook": "Every candle you've ever lit was making diamonds.",
       "published_at": "2026-12-03T15:50:33Z",
       "privacy": "public",
-      "views": 35,
+      "views": 58,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/qQMofjotrME"
@@ -9946,6 +9946,30 @@
       "avg_view_percent": 41.4,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "JwVcRJq2hPA": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "A Compost Heap Puts Out More Heat Than the Sun, Per Cubic Meter",
+      "topic": "science",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "A compost heap makes more heat than the Sun.",
+      "published_at": "2026-12-04T23:55:36Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/JwVcRJq2hPA"
     },
     "wk146qYH8dY": {
       "upload_status": "processed",
@@ -12038,7 +12062,7 @@
       "hook": "A man o' war isn't a jellyfish. It isn't even one animal.",
       "published_at": "2026-10-25T13:40:03Z",
       "privacy": "public",
-      "views": 110,
+      "views": 111,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Ns_EX-TGGOM",
@@ -12346,7 +12370,7 @@
       "hook": "Most snails hide when attacked. This one fights back.",
       "published_at": "2026-11-30T02:40:00Z",
       "privacy": "public",
-      "views": 582,
+      "views": 583,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/YK6cJsk-y4s",
@@ -12374,7 +12398,7 @@
       "hook": "These fish hide from whales in sand. Not anymore.",
       "published_at": "2026-11-30T04:40:04Z",
       "privacy": "public",
-      "views": 944,
+      "views": 945,
       "likes": 10,
       "comments": 1,
       "url": "https://youtube.com/shorts/hDp9jTWQV3E",
@@ -12734,8 +12758,8 @@
       "hook": "ChatGPT's growth shocked the whole tech world. It's only number two.",
       "published_at": "2026-12-04T21:00:20Z",
       "privacy": "public",
-      "views": 64,
-      "likes": 1,
+      "views": 145,
+      "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/IbWU89CILzY"
     },
@@ -12758,7 +12782,7 @@
       "hook": "Male beetles in Australia keep choosing the wrong partner. It's made of glass.",
       "published_at": "2026-12-01T06:40:12Z",
       "privacy": "public",
-      "views": 605,
+      "views": 604,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/594DmZPTkxc",
@@ -13178,7 +13202,7 @@
       "hook": "Baby birds kept dying in one Brazilian field. The killer was tiny.",
       "published_at": "2026-12-02T09:50:37Z",
       "privacy": "public",
-      "views": 1189,
+      "views": 1193,
       "likes": 12,
       "comments": 1,
       "url": "https://youtube.com/shorts/QSlYGUEMdYA",
@@ -13842,7 +13866,7 @@
       "hook": "A snail lost its eye. A month later, it was back.",
       "published_at": "2026-12-03T20:00:35Z",
       "privacy": "public",
-      "views": 641,
+      "views": 713,
       "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/IKkIiHPikXg"
@@ -14050,7 +14074,7 @@
       "hook": "One primate sleeps seven months a year, and its cells come out younger.",
       "published_at": "2026-12-03T20:40:19Z",
       "privacy": "public",
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/sEWyRLG7ufk"
@@ -14150,8 +14174,8 @@
       "hook": "Half the birds this snake kills, it never gets to eat.",
       "published_at": "2026-12-04T22:30:34Z",
       "privacy": "public",
-      "views": 70,
-      "likes": 2,
+      "views": 275,
+      "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/VUwiKtsgwQM"
     },
@@ -14200,11 +14224,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "A fourteen-foot python lost her whole nest. The thief weighed twenty pounds.",
-      "published_at": "2026-12-04T22:01:00Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
+      "published_at": "2026-12-04T22:50:22Z",
+      "privacy": "public",
+      "views": 172,
+      "likes": 2,
+      "comments": 1,
       "url": "https://youtube.com/shorts/3V9l3dqbMG4"
     },
     "EW_CJCY07xc": {
@@ -14260,14 +14284,14 @@
       "url": "https://youtube.com/shorts/HD2YPg2RcVY"
     },
     "_n1OaOURUPU": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT30S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -14276,11 +14300,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Baby blue crabs have one deadly enemy. It isn't a fish.",
-      "published_at": "2026-12-04T22:46:45Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
+      "published_at": "2026-12-04T23:10:18Z",
+      "privacy": "public",
+      "views": 378,
+      "likes": 11,
+      "comments": 1,
       "url": "https://youtube.com/shorts/_n1OaOURUPU"
     },
     "PAuHiRuFCdc": {
@@ -14310,6 +14334,30 @@
       "avg_view_percent": 40.2,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "6-BT93c7WpU": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT28S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "A Fish Hides Under Sharks to Ambush Prey, Spotted Just 10% of the Time",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "The deadliest thing near this shark isn't the shark.",
+      "published_at": "2026-12-04T23:53:51Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/6-BT93c7WpU"
     },
     "-0FIGaAgCXg": {
       "upload_status": "processed",
@@ -14470,7 +14518,7 @@
       "hook": "This hawk gets about half an hour to hunt each day.",
       "published_at": "2026-11-27T21:00:22Z",
       "privacy": "public",
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/mgxevWGmVro",
@@ -15330,7 +15378,7 @@
       "hook": "After her crime, this bird makes the sound of a killer.",
       "published_at": "2026-12-03T16:30:18Z",
       "privacy": "public",
-      "views": 114,
+      "views": 117,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/lRQHlGkhBCM"
@@ -15546,8 +15594,8 @@
       "hook": "When a hornet comes close, these bees do a stadium wave.",
       "published_at": "2026-12-04T20:10:39Z",
       "privacy": "public",
-      "views": 300,
-      "likes": 3,
+      "views": 330,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Jd63wftbsb8"
     },
@@ -15598,8 +15646,8 @@
       "hook": "A rattlesnake can make you think it's closer than it really is.",
       "published_at": "2026-12-04T21:40:08Z",
       "privacy": "public",
-      "views": 184,
-      "likes": 4,
+      "views": 235,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/nhFhije9nYk"
     },
