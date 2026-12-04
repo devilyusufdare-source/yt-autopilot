@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-04T21:15:55+00:00",
+  "updated_at": "2026-12-04T22:01:09+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
-    "subscribers": 115,
+    "subscribers": 116,
     "channel_views": 169259,
-    "video_count": 567
+    "video_count": 569
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/nhFhije9nYk",
-      "https://youtube.com/shorts/0J5CZmf-v9M"
+      "https://youtube.com/shorts/VUwiKtsgwQM",
+      "https://youtube.com/shorts/3V9l3dqbMG4"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/0J5CZmf-v9M"
+      "https://youtube.com/shorts/3V9l3dqbMG4"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/0J5CZmf-v9M"
+      "https://youtube.com/shorts/3V9l3dqbMG4"
     ]
   },
   "retention": {
@@ -93,8 +93,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 567,
-  "total_views": 169832,
+  "total_videos": 569,
+  "total_views": 170120,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -103,12 +103,12 @@
     },
     "science": {
       "videos": 34,
-      "avg_views": 201,
+      "avg_views": 202,
       "best_views": 1648
     },
     "animals": {
-      "videos": 440,
-      "avg_views": 329,
+      "videos": 442,
+      "avg_views": 328,
       "best_views": 1507
     },
     "human body": {
@@ -139,8 +139,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 551,
-      "avg_views": 296,
+      "videos": 553,
+      "avg_views": 295,
       "over_1500": 3
     },
     "punch": {
@@ -151,7 +151,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 481,
+      "videos": 483,
       "avg_views": 273
     },
     "en-US-BrianNeural": {
@@ -9553,7 +9553,7 @@
       "hook": "Every candle you've ever lit was making diamonds.",
       "published_at": "2026-12-03T15:50:33Z",
       "privacy": "public",
-      "views": 35,
+      "views": 47,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/qQMofjotrME"
@@ -12345,7 +12345,7 @@
       "hook": "Most snails hide when attacked. This one fights back.",
       "published_at": "2026-11-30T02:40:00Z",
       "privacy": "public",
-      "views": 582,
+      "views": 583,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/YK6cJsk-y4s",
@@ -12485,7 +12485,7 @@
       "hook": "One organ can wait a day and a half on ice. The heart isn't even close.",
       "published_at": "2026-12-03T17:00:23Z",
       "privacy": "public",
-      "views": 18,
+      "views": 20,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/3glD8_1pTnU"
@@ -12733,7 +12733,7 @@
       "hook": "ChatGPT's growth shocked the whole tech world. It's only number two.",
       "published_at": "2026-12-04T21:00:20Z",
       "privacy": "public",
-      "views": 1,
+      "views": 6,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/IbWU89CILzY"
@@ -14097,7 +14097,7 @@
       "hook": "Fish appear in ponds nobody stocked. Ducks may be carrying them, inside.",
       "published_at": "2026-12-03T22:30:37Z",
       "privacy": "public",
-      "views": 6,
+      "views": 7,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Z8me2QNyWHE"
@@ -14130,6 +14130,30 @@
       "shares": 0,
       "subscribers_gained": 0
     },
+    "VUwiKtsgwQM": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT26S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Half the Birds This Snake Kills Are Too Big for It to Eat",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Half the birds this snake kills, it never gets to eat.",
+      "published_at": "2026-12-04T21:59:51Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/VUwiKtsgwQM"
+    },
     "X0nAilZAqek": {
       "upload_status": "processed",
       "rejection_reason": null,
@@ -14157,6 +14181,30 @@
       "avg_view_percent": 43.7,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "3V9l3dqbMG4": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "A 20-Pound Bobcat Raided a 14-Foot Python's Nest and Got Away",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "A fourteen-foot python lost her whole nest. The thief weighed twenty pounds.",
+      "published_at": "2026-12-04T22:01:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/3V9l3dqbMG4"
     },
     "EW_CJCY07xc": {
       "upload_status": "processed",
@@ -15449,8 +15497,8 @@
       "hook": "When a hornet comes close, these bees do a stadium wave.",
       "published_at": "2026-12-04T20:10:39Z",
       "privacy": "public",
-      "views": 75,
-      "likes": 1,
+      "views": 300,
+      "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/Jd63wftbsb8"
     },
@@ -15499,22 +15547,22 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "A rattlesnake can make you think it's closer than it really is.",
-      "published_at": "2026-12-04T21:10:32Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
+      "published_at": "2026-12-04T21:40:08Z",
+      "privacy": "public",
+      "views": 42,
+      "likes": 1,
+      "comments": 1,
       "url": "https://youtube.com/shorts/nhFhije9nYk"
     },
     "0J5CZmf-v9M": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT31S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -15523,8 +15571,8 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Honeybees don't fly at night. These ones left the hive in the dark anyway.",
-      "published_at": "2026-12-04T21:15:46Z",
-      "privacy": "private",
+      "published_at": "2026-12-04T22:00:16Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
       "comments": 0,
