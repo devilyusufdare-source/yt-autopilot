@@ -1,27 +1,28 @@
 {
-  "updated_at": "2026-12-05T22:33:03+00:00",
+  "updated_at": "2026-12-05T23:16:46+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 117,
     "channel_views": 174731,
-    "video_count": 584
+    "video_count": 585
   },
   "diagnosis": {
     "not_public": [
       "https://youtube.com/shorts/sskefItblFk",
-      "https://youtube.com/shorts/hkXXBpq6cxw"
+      "https://youtube.com/shorts/6m8XiFDTxD8",
+      "https://youtube.com/shorts/1nHv1YANF0M"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/sskefItblFk"
+      "https://youtube.com/shorts/6m8XiFDTxD8"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/sskefItblFk"
+      "https://youtube.com/shorts/6m8XiFDTxD8"
     ]
   },
   "retention": {
@@ -93,8 +94,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 584,
-  "total_views": 175310,
+  "total_videos": 586,
+  "total_views": 175309,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -107,8 +108,8 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 455,
-      "avg_views": 329,
+      "videos": 456,
+      "avg_views": 328,
       "best_views": 1507
     },
     "human body": {
@@ -127,8 +128,8 @@
       "best_views": 1513
     },
     "technology": {
-      "videos": 11,
-      "avg_views": 116,
+      "videos": 12,
+      "avg_views": 106,
       "best_views": 286
     },
     "games": {
@@ -139,8 +140,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 568,
-      "avg_views": 297,
+      "videos": 570,
+      "avg_views": 296,
       "over_1500": 3
     },
     "punch": {
@@ -151,8 +152,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 498,
-      "avg_views": 275
+      "videos": 500,
+      "avg_views": 274
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -231,10 +232,10 @@
       "hook": "Scientists shot tiny animals into open space. They came back alive."
     },
     {
-      "title": "A Lone Wasp Kept Coming Back to Tear Apart a Baby Bird",
-      "topic": "animals",
-      "views": 1273,
-      "hook": "Baby birds kept dying in one Brazilian field. The killer was tiny."
+      "title": "There's a Planet Where It Rains Glass Sideways",
+      "topic": "space",
+      "views": 1269,
+      "hook": "There's a planet where it rains glass. Sideways."
     }
   ],
   "videos": {
@@ -9973,7 +9974,7 @@
       "hook": "A compost heap makes more heat than the Sun.",
       "published_at": "2026-12-05T00:40:04Z",
       "privacy": "public",
-      "views": 164,
+      "views": 163,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/JwVcRJq2hPA"
@@ -10427,14 +10428,14 @@
       "subscribers_gained": 0
     },
     "sskefItblFk": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT30S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -13009,7 +13010,7 @@
       "hook": "Four out of five adult crabeater seals carry the same scars.",
       "published_at": "2026-12-01T09:00:00Z",
       "privacy": "public",
-      "views": 8,
+      "views": 6,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/6AKpf5OpC5o",
@@ -13045,6 +13046,30 @@
       "avg_view_percent": 37.1,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "6m8XiFDTxD8": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "The 5 Fastest Boats Ever, Ranked (#1 Was Built at Home)",
+      "topic": "technology",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "The fastest boat ever was built in a backyard. Its record has stood since 1978.",
+      "published_at": "2026-12-05T23:16:37Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/6m8XiFDTxD8"
     },
     "EETdzQ5jh5s": {
       "upload_status": "processed",
@@ -13261,7 +13286,7 @@
       "hook": "Baby birds kept dying in one Brazilian field. The killer was tiny.",
       "published_at": "2026-12-02T09:50:37Z",
       "privacy": "public",
-      "views": 1273,
+      "views": 1265,
       "likes": 13,
       "comments": 1,
       "url": "https://youtube.com/shorts/QSlYGUEMdYA",
@@ -13849,7 +13874,7 @@
       "hook": "A killer was hiding inside the world's favourite lab insect.",
       "published_at": "2026-12-03T18:20:15Z",
       "privacy": "public",
-      "views": 43,
+      "views": 44,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/9v25MDXm9NY",
@@ -14473,7 +14498,7 @@
       "hook": "This frog catches fish in pitch-black water. Its eyes are tiny.",
       "published_at": "2026-12-05T02:15:06Z",
       "privacy": "public",
-      "views": 793,
+      "views": 794,
       "likes": 19,
       "comments": 1,
       "url": "https://youtube.com/shorts/u64JlLlKttw"
@@ -14525,7 +14550,7 @@
       "hook": "This wasp hunts ants that could tear it apart.",
       "published_at": "2026-11-27T00:30:20Z",
       "privacy": "public",
-      "views": 955,
+      "views": 956,
       "likes": 10,
       "comments": 1,
       "url": "https://youtube.com/shorts/Nk3pj_sw7bU",
@@ -14811,11 +14836,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "This bug wears a gear on its back. The gear isn't the scary part.",
-      "published_at": "2026-12-05T22:31:20Z",
-      "privacy": "private",
+      "published_at": "2026-12-05T23:00:07Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/hkXXBpq6cxw"
     },
     "kSrIjnopHTY": {
@@ -14873,6 +14898,30 @@
       "avg_view_percent": 61.4,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "1nHv1YANF0M": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT30S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "These Monkeys Let a Wolf Walk Right Through Their Herd",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "A wolf walks into a herd of monkeys. The monkeys keep eating.",
+      "published_at": "2026-12-05T23:14:16Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/1nHv1YANF0M"
     },
     "VY98speDz40": {
       "upload_status": "processed",
@@ -15313,7 +15362,7 @@
       "hook": "The biggest rattlesnake on Earth met a cat. The cat walked away.",
       "published_at": "2026-11-29T20:00:30Z",
       "privacy": "public",
-      "views": 304,
+      "views": 306,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/nU5Xo3gU-Hk",
@@ -15705,7 +15754,7 @@
       "hook": "This fish was thought to live 20 years. Scientists were off by 80.",
       "published_at": "2026-12-03T18:00:31Z",
       "privacy": "public",
-      "views": 47,
+      "views": 48,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/_WGgiL9O45k",
@@ -15873,7 +15922,7 @@
       "hook": "When a hornet comes close, these bees do a stadium wave.",
       "published_at": "2026-12-04T20:10:39Z",
       "privacy": "public",
-      "views": 360,
+      "views": 363,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Jd63wftbsb8"
@@ -15949,7 +15998,7 @@
       "hook": "Honeybees don't fly at night. These ones left the hive in the dark anyway.",
       "published_at": "2026-12-04T22:00:16Z",
       "privacy": "public",
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/0J5CZmf-v9M"
