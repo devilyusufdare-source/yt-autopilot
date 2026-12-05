@@ -1,0 +1,61 @@
+{
+  "format": "whatif",
+  "topic": "technology",
+  "id": "2028-06-05-what-if-you-charged-your-phone-overnight-every-night",
+  "subject": "smartphone charging",
+  "title": "What If You Charged Your Phone Overnight Every Night?",
+  "scenes": [
+    {
+      "text": "What if you charged your phone all night, every night? It won't overcharge. That's not the problem.",
+      "keywords": "phone charging night"
+    },
+    {
+      "text": "At 100 percent, the phone simply stops charging. Then it tops up again whenever it slips to 99.",
+      "keywords": "phone battery icon"
+    },
+    {
+      "text": "So for hours, the battery sits at full charge and its highest voltage, the state that wears it fastest.",
+      "keywords": "lithium battery"
+    },
+    {
+      "text": "Battery tests suggest every small drop in charging voltage can roughly double a battery's cycle life.",
+      "keywords": "battery laboratory"
+    },
+    {
+      "text": "Many phones are rated to keep about 80 percent of their capacity after 500 full cycles.",
+      "keywords": "smartphone screen"
+    },
+    {
+      "text": "That's why your phone secretly waits at 80 percent overnight and finishes just before your alarm.",
+      "keywords": "alarm clock phone"
+    }
+  ],
+  "description": "What if you charged your phone overnight every night? Phones stop charging at 100%, so there is no overcharging, but the battery then sits for hours at full charge and high voltage, which speeds up lithium-ion wear, especially when warm. Battery University estimates each 0.1 V lower charge voltage roughly doubles cycle life.\nApple rates many iPhones for 80% capacity after 500 cycles (newer models 1,000), and Optimized Battery Charging holds at 80% until shortly before you usually unplug.\nWhat should we run through next?",
+  "tags": [
+    "what if",
+    "phone battery",
+    "charging overnight",
+    "battery health",
+    "lithium ion battery",
+    "optimized battery charging",
+    "smartphone",
+    "technology facts",
+    "science explained",
+    "what would happen",
+    "shorts facts"
+  ],
+  "hashtags": [
+    "#shorts",
+    "#whatif",
+    "#technology",
+    "#battery"
+  ],
+  "sources": [
+    "https://batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries",
+    "https://support.apple.com/108055",
+    "https://theconversation.com/should-you-charge-your-phone-overnight-will-overcharging-make-it-explode-common-battery-myths-debunked-214956"
+  ],
+  "thumbnail_text": "WHAT IF YOU CHARGED ALL NIGHT?",
+  "priority": 6,
+  "first_comment": "What's your phone's battery health right now? Check it and tell us."
+}
