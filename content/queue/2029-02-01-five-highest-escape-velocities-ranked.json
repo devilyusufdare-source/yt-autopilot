@@ -1,0 +1,74 @@
+{
+  "format": "ranking",
+  "topic": "space",
+  "id": "2029-02-01-five-highest-escape-velocities-ranked",
+  "subject": "planets of the solar system",
+  "ranking_by": "escape velocity (NASA fact sheets)",
+  "title": "The 5 Hardest Places to Escape in Our Solar System, Ranked",
+  "scenes": [
+    {
+      "text": "The five hardest places to escape in our solar system. Earth doesn't even make the list.",
+      "keywords": "rocket launch"
+    },
+    {
+      "text": "Number five: Uranus. You'd need 47,000 miles an hour to break free.",
+      "keywords": "Uranus planet",
+      "rank": 5,
+      "label": "Uranus · 47,000 mph"
+    },
+    {
+      "text": "Number four: Neptune. 52,000 miles an hour, even though it's smaller than Uranus.",
+      "keywords": "Neptune planet",
+      "rank": 4,
+      "label": "Neptune · 52,000 mph"
+    },
+    {
+      "text": "Number three: Saturn. 79,000 miles an hour, for a planet that would float in water.",
+      "keywords": "Saturn planet",
+      "rank": 3,
+      "label": "Saturn · 79,000 mph"
+    },
+    {
+      "text": "Number two: Jupiter. 133,000 miles an hour, more than five times Earth's.",
+      "keywords": "Jupiter planet",
+      "rank": 2,
+      "label": "Jupiter · 133,000 mph"
+    },
+    {
+      "text": "Number one: the Sun. About 1.4 million miles an hour. Earth needs just 25,000.",
+      "keywords": "sun surface",
+      "rank": 1,
+      "label": "Sun · 1.4 million mph"
+    }
+  ],
+  "description": "Escape velocity is the speed you need to leave a world's surface (cloud tops for the gas giants) without any further push. NASA lists the Sun at about 617.6 km/s, Jupiter 59.5, Saturn 35.5, Neptune 23.5 and Uranus 21.3 km/s. Earth's 11.2 km/s (about 25,000 mph) is only sixth.\nWhich world would you least like to launch from?",
+  "tags": [
+    "escape velocity",
+    "solar system",
+    "planets ranked",
+    "jupiter",
+    "saturn",
+    "neptune",
+    "uranus",
+    "the sun",
+    "ranked",
+    "top 5",
+    "space facts",
+    "mind blowing facts",
+    "shorts facts"
+  ],
+  "hashtags": [
+    "#shorts",
+    "#space",
+    "#planets",
+    "#ranked"
+  ],
+  "sources": [
+    "https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html",
+    "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html?level=1",
+    "https://hyperphysics.gsu.edu/hbase/Solar/soldata.html"
+  ],
+  "thumbnail_text": "5 HARDEST PLACES TO ESCAPE",
+  "priority": 5,
+  "first_comment": "Earth only comes sixth. Which would you put at number one, and what should we rank next?"
+}
