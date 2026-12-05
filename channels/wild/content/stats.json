@@ -1,28 +1,21 @@
 {
-  "updated_at": "2026-12-04T22:14:22+00:00",
+  "updated_at": "2026-12-05T07:50:51+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
-    "subscribers": 24,
-    "channel_views": 29833,
-    "video_count": 192
+    "subscribers": 25,
+    "channel_views": 29871,
+    "video_count": 194
   },
   "diagnosis": {
-    "not_public": [
-      "https://youtube.com/shorts/XIOUHqTsKtE",
-      "https://youtube.com/shorts/T2X67q3FBNE"
-    ],
+    "not_public": [],
     "made_for_kids": [],
-    "not_processed": [
-      "https://youtube.com/shorts/T2X67q3FBNE"
-    ],
+    "not_processed": [],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": [
-      "https://youtube.com/shorts/T2X67q3FBNE"
-    ]
+    "sd_only": []
   },
   "retention": {
     "videos_with_data": 180,
@@ -59,14 +52,14 @@
       {
         "title": "What If an Astronaut Let Go of the Ship? In 1984 One Did, on Purpose",
         "avg_view_percent": 155.6,
-        "views": 220
+        "views": 221
       }
     ],
     "worst": [
       {
         "title": "What If a Country Lost Its Vultures? India Did. 500,000 People Died",
         "avg_view_percent": 8.5,
-        "views": 12
+        "views": 13
       },
       {
         "title": "What If a Particle Beam Went Through Your Head? In 1978 One Did",
@@ -92,12 +85,12 @@
   },
   "retention_note": null,
   "total_videos": 194,
-  "total_views": 29885,
+  "total_views": 30171,
   "by_topic": {
     "earth": {
       "videos": 19,
-      "avg_views": 254,
-      "best_views": 1190
+      "avg_views": 255,
+      "best_views": 1193
     },
     "space": {
       "videos": 52,
@@ -106,12 +99,12 @@
     },
     "society": {
       "videos": 17,
-      "avg_views": 113,
+      "avg_views": 119,
       "best_views": 1013
     },
     "animals": {
       "videos": 25,
-      "avg_views": 268,
+      "avg_views": 274,
       "best_views": 1429
     },
     "body": {
@@ -128,14 +121,14 @@
   "by_style": {
     "classic": {
       "videos": 194,
-      "avg_views": 154,
+      "avg_views": 156,
       "over_1500": 0
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
       "videos": 193,
-      "avg_views": 149
+      "avg_views": 151
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -164,7 +157,7 @@
     {
       "title": "What If the Siberian Traps Erupted Again?",
       "topic": "earth",
-      "views": 1190,
+      "views": 1193,
       "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano."
     },
     {
@@ -1008,7 +1001,7 @@
       "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano.",
       "published_at": "2026-10-30T02:40:39Z",
       "privacy": "public",
-      "views": 1190,
+      "views": 1193,
       "likes": 17,
       "comments": 1,
       "url": "https://youtube.com/shorts/ZUqekDSPv74",
@@ -1456,7 +1449,7 @@
       "hook": "What if the year had thirteen months? One company actually did it, for sixty-one years.",
       "published_at": "2026-12-03T16:50:05Z",
       "privacy": "public",
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/QjtKVCNRiJM"
@@ -1480,7 +1473,7 @@
       "hook": "What if planes ran on nuclear reactors? The US built one, and flew it with the reactor running.",
       "published_at": "2026-12-03T17:20:07Z",
       "privacy": "public",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Ryl4VwXdY78"
@@ -1504,8 +1497,8 @@
       "hook": "What if you tried to outrun a grizzly bear? Running is the one thing that guarantees a chase.",
       "published_at": "2026-12-04T20:30:28Z",
       "privacy": "public",
-      "views": 20,
-      "likes": 0,
+      "views": 168,
+      "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/V7PcgA8NCo8"
     },
@@ -1528,7 +1521,7 @@
       "hook": "What if a country simply abolished its army? One did, and it still has no army today.",
       "published_at": "2026-12-04T22:00:36Z",
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/oEstoKmHPy4"
@@ -1578,11 +1571,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if we flooded part of the Sahara with the sea? Egypt nearly did, with 213 nuclear bombs.",
-      "published_at": "2026-12-04T21:35:48Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-04T22:20:13Z",
+      "privacy": "public",
+      "views": 10,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/XIOUHqTsKtE"
     },
     "UjmJgcGGgIc": {
@@ -1642,14 +1635,14 @@
       "subscribers_gained": 0
     },
     "T2X67q3FBNE": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT41S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -1658,11 +1651,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if a country banned alcohol overnight? America did in 1920. It ended with the government poisoning drinks.",
-      "published_at": "2026-12-04T22:14:17Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-04T22:40:14Z",
+      "privacy": "public",
+      "views": 98,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/T2X67q3FBNE"
     },
     "r3cUPK9Raeo": {
@@ -1824,7 +1817,7 @@
       "hook": "What if an astronaut let go of the spaceship, no rope? In 1984 one did, on purpose.",
       "published_at": "2026-11-06T17:30:13Z",
       "privacy": "public",
-      "views": 220,
+      "views": 221,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/San75yns9OM",
@@ -3028,7 +3021,7 @@
       "hook": "What if Apollo 11 had failed? The speech for that night was already typed.",
       "published_at": "2026-11-18T22:50:38Z",
       "privacy": "public",
-      "views": 44,
+      "views": 45,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/YMuek63kT5Q",
@@ -3952,7 +3945,7 @@
       "hook": "What if a plane took off and didn't land for two months? One did. It was tiny.",
       "published_at": "2026-11-22T21:20:12Z",
       "privacy": "public",
-      "views": 31,
+      "views": 32,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/XEtNh6GXHWY",
@@ -4008,7 +4001,7 @@
       "hook": "What if a country lost its vultures? India did. The birds weren't the only ones to die.",
       "published_at": "2026-11-05T19:30:37Z",
       "privacy": "public",
-      "views": 12,
+      "views": 13,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Hy3xsXTwQhA",
@@ -5212,7 +5205,7 @@
       "hook": "What if you kept a goldfish in a bowl? The bowl isn't too small yet.",
       "published_at": "2026-12-01T00:50:28Z",
       "privacy": "public",
-      "views": 847,
+      "views": 849,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/zrKcbb0JFXM",
@@ -5268,7 +5261,7 @@
       "hook": "What if you got a tattoo? Your body starts a fight it can never win.",
       "published_at": "2026-12-01T04:30:02Z",
       "privacy": "public",
-      "views": 919,
+      "views": 921,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/5mVeq80C7As",
@@ -5352,7 +5345,7 @@
       "hook": "What if you hit snooze every single morning? You might wake up sharper.",
       "published_at": "2026-12-01T21:00:07Z",
       "privacy": "public",
-      "views": 9,
+      "views": 11,
       "likes": 0,
       "comments": 2,
       "url": "https://youtube.com/shorts/fmsYKZytQFs",
@@ -5544,7 +5537,7 @@
       "hook": "What if Earth were shaped like a donut? Physics allows it, if it spins wildly fast.",
       "published_at": "2026-12-03T14:30:03Z",
       "privacy": "public",
-      "views": 41,
+      "views": 43,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/BPTrif8JdI8"
@@ -5568,7 +5561,7 @@
       "hook": "What if everyone peed in the pool? That chlorine smell you know is the clue.",
       "published_at": "2026-12-03T16:30:11Z",
       "privacy": "public",
-      "views": 37,
+      "views": 39,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/H1RXlqdjLnE"
@@ -5592,7 +5585,7 @@
       "hook": "What if you forgot to water your Christmas tree? It quietly turns into kindling.",
       "published_at": "2026-12-04T21:00:16Z",
       "privacy": "public",
-      "views": 0,
+      "views": 10,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/jB-heJLkQ9A"
