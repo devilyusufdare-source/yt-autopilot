@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-05T20:03:31+00:00",
+  "updated_at": "2026-12-05T21:22:28+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 25,
     "channel_views": 30307,
-    "video_count": 195
+    "video_count": 196
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/nzwX6f0htMw"
+      "https://youtube.com/shorts/VinH43RIS_E"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/nzwX6f0htMw"
+      "https://youtube.com/shorts/VinH43RIS_E"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/nzwX6f0htMw"
+      "https://youtube.com/shorts/VinH43RIS_E"
     ]
   },
   "retention": {
@@ -90,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 196,
-  "total_views": 30690,
+  "total_videos": 197,
+  "total_views": 30717,
   "by_topic": {
     "earth": {
       "videos": 20,
@@ -110,12 +110,12 @@
     },
     "animals": {
       "videos": 25,
-      "avg_views": 287,
+      "avg_views": 288,
       "best_views": 1429
     },
     "body": {
-      "videos": 56,
-      "avg_views": 132,
+      "videos": 57,
+      "avg_views": 130,
       "best_views": 981
     },
     "technology": {
@@ -126,15 +126,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 196,
-      "avg_views": 157,
+      "videos": 197,
+      "avg_views": 156,
       "over_1500": 0
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 195,
-      "avg_views": 152
+      "videos": 196,
+      "avg_views": 151
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -1511,8 +1511,8 @@
       "hook": "What if you tried to outrun a grizzly bear? Running is the one thing that guarantees a chase.",
       "published_at": "2026-12-04T20:30:28Z",
       "privacy": "public",
-      "views": 476,
-      "likes": 3,
+      "views": 502,
+      "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/V7PcgA8NCo8"
     },
@@ -5243,7 +5243,7 @@
       "hook": "What if you kept a goldfish in a bowl? The bowl isn't too small yet.",
       "published_at": "2026-12-01T00:50:28Z",
       "privacy": "public",
-      "views": 854,
+      "views": 855,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/zrKcbb0JFXM",
@@ -5551,7 +5551,7 @@
       "hook": "What if a platypus stung you? It looks harmless, and morphine barely touched the pain.",
       "published_at": "2026-12-03T15:00:03Z",
       "privacy": "public",
-      "views": 6,
+      "views": 5,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/0ojpghLzrjM",
@@ -5635,12 +5635,36 @@
       "hook": "What if you forgot to water your Christmas tree? It quietly turns into kindling.",
       "published_at": "2026-12-04T21:00:16Z",
       "privacy": "public",
-      "views": 175,
+      "views": 176,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/jB-heJLkQ9A"
     },
     "nzwX6f0htMw": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT30S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If You Ate a Death Cap Mushroom?",
+      "topic": "body",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if you ate a death cap mushroom? The scariest part is how good you'd feel.",
+      "published_at": "2026-12-05T21:00:31Z",
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/nzwX6f0htMw"
+    },
+    "VinH43RIS_E": {
       "upload_status": "uploaded",
       "rejection_reason": null,
       "made_for_kids": null,
@@ -5652,17 +5676,17 @@
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
-      "title": "What If You Ate a Death Cap Mushroom?",
+      "title": "What If You Woke Up During Surgery?",
       "topic": "body",
       "style": "classic",
       "voice": "en-US-AndrewNeural",
-      "hook": "What if you ate a death cap mushroom? The scariest part is how good you'd feel.",
-      "published_at": "2026-12-05T20:03:27Z",
+      "hook": "What if you woke up mid-surgery? The worst part: you couldn't move.",
+      "published_at": "2026-12-05T21:22:24Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/nzwX6f0htMw"
+      "url": "https://youtube.com/shorts/VinH43RIS_E"
     }
   }
 }
