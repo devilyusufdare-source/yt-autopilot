@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-05T01:46:01+00:00",
+  "updated_at": "2026-12-05T02:26:41+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 117,
     "channel_views": 169259,
-    "video_count": 576
+    "video_count": 577
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/u64JlLlKttw",
       "https://youtube.com/shorts/Ldp3dKznWiE",
-      "https://youtube.com/shorts/d8xSQStdV2A"
+      "https://youtube.com/shorts/d8xSQStdV2A",
+      "https://youtube.com/shorts/P69GkZ-tuFk"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/d8xSQStdV2A"
+      "https://youtube.com/shorts/P69GkZ-tuFk"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/d8xSQStdV2A"
+      "https://youtube.com/shorts/P69GkZ-tuFk"
     ]
   },
   "retention": {
@@ -94,8 +94,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 577,
-  "total_views": 172238,
+  "total_videos": 578,
+  "total_views": 172524,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -108,7 +108,7 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 449,
+      "videos": 450,
       "avg_views": 327,
       "best_views": 1507
     },
@@ -129,7 +129,7 @@
     },
     "technology": {
       "videos": 11,
-      "avg_views": 114,
+      "avg_views": 115,
       "best_views": 286
     },
     "games": {
@@ -140,7 +140,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 561,
+      "videos": 562,
       "avg_views": 295,
       "over_1500": 3
     },
@@ -152,7 +152,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 491,
+      "videos": 492,
       "avg_views": 273
     },
     "en-US-BrianNeural": {
@@ -12510,7 +12510,7 @@
       "hook": "One organ can wait a day and a half on ice. The heart isn't even close.",
       "published_at": "2026-12-03T17:00:23Z",
       "privacy": "public",
-      "views": 23,
+      "views": 26,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/3glD8_1pTnU"
@@ -12646,7 +12646,7 @@
       "hook": "These wolves ate all their island's deer. They didn't starve.",
       "published_at": "2026-12-01T05:30:01Z",
       "privacy": "public",
-      "views": 1141,
+      "views": 1140,
       "likes": 10,
       "comments": 1,
       "url": "https://youtube.com/shorts/cjywKxp6wa8",
@@ -12758,8 +12758,8 @@
       "hook": "ChatGPT's growth shocked the whole tech world. It's only number two.",
       "published_at": "2026-12-04T21:00:20Z",
       "privacy": "public",
-      "views": 159,
-      "likes": 3,
+      "views": 168,
+      "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/IbWU89CILzY"
     },
@@ -12782,8 +12782,8 @@
       "hook": "You top out around 20,000 hertz. Bats don't even win this one.",
       "published_at": "2026-12-05T01:20:29Z",
       "privacy": "public",
-      "views": 112,
-      "likes": 1,
+      "views": 266,
+      "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/0t_bs7KQ8QY"
     },
@@ -14198,8 +14198,8 @@
       "hook": "Half the birds this snake kills, it never gets to eat.",
       "published_at": "2026-12-04T22:30:34Z",
       "privacy": "public",
-      "views": 277,
-      "likes": 4,
+      "views": 297,
+      "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/VUwiKtsgwQM"
     },
@@ -14250,8 +14250,8 @@
       "hook": "A fourteen-foot python lost her whole nest. The thief weighed twenty pounds.",
       "published_at": "2026-12-04T22:50:22Z",
       "privacy": "public",
-      "views": 255,
-      "likes": 3,
+      "views": 258,
+      "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/3V9l3dqbMG4"
     },
@@ -14303,7 +14303,7 @@
       "published_at": "2026-12-05T00:00:19Z",
       "privacy": "public",
       "views": 273,
-      "likes": 5,
+      "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/HD2YPg2RcVY"
     },
@@ -14326,8 +14326,8 @@
       "hook": "Baby blue crabs have one deadly enemy. It isn't a fish.",
       "published_at": "2026-12-04T23:10:18Z",
       "privacy": "public",
-      "views": 381,
-      "likes": 11,
+      "views": 385,
+      "likes": 8,
       "comments": 1,
       "url": "https://youtube.com/shorts/_n1OaOURUPU"
     },
@@ -14400,11 +14400,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "This frog catches fish in pitch-black water. Its eyes are tiny.",
-      "published_at": "2026-12-05T00:52:11Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-05T02:15:06Z",
+      "privacy": "public",
+      "views": 100,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/u64JlLlKttw"
     },
     "-0FIGaAgCXg": {
@@ -14516,14 +14516,14 @@
       "subscribers_gained": 0
     },
     "d8xSQStdV2A": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT28S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -14538,6 +14538,30 @@
       "likes": 0,
       "comments": 0,
       "url": "https://youtube.com/shorts/d8xSQStdV2A"
+    },
+    "P69GkZ-tuFk": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Baby Mantisflies Ride Spiders, Drink Their Blood, Then Eat Their Eggs",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Its babies hatch hungry, and their food is guarded by a spider.",
+      "published_at": "2026-12-05T02:26:29Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/P69GkZ-tuFk"
     },
     "PppcntxnRSk": {
       "upload_status": "processed",
@@ -14782,7 +14806,7 @@
       "hook": "Some chimpanzees make weapons, and it isn't the big males.",
       "published_at": "2026-11-27T22:10:31Z",
       "privacy": "public",
-      "views": 20,
+      "views": 21,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/3IMQEB2rmEY",
@@ -15398,7 +15422,7 @@
       "hook": "The biggest animal that ever lived has no enemies. Except one.",
       "published_at": "2026-12-03T13:50:02Z",
       "privacy": "public",
-      "views": 630,
+      "views": 632,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/aN2pcfNjOkY"
@@ -15450,7 +15474,7 @@
       "hook": "This eagle's chicks get dinner by pulling it out of their parent's throat.",
       "published_at": "2026-12-03T14:10:29Z",
       "privacy": "public",
-      "views": 355,
+      "views": 353,
       "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/3JMGu8xct2Y"
@@ -15526,7 +15550,7 @@
       "hook": "This fish was thought to live 20 years. Scientists were off by 80.",
       "published_at": "2026-12-03T18:00:31Z",
       "privacy": "public",
-      "views": 35,
+      "views": 34,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/_WGgiL9O45k"
@@ -15690,8 +15714,8 @@
       "hook": "When a hornet comes close, these bees do a stadium wave.",
       "published_at": "2026-12-04T20:10:39Z",
       "privacy": "public",
-      "views": 333,
-      "likes": 1,
+      "views": 330,
+      "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/Jd63wftbsb8"
     },
@@ -15742,7 +15766,7 @@
       "hook": "A rattlesnake can make you think it's closer than it really is.",
       "published_at": "2026-12-04T21:40:08Z",
       "privacy": "public",
-      "views": 250,
+      "views": 247,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/nhFhije9nYk"
