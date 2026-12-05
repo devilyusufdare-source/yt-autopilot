@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T07:50:51+00:00",
+  "updated_at": "2026-12-05T08:23:02+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
@@ -9,13 +9,19 @@
     "video_count": 194
   },
   "diagnosis": {
-    "not_public": [],
+    "not_public": [
+      "https://youtube.com/shorts/e_NZjSSXPTQ"
+    ],
     "made_for_kids": [],
-    "not_processed": [],
+    "not_processed": [
+      "https://youtube.com/shorts/e_NZjSSXPTQ"
+    ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": []
+    "sd_only": [
+      "https://youtube.com/shorts/e_NZjSSXPTQ"
+    ]
   },
   "retention": {
     "videos_with_data": 180,
@@ -84,12 +90,12 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 194,
-  "total_views": 30171,
+  "total_videos": 195,
+  "total_views": 30168,
   "by_topic": {
     "earth": {
-      "videos": 19,
-      "avg_views": 255,
+      "videos": 20,
+      "avg_views": 242,
       "best_views": 1193
     },
     "space": {
@@ -120,15 +126,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 194,
-      "avg_views": 156,
+      "videos": 195,
+      "avg_views": 155,
       "over_1500": 0
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 193,
-      "avg_views": 151
+      "videos": 194,
+      "avg_views": 150
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -1497,7 +1503,7 @@
       "hook": "What if you tried to outrun a grizzly bear? Running is the one thing that guarantees a chase.",
       "published_at": "2026-12-04T20:30:28Z",
       "privacy": "public",
-      "views": 168,
+      "views": 164,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/V7PcgA8NCo8"
@@ -1573,7 +1579,7 @@
       "hook": "What if we flooded part of the Sahara with the sea? Egypt nearly did, with 213 nuclear bombs.",
       "published_at": "2026-12-04T22:20:13Z",
       "privacy": "public",
-      "views": 10,
+      "views": 11,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/XIOUHqTsKtE"
@@ -1713,6 +1719,30 @@
       "avg_view_percent": 45.8,
       "shares": 0,
       "subscribers_gained": 2
+    },
+    "e_NZjSSXPTQ": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Volcano Blew Sideways? St. Helens Lost 1,300 Feet in Minutes",
+      "topic": "earth",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a volcano exploded sideways? In 1980 one did, and lost its top in minutes.",
+      "published_at": "2026-12-05T08:22:57Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/e_NZjSSXPTQ"
     },
     "KSCEzMiaT2o": {
       "upload_status": "processed",
