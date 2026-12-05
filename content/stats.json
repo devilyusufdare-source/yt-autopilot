@@ -1,27 +1,28 @@
 {
-  "updated_at": "2026-12-05T00:53:47+00:00",
+  "updated_at": "2026-12-05T01:46:01+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
-    "subscribers": 116,
+    "subscribers": 117,
     "channel_views": 169259,
-    "video_count": 575
+    "video_count": 576
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/0t_bs7KQ8QY",
-      "https://youtube.com/shorts/u64JlLlKttw"
+      "https://youtube.com/shorts/u64JlLlKttw",
+      "https://youtube.com/shorts/Ldp3dKznWiE",
+      "https://youtube.com/shorts/d8xSQStdV2A"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/0t_bs7KQ8QY"
+      "https://youtube.com/shorts/d8xSQStdV2A"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/0t_bs7KQ8QY"
+      "https://youtube.com/shorts/d8xSQStdV2A"
     ]
   },
   "retention": {
@@ -93,8 +94,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 575,
-  "total_views": 171720,
+  "total_videos": 577,
+  "total_views": 172238,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -107,8 +108,8 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 447,
-      "avg_views": 328,
+      "videos": 449,
+      "avg_views": 327,
       "best_views": 1507
     },
     "human body": {
@@ -139,7 +140,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 559,
+      "videos": 561,
       "avg_views": 295,
       "over_1500": 3
     },
@@ -151,7 +152,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 489,
+      "videos": 491,
       "avg_views": 273
     },
     "en-US-BrianNeural": {
@@ -9553,7 +9554,7 @@
       "hook": "Every candle you've ever lit was making diamonds.",
       "published_at": "2026-12-03T15:50:33Z",
       "privacy": "public",
-      "views": 47,
+      "views": 58,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/qQMofjotrME"
@@ -9965,7 +9966,7 @@
       "hook": "A compost heap makes more heat than the Sun.",
       "published_at": "2026-12-05T00:40:04Z",
       "privacy": "public",
-      "views": 5,
+      "views": 9,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/JwVcRJq2hPA"
@@ -12369,7 +12370,7 @@
       "hook": "Most snails hide when attacked. This one fights back.",
       "published_at": "2026-11-30T02:40:00Z",
       "privacy": "public",
-      "views": 582,
+      "views": 583,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/YK6cJsk-y4s",
@@ -12397,7 +12398,7 @@
       "hook": "These fish hide from whales in sand. Not anymore.",
       "published_at": "2026-11-30T04:40:04Z",
       "privacy": "public",
-      "views": 944,
+      "views": 945,
       "likes": 10,
       "comments": 1,
       "url": "https://youtube.com/shorts/hDp9jTWQV3E",
@@ -12645,7 +12646,7 @@
       "hook": "These wolves ate all their island's deer. They didn't starve.",
       "published_at": "2026-12-01T05:30:01Z",
       "privacy": "public",
-      "views": 1140,
+      "views": 1141,
       "likes": 10,
       "comments": 1,
       "url": "https://youtube.com/shorts/cjywKxp6wa8",
@@ -12763,14 +12764,14 @@
       "url": "https://youtube.com/shorts/IbWU89CILzY"
     },
     "0t_bs7KQ8QY": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT35S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -12779,11 +12780,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "You top out around 20,000 hertz. Bats don't even win this one.",
-      "published_at": "2026-12-05T00:53:38Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
+      "published_at": "2026-12-05T01:20:29Z",
+      "privacy": "public",
+      "views": 112,
+      "likes": 1,
+      "comments": 1,
       "url": "https://youtube.com/shorts/0t_bs7KQ8QY"
     },
     "594DmZPTkxc": {
@@ -13533,7 +13534,7 @@
       "hook": "A dead orca washed up with seven sea otters inside it.",
       "published_at": "2026-12-02T14:10:18Z",
       "privacy": "public",
-      "views": 595,
+      "views": 597,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/3ivnFsjvEB0",
@@ -13865,7 +13866,7 @@
       "hook": "Some adult clownfish got smaller. On purpose.",
       "published_at": "2026-12-03T19:00:22Z",
       "privacy": "public",
-      "views": 24,
+      "views": 25,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/gij3sfD6xXw"
@@ -13889,8 +13890,8 @@
       "hook": "A snail lost its eye. A month later, it was back.",
       "published_at": "2026-12-03T20:00:35Z",
       "privacy": "public",
-      "views": 721,
-      "likes": 9,
+      "views": 743,
+      "likes": 10,
       "comments": 1,
       "url": "https://youtube.com/shorts/IKkIiHPikXg"
     },
@@ -14301,8 +14302,8 @@
       "hook": "Some female frogs escape a male's grip by doing nothing.",
       "published_at": "2026-12-05T00:00:19Z",
       "privacy": "public",
-      "views": 70,
-      "likes": 1,
+      "views": 273,
+      "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/HD2YPg2RcVY"
     },
@@ -14377,8 +14378,8 @@
       "hook": "The deadliest thing near this shark isn't the shark.",
       "published_at": "2026-12-05T00:20:34Z",
       "privacy": "public",
-      "views": 132,
-      "likes": 1,
+      "views": 268,
+      "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/6-BT93c7WpU"
     },
@@ -14462,6 +14463,30 @@
       "shares": 0,
       "subscribers_gained": 0
     },
+    "Ldp3dKznWiE": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT30S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Daddy Longlegs Have No Venom, Yet They're Caught Eating Live Frogs",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This harmless arachnid has been caught eating frogs.",
+      "published_at": "2026-12-05T01:44:45Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/Ldp3dKznWiE"
+    },
     "7E64Z48yaAs": {
       "upload_status": "processed",
       "rejection_reason": null,
@@ -14489,6 +14514,30 @@
       "avg_view_percent": 28.3,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "d8xSQStdV2A": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "These Bats Jam Each Other's Sonar to Make Rivals Miss",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "These bats sabotage each other's hunts without ever touching.",
+      "published_at": "2026-12-05T01:45:53Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/d8xSQStdV2A"
     },
     "PppcntxnRSk": {
       "upload_status": "processed",
@@ -14733,7 +14782,7 @@
       "hook": "Some chimpanzees make weapons, and it isn't the big males.",
       "published_at": "2026-11-27T22:10:31Z",
       "privacy": "public",
-      "views": 21,
+      "views": 20,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/3IMQEB2rmEY",
@@ -15401,7 +15450,7 @@
       "hook": "This eagle's chicks get dinner by pulling it out of their parent's throat.",
       "published_at": "2026-12-03T14:10:29Z",
       "privacy": "public",
-      "views": 347,
+      "views": 355,
       "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/3JMGu8xct2Y"
@@ -15425,7 +15474,7 @@
       "hook": "After her crime, this bird makes the sound of a killer.",
       "published_at": "2026-12-03T16:30:18Z",
       "privacy": "public",
-      "views": 119,
+      "views": 117,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/lRQHlGkhBCM"
@@ -15477,7 +15526,7 @@
       "hook": "This fish was thought to live 20 years. Scientists were off by 80.",
       "published_at": "2026-12-03T18:00:31Z",
       "privacy": "public",
-      "views": 34,
+      "views": 35,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/_WGgiL9O45k"
@@ -15641,8 +15690,8 @@
       "hook": "When a hornet comes close, these bees do a stadium wave.",
       "published_at": "2026-12-04T20:10:39Z",
       "privacy": "public",
-      "views": 330,
-      "likes": 2,
+      "views": 333,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Jd63wftbsb8"
     },
@@ -15693,7 +15742,7 @@
       "hook": "A rattlesnake can make you think it's closer than it really is.",
       "published_at": "2026-12-04T21:40:08Z",
       "privacy": "public",
-      "views": 235,
+      "views": 250,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/nhFhije9nYk"
