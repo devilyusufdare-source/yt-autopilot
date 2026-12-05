@@ -1,26 +1,27 @@
 {
-  "updated_at": "2026-12-05T21:53:47+00:00",
+  "updated_at": "2026-12-05T22:33:03+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 117,
     "channel_views": 174731,
-    "video_count": 583
+    "video_count": 584
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/F12_ad4YfpE"
+      "https://youtube.com/shorts/sskefItblFk",
+      "https://youtube.com/shorts/hkXXBpq6cxw"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/F12_ad4YfpE"
+      "https://youtube.com/shorts/sskefItblFk"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/F12_ad4YfpE"
+      "https://youtube.com/shorts/sskefItblFk"
     ]
   },
   "retention": {
@@ -92,8 +93,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 582,
-  "total_views": 175216,
+  "total_videos": 584,
+  "total_views": 175310,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -106,13 +107,13 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 454,
-      "avg_views": 330,
+      "videos": 455,
+      "avg_views": 329,
       "best_views": 1507
     },
     "human body": {
-      "videos": 13,
-      "avg_views": 332,
+      "videos": 14,
+      "avg_views": 308,
       "best_views": 1384
     },
     "history": {
@@ -138,8 +139,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 566,
-      "avg_views": 298,
+      "videos": 568,
+      "avg_views": 297,
       "over_1500": 3
     },
     "punch": {
@@ -150,8 +151,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 496,
-      "avg_views": 276
+      "videos": 498,
+      "avg_views": 275
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -230,10 +231,10 @@
       "hook": "Scientists shot tiny animals into open space. They came back alive."
     },
     {
-      "title": "There's a Planet Where It Rains Glass Sideways",
-      "topic": "space",
-      "views": 1269,
-      "hook": "There's a planet where it rains glass. Sideways."
+      "title": "A Lone Wasp Kept Coming Back to Tear Apart a Baby Bird",
+      "topic": "animals",
+      "views": 1273,
+      "hook": "Baby birds kept dying in one Brazilian field. The killer was tiny."
     }
   ],
   "videos": {
@@ -9972,7 +9973,7 @@
       "hook": "A compost heap makes more heat than the Sun.",
       "published_at": "2026-12-05T00:40:04Z",
       "privacy": "public",
-      "views": 163,
+      "views": 164,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/JwVcRJq2hPA"
@@ -10424,6 +10425,30 @@
       "avg_view_percent": 100.0,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "sskefItblFk": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "You Were Born With About 300 Bones. Now You Have 206",
+      "topic": "human body",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "You've lost about 100 bones since you were born. None of them fell out.",
+      "published_at": "2026-12-05T22:32:53Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/sskefItblFk"
     },
     "2k6-MnJn4jo": {
       "upload_status": "processed",
@@ -12984,7 +13009,7 @@
       "hook": "Four out of five adult crabeater seals carry the same scars.",
       "published_at": "2026-12-01T09:00:00Z",
       "privacy": "public",
-      "views": 6,
+      "views": 8,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/6AKpf5OpC5o",
@@ -13236,7 +13261,7 @@
       "hook": "Baby birds kept dying in one Brazilian field. The killer was tiny.",
       "published_at": "2026-12-02T09:50:37Z",
       "privacy": "public",
-      "views": 1265,
+      "views": 1273,
       "likes": 13,
       "comments": 1,
       "url": "https://youtube.com/shorts/QSlYGUEMdYA",
@@ -13824,7 +13849,7 @@
       "hook": "A killer was hiding inside the world's favourite lab insect.",
       "published_at": "2026-12-03T18:20:15Z",
       "privacy": "public",
-      "views": 40,
+      "views": 43,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/9v25MDXm9NY",
@@ -14244,7 +14269,7 @@
       "hook": "Half the birds this snake kills, it never gets to eat.",
       "published_at": "2026-12-04T22:30:34Z",
       "privacy": "public",
-      "views": 306,
+      "views": 307,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/VUwiKtsgwQM"
@@ -14448,8 +14473,8 @@
       "hook": "This frog catches fish in pitch-black water. Its eyes are tiny.",
       "published_at": "2026-12-05T02:15:06Z",
       "privacy": "public",
-      "views": 732,
-      "likes": 18,
+      "views": 793,
+      "likes": 19,
       "comments": 1,
       "url": "https://youtube.com/shorts/u64JlLlKttw"
     },
@@ -14500,7 +14525,7 @@
       "hook": "This wasp hunts ants that could tear it apart.",
       "published_at": "2026-11-27T00:30:20Z",
       "privacy": "public",
-      "views": 956,
+      "views": 955,
       "likes": 10,
       "comments": 1,
       "url": "https://youtube.com/shorts/Nk3pj_sw7bU",
@@ -14604,7 +14629,7 @@
       "hook": "Its babies hatch hungry, and their food is guarded by a spider.",
       "published_at": "2026-12-05T03:30:02Z",
       "privacy": "public",
-      "views": 190,
+      "views": 189,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/P69GkZ-tuFk"
@@ -14746,14 +14771,14 @@
       "url": "https://youtube.com/shorts/HiMcSNNVBsw"
     },
     "F12_ad4YfpE": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT28S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -14762,12 +14787,36 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "A scientist fooled this wasp forty times in a row, with the same trick.",
-      "published_at": "2026-12-05T21:53:37Z",
+      "published_at": "2026-12-05T22:20:30Z",
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/F12_ad4YfpE"
+    },
+    "hkXXBpq6cxw": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT27S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "This Bug Has a Gear on Its Back, and It Melts Its Prey From the Inside",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This bug wears a gear on its back. The gear isn't the scary part.",
+      "published_at": "2026-12-05T22:31:20Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/F12_ad4YfpE"
+      "url": "https://youtube.com/shorts/hkXXBpq6cxw"
     },
     "kSrIjnopHTY": {
       "upload_status": "processed",
@@ -15264,7 +15313,7 @@
       "hook": "The biggest rattlesnake on Earth met a cat. The cat walked away.",
       "published_at": "2026-11-29T20:00:30Z",
       "privacy": "public",
-      "views": 306,
+      "views": 304,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/nU5Xo3gU-Hk",
@@ -15656,7 +15705,7 @@
       "hook": "This fish was thought to live 20 years. Scientists were off by 80.",
       "published_at": "2026-12-03T18:00:31Z",
       "privacy": "public",
-      "views": 48,
+      "views": 47,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/_WGgiL9O45k",
@@ -15900,7 +15949,7 @@
       "hook": "Honeybees don't fly at night. These ones left the hive in the dark anyway.",
       "published_at": "2026-12-04T22:00:16Z",
       "privacy": "public",
-      "views": 3,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/0J5CZmf-v9M"
@@ -16036,7 +16085,7 @@
       "hook": "The animal killing an endangered parrot is one people keep as a pet.",
       "published_at": "2026-12-05T20:00:15Z",
       "privacy": "public",
-      "views": 173,
+      "views": 197,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/_QNk_RCr5GI"
