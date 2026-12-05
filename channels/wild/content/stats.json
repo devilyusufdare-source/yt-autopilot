@@ -1,27 +1,21 @@
 {
-  "updated_at": "2026-12-05T08:23:02+00:00",
+  "updated_at": "2026-12-05T11:13:35+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 25,
     "channel_views": 29871,
-    "video_count": 194
+    "video_count": 195
   },
   "diagnosis": {
-    "not_public": [
-      "https://youtube.com/shorts/e_NZjSSXPTQ"
-    ],
+    "not_public": [],
     "made_for_kids": [],
-    "not_processed": [
-      "https://youtube.com/shorts/e_NZjSSXPTQ"
-    ],
+    "not_processed": [],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": [
-      "https://youtube.com/shorts/e_NZjSSXPTQ"
-    ]
+    "sd_only": []
   },
   "retention": {
     "videos_with_data": 180,
@@ -91,7 +85,7 @@
   },
   "retention_note": null,
   "total_videos": 195,
-  "total_views": 30168,
+  "total_views": 30210,
   "by_topic": {
     "earth": {
       "videos": 20,
@@ -120,7 +114,7 @@
     },
     "technology": {
       "videos": 26,
-      "avg_views": 81,
+      "avg_views": 82,
       "best_views": 1048
     }
   },
@@ -1503,7 +1497,7 @@
       "hook": "What if you tried to outrun a grizzly bear? Running is the one thing that guarantees a chase.",
       "published_at": "2026-12-04T20:30:28Z",
       "privacy": "public",
-      "views": 164,
+      "views": 171,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/V7PcgA8NCo8"
@@ -1579,7 +1573,7 @@
       "hook": "What if we flooded part of the Sahara with the sea? Egypt nearly did, with 213 nuclear bombs.",
       "published_at": "2026-12-04T22:20:13Z",
       "privacy": "public",
-      "views": 11,
+      "views": 10,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/XIOUHqTsKtE"
@@ -1659,7 +1653,7 @@
       "hook": "What if a country banned alcohol overnight? America did in 1920. It ended with the government poisoning drinks.",
       "published_at": "2026-12-04T22:40:14Z",
       "privacy": "public",
-      "views": 98,
+      "views": 99,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/T2X67q3FBNE"
@@ -1721,14 +1715,14 @@
       "subscribers_gained": 2
     },
     "e_NZjSSXPTQ": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT48S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -1737,8 +1731,8 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if a volcano exploded sideways? In 1980 one did, and lost its top in minutes.",
-      "published_at": "2026-12-05T08:22:57Z",
-      "privacy": "private",
+      "published_at": "2026-12-05T08:50:08Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -5263,7 +5257,7 @@
       "hook": "What if you ate the apple seeds? They do contain cyanide. That's not the twist.",
       "published_at": "2026-12-01T01:20:27Z",
       "privacy": "public",
-      "views": 26,
+      "views": 27,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/hr1kIGqcboU",
@@ -5543,7 +5537,7 @@
       "hook": "What if a platypus stung you? It looks harmless, and morphine barely touched the pain.",
       "published_at": "2026-12-03T15:00:03Z",
       "privacy": "public",
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/0ojpghLzrjM"
@@ -5567,7 +5561,7 @@
       "hook": "What if Earth were shaped like a donut? Physics allows it, if it spins wildly fast.",
       "published_at": "2026-12-03T14:30:03Z",
       "privacy": "public",
-      "views": 43,
+      "views": 44,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/BPTrif8JdI8"
@@ -5615,7 +5609,7 @@
       "hook": "What if you forgot to water your Christmas tree? It quietly turns into kindling.",
       "published_at": "2026-12-04T21:00:16Z",
       "privacy": "public",
-      "views": 10,
+      "views": 42,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/jB-heJLkQ9A"
