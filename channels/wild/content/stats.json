@@ -1,32 +1,38 @@
 {
-  "updated_at": "2026-12-05T11:13:35+00:00",
+  "updated_at": "2026-12-05T20:03:31+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 25,
-    "channel_views": 29871,
+    "channel_views": 30307,
     "video_count": 195
   },
   "diagnosis": {
-    "not_public": [],
+    "not_public": [
+      "https://youtube.com/shorts/nzwX6f0htMw"
+    ],
     "made_for_kids": [],
-    "not_processed": [],
+    "not_processed": [
+      "https://youtube.com/shorts/nzwX6f0htMw"
+    ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": []
+    "sd_only": [
+      "https://youtube.com/shorts/nzwX6f0htMw"
+    ]
   },
   "retention": {
-    "videos_with_data": 180,
-    "avg_view_percent": 55.5,
+    "videos_with_data": 183,
+    "avg_view_percent": 54.7,
     "by_topic": {
-      "earth": 59.9,
-      "space": 57.6,
-      "society": 52.6,
+      "earth": 59.8,
+      "space": 55.8,
+      "society": 50.6,
       "animals": 51.6,
-      "body": 47.9,
-      "technology": 71.2
+      "body": 47.6,
+      "technology": 70.6
     },
     "best": [
       {
@@ -62,6 +68,11 @@
         "views": 13
       },
       {
+        "title": "What If NASA Taped Over the Moon Landing? It Did",
+        "avg_view_percent": 9.8,
+        "views": 2
+      },
+      {
         "title": "What If a Particle Beam Went Through Your Head? In 1978 One Did",
         "avg_view_percent": 10.3,
         "views": 5
@@ -75,21 +86,16 @@
         "title": "What If You Swam in a Pool on the Moon? You Could Leap Like a Dolphin",
         "avg_view_percent": 13.7,
         "views": 7
-      },
-      {
-        "title": "What If a Computer Said Five Nukes Were Coming? In 1983 One Did",
-        "avg_view_percent": 14.0,
-        "views": 8
       }
     ]
   },
   "retention_note": null,
-  "total_videos": 195,
-  "total_views": 30210,
+  "total_videos": 196,
+  "total_views": 30690,
   "by_topic": {
     "earth": {
       "videos": 20,
-      "avg_views": 242,
+      "avg_views": 243,
       "best_views": 1193
     },
     "space": {
@@ -104,31 +110,31 @@
     },
     "animals": {
       "videos": 25,
-      "avg_views": 274,
+      "avg_views": 287,
       "best_views": 1429
     },
     "body": {
-      "videos": 55,
-      "avg_views": 134,
+      "videos": 56,
+      "avg_views": 132,
       "best_views": 981
     },
     "technology": {
       "videos": 26,
-      "avg_views": 82,
+      "avg_views": 88,
       "best_views": 1048
     }
   },
   "by_style": {
     "classic": {
-      "videos": 195,
-      "avg_views": 155,
+      "videos": 196,
+      "avg_views": 157,
       "over_1500": 0
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 194,
-      "avg_views": 150
+      "videos": 195,
+      "avg_views": 152
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -1006,7 +1012,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/ZUqekDSPv74",
       "avg_view_seconds": 29.0,
-      "avg_view_percent": 79.9,
+      "avg_view_percent": 79.8,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -1169,7 +1175,7 @@
       "hook": "What if one fish was added to Africa's biggest lake? Hundreds of species disappeared.",
       "published_at": "2026-11-02T19:30:30Z",
       "privacy": "public",
-      "views": 111,
+      "views": 112,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/V1bjB6HEpF8",
@@ -1452,7 +1458,11 @@
       "views": 3,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/QjtKVCNRiJM"
+      "url": "https://youtube.com/shorts/QjtKVCNRiJM",
+      "avg_view_seconds": 0.0,
+      "avg_view_percent": 0.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "Ryl4VwXdY78": {
       "upload_status": "processed",
@@ -1476,7 +1486,11 @@
       "views": 2,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/Ryl4VwXdY78"
+      "url": "https://youtube.com/shorts/Ryl4VwXdY78",
+      "avg_view_seconds": 0.0,
+      "avg_view_percent": 0.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "V7PcgA8NCo8": {
       "upload_status": "processed",
@@ -1497,8 +1511,8 @@
       "hook": "What if you tried to outrun a grizzly bear? Running is the one thing that guarantees a chase.",
       "published_at": "2026-12-04T20:30:28Z",
       "privacy": "public",
-      "views": 171,
-      "likes": 2,
+      "views": 476,
+      "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/V7PcgA8NCo8"
     },
@@ -1521,7 +1535,7 @@
       "hook": "What if a country simply abolished its army? One did, and it still has no army today.",
       "published_at": "2026-12-04T22:00:36Z",
       "privacy": "public",
-      "views": 1,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/oEstoKmHPy4"
@@ -1573,7 +1587,7 @@
       "hook": "What if we flooded part of the Sahara with the sea? Egypt nearly did, with 213 nuclear bombs.",
       "published_at": "2026-12-04T22:20:13Z",
       "privacy": "public",
-      "views": 10,
+      "views": 12,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/XIOUHqTsKtE"
@@ -1653,7 +1667,7 @@
       "hook": "What if a country banned alcohol overnight? America did in 1920. It ended with the government poisoning drinks.",
       "published_at": "2026-12-04T22:40:14Z",
       "privacy": "public",
-      "views": 99,
+      "views": 97,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/T2X67q3FBNE"
@@ -1733,9 +1747,9 @@
       "hook": "What if a volcano exploded sideways? In 1980 one did, and lost its top in minutes.",
       "published_at": "2026-12-05T08:50:08Z",
       "privacy": "public",
-      "views": 0,
+      "views": 26,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/e_NZjSSXPTQ"
     },
     "KSCEzMiaT2o": {
@@ -1817,8 +1831,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/kY4T69sD7NE",
-      "avg_view_seconds": 43.0,
-      "avg_view_percent": 96.7,
+      "avg_view_seconds": 41.0,
+      "avg_view_percent": 91.5,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -2181,8 +2195,8 @@
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/gtcyMkEqArY",
-      "avg_view_seconds": 29.0,
-      "avg_view_percent": 58.4,
+      "avg_view_seconds": 24.0,
+      "avg_view_percent": 47.5,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -2209,8 +2223,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Z7bCR86xvPA",
-      "avg_view_seconds": 22.0,
-      "avg_view_percent": 48.8,
+      "avg_view_seconds": 18.0,
+      "avg_view_percent": 39.5,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -3637,8 +3651,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/NsXb-qULx0Y",
-      "avg_view_seconds": 0.0,
-      "avg_view_percent": 0.0,
+      "avg_view_seconds": 3.0,
+      "avg_view_percent": 9.8,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -3833,8 +3847,8 @@
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/boMYdIENFW4",
-      "avg_view_seconds": 25.0,
-      "avg_view_percent": 61.0,
+      "avg_view_seconds": 23.0,
+      "avg_view_percent": 56.5,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4249,7 +4263,7 @@
       "hook": "What if you lost a tooth and simply grew another? A trial in Japan is testing that.",
       "published_at": "2026-11-23T23:30:38Z",
       "privacy": "public",
-      "views": 87,
+      "views": 88,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/uA4BiNGtBCI",
@@ -4562,7 +4576,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/eZLgnXtnC-M",
       "avg_view_seconds": 10.0,
-      "avg_view_percent": 34.4,
+      "avg_view_percent": 33.7,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4589,8 +4603,8 @@
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/3PQcUd6U0Ss",
-      "avg_view_seconds": 15.0,
-      "avg_view_percent": 37.9,
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 36.2,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4921,7 +4935,7 @@
       "hook": "What if your dog ate your chocolate? Nothing might happen for hours. That's the trap.",
       "published_at": "2026-11-28T11:20:15Z",
       "privacy": "public",
-      "views": 22,
+      "views": 24,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/z-HvsyDyddE",
@@ -5066,7 +5080,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/FAlJPhGydSA",
       "avg_view_seconds": 12.0,
-      "avg_view_percent": 31.0,
+      "avg_view_percent": 30.6,
       "shares": 1,
       "subscribers_gained": 0
     },
@@ -5089,7 +5103,7 @@
       "hook": "What if you always reheated rice that sat out overnight? The microwave can't save it.",
       "published_at": "2026-11-29T21:00:25Z",
       "privacy": "public",
-      "views": 79,
+      "views": 80,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/V_1pSrgI-Eg",
@@ -5121,8 +5135,8 @@
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/pfEaDU2lqrc",
-      "avg_view_seconds": 16.0,
-      "avg_view_percent": 46.6,
+      "avg_view_seconds": 17.0,
+      "avg_view_percent": 49.8,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5229,12 +5243,12 @@
       "hook": "What if you kept a goldfish in a bowl? The bowl isn't too small yet.",
       "published_at": "2026-12-01T00:50:28Z",
       "privacy": "public",
-      "views": 849,
+      "views": 854,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/zrKcbb0JFXM",
       "avg_view_seconds": 13.0,
-      "avg_view_percent": 41.5,
+      "avg_view_percent": 41.8,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5285,7 +5299,7 @@
       "hook": "What if you got a tattoo? Your body starts a fight it can never win.",
       "published_at": "2026-12-01T04:30:02Z",
       "privacy": "public",
-      "views": 921,
+      "views": 923,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/5mVeq80C7As",
@@ -5345,8 +5359,8 @@
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/DNQLz8tSBDM",
-      "avg_view_seconds": 19.0,
-      "avg_view_percent": 60.3,
+      "avg_view_seconds": 17.0,
+      "avg_view_percent": 55.4,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5425,13 +5439,13 @@
       "hook": "What if you never cleaned your cat's litter box? The smell is the least of it.",
       "published_at": "2026-12-02T10:20:30Z",
       "privacy": "public",
-      "views": 111,
+      "views": 113,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/6Ff3znxgges",
       "avg_view_seconds": 20.0,
-      "avg_view_percent": 54.3,
-      "shares": 2,
+      "avg_view_percent": 54.9,
+      "shares": 4,
       "subscribers_gained": 0
     },
     "F-eNDnS4K0I": {
@@ -5485,8 +5499,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/3B1Ma83uLSc",
-      "avg_view_seconds": 9.0,
-      "avg_view_percent": 27.4,
+      "avg_view_seconds": 8.0,
+      "avg_view_percent": 25.0,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5537,10 +5551,14 @@
       "hook": "What if a platypus stung you? It looks harmless, and morphine barely touched the pain.",
       "published_at": "2026-12-03T15:00:03Z",
       "privacy": "public",
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/0ojpghLzrjM"
+      "url": "https://youtube.com/shorts/0ojpghLzrjM",
+      "avg_view_seconds": 0.0,
+      "avg_view_percent": 0.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "BPTrif8JdI8": {
       "upload_status": "processed",
@@ -5561,10 +5579,14 @@
       "hook": "What if Earth were shaped like a donut? Physics allows it, if it spins wildly fast.",
       "published_at": "2026-12-03T14:30:03Z",
       "privacy": "public",
-      "views": 44,
+      "views": 43,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/BPTrif8JdI8"
+      "url": "https://youtube.com/shorts/BPTrif8JdI8",
+      "avg_view_seconds": 6.0,
+      "avg_view_percent": 19.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "H1RXlqdjLnE": {
       "upload_status": "processed",
@@ -5585,10 +5607,14 @@
       "hook": "What if everyone peed in the pool? That chlorine smell you know is the clue.",
       "published_at": "2026-12-03T16:30:11Z",
       "privacy": "public",
-      "views": 39,
+      "views": 38,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/H1RXlqdjLnE"
+      "url": "https://youtube.com/shorts/H1RXlqdjLnE",
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 27.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "jB-heJLkQ9A": {
       "upload_status": "processed",
@@ -5609,10 +5635,34 @@
       "hook": "What if you forgot to water your Christmas tree? It quietly turns into kindling.",
       "published_at": "2026-12-04T21:00:16Z",
       "privacy": "public",
-      "views": 42,
+      "views": 175,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/jB-heJLkQ9A"
+    },
+    "nzwX6f0htMw": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If You Ate a Death Cap Mushroom?",
+      "topic": "body",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if you ate a death cap mushroom? The scariest part is how good you'd feel.",
+      "published_at": "2026-12-05T20:03:27Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/nzwX6f0htMw"
     }
   }
 }
