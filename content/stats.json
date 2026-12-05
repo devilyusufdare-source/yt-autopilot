@@ -1,28 +1,27 @@
 {
-  "updated_at": "2026-12-04T23:55:45+00:00",
+  "updated_at": "2026-12-05T00:53:47+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 116,
     "channel_views": 169259,
-    "video_count": 572
+    "video_count": 575
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/JwVcRJq2hPA",
-      "https://youtube.com/shorts/HD2YPg2RcVY",
-      "https://youtube.com/shorts/6-BT93c7WpU"
+      "https://youtube.com/shorts/0t_bs7KQ8QY",
+      "https://youtube.com/shorts/u64JlLlKttw"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/JwVcRJq2hPA"
+      "https://youtube.com/shorts/0t_bs7KQ8QY"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/JwVcRJq2hPA"
+      "https://youtube.com/shorts/0t_bs7KQ8QY"
     ]
   },
   "retention": {
@@ -94,8 +93,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 573,
-  "total_views": 171396,
+  "total_videos": 575,
+  "total_views": 171720,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -108,7 +107,7 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 445,
+      "videos": 447,
       "avg_views": 328,
       "best_views": 1507
     },
@@ -129,7 +128,7 @@
     },
     "technology": {
       "videos": 11,
-      "avg_views": 113,
+      "avg_views": 114,
       "best_views": 286
     },
     "games": {
@@ -140,7 +139,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 557,
+      "videos": 559,
       "avg_views": 295,
       "over_1500": 3
     },
@@ -152,7 +151,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 487,
+      "videos": 489,
       "avg_views": 273
     },
     "en-US-BrianNeural": {
@@ -9554,7 +9553,7 @@
       "hook": "Every candle you've ever lit was making diamonds.",
       "published_at": "2026-12-03T15:50:33Z",
       "privacy": "public",
-      "views": 58,
+      "views": 47,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/qQMofjotrME"
@@ -9948,14 +9947,14 @@
       "subscribers_gained": 0
     },
     "JwVcRJq2hPA": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT46S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -9964,11 +9963,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "A compost heap makes more heat than the Sun.",
-      "published_at": "2026-12-04T23:55:36Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-05T00:40:04Z",
+      "privacy": "public",
+      "views": 5,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/JwVcRJq2hPA"
     },
     "wk146qYH8dY": {
@@ -12370,7 +12369,7 @@
       "hook": "Most snails hide when attacked. This one fights back.",
       "published_at": "2026-11-30T02:40:00Z",
       "privacy": "public",
-      "views": 583,
+      "views": 582,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/YK6cJsk-y4s",
@@ -12398,7 +12397,7 @@
       "hook": "These fish hide from whales in sand. Not anymore.",
       "published_at": "2026-11-30T04:40:04Z",
       "privacy": "public",
-      "views": 945,
+      "views": 944,
       "likes": 10,
       "comments": 1,
       "url": "https://youtube.com/shorts/hDp9jTWQV3E",
@@ -12758,10 +12757,34 @@
       "hook": "ChatGPT's growth shocked the whole tech world. It's only number two.",
       "published_at": "2026-12-04T21:00:20Z",
       "privacy": "public",
-      "views": 145,
+      "views": 159,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/IbWU89CILzY"
+    },
+    "0t_bs7KQ8QY": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "The 5 Animals That Hear the Highest Sounds, Ranked (#1 Isn't a Bat)",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "You top out around 20,000 hertz. Bats don't even win this one.",
+      "published_at": "2026-12-05T00:53:38Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/0t_bs7KQ8QY"
     },
     "594DmZPTkxc": {
       "upload_status": "processed",
@@ -13202,7 +13225,7 @@
       "hook": "Baby birds kept dying in one Brazilian field. The killer was tiny.",
       "published_at": "2026-12-02T09:50:37Z",
       "privacy": "public",
-      "views": 1193,
+      "views": 1197,
       "likes": 12,
       "comments": 1,
       "url": "https://youtube.com/shorts/QSlYGUEMdYA",
@@ -13678,7 +13701,7 @@
       "hook": "Some killer whales eat dolphins. These ones hunt beside them.",
       "published_at": "2026-12-02T16:10:26Z",
       "privacy": "public",
-      "views": 7,
+      "views": 8,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/wBZDt4Fyzbo",
@@ -13843,7 +13866,7 @@
       "published_at": "2026-12-03T19:00:22Z",
       "privacy": "public",
       "views": 24,
-      "likes": 0,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/gij3sfD6xXw"
     },
@@ -13866,8 +13889,8 @@
       "hook": "A snail lost its eye. A month later, it was back.",
       "published_at": "2026-12-03T20:00:35Z",
       "privacy": "public",
-      "views": 713,
-      "likes": 7,
+      "views": 721,
+      "likes": 9,
       "comments": 1,
       "url": "https://youtube.com/shorts/IKkIiHPikXg"
     },
@@ -14174,7 +14197,7 @@
       "hook": "Half the birds this snake kills, it never gets to eat.",
       "published_at": "2026-12-04T22:30:34Z",
       "privacy": "public",
-      "views": 275,
+      "views": 277,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/VUwiKtsgwQM"
@@ -14226,8 +14249,8 @@
       "hook": "A fourteen-foot python lost her whole nest. The thief weighed twenty pounds.",
       "published_at": "2026-12-04T22:50:22Z",
       "privacy": "public",
-      "views": 172,
-      "likes": 2,
+      "views": 255,
+      "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/3V9l3dqbMG4"
     },
@@ -14276,11 +14299,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Some female frogs escape a male's grip by doing nothing.",
-      "published_at": "2026-12-04T22:45:22Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
+      "published_at": "2026-12-05T00:00:19Z",
+      "privacy": "public",
+      "views": 70,
+      "likes": 1,
+      "comments": 1,
       "url": "https://youtube.com/shorts/HD2YPg2RcVY"
     },
     "_n1OaOURUPU": {
@@ -14302,7 +14325,7 @@
       "hook": "Baby blue crabs have one deadly enemy. It isn't a fish.",
       "published_at": "2026-12-04T23:10:18Z",
       "privacy": "public",
-      "views": 378,
+      "views": 381,
       "likes": 11,
       "comments": 1,
       "url": "https://youtube.com/shorts/_n1OaOURUPU"
@@ -14352,12 +14375,36 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "The deadliest thing near this shark isn't the shark.",
-      "published_at": "2026-12-04T23:53:51Z",
+      "published_at": "2026-12-05T00:20:34Z",
+      "privacy": "public",
+      "views": 132,
+      "likes": 1,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/6-BT93c7WpU"
+    },
+    "u64JlLlKttw": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT28S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "This Toad Hunts in the Dark With 128 Supersensitive Fingertips",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This frog catches fish in pitch-black water. Its eyes are tiny.",
+      "published_at": "2026-12-05T00:52:11Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/6-BT93c7WpU"
+      "url": "https://youtube.com/shorts/u64JlLlKttw"
     },
     "-0FIGaAgCXg": {
       "upload_status": "processed",
@@ -14686,7 +14733,7 @@
       "hook": "Some chimpanzees make weapons, and it isn't the big males.",
       "published_at": "2026-11-27T22:10:31Z",
       "privacy": "public",
-      "views": 20,
+      "views": 21,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/3IMQEB2rmEY",
@@ -15354,7 +15401,7 @@
       "hook": "This eagle's chicks get dinner by pulling it out of their parent's throat.",
       "published_at": "2026-12-03T14:10:29Z",
       "privacy": "public",
-      "views": 335,
+      "views": 347,
       "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/3JMGu8xct2Y"
@@ -15378,7 +15425,7 @@
       "hook": "After her crime, this bird makes the sound of a killer.",
       "published_at": "2026-12-03T16:30:18Z",
       "privacy": "public",
-      "views": 117,
+      "views": 119,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/lRQHlGkhBCM"
@@ -15595,7 +15642,7 @@
       "published_at": "2026-12-04T20:10:39Z",
       "privacy": "public",
       "views": 330,
-      "likes": 1,
+      "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/Jd63wftbsb8"
     },
