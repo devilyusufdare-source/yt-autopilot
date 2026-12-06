@@ -1,27 +1,21 @@
 {
-  "updated_at": "2026-12-06T08:08:24+00:00",
+  "updated_at": "2026-12-06T08:43:59+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 25,
     "channel_views": 30796,
-    "video_count": 199
+    "video_count": 200
   },
   "diagnosis": {
-    "not_public": [
-      "https://youtube.com/shorts/nb4H4XtaNAo"
-    ],
+    "not_public": [],
     "made_for_kids": [],
-    "not_processed": [
-      "https://youtube.com/shorts/nb4H4XtaNAo"
-    ],
+    "not_processed": [],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": [
-      "https://youtube.com/shorts/nb4H4XtaNAo"
-    ]
+    "sd_only": []
   },
   "retention": {
     "videos_with_data": 183,
@@ -91,7 +85,7 @@
   },
   "retention_note": null,
   "total_videos": 200,
-  "total_views": 31348,
+  "total_views": 31384,
   "by_topic": {
     "earth": {
       "videos": 20,
@@ -1511,7 +1505,7 @@
       "hook": "What if you tried to outrun a grizzly bear? Running is the one thing that guarantees a chase.",
       "published_at": "2026-12-04T20:30:28Z",
       "privacy": "public",
-      "views": 740,
+      "views": 741,
       "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/V7PcgA8NCo8"
@@ -1747,7 +1741,7 @@
       "hook": "What if a volcano exploded sideways? In 1980 one did, and lost its top in minutes.",
       "published_at": "2026-12-05T08:50:08Z",
       "privacy": "public",
-      "views": 26,
+      "views": 28,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/e_NZjSSXPTQ"
@@ -1795,7 +1789,7 @@
       "hook": "What if goats ate a whole island? In the Galapagos they nearly did. The fix was traitor goats.",
       "published_at": "2026-12-06T02:15:12Z",
       "privacy": "public",
-      "views": 6,
+      "views": 10,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/0VevH_1ufGk"
@@ -1885,14 +1879,14 @@
       "subscribers_gained": 0
     },
     "nb4H4XtaNAo": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT44S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -1901,8 +1895,8 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if a river caught fire? Cleveland's did. Not once. Thirteen times.",
-      "published_at": "2026-12-06T08:08:20Z",
-      "privacy": "private",
+      "published_at": "2026-12-06T08:30:00Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -5731,7 +5725,7 @@
       "hook": "What if you ate a death cap mushroom? The scariest part is how good you'd feel.",
       "published_at": "2026-12-05T21:00:31Z",
       "privacy": "public",
-      "views": 29,
+      "views": 37,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/nzwX6f0htMw"
@@ -5755,8 +5749,8 @@
       "hook": "What if you woke up mid-surgery? The worst part: you couldn't move.",
       "published_at": "2026-12-05T21:50:09Z",
       "privacy": "public",
-      "views": 313,
-      "likes": 2,
+      "views": 334,
+      "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/VinH43RIS_E"
     }
