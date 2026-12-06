@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T08:43:58+00:00",
+  "updated_at": "2026-12-06T08:59:04+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
@@ -9,13 +9,19 @@
     "video_count": 595
   },
   "diagnosis": {
-    "not_public": [],
+    "not_public": [
+      "https://youtube.com/shorts/riyvrg2c_vY"
+    ],
     "made_for_kids": [],
-    "not_processed": [],
+    "not_processed": [
+      "https://youtube.com/shorts/riyvrg2c_vY"
+    ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": []
+    "sd_only": [
+      "https://youtube.com/shorts/riyvrg2c_vY"
+    ]
   },
   "retention": {
     "videos_with_data": 547,
@@ -86,8 +92,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 593,
-  "total_views": 177789,
+  "total_videos": 594,
+  "total_views": 177812,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -100,8 +106,8 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 463,
-      "avg_views": 328,
+      "videos": 464,
+      "avg_views": 327,
       "best_views": 1507
     },
     "human body": {
@@ -132,7 +138,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 577,
+      "videos": 578,
       "avg_views": 296,
       "over_1500": 3
     },
@@ -144,7 +150,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 507,
+      "videos": 508,
       "avg_views": 275
     },
     "en-US-BrianNeural": {
@@ -14176,7 +14182,7 @@
       "privacy": "public",
       "views": 7,
       "likes": 0,
-      "comments": 1,
+      "comments": 0,
       "url": "https://youtube.com/shorts/sEWyRLG7ufk",
       "avg_view_seconds": 8.0,
       "avg_view_percent": 30.1,
@@ -14286,7 +14292,7 @@
       "hook": "Half the birds this snake kills, it never gets to eat.",
       "published_at": "2026-12-04T22:30:34Z",
       "privacy": "public",
-      "views": 311,
+      "views": 312,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/VUwiKtsgwQM"
@@ -14646,7 +14652,7 @@
       "hook": "Its babies hatch hungry, and their food is guarded by a spider.",
       "published_at": "2026-12-05T03:30:02Z",
       "privacy": "public",
-      "views": 236,
+      "views": 238,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/P69GkZ-tuFk"
@@ -14910,7 +14916,7 @@
       "hook": "A wolf walks into a herd of monkeys. The monkeys keep eating.",
       "published_at": "2026-12-05T23:40:18Z",
       "privacy": "public",
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/1nHv1YANF0M"
@@ -14934,7 +14940,7 @@
       "hook": "A spider waits on the water. It isn't hunting flies.",
       "published_at": "2026-12-06T00:50:08Z",
       "privacy": "public",
-      "views": 315,
+      "views": 318,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/tn6xJwwLRDY"
@@ -15142,7 +15148,7 @@
       "hook": "When this hawk can't kill its prey in the air, it uses water.",
       "published_at": "2026-12-06T02:50:16Z",
       "privacy": "public",
-      "views": 245,
+      "views": 251,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/cMUFqnTNB-o"
@@ -15222,9 +15228,9 @@
       "hook": "This squid can be eight metres long. Nobody has ever caught one.",
       "published_at": "2026-12-06T04:40:04Z",
       "privacy": "public",
-      "views": 3,
+      "views": 5,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/4iOxz1B-g5c"
     },
     "4aq6-aXFTNo": {
@@ -15254,6 +15260,30 @@
       "avg_view_percent": 208.9,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "riyvrg2c_vY": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "This Wild Cat Can't Outrun Its Prey, So It Waits at the Door",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This wild cat is too slow to chase its prey. It doesn't need to.",
+      "published_at": "2026-12-06T08:58:55Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/riyvrg2c_vY"
     },
     "Hs38proZTyc": {
       "upload_status": "processed",
@@ -16346,9 +16376,9 @@
       "hook": "This chick can't fly. Birds of prey still die attacking it.",
       "published_at": "2026-12-06T04:20:28Z",
       "privacy": "public",
-      "views": 112,
+      "views": 120,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/pClwLy8dT80"
     },
     "w85RZwds4x4": {
