@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-06T10:57:22+00:00",
+  "updated_at": "2026-12-06T19:33:30+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 25,
-    "channel_views": 30796,
-    "video_count": 200
+    "channel_views": 31521,
+    "video_count": 201
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/UBpM2Fl-3z4"
+      "https://youtube.com/shorts/ehaDMNqL82Y"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/UBpM2Fl-3z4"
+      "https://youtube.com/shorts/ehaDMNqL82Y"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/UBpM2Fl-3z4"
+      "https://youtube.com/shorts/ehaDMNqL82Y"
     ]
   },
   "retention": {
@@ -90,13 +90,13 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 201,
-  "total_views": 31463,
+  "total_videos": 202,
+  "total_views": 32957,
   "by_topic": {
     "earth": {
       "videos": 20,
       "avg_views": 244,
-      "best_views": 1193
+      "best_views": 1194
     },
     "space": {
       "videos": 52,
@@ -105,36 +105,36 @@
     },
     "society": {
       "videos": 18,
-      "avg_views": 113,
+      "avg_views": 119,
       "best_views": 1014
     },
     "animals": {
       "videos": 27,
-      "avg_views": 278,
+      "avg_views": 322,
       "best_views": 1429
     },
     "body": {
-      "videos": 57,
-      "avg_views": 136,
+      "videos": 58,
+      "avg_views": 137,
       "best_views": 982
     },
     "technology": {
       "videos": 27,
-      "avg_views": 85,
+      "avg_views": 86,
       "best_views": 1048
     }
   },
   "by_style": {
     "classic": {
-      "videos": 201,
-      "avg_views": 157,
+      "videos": 202,
+      "avg_views": 163,
       "over_1500": 0
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 200,
-      "avg_views": 152
+      "videos": 201,
+      "avg_views": 159
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -157,14 +157,20 @@
     {
       "title": "What If You Raised a Chimp With Your Baby? In 1931 a Scientist Did",
       "topic": "animals",
-      "views": 1229,
+      "views": 1230,
       "hook": "What if you raised a chimp alongside your baby? In 1931 a psychologist did. It backfired."
     },
     {
       "title": "What If the Siberian Traps Erupted Again?",
       "topic": "earth",
-      "views": 1193,
+      "views": 1194,
       "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano."
+    },
+    {
+      "title": "What If You Tried to Outswim a Crocodile?",
+      "topic": "animals",
+      "views": 1114,
+      "hook": "What if a crocodile chased you in the water? Swimming is the worst choice you could make."
     },
     {
       "title": "What If the Sun's Gravity Vanished but It Kept Shining?",
@@ -195,12 +201,6 @@
       "topic": "society",
       "views": 1014,
       "hook": "What if you never threw out your kitchen sponge? Cleaning it wouldn't save you."
-    },
-    {
-      "title": "What If You Never Cleaned Your Belly Button?",
-      "topic": "body",
-      "views": 982,
-      "hook": "What if you never cleaned your belly button? You'd be growing a tiny rainforest."
     }
   ],
   "videos": {
@@ -1007,7 +1007,7 @@
       "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano.",
       "published_at": "2026-10-30T02:40:39Z",
       "privacy": "public",
-      "views": 1193,
+      "views": 1194,
       "likes": 17,
       "comments": 1,
       "url": "https://youtube.com/shorts/ZUqekDSPv74",
@@ -1455,7 +1455,7 @@
       "hook": "What if the year had thirteen months? One company actually did it, for sixty-one years.",
       "published_at": "2026-12-03T16:50:05Z",
       "privacy": "public",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/QjtKVCNRiJM",
@@ -1511,7 +1511,7 @@
       "hook": "What if you tried to outrun a grizzly bear? Running is the one thing that guarantees a chase.",
       "published_at": "2026-12-04T20:30:28Z",
       "privacy": "public",
-      "views": 775,
+      "views": 804,
       "likes": 9,
       "comments": 1,
       "url": "https://youtube.com/shorts/V7PcgA8NCo8"
@@ -1667,7 +1667,7 @@
       "hook": "What if a country banned alcohol overnight? America did in 1920. It ended with the government poisoning drinks.",
       "published_at": "2026-12-04T22:40:14Z",
       "privacy": "public",
-      "views": 101,
+      "views": 102,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/T2X67q3FBNE"
@@ -1747,7 +1747,7 @@
       "hook": "What if a volcano exploded sideways? In 1980 one did, and lost its top in minutes.",
       "published_at": "2026-12-05T08:50:08Z",
       "privacy": "public",
-      "views": 28,
+      "views": 38,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/e_NZjSSXPTQ"
@@ -1771,7 +1771,7 @@
       "hook": "What if a bridge swayed under your feet? London's did on opening day. The crowd made it worse.",
       "published_at": "2026-12-05T22:30:13Z",
       "privacy": "public",
-      "views": 25,
+      "views": 41,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Rah2iae5ex8"
@@ -1795,7 +1795,7 @@
       "hook": "What if goats ate a whole island? In the Galapagos they nearly did. The fix was traitor goats.",
       "published_at": "2026-12-06T02:15:12Z",
       "privacy": "public",
-      "views": 26,
+      "views": 61,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/0VevH_1ufGk"
@@ -1903,8 +1903,8 @@
       "hook": "What if a river caught fire? Cleveland's did. Not once. Thirteen times.",
       "published_at": "2026-12-06T08:30:00Z",
       "privacy": "public",
-      "views": 15,
-      "likes": 0,
+      "views": 116,
+      "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/nb4H4XtaNAo"
     },
@@ -3663,7 +3663,7 @@
       "hook": "What if you were locked in a windowless capsule for 520 days? Six men volunteered.",
       "published_at": "2026-11-15T21:00:19Z",
       "privacy": "public",
-      "views": 15,
+      "views": 16,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/7DUibZ-ZGZw",
@@ -3691,7 +3691,7 @@
       "hook": "What if you raised a chimp alongside your baby? In 1931 a psychologist did. It backfired.",
       "published_at": "2026-11-21T18:50:10Z",
       "privacy": "public",
-      "views": 1229,
+      "views": 1230,
       "likes": 21,
       "comments": 1,
       "url": "https://youtube.com/shorts/hAffA8OTw7w",
@@ -4335,7 +4335,7 @@
       "hook": "What if you lost a tooth and simply grew another? A trial in Japan is testing that.",
       "published_at": "2026-11-23T23:30:38Z",
       "privacy": "public",
-      "views": 88,
+      "views": 89,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/uA4BiNGtBCI",
@@ -5231,7 +5231,7 @@
       "hook": "What if you always drank soda instead of water? You'd stay hydrated. That's not the problem.",
       "published_at": "2026-11-29T22:30:27Z",
       "privacy": "public",
-      "views": 338,
+      "views": 339,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/aWptIU56KNg",
@@ -5315,7 +5315,7 @@
       "hook": "What if you kept a goldfish in a bowl? The bowl isn't too small yet.",
       "published_at": "2026-12-01T00:50:28Z",
       "privacy": "public",
-      "views": 855,
+      "views": 856,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/zrKcbb0JFXM",
@@ -5371,7 +5371,7 @@
       "hook": "What if you got a tattoo? Your body starts a fight it can never win.",
       "published_at": "2026-12-01T04:30:02Z",
       "privacy": "public",
-      "views": 922,
+      "views": 923,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/5mVeq80C7As",
@@ -5731,8 +5731,8 @@
       "hook": "What if you ate a death cap mushroom? The scariest part is how good you'd feel.",
       "published_at": "2026-12-05T21:00:31Z",
       "privacy": "public",
-      "views": 50,
-      "likes": 1,
+      "views": 63,
+      "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/nzwX6f0htMw"
     },
@@ -5755,12 +5755,36 @@
       "hook": "What if you woke up mid-surgery? The worst part: you couldn't move.",
       "published_at": "2026-12-05T21:50:09Z",
       "privacy": "public",
-      "views": 334,
-      "likes": 3,
+      "views": 501,
+      "likes": 8,
       "comments": 1,
       "url": "https://youtube.com/shorts/VinH43RIS_E"
     },
     "UBpM2Fl-3z4": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT31S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If You Tried to Outswim a Crocodile?",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a crocodile chased you in the water? Swimming is the worst choice you could make.",
+      "published_at": "2026-12-06T11:20:04Z",
+      "privacy": "public",
+      "views": 1114,
+      "likes": 13,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/UBpM2Fl-3z4"
+    },
+    "ehaDMNqL82Y": {
       "upload_status": "uploaded",
       "rejection_reason": null,
       "made_for_kids": false,
@@ -5772,17 +5796,17 @@
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
-      "title": "What If You Tried to Outswim a Crocodile?",
-      "topic": "animals",
+      "title": "What If You Ate Moldy Bread?",
+      "topic": "body",
       "style": "classic",
       "voice": "en-US-AndrewNeural",
-      "hook": "What if a crocodile chased you in the water? Swimming is the worst choice you could make.",
-      "published_at": "2026-12-06T10:57:15Z",
+      "hook": "What if you ate a slice of moldy bread? The fuzzy spot is the smallest part.",
+      "published_at": "2026-12-06T19:33:25Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/UBpM2Fl-3z4"
+      "url": "https://youtube.com/shorts/ehaDMNqL82Y"
     }
   }
 }
