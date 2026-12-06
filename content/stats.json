@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-06T21:50:08+00:00",
+  "updated_at": "2026-12-06T22:30:15+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 120,
     "channel_views": 178111,
-    "video_count": 598
+    "video_count": 599
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/dIxNYPu8QNw"
+      "https://youtube.com/shorts/J10Y0wcyqMs"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/dIxNYPu8QNw"
+      "https://youtube.com/shorts/J10Y0wcyqMs"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/dIxNYPu8QNw"
+      "https://youtube.com/shorts/J10Y0wcyqMs"
     ]
   },
   "retention": {
@@ -92,8 +92,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 597,
-  "total_views": 178342,
+  "total_videos": 598,
+  "total_views": 178339,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -106,7 +106,7 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 465,
+      "videos": 466,
       "avg_views": 327,
       "best_views": 1507
     },
@@ -138,7 +138,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 581,
+      "videos": 582,
       "avg_views": 295,
       "over_1500": 3
     },
@@ -150,8 +150,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 511,
-      "avg_views": 274
+      "videos": 512,
+      "avg_views": 273
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -5156,7 +5156,7 @@
       "hook": "This animal has no teeth. It killed two hunters.",
       "published_at": "2026-11-15T19:00:37Z",
       "privacy": "public",
-      "views": 65,
+      "views": 62,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/7uKz9J6doK4",
@@ -11840,7 +11840,7 @@
       "hook": "This spider's best escape is to stop running and turn into a wheel.",
       "published_at": "2026-11-29T04:30:09Z",
       "privacy": "public",
-      "views": 1011,
+      "views": 1007,
       "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/LWoLu-iwcPw",
@@ -12820,7 +12820,7 @@
       "hook": "ChatGPT's growth shocked the whole tech world. It's only number two.",
       "published_at": "2026-12-04T21:00:20Z",
       "privacy": "public",
-      "views": 199,
+      "views": 200,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/IbWU89CILzY",
@@ -14002,14 +14002,14 @@
       "subscribers_gained": 0
     },
     "dIxNYPu8QNw": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT42S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -14018,11 +14018,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "The five most-built airplanes ever. Number one never fired a shot, and you can still buy one.",
-      "published_at": "2026-12-06T21:49:57Z",
-      "privacy": "private",
+      "published_at": "2026-12-06T22:20:07Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/dIxNYPu8QNw"
     },
     "dOS0nNNRzck": {
@@ -14492,7 +14492,7 @@
       "hook": "Baby blue crabs have one deadly enemy. It isn't a fish.",
       "published_at": "2026-12-04T23:10:18Z",
       "privacy": "public",
-      "views": 531,
+      "views": 532,
       "likes": 8,
       "comments": 1,
       "url": "https://youtube.com/shorts/_n1OaOURUPU",
@@ -15200,7 +15200,7 @@
       "hook": "A fish that lives on the seafloor keeps turning up with birds inside it.",
       "published_at": "2026-12-06T02:15:08Z",
       "privacy": "public",
-      "views": 333,
+      "views": 332,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/v3AaudOTiMA"
@@ -15248,7 +15248,7 @@
       "hook": "When this hawk can't kill its prey in the air, it uses water.",
       "published_at": "2026-12-06T02:50:16Z",
       "privacy": "public",
-      "views": 251,
+      "views": 250,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/cMUFqnTNB-o"
@@ -15412,6 +15412,30 @@
       "avg_view_percent": 74.7,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "J10Y0wcyqMs": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "This Pond Insect Breathes Through a Snorkel and Liquefies Its Prey",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This pond hunter breathes through a snorkel, and drinks its prey.",
+      "published_at": "2026-12-06T22:30:06Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/J10Y0wcyqMs"
     },
     "qRaw9tphoKk": {
       "upload_status": "processed",
@@ -15656,7 +15680,7 @@
       "hook": "The gentlest ape on Earth. Five of them turned on one male.",
       "published_at": "2026-11-29T19:40:19Z",
       "privacy": "public",
-      "views": 205,
+      "views": 207,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/Bk5aUYJHBrQ",
@@ -15964,7 +15988,7 @@
       "hook": "After her crime, this bird makes the sound of a killer.",
       "published_at": "2026-12-03T16:30:18Z",
       "privacy": "public",
-      "views": 152,
+      "views": 153,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/lRQHlGkhBCM",
@@ -16596,7 +16620,7 @@
       "hook": "Lions killed 19 cows in one study. Not one had eyes painted on its rear.",
       "published_at": "2026-12-06T21:20:36Z",
       "privacy": "public",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/JgCOcZ-b3IY"
