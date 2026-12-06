@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T08:43:59+00:00",
+  "updated_at": "2026-12-06T10:57:22+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
@@ -9,13 +9,19 @@
     "video_count": 200
   },
   "diagnosis": {
-    "not_public": [],
+    "not_public": [
+      "https://youtube.com/shorts/UBpM2Fl-3z4"
+    ],
     "made_for_kids": [],
-    "not_processed": [],
+    "not_processed": [
+      "https://youtube.com/shorts/UBpM2Fl-3z4"
+    ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": []
+    "sd_only": [
+      "https://youtube.com/shorts/UBpM2Fl-3z4"
+    ]
   },
   "retention": {
     "videos_with_data": 183,
@@ -84,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 200,
-  "total_views": 31384,
+  "total_videos": 201,
+  "total_views": 31463,
   "by_topic": {
     "earth": {
       "videos": 20,
@@ -103,14 +109,14 @@
       "best_views": 1014
     },
     "animals": {
-      "videos": 26,
-      "avg_views": 287,
+      "videos": 27,
+      "avg_views": 278,
       "best_views": 1429
     },
     "body": {
       "videos": 57,
       "avg_views": 136,
-      "best_views": 981
+      "best_views": 982
     },
     "technology": {
       "videos": 27,
@@ -120,14 +126,14 @@
   },
   "by_style": {
     "classic": {
-      "videos": 200,
+      "videos": 201,
       "avg_views": 157,
       "over_1500": 0
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 199,
+      "videos": 200,
       "avg_views": 152
     },
     "en-US-EricNeural": {
@@ -193,7 +199,7 @@
     {
       "title": "What If You Never Cleaned Your Belly Button?",
       "topic": "body",
-      "views": 981,
+      "views": 982,
       "hook": "What if you never cleaned your belly button? You'd be growing a tiny rainforest."
     }
   ],
@@ -1505,8 +1511,8 @@
       "hook": "What if you tried to outrun a grizzly bear? Running is the one thing that guarantees a chase.",
       "published_at": "2026-12-04T20:30:28Z",
       "privacy": "public",
-      "views": 741,
-      "likes": 7,
+      "views": 775,
+      "likes": 9,
       "comments": 1,
       "url": "https://youtube.com/shorts/V7PcgA8NCo8"
     },
@@ -1789,7 +1795,7 @@
       "hook": "What if goats ate a whole island? In the Galapagos they nearly did. The fix was traitor goats.",
       "published_at": "2026-12-06T02:15:12Z",
       "privacy": "public",
-      "views": 10,
+      "views": 26,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/0VevH_1ufGk"
@@ -1841,7 +1847,7 @@
       "hook": "What if you saw 100 million colours instead of one million? Some women do, and never find out.",
       "published_at": "2026-11-12T22:10:21Z",
       "privacy": "public",
-      "views": 11,
+      "views": 12,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/i_6lwWNqoGo",
@@ -1897,9 +1903,9 @@
       "hook": "What if a river caught fire? Cleveland's did. Not once. Thirteen times.",
       "published_at": "2026-12-06T08:30:00Z",
       "privacy": "public",
-      "views": 0,
+      "views": 15,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/nb4H4XtaNAo"
     },
     "San75yns9OM": {
@@ -4609,7 +4615,7 @@
       "hook": "What if you never cleaned your belly button? You'd be growing a tiny rainforest.",
       "published_at": "2026-11-25T21:10:16Z",
       "privacy": "public",
-      "views": 981,
+      "views": 982,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/xMq0LUr2j1E",
@@ -5365,7 +5371,7 @@
       "hook": "What if you got a tattoo? Your body starts a fight it can never win.",
       "published_at": "2026-12-01T04:30:02Z",
       "privacy": "public",
-      "views": 923,
+      "views": 922,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/5mVeq80C7As",
@@ -5725,7 +5731,7 @@
       "hook": "What if you ate a death cap mushroom? The scariest part is how good you'd feel.",
       "published_at": "2026-12-05T21:00:31Z",
       "privacy": "public",
-      "views": 37,
+      "views": 50,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/nzwX6f0htMw"
@@ -5753,6 +5759,30 @@
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/VinH43RIS_E"
+    },
+    "UBpM2Fl-3z4": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If You Tried to Outswim a Crocodile?",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a crocodile chased you in the water? Swimming is the worst choice you could make.",
+      "published_at": "2026-12-06T10:57:15Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/UBpM2Fl-3z4"
     }
   }
 }
