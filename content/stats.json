@@ -1,28 +1,21 @@
 {
-  "updated_at": "2026-12-06T03:57:31+00:00",
+  "updated_at": "2026-12-06T08:43:58+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
-    "subscribers": 120,
+    "subscribers": 119,
     "channel_views": 175290,
-    "video_count": 593
+    "video_count": 595
   },
   "diagnosis": {
-    "not_public": [
-      "https://youtube.com/shorts/4iOxz1B-g5c",
-      "https://youtube.com/shorts/pClwLy8dT80"
-    ],
+    "not_public": [],
     "made_for_kids": [],
-    "not_processed": [
-      "https://youtube.com/shorts/4iOxz1B-g5c"
-    ],
+    "not_processed": [],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": [
-      "https://youtube.com/shorts/4iOxz1B-g5c"
-    ]
+    "sd_only": []
   },
   "retention": {
     "videos_with_data": 547,
@@ -94,7 +87,7 @@
   },
   "retention_note": null,
   "total_videos": 593,
-  "total_views": 177208,
+  "total_views": 177789,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -108,12 +101,12 @@
     },
     "animals": {
       "videos": 463,
-      "avg_views": 326,
+      "avg_views": 328,
       "best_views": 1507
     },
     "human body": {
       "videos": 14,
-      "avg_views": 324,
+      "avg_views": 327,
       "best_views": 1384
     },
     "history": {
@@ -128,8 +121,8 @@
     },
     "technology": {
       "videos": 12,
-      "avg_views": 129,
-      "best_views": 286
+      "avg_views": 130,
+      "best_views": 287
     },
     "games": {
       "videos": 1,
@@ -140,7 +133,7 @@
   "by_style": {
     "classic": {
       "videos": 577,
-      "avg_views": 295,
+      "avg_views": 296,
       "over_1500": 3
     },
     "punch": {
@@ -152,7 +145,7 @@
   "by_voice": {
     "en-US-AndrewNeural": {
       "videos": 507,
-      "avg_views": 274
+      "avg_views": 275
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -225,16 +218,16 @@
       "hook": "The five longest snakes alive, ranked by the longest measured specimen. The anaconda only makes number five."
     },
     {
+      "title": "A Lone Wasp Kept Coming Back to Tear Apart a Baby Bird",
+      "topic": "animals",
+      "views": 1296,
+      "hook": "Baby birds kept dying in one Brazilian field. The killer was tiny."
+    },
+    {
       "title": "Scientists Threw These Animals Into Open Space. They Survived",
       "topic": "animals",
       "views": 1291,
       "hook": "Scientists shot tiny animals into open space. They came back alive."
-    },
-    {
-      "title": "A Lone Wasp Kept Coming Back to Tear Apart a Baby Bird",
-      "topic": "animals",
-      "views": 1284,
-      "hook": "Baby birds kept dying in one Brazilian field. The killer was tiny."
     }
   ],
   "videos": {
@@ -1797,7 +1790,7 @@
       "hook": "This bug eats turtles. And snakes. And ducklings.",
       "published_at": "2026-11-09T20:00:15Z",
       "privacy": "public",
-      "views": 359,
+      "views": 360,
       "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/lbhBeVsyfDY",
@@ -7481,7 +7474,7 @@
       "hook": "A turtle stomps the ground, and worms come up to it.",
       "published_at": "2026-11-18T02:40:03Z",
       "privacy": "public",
-      "views": 945,
+      "views": 946,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/Zubwd7G6EI0",
@@ -9721,7 +9714,7 @@
       "hook": "One tiger. 436 people. And two broken teeth explain it.",
       "published_at": "2026-11-12T19:20:03Z",
       "privacy": "public",
-      "views": 640,
+      "views": 641,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/HE8mLoU1rAs",
@@ -10445,8 +10438,8 @@
       "hook": "You've lost about 100 bones since you were born. None of them fell out.",
       "published_at": "2026-12-06T00:00:07Z",
       "privacy": "public",
-      "views": 220,
-      "likes": 8,
+      "views": 257,
+      "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/sskefItblFk"
     },
@@ -10469,7 +10462,7 @@
       "hook": "Scotland's dolphins keep killing another animal. They never eat it.",
       "published_at": "2026-11-19T22:40:00Z",
       "privacy": "public",
-      "views": 14,
+      "views": 16,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/2k6-MnJn4jo",
@@ -10917,7 +10910,7 @@
       "hook": "Wolves kill foxes. One night near Rome, it went the other way.",
       "published_at": "2026-11-20T22:20:27Z",
       "privacy": "public",
-      "views": 49,
+      "views": 50,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/tJd06ONsRyk",
@@ -11197,7 +11190,7 @@
       "hook": "Chimpanzees nearly emptied a forest of monkeys. It took teamwork.",
       "published_at": "2026-11-21T00:20:14Z",
       "privacy": "public",
-      "views": 952,
+      "views": 954,
       "likes": 12,
       "comments": 1,
       "url": "https://youtube.com/shorts/T16pVAdMJmQ",
@@ -11393,7 +11386,7 @@
       "hook": "In Asia's forests, hunters whistle to each other. They aren't human.",
       "published_at": "2026-11-28T02:15:21Z",
       "privacy": "public",
-      "views": 869,
+      "views": 870,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/hSVl0GvMFhU",
@@ -11813,8 +11806,8 @@
       "hook": "This spider's best escape is to stop running and turn into a wheel.",
       "published_at": "2026-11-29T04:30:09Z",
       "privacy": "public",
-      "views": 987,
-      "likes": 6,
+      "views": 999,
+      "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/LWoLu-iwcPw",
       "avg_view_seconds": 11.0,
@@ -12037,7 +12030,7 @@
       "hook": "Most insects fear spider webs. One spider walks in on purpose.",
       "published_at": "2026-11-29T21:20:26Z",
       "privacy": "public",
-      "views": 1026,
+      "views": 1027,
       "likes": 13,
       "comments": 1,
       "url": "https://youtube.com/shorts/24qxYOwBGaU",
@@ -12121,7 +12114,7 @@
       "hook": "In one African desert, the top predator hunts on the beach.",
       "published_at": "2026-11-29T22:10:09Z",
       "privacy": "public",
-      "views": 16,
+      "views": 17,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/8QXs84Q0To8",
@@ -12345,7 +12338,7 @@
       "hook": "One hornet sting can kill a mouse. This frog eats hornets.",
       "published_at": "2026-11-23T23:10:02Z",
       "privacy": "public",
-      "views": 137,
+      "views": 138,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/hsIoAzF-Tyo",
@@ -12373,7 +12366,7 @@
       "hook": "This wasp gets caught breaking in. It doesn't fight back.",
       "published_at": "2026-11-30T01:50:16Z",
       "privacy": "public",
-      "views": 993,
+      "views": 994,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/gm-QMoIknF8",
@@ -12429,7 +12422,7 @@
       "hook": "These fish hide from whales in sand. Not anymore.",
       "published_at": "2026-11-30T04:40:04Z",
       "privacy": "public",
-      "views": 945,
+      "views": 946,
       "likes": 10,
       "comments": 1,
       "url": "https://youtube.com/shorts/hDp9jTWQV3E",
@@ -12841,7 +12834,7 @@
       "hook": "Male beetles in Australia keep choosing the wrong partner. It's made of glass.",
       "published_at": "2026-12-01T06:40:12Z",
       "privacy": "public",
-      "views": 605,
+      "views": 606,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/594DmZPTkxc",
@@ -12953,7 +12946,7 @@
       "hook": "On one Hawaiian island, a caterpillar hunts like a spider.",
       "published_at": "2026-12-01T08:10:37Z",
       "privacy": "public",
-      "views": 976,
+      "views": 977,
       "likes": 8,
       "comments": 1,
       "url": "https://youtube.com/shorts/XBi0_hqjlqA",
@@ -13065,7 +13058,7 @@
       "hook": "The fastest boat ever was built in a backyard. Its record has stood since 1978.",
       "published_at": "2026-12-06T00:20:12Z",
       "privacy": "public",
-      "views": 272,
+      "views": 287,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/6m8XiFDTxD8"
@@ -13145,12 +13138,12 @@
       "hook": "This insect can go three years without pooping.",
       "published_at": "2026-12-02T09:20:35Z",
       "privacy": "public",
-      "views": 1062,
+      "views": 1061,
       "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/UrQxsM6WwD0",
       "avg_view_seconds": 16.0,
-      "avg_view_percent": 64.4,
+      "avg_view_percent": 64.7,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -13285,12 +13278,12 @@
       "hook": "Baby birds kept dying in one Brazilian field. The killer was tiny.",
       "published_at": "2026-12-02T09:50:37Z",
       "privacy": "public",
-      "views": 1284,
+      "views": 1296,
       "likes": 13,
       "comments": 1,
       "url": "https://youtube.com/shorts/QSlYGUEMdYA",
       "avg_view_seconds": 14.0,
-      "avg_view_percent": 54.8,
+      "avg_view_percent": 54.7,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -13313,7 +13306,7 @@
       "hook": "Scientists hid cameras to catch lobsters killing urchins. Something else showed up.",
       "published_at": "2026-12-02T12:00:08Z",
       "privacy": "public",
-      "views": 914,
+      "views": 915,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/3C999xm7NUA",
@@ -13430,7 +13423,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/F_yxY-ylII8",
       "avg_view_seconds": 10.0,
-      "avg_view_percent": 36.0,
+      "avg_view_percent": 36.6,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -13542,7 +13535,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/LUMGoOZeYH0",
       "avg_view_seconds": 12.0,
-      "avg_view_percent": 46.5,
+      "avg_view_percent": 46.4,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -13593,12 +13586,12 @@
       "hook": "A dead orca washed up with seven sea otters inside it.",
       "published_at": "2026-12-02T14:10:18Z",
       "privacy": "public",
-      "views": 601,
+      "views": 600,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/3ivnFsjvEB0",
       "avg_view_seconds": 13.0,
-      "avg_view_percent": 45.4,
+      "avg_view_percent": 45.6,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -13845,7 +13838,7 @@
       "hook": "Nearly seven hundred years ago, a traveller wrote about flying leeches.",
       "published_at": "2026-12-02T19:00:16Z",
       "privacy": "public",
-      "views": 26,
+      "views": 25,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/t_6y3isI7fk",
@@ -14293,7 +14286,7 @@
       "hook": "Half the birds this snake kills, it never gets to eat.",
       "published_at": "2026-12-04T22:30:34Z",
       "privacy": "public",
-      "views": 310,
+      "views": 311,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/VUwiKtsgwQM"
@@ -14397,7 +14390,7 @@
       "hook": "Some female frogs escape a male's grip by doing nothing.",
       "published_at": "2026-12-05T00:00:19Z",
       "privacy": "public",
-      "views": 299,
+      "views": 302,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/HD2YPg2RcVY"
@@ -14421,7 +14414,7 @@
       "hook": "Baby blue crabs have one deadly enemy. It isn't a fish.",
       "published_at": "2026-12-04T23:10:18Z",
       "privacy": "public",
-      "views": 415,
+      "views": 534,
       "likes": 8,
       "comments": 1,
       "url": "https://youtube.com/shorts/_n1OaOURUPU"
@@ -14497,7 +14490,7 @@
       "hook": "This frog catches fish in pitch-black water. Its eyes are tiny.",
       "published_at": "2026-12-05T02:15:06Z",
       "privacy": "public",
-      "views": 835,
+      "views": 836,
       "likes": 19,
       "comments": 1,
       "url": "https://youtube.com/shorts/u64JlLlKttw"
@@ -14577,7 +14570,7 @@
       "hook": "This harmless arachnid has been caught eating frogs.",
       "published_at": "2026-12-05T02:50:14Z",
       "privacy": "public",
-      "views": 309,
+      "views": 310,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/Ldp3dKznWiE"
@@ -14653,7 +14646,7 @@
       "hook": "Its babies hatch hungry, and their food is guarded by a spider.",
       "published_at": "2026-12-05T03:30:02Z",
       "privacy": "public",
-      "views": 191,
+      "views": 236,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/P69GkZ-tuFk"
@@ -14813,7 +14806,7 @@
       "hook": "A scientist fooled this wasp forty times in a row, with the same trick.",
       "published_at": "2026-12-05T22:20:30Z",
       "privacy": "public",
-      "views": 1,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/F12_ad4YfpE"
@@ -14941,7 +14934,7 @@
       "hook": "A spider waits on the water. It isn't hunting flies.",
       "published_at": "2026-12-06T00:50:08Z",
       "privacy": "public",
-      "views": 312,
+      "views": 315,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/tn6xJwwLRDY"
@@ -14993,7 +14986,7 @@
       "hook": "Cancer can't spread from animal to animal. In Tasmanian devils, it does.",
       "published_at": "2026-12-06T01:10:23Z",
       "privacy": "public",
-      "views": 245,
+      "views": 287,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/MP2ixJnu30U"
@@ -15101,7 +15094,7 @@
       "hook": "A fish that lives on the seafloor keeps turning up with birds inside it.",
       "published_at": "2026-12-06T02:15:08Z",
       "privacy": "public",
-      "views": 272,
+      "views": 327,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/v3AaudOTiMA"
@@ -15125,7 +15118,7 @@
       "hook": "That still, patient bird by the river is a far bigger killer than it looks.",
       "published_at": "2026-12-06T01:30:29Z",
       "privacy": "public",
-      "views": 255,
+      "views": 280,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/0ytB67yQjfQ"
@@ -15149,8 +15142,8 @@
       "hook": "When this hawk can't kill its prey in the air, it uses water.",
       "published_at": "2026-12-06T02:50:16Z",
       "privacy": "public",
-      "views": 175,
-      "likes": 1,
+      "views": 245,
+      "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/cMUFqnTNB-o"
     },
@@ -15211,14 +15204,14 @@
       "subscribers_gained": 0
     },
     "4iOxz1B-g5c": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT28S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -15227,9 +15220,9 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "This squid can be eight metres long. Nobody has ever caught one.",
-      "published_at": "2026-12-06T03:57:21Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-06T04:40:04Z",
+      "privacy": "public",
+      "views": 3,
       "likes": 0,
       "comments": 0,
       "url": "https://youtube.com/shorts/4iOxz1B-g5c"
@@ -15505,7 +15498,7 @@
       "hook": "The biggest rattlesnake on Earth met a cat. The cat walked away.",
       "published_at": "2026-11-29T20:00:30Z",
       "privacy": "public",
-      "views": 306,
+      "views": 307,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/nU5Xo3gU-Hk",
@@ -15841,7 +15834,7 @@
       "hook": "After her crime, this bird makes the sound of a killer.",
       "published_at": "2026-12-03T16:30:18Z",
       "privacy": "public",
-      "views": 150,
+      "views": 151,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/lRQHlGkhBCM",
@@ -16065,7 +16058,7 @@
       "hook": "When a hornet comes close, these bees do a stadium wave.",
       "published_at": "2026-12-04T20:10:39Z",
       "privacy": "public",
-      "views": 369,
+      "views": 372,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Jd63wftbsb8"
@@ -16277,7 +16270,7 @@
       "hook": "The animal killing an endangered parrot is one people keep as a pet.",
       "published_at": "2026-12-05T20:00:15Z",
       "privacy": "public",
-      "views": 207,
+      "views": 208,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/_QNk_RCr5GI"
@@ -16329,7 +16322,7 @@
       "hook": "Eagles nine. Humans zero. That's the real score at one Australian gold mine.",
       "published_at": "2026-12-05T21:20:04Z",
       "privacy": "public",
-      "views": 3,
+      "views": 6,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/TYPbLk5IAIE"
@@ -16351,9 +16344,9 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "This chick can't fly. Birds of prey still die attacking it.",
-      "published_at": "2026-12-06T03:55:55Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-06T04:20:28Z",
+      "privacy": "public",
+      "views": 112,
       "likes": 0,
       "comments": 0,
       "url": "https://youtube.com/shorts/pClwLy8dT80"
