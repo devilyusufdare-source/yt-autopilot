@@ -1,30 +1,28 @@
 {
-  "updated_at": "2026-12-07T01:12:37+00:00",
+  "updated_at": "2026-12-07T01:54:03+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
-    "subscribers": 120,
+    "subscribers": 121,
     "channel_views": 178111,
-    "video_count": 604
+    "video_count": 605
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/mp96ntvspD0",
+      "https://youtube.com/shorts/9yc3VhmAdI8",
       "https://youtube.com/shorts/MGlI_SDQhjM",
-      "https://youtube.com/shorts/7KBQo0bmMYY"
+      "https://youtube.com/shorts/3kga4jRSvrw"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/mp96ntvspD0",
-      "https://youtube.com/shorts/7KBQo0bmMYY"
+      "https://youtube.com/shorts/9yc3VhmAdI8"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/mp96ntvspD0",
-      "https://youtube.com/shorts/7KBQo0bmMYY"
+      "https://youtube.com/shorts/9yc3VhmAdI8"
     ]
   },
   "retention": {
@@ -96,8 +94,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 604,
-  "total_views": 178483,
+  "total_videos": 606,
+  "total_views": 178742,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -110,7 +108,7 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 472,
+      "videos": 473,
       "avg_views": 323,
       "best_views": 1507
     },
@@ -125,14 +123,14 @@
       "best_views": 1115
     },
     "space": {
-      "videos": 39,
-      "avg_views": 254,
+      "videos": 40,
+      "avg_views": 248,
       "best_views": 1513
     },
     "technology": {
       "videos": 13,
-      "avg_views": 122,
-      "best_views": 295
+      "avg_views": 123,
+      "best_views": 296
     },
     "games": {
       "videos": 1,
@@ -142,8 +140,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 588,
-      "avg_views": 292,
+      "videos": 590,
+      "avg_views": 291,
       "over_1500": 3
     },
     "punch": {
@@ -154,8 +152,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 518,
-      "avg_views": 271
+      "videos": 520,
+      "avg_views": 270
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -11433,6 +11431,30 @@
       "shares": 0,
       "subscribers_gained": 1
     },
+    "9yc3VhmAdI8": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Uranus Really Smells Like Rotten Eggs. That's the Least of Your Problems",
+      "topic": "space",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "One planet would smell like rotten eggs if you flew into it.",
+      "published_at": "2026-12-07T01:53:54Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/9yc3VhmAdI8"
+    },
     "lyhjfpvAhx4": {
       "upload_status": "processed",
       "rejection_reason": null,
@@ -13104,7 +13126,7 @@
       "hook": "The fastest boat ever was built in a backyard. Its record has stood since 1978.",
       "published_at": "2026-12-06T00:20:12Z",
       "privacy": "public",
-      "views": 295,
+      "views": 296,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/6m8XiFDTxD8"
@@ -13688,7 +13710,7 @@
       "hook": "Two hurricanes accidentally ran a perfect experiment on these lizards.",
       "published_at": "2026-11-26T00:20:35Z",
       "privacy": "public",
-      "views": 165,
+      "views": 166,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/NyxwrkQfC8E",
@@ -14244,7 +14266,7 @@
       "hook": "One primate sleeps seven months a year, and its cells come out younger.",
       "published_at": "2026-12-03T20:40:19Z",
       "privacy": "public",
-      "views": 7,
+      "views": 8,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/sEWyRLG7ufk",
@@ -14496,7 +14518,7 @@
       "hook": "Baby blue crabs have one deadly enemy. It isn't a fish.",
       "published_at": "2026-12-04T23:10:18Z",
       "privacy": "public",
-      "views": 532,
+      "views": 533,
       "likes": 8,
       "comments": 1,
       "url": "https://youtube.com/shorts/_n1OaOURUPU",
@@ -15332,7 +15354,7 @@
       "hook": "This squid can be eight metres long. Nobody has ever caught one.",
       "published_at": "2026-12-06T04:40:04Z",
       "privacy": "public",
-      "views": 13,
+      "views": 15,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/4iOxz1B-g5c"
@@ -15470,14 +15492,14 @@
       "subscribers_gained": 0
     },
     "mp96ntvspD0": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT28S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -15486,11 +15508,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Voles hide perfectly in long grass. Their own pee gives them away.",
-      "published_at": "2026-12-06T23:19:39Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-07T00:00:04Z",
+      "privacy": "public",
+      "views": 31,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/mp96ntvspD0"
     },
     "J2DT1Lxaq1M": {
@@ -15512,8 +15534,8 @@
       "hook": "This bird kills snakes, and it never needs to bite them.",
       "published_at": "2026-12-07T00:30:11Z",
       "privacy": "public",
-      "views": 26,
-      "likes": 1,
+      "views": 131,
+      "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/J2DT1Lxaq1M"
     },
@@ -15536,7 +15558,7 @@
       "hook": "The most feared vipers in Central and South America have their own predator. It's another snake.",
       "published_at": "2026-12-07T00:50:09Z",
       "privacy": "public",
-      "views": 78,
+      "views": 154,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/kAw_4Wj6Asc"
@@ -15560,9 +15582,9 @@
       "hook": "This turtle can't chase fish. It doesn't need to.",
       "published_at": "2026-12-07T01:10:25Z",
       "privacy": "public",
-      "views": 0,
+      "views": 36,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/fW-QbpsW-xw"
     },
     "C3SZcCFa7Vw": {
@@ -15702,14 +15724,14 @@
       "url": "https://youtube.com/shorts/MGlI_SDQhjM"
     },
     "7KBQo0bmMYY": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT26S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -15718,12 +15740,36 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "This hawk wears an owl's face, and it hunts with its ears.",
-      "published_at": "2026-12-07T01:12:27Z",
+      "published_at": "2026-12-07T01:40:22Z",
+      "privacy": "public",
+      "views": 3,
+      "likes": 1,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/7KBQo0bmMYY"
+    },
+    "3kga4jRSvrw": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT29S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "This Little Fish Lives Inside the Tentacles That Kill Other Fish",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Fish that touch these tentacles die. One little fish moves in and lives there.",
+      "published_at": "2026-12-07T01:52:44Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/7KBQo0bmMYY"
+      "url": "https://youtube.com/shorts/3kga4jRSvrw"
     },
     "k-4t-9VRt5Q": {
       "upload_status": "processed",
@@ -16444,7 +16490,7 @@
       "hook": "Honeybees don't fly at night. These ones left the hive in the dark anyway.",
       "published_at": "2026-12-04T22:00:16Z",
       "privacy": "public",
-      "views": 6,
+      "views": 7,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/0J5CZmf-v9M",
@@ -16768,7 +16814,7 @@
       "hook": "Lions killed 19 cows in one study. Not one had eyes painted on its rear.",
       "published_at": "2026-12-06T21:20:36Z",
       "privacy": "public",
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/JgCOcZ-b3IY"
