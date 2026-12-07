@@ -1,27 +1,21 @@
 {
-  "updated_at": "2026-12-07T08:53:19+00:00",
+  "updated_at": "2026-12-07T09:28:30+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 25,
     "channel_views": 33123,
-    "video_count": 204
+    "video_count": 205
   },
   "diagnosis": {
-    "not_public": [
-      "https://youtube.com/shorts/Ag7lasyZ-9k"
-    ],
+    "not_public": [],
     "made_for_kids": [],
-    "not_processed": [
-      "https://youtube.com/shorts/Ag7lasyZ-9k"
-    ],
+    "not_processed": [],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": [
-      "https://youtube.com/shorts/Ag7lasyZ-9k"
-    ]
+    "sd_only": []
   },
   "retention": {
     "videos_with_data": 187,
@@ -91,7 +85,7 @@
   },
   "retention_note": null,
   "total_videos": 205,
-  "total_views": 34830,
+  "total_views": 34835,
   "by_topic": {
     "earth": {
       "videos": 20,
@@ -115,7 +109,7 @@
     },
     "body": {
       "videos": 59,
-      "avg_views": 146,
+      "avg_views": 147,
       "best_views": 982
     },
     "technology": {
@@ -169,7 +163,7 @@
     {
       "title": "What If You Tried to Outswim a Crocodile?",
       "topic": "animals",
-      "views": 1144,
+      "views": 1142,
       "hook": "What if a crocodile chased you in the water? Swimming is the worst choice you could make."
     },
     {
@@ -5751,7 +5745,7 @@
       "hook": "What if you ate a death cap mushroom? The scariest part is how good you'd feel.",
       "published_at": "2026-12-05T21:00:31Z",
       "privacy": "public",
-      "views": 187,
+      "views": 181,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/nzwX6f0htMw"
@@ -5799,7 +5793,7 @@
       "hook": "What if a crocodile chased you in the water? Swimming is the worst choice you could make.",
       "published_at": "2026-12-06T11:20:04Z",
       "privacy": "public",
-      "views": 1144,
+      "views": 1142,
       "likes": 13,
       "comments": 1,
       "url": "https://youtube.com/shorts/UBpM2Fl-3z4"
@@ -5823,7 +5817,7 @@
       "hook": "What if you ate a slice of moldy bread? The fuzzy spot is the smallest part.",
       "published_at": "2026-12-06T21:00:23Z",
       "privacy": "public",
-      "views": 456,
+      "views": 472,
       "likes": 5,
       "comments": 2,
       "url": "https://youtube.com/shorts/ehaDMNqL82Y"
@@ -5871,20 +5865,20 @@
       "hook": "What if a skunk sprayed you? Tomato juice won't save you, and your nose will lie to you.",
       "published_at": "2026-12-06T22:30:30Z",
       "privacy": "public",
-      "views": 295,
+      "views": 292,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/-Novs_pWlhg"
     },
     "Ag7lasyZ-9k": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT31S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -5893,8 +5887,8 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if you never went to the dentist? The worst moment is when the pain stops.",
-      "published_at": "2026-12-07T08:53:14Z",
-      "privacy": "private",
+      "published_at": "2026-12-07T09:20:17Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
       "comments": 0,
