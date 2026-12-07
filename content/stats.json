@@ -1,27 +1,28 @@
 {
-  "updated_at": "2026-12-06T23:21:43+00:00",
+  "updated_at": "2026-12-07T00:07:33+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 120,
     "channel_views": 178111,
-    "video_count": 600
+    "video_count": 601
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/mp96ntvspD0",
-      "https://youtube.com/shorts/J2DT1Lxaq1M"
+      "https://youtube.com/shorts/J2DT1Lxaq1M",
+      "https://youtube.com/shorts/kAw_4Wj6Asc",
+      "https://youtube.com/shorts/fW-QbpsW-xw"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/J2DT1Lxaq1M"
+      "https://youtube.com/shorts/fW-QbpsW-xw"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/J2DT1Lxaq1M"
+      "https://youtube.com/shorts/fW-QbpsW-xw"
     ]
   },
   "retention": {
@@ -51,7 +52,7 @@
       {
         "title": "A Parasite Lives Inside a Wasp's Belly. Its Mate Has 5 Hours to Find It",
         "avg_view_percent": 221.6,
-        "views": 304
+        "views": 306
       },
       {
         "title": "Water Voles Escape Into Burrows. Then a Hunter Arrived That Fits Inside",
@@ -93,8 +94,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 600,
-  "total_views": 178358,
+  "total_videos": 602,
+  "total_views": 178366,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -107,8 +108,8 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 468,
-      "avg_views": 325,
+      "videos": 470,
+      "avg_views": 324,
       "best_views": 1507
     },
     "human body": {
@@ -139,8 +140,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 584,
-      "avg_views": 294,
+      "videos": 586,
+      "avg_views": 293,
       "over_1500": 3
     },
     "punch": {
@@ -151,8 +152,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 514,
-      "avg_views": 272
+      "videos": 516,
+      "avg_views": 271
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -5157,7 +5158,7 @@
       "hook": "This animal has no teeth. It killed two hunters.",
       "published_at": "2026-11-15T19:00:37Z",
       "privacy": "public",
-      "views": 65,
+      "views": 67,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/7uKz9J6doK4",
@@ -5941,7 +5942,7 @@
       "hook": "The largest chimpanzee group ever known tore itself in two.",
       "published_at": "2026-11-07T21:00:34Z",
       "privacy": "public",
-      "views": 1046,
+      "views": 1044,
       "likes": 10,
       "comments": 1,
       "url": "https://youtube.com/shorts/zUdEfphF1O8",
@@ -8713,7 +8714,7 @@
       "hook": "This wasp isn't carrying eggs. That bulge is another animal living inside it.",
       "published_at": "2026-11-19T09:40:36Z",
       "privacy": "public",
-      "views": 304,
+      "views": 306,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/zwPGM6dTkYE",
@@ -12821,7 +12822,7 @@
       "hook": "ChatGPT's growth shocked the whole tech world. It's only number two.",
       "published_at": "2026-12-04T21:00:20Z",
       "privacy": "public",
-      "views": 199,
+      "views": 200,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/IbWU89CILzY",
@@ -12877,7 +12878,7 @@
       "hook": "Male beetles in Australia keep choosing the wrong partner. It's made of glass.",
       "published_at": "2026-12-01T06:40:12Z",
       "privacy": "public",
-      "views": 607,
+      "views": 608,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/594DmZPTkxc",
@@ -13461,7 +13462,7 @@
       "hook": "This snake eats frogs coated in deadly poison. Most of them live.",
       "published_at": "2026-12-02T13:30:13Z",
       "privacy": "public",
-      "views": 182,
+      "views": 183,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/F_yxY-ylII8",
@@ -15483,22 +15484,22 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Voles hide perfectly in long grass. Their own pee gives them away.",
-      "published_at": "2026-12-06T23:19:39Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-07T00:00:04Z",
+      "privacy": "public",
+      "views": 3,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/mp96ntvspD0"
     },
     "J2DT1Lxaq1M": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT29S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -15513,6 +15514,54 @@
       "likes": 0,
       "comments": 0,
       "url": "https://youtube.com/shorts/J2DT1Lxaq1M"
+    },
+    "kAw_4Wj6Asc": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT30S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "This Snake Hunts the Deadliest Vipers in the Americas",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "The most feared vipers in Central and South America have their own predator. It's another snake.",
+      "published_at": "2026-12-07T00:05:50Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/kAw_4Wj6Asc"
+    },
+    "fW-QbpsW-xw": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "This Turtle Catches Fish Faster Than You Can Blink",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This turtle can't chase fish. It doesn't need to.",
+      "published_at": "2026-12-07T00:07:23Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/fW-QbpsW-xw"
     },
     "C3SZcCFa7Vw": {
       "upload_status": "processed",
