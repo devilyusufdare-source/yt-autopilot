@@ -1,28 +1,30 @@
 {
-  "updated_at": "2026-12-07T00:07:33+00:00",
+  "updated_at": "2026-12-07T01:12:37+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 120,
     "channel_views": 178111,
-    "video_count": 601
+    "video_count": 604
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/J2DT1Lxaq1M",
-      "https://youtube.com/shorts/kAw_4Wj6Asc",
-      "https://youtube.com/shorts/fW-QbpsW-xw"
+      "https://youtube.com/shorts/mp96ntvspD0",
+      "https://youtube.com/shorts/MGlI_SDQhjM",
+      "https://youtube.com/shorts/7KBQo0bmMYY"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/fW-QbpsW-xw"
+      "https://youtube.com/shorts/mp96ntvspD0",
+      "https://youtube.com/shorts/7KBQo0bmMYY"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/fW-QbpsW-xw"
+      "https://youtube.com/shorts/mp96ntvspD0",
+      "https://youtube.com/shorts/7KBQo0bmMYY"
     ]
   },
   "retention": {
@@ -94,8 +96,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 602,
-  "total_views": 178366,
+  "total_videos": 604,
+  "total_views": 178483,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -108,8 +110,8 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 470,
-      "avg_views": 324,
+      "videos": 472,
+      "avg_views": 323,
       "best_views": 1507
     },
     "human body": {
@@ -140,8 +142,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 586,
-      "avg_views": 293,
+      "videos": 588,
+      "avg_views": 292,
       "over_1500": 3
     },
     "punch": {
@@ -152,7 +154,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 516,
+      "videos": 518,
       "avg_views": 271
     },
     "en-US-BrianNeural": {
@@ -222,7 +224,7 @@
     {
       "title": "A Lone Wasp Kept Coming Back to Tear Apart a Baby Bird",
       "topic": "animals",
-      "views": 1312,
+      "views": 1314,
       "hook": "Baby birds kept dying in one Brazilian field. The killer was tiny."
     },
     {
@@ -5942,7 +5944,7 @@
       "hook": "The largest chimpanzee group ever known tore itself in two.",
       "published_at": "2026-11-07T21:00:34Z",
       "privacy": "public",
-      "views": 1044,
+      "views": 1046,
       "likes": 10,
       "comments": 1,
       "url": "https://youtube.com/shorts/zUdEfphF1O8",
@@ -12878,7 +12880,7 @@
       "hook": "Male beetles in Australia keep choosing the wrong partner. It's made of glass.",
       "published_at": "2026-12-01T06:40:12Z",
       "privacy": "public",
-      "views": 608,
+      "views": 610,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/594DmZPTkxc",
@@ -13074,7 +13076,7 @@
       "hook": "This frog can jump. It just can't land.",
       "published_at": "2026-12-01T09:20:23Z",
       "privacy": "public",
-      "views": 10,
+      "views": 12,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/7n2_rA1vUaM",
@@ -13322,7 +13324,7 @@
       "hook": "Baby birds kept dying in one Brazilian field. The killer was tiny.",
       "published_at": "2026-12-02T09:50:37Z",
       "privacy": "public",
-      "views": 1312,
+      "views": 1314,
       "likes": 13,
       "comments": 1,
       "url": "https://youtube.com/shorts/QSlYGUEMdYA",
@@ -13574,7 +13576,7 @@
       "hook": "A fly can kill a toad without ever biting it.",
       "published_at": "2026-12-02T13:00:13Z",
       "privacy": "public",
-      "views": 929,
+      "views": 931,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/LUMGoOZeYH0",
@@ -15202,7 +15204,7 @@
       "hook": "A fish that lives on the seafloor keeps turning up with birds inside it.",
       "published_at": "2026-12-06T02:15:08Z",
       "privacy": "public",
-      "views": 334,
+      "views": 336,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/v3AaudOTiMA"
@@ -15226,7 +15228,7 @@
       "hook": "That still, patient bird by the river is a far bigger killer than it looks.",
       "published_at": "2026-12-06T01:30:29Z",
       "privacy": "public",
-      "views": 282,
+      "views": 283,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/0ytB67yQjfQ"
@@ -15468,14 +15470,14 @@
       "subscribers_gained": 0
     },
     "mp96ntvspD0": {
-      "upload_status": "processed",
+      "upload_status": "uploaded",
       "rejection_reason": null,
-      "made_for_kids": false,
+      "made_for_kids": null,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "PT28S",
-      "definition": "hd",
+      "duration": "P0D",
+      "definition": "sd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -15484,11 +15486,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Voles hide perfectly in long grass. Their own pee gives them away.",
-      "published_at": "2026-12-07T00:00:04Z",
-      "privacy": "public",
-      "views": 3,
+      "published_at": "2026-12-06T23:19:39Z",
+      "privacy": "private",
+      "views": 0,
       "likes": 0,
-      "comments": 1,
+      "comments": 0,
       "url": "https://youtube.com/shorts/mp96ntvspD0"
     },
     "J2DT1Lxaq1M": {
@@ -15508,11 +15510,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "This bird kills snakes, and it never needs to bite them.",
-      "published_at": "2026-12-06T23:21:31Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
+      "published_at": "2026-12-07T00:30:11Z",
+      "privacy": "public",
+      "views": 26,
+      "likes": 1,
+      "comments": 1,
       "url": "https://youtube.com/shorts/J2DT1Lxaq1M"
     },
     "kAw_4Wj6Asc": {
@@ -15532,22 +15534,22 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "The most feared vipers in Central and South America have their own predator. It's another snake.",
-      "published_at": "2026-12-07T00:05:50Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
+      "published_at": "2026-12-07T00:50:09Z",
+      "privacy": "public",
+      "views": 78,
+      "likes": 1,
+      "comments": 1,
       "url": "https://youtube.com/shorts/kAw_4Wj6Asc"
     },
     "fW-QbpsW-xw": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT27S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -15556,8 +15558,8 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "This turtle can't chase fish. It doesn't need to.",
-      "published_at": "2026-12-07T00:07:23Z",
-      "privacy": "private",
+      "published_at": "2026-12-07T01:10:25Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -15674,6 +15676,54 @@
       "avg_view_percent": 61.0,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "MGlI_SDQhjM": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT32S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Scientists Raised Fish on Land. Their Skeletons Changed",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Scientists kept fish out of water for eight months. Their bodies rebuilt themselves.",
+      "published_at": "2026-12-07T01:10:38Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/MGlI_SDQhjM"
+    },
+    "7KBQo0bmMYY": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "This Hawk Has an Owl Face So It Can Hear Mice Hide",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This hawk wears an owl's face, and it hunts with its ears.",
+      "published_at": "2026-12-07T01:12:27Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/7KBQo0bmMYY"
     },
     "k-4t-9VRt5Q": {
       "upload_status": "processed",
@@ -15862,7 +15912,7 @@
       "hook": "These ants lived for years with nothing to eat.",
       "published_at": "2026-12-01T04:00:17Z",
       "privacy": "public",
-      "views": 931,
+      "views": 932,
       "likes": 8,
       "comments": 1,
       "url": "https://youtube.com/shorts/nJPNEKD7ztE",
@@ -16394,7 +16444,7 @@
       "hook": "Honeybees don't fly at night. These ones left the hive in the dark anyway.",
       "published_at": "2026-12-04T22:00:16Z",
       "privacy": "public",
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/0J5CZmf-v9M",
@@ -16718,7 +16768,7 @@
       "hook": "Lions killed 19 cows in one study. Not one had eyes painted on its rear.",
       "published_at": "2026-12-06T21:20:36Z",
       "privacy": "public",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/JgCOcZ-b3IY"
