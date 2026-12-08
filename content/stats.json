@@ -1,27 +1,21 @@
 {
-  "updated_at": "2026-12-08T11:56:58+00:00",
+  "updated_at": "2026-12-08T13:47:53+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 122,
     "channel_views": 181089,
-    "video_count": 626
+    "video_count": 627
   },
   "diagnosis": {
-    "not_public": [
-      "https://youtube.com/shorts/3yW5MEql_-M"
-    ],
+    "not_public": [],
     "made_for_kids": [],
-    "not_processed": [
-      "https://youtube.com/shorts/3yW5MEql_-M"
-    ],
+    "not_processed": [],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": [
-      "https://youtube.com/shorts/3yW5MEql_-M"
-    ]
+    "sd_only": []
   },
   "retention": {
     "videos_with_data": 580,
@@ -93,7 +87,7 @@
   },
   "retention_note": null,
   "total_videos": 625,
-  "total_views": 183205,
+  "total_views": 183309,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -107,7 +101,7 @@
     },
     "animals": {
       "videos": 490,
-      "avg_views": 319,
+      "avg_views": 320,
       "best_views": 1507
     },
     "human body": {
@@ -127,7 +121,7 @@
     },
     "technology": {
       "videos": 14,
-      "avg_views": 130,
+      "avg_views": 131,
       "best_views": 298
     },
     "games": {
@@ -3560,7 +3554,7 @@
       "hook": "Something is eating whales alive off Argentina. It weighs two pounds.",
       "published_at": "2026-11-06T03:10:18Z",
       "privacy": "public",
-      "views": 77,
+      "views": 78,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/BiZ1q9XNjeE",
@@ -11452,7 +11446,7 @@
       "hook": "One planet would smell like rotten eggs if you flew into it.",
       "published_at": "2026-12-07T03:00:36Z",
       "privacy": "public",
-      "views": 246,
+      "views": 248,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/9yc3VhmAdI8"
@@ -15600,7 +15594,7 @@
       "hook": "Voles hide perfectly in long grass. Their own pee gives them away.",
       "published_at": "2026-12-07T00:00:04Z",
       "privacy": "public",
-      "views": 210,
+      "views": 218,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/mp96ntvspD0"
@@ -15808,7 +15802,7 @@
       "hook": "Scientists kept fish out of water for eight months. Their bodies rebuilt themselves.",
       "published_at": "2026-12-07T02:15:15Z",
       "privacy": "public",
-      "views": 308,
+      "views": 307,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/MGlI_SDQhjM"
@@ -15856,7 +15850,7 @@
       "hook": "The five best-selling phones ever. Number one isn't an iPhone. It isn't even a smartphone.",
       "published_at": "2026-12-08T06:30:09Z",
       "privacy": "public",
-      "views": 220,
+      "views": 236,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/hjWl_G1JQtA"
@@ -15984,7 +15978,7 @@
       "hook": "Most predators back off from a skunk. One hunts them and doesn't care about the spray.",
       "published_at": "2026-12-08T04:20:26Z",
       "privacy": "public",
-      "views": 237,
+      "views": 269,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/EtNTo93h72s"
@@ -16060,7 +16054,7 @@
       "hook": "These dolphins got away from the attack. It killed them anyway.",
       "published_at": "2026-12-08T06:10:34Z",
       "privacy": "public",
-      "views": 244,
+      "views": 287,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/kwt1QX_FbM4"
@@ -16112,7 +16106,7 @@
       "hook": "This bird hunts with tornadoes. Tiny ones, under the water.",
       "published_at": "2026-12-08T06:50:38Z",
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/ScEXTbGGT2I"
@@ -16214,14 +16208,14 @@
       "url": "https://youtube.com/shorts/oASO2P9B0Uo"
     },
     "3yW5MEql_-M": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT28S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -16230,8 +16224,8 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Some moths fight off bats using their genitals.",
-      "published_at": "2026-12-08T11:56:47Z",
-      "privacy": "private",
+      "published_at": "2026-12-08T12:20:02Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -16536,7 +16530,7 @@
       "hook": "After her crime, this bird makes the sound of a killer.",
       "published_at": "2026-12-03T16:30:18Z",
       "privacy": "public",
-      "views": 155,
+      "views": 156,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/lRQHlGkhBCM",
@@ -17260,7 +17254,7 @@
       "hook": "Some fish swimming in Montana today hatched before the Titanic was built.",
       "published_at": "2026-12-07T04:40:36Z",
       "privacy": "public",
-      "views": 269,
+      "views": 270,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/U_a9eoiMwRY"
