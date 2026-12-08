@@ -1,27 +1,26 @@
 {
-  "updated_at": "2026-12-08T00:53:17+00:00",
+  "updated_at": "2026-12-08T03:04:11+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 26,
     "channel_views": 35003,
-    "video_count": 206
+    "video_count": 208
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/83Aa7Py3hoo",
-      "https://youtube.com/shorts/RG8uI8Mf1Qk"
+      "https://youtube.com/shorts/Mi5lFlFU7dk"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/RG8uI8Mf1Qk"
+      "https://youtube.com/shorts/Mi5lFlFU7dk"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/RG8uI8Mf1Qk"
+      "https://youtube.com/shorts/Mi5lFlFU7dk"
     ]
   },
   "retention": {
@@ -91,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 208,
-  "total_views": 36349,
+  "total_videos": 209,
+  "total_views": 36795,
   "by_topic": {
     "earth": {
       "videos": 20,
@@ -110,8 +109,8 @@
       "best_views": 1014
     },
     "animals": {
-      "videos": 32,
-      "avg_views": 337,
+      "videos": 33,
+      "avg_views": 340,
       "best_views": 1429
     },
     "body": {
@@ -127,15 +126,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 208,
-      "avg_views": 175,
+      "videos": 209,
+      "avg_views": 176,
       "over_1500": 0
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 207,
-      "avg_views": 171
+      "videos": 208,
+      "avg_views": 172
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -1792,7 +1791,7 @@
       "hook": "What if a bridge swayed under your feet? London's did on opening day. The crowd made it worse.",
       "published_at": "2026-12-05T22:30:13Z",
       "privacy": "public",
-      "views": 47,
+      "views": 48,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Rah2iae5ex8",
@@ -1820,8 +1819,8 @@
       "hook": "What if goats ate a whole island? In the Galapagos they nearly did. The fix was traitor goats.",
       "published_at": "2026-12-06T02:15:12Z",
       "privacy": "public",
-      "views": 95,
-      "likes": 1,
+      "views": 97,
+      "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/0VevH_1ufGk",
       "avg_view_seconds": 27.0,
@@ -2852,7 +2851,7 @@
       "hook": "What if 29 reindeer landed on an island with no wolves and no hunters? Paradise, for 19 years.",
       "published_at": "2026-11-11T02:15:16Z",
       "privacy": "public",
-      "views": 6,
+      "views": 10,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/ShUXEqiH32o",
@@ -5232,7 +5231,7 @@
       "hook": "What if you always took your phone to the toilet? The problem isn't the germs.",
       "published_at": "2026-11-29T21:50:16Z",
       "privacy": "public",
-      "views": 209,
+      "views": 210,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/pfEaDU2lqrc",
@@ -5844,7 +5843,7 @@
       "hook": "What if you ate a slice of moldy bread? The fuzzy spot is the smallest part.",
       "published_at": "2026-12-06T21:00:23Z",
       "privacy": "public",
-      "views": 917,
+      "views": 918,
       "likes": 5,
       "comments": 2,
       "url": "https://youtube.com/shorts/ehaDMNqL82Y"
@@ -5868,7 +5867,7 @@
       "hook": "What if a hippo charged at you? Running for the water would be a big mistake.",
       "published_at": "2026-12-06T21:50:36Z",
       "privacy": "public",
-      "views": 824,
+      "views": 819,
       "likes": 12,
       "comments": 1,
       "url": "https://youtube.com/shorts/MsW1rmDH-6M"
@@ -5892,7 +5891,7 @@
       "hook": "What if a skunk sprayed you? Tomato juice won't save you, and your nose will lie to you.",
       "published_at": "2026-12-06T22:30:30Z",
       "privacy": "public",
-      "views": 338,
+      "views": 340,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/-Novs_pWlhg"
@@ -5938,22 +5937,22 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if an elephant charged at you? The loud one is usually not the one to fear.",
-      "published_at": "2026-12-08T00:51:55Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
+      "published_at": "2026-12-08T02:15:17Z",
+      "privacy": "public",
+      "views": 430,
+      "likes": 3,
+      "comments": 1,
       "url": "https://youtube.com/shorts/83Aa7Py3hoo"
     },
     "RG8uI8Mf1Qk": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT30S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -5962,12 +5961,36 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if a box jellyfish stung you? You probably wouldn't even see it coming.",
-      "published_at": "2026-12-08T00:53:13Z",
+      "published_at": "2026-12-08T01:20:12Z",
+      "privacy": "public",
+      "views": 10,
+      "likes": 2,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/RG8uI8Mf1Qk"
+    },
+    "Mi5lFlFU7dk": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Rattlesnake Bit You?",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a rattlesnake bit you? The worst move is waiting to see if it hurts.",
+      "published_at": "2026-12-08T03:04:06Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/RG8uI8Mf1Qk"
+      "url": "https://youtube.com/shorts/Mi5lFlFU7dk"
     },
     "itZSn8IZYB0": {
       "upload_status": "processed",
