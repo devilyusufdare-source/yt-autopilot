@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-08T11:14:58+00:00",
+  "updated_at": "2026-12-08T13:44:36+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 29,
     "channel_views": 36346,
-    "video_count": 209
+    "video_count": 210
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/9vot-rkVkOs"
+      "https://youtube.com/shorts/qehclPCqoks"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/9vot-rkVkOs"
+      "https://youtube.com/shorts/qehclPCqoks"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/9vot-rkVkOs"
+      "https://youtube.com/shorts/qehclPCqoks"
     ]
   },
   "retention": {
@@ -90,13 +90,13 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 210,
-  "total_views": 38362,
+  "total_videos": 211,
+  "total_views": 38400,
   "by_topic": {
     "earth": {
       "videos": 20,
       "avg_views": 245,
-      "best_views": 1203
+      "best_views": 1205
     },
     "space": {
       "videos": 52,
@@ -109,8 +109,8 @@
       "best_views": 1014
     },
     "animals": {
-      "videos": 33,
-      "avg_views": 387,
+      "videos": 34,
+      "avg_views": 376,
       "best_views": 1429
     },
     "body": {
@@ -120,21 +120,21 @@
     },
     "technology": {
       "videos": 28,
-      "avg_views": 83,
+      "avg_views": 84,
       "best_views": 1048
     }
   },
   "by_style": {
     "classic": {
-      "videos": 210,
-      "avg_views": 183,
+      "videos": 211,
+      "avg_views": 182,
       "over_1500": 0
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 209,
-      "avg_views": 179
+      "videos": 210,
+      "avg_views": 178
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -163,13 +163,13 @@
     {
       "title": "What If the Siberian Traps Erupted Again?",
       "topic": "earth",
-      "views": 1203,
+      "views": 1205,
       "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano."
     },
     {
       "title": "What If You Tried to Outswim a Crocodile?",
       "topic": "animals",
-      "views": 1184,
+      "views": 1186,
       "hook": "What if a crocodile chased you in the water? Swimming is the worst choice you could make."
     },
     {
@@ -1007,7 +1007,7 @@
       "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano.",
       "published_at": "2026-10-30T02:40:39Z",
       "privacy": "public",
-      "views": 1203,
+      "views": 1205,
       "likes": 17,
       "comments": 1,
       "url": "https://youtube.com/shorts/ZUqekDSPv74",
@@ -5791,7 +5791,7 @@
       "hook": "What if you woke up mid-surgery? The worst part: you couldn't move.",
       "published_at": "2026-12-05T21:50:09Z",
       "privacy": "public",
-      "views": 686,
+      "views": 687,
       "likes": 10,
       "comments": 1,
       "url": "https://youtube.com/shorts/VinH43RIS_E",
@@ -5819,7 +5819,7 @@
       "hook": "What if a crocodile chased you in the water? Swimming is the worst choice you could make.",
       "published_at": "2026-12-06T11:20:04Z",
       "privacy": "public",
-      "views": 1184,
+      "views": 1186,
       "likes": 13,
       "comments": 1,
       "url": "https://youtube.com/shorts/UBpM2Fl-3z4"
@@ -5843,7 +5843,7 @@
       "hook": "What if you ate a slice of moldy bread? The fuzzy spot is the smallest part.",
       "published_at": "2026-12-06T21:00:23Z",
       "privacy": "public",
-      "views": 923,
+      "views": 946,
       "likes": 5,
       "comments": 2,
       "url": "https://youtube.com/shorts/ehaDMNqL82Y"
@@ -5867,7 +5867,7 @@
       "hook": "What if a hippo charged at you? Running for the water would be a big mistake.",
       "published_at": "2026-12-06T21:50:36Z",
       "privacy": "public",
-      "views": 993,
+      "views": 994,
       "likes": 14,
       "comments": 1,
       "url": "https://youtube.com/shorts/MsW1rmDH-6M"
@@ -5915,7 +5915,7 @@
       "hook": "What if you never went to the dentist? The worst moment is when the pain stops.",
       "published_at": "2026-12-07T09:20:17Z",
       "privacy": "public",
-      "views": 26,
+      "views": 27,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Ag7lasyZ-9k"
@@ -5993,14 +5993,14 @@
       "url": "https://youtube.com/shorts/Mi5lFlFU7dk"
     },
     "9vot-rkVkOs": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT33S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -6009,11 +6009,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if your car went into a lake? Calling for help is the wrong first move.",
-      "published_at": "2026-12-08T11:14:50Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-08T11:40:27Z",
+      "privacy": "public",
+      "views": 7,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/9vot-rkVkOs"
     },
     "itZSn8IZYB0": {
@@ -6035,10 +6035,34 @@
       "hook": "What if a kangaroo wanted to fight you? Standing tall is exactly the wrong thing to do.",
       "published_at": "2026-12-07T13:30:34Z",
       "privacy": "public",
-      "views": 856,
+      "views": 857,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/itZSn8IZYB0"
+    },
+    "qehclPCqoks": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Mountain Lion Stalked You?",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a mountain lion was watching you? Running is the worst thing you could do.",
+      "published_at": "2026-12-08T13:44:31Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/qehclPCqoks"
     }
   }
 }
