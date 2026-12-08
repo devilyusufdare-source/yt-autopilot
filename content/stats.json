@@ -1,29 +1,30 @@
 {
-  "updated_at": "2026-12-08T06:06:52+00:00",
+  "updated_at": "2026-12-08T06:28:53+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 121,
     "channel_views": 181089,
-    "video_count": 619
+    "video_count": 620
   },
   "diagnosis": {
     "not_public": [
       "https://youtube.com/shorts/hjWl_G1JQtA",
-      "https://youtube.com/shorts/kwt1QX_FbM4",
       "https://youtube.com/shorts/ScEXTbGGT2I",
-      "https://youtube.com/shorts/mOMQdcXTTjs"
+      "https://youtube.com/shorts/mOMQdcXTTjs",
+      "https://youtube.com/shorts/3XrnZX5Qj3M",
+      "https://youtube.com/shorts/_Ai-ao8hvrg"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/mOMQdcXTTjs"
+      "https://youtube.com/shorts/_Ai-ao8hvrg"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/mOMQdcXTTjs"
+      "https://youtube.com/shorts/_Ai-ao8hvrg"
     ]
   },
   "retention": {
@@ -95,8 +96,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 621,
-  "total_views": 181558,
+  "total_videos": 623,
+  "total_views": 181835,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -109,8 +110,8 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 486,
-      "avg_views": 319,
+      "videos": 488,
+      "avg_views": 318,
       "best_views": 1507
     },
     "human body": {
@@ -141,8 +142,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 605,
-      "avg_views": 289,
+      "videos": 607,
+      "avg_views": 288,
       "over_1500": 3
     },
     "punch": {
@@ -153,8 +154,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 535,
-      "avg_views": 268
+      "videos": 537,
+      "avg_views": 267
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -14775,7 +14776,7 @@
       "hook": "The five heaviest whales. Most people have never heard of number two.",
       "published_at": "2026-12-07T05:00:37Z",
       "privacy": "public",
-      "views": 278,
+      "views": 279,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/hPWR7Qr9zz4"
@@ -15135,7 +15136,7 @@
       "hook": "A spider waits on the water. It isn't hunting flies.",
       "published_at": "2026-12-06T00:50:08Z",
       "privacy": "public",
-      "views": 324,
+      "views": 325,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/tn6xJwwLRDY",
@@ -15907,8 +15908,8 @@
       "hook": "America's national bird has a habit Benjamin Franklin called bad moral character.",
       "published_at": "2026-12-08T04:00:00Z",
       "privacy": "public",
-      "views": 7,
-      "likes": 0,
+      "views": 121,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/3O3nnP0XJl4"
     },
@@ -16011,7 +16012,7 @@
       "hook": "This python swallowed a whole deer. It still went hungry.",
       "published_at": "2026-12-08T05:10:25Z",
       "privacy": "public",
-      "views": 0,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/aZRlbn7PyeQ"
@@ -16061,11 +16062,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "These dolphins got away from the attack. It killed them anyway.",
-      "published_at": "2026-12-08T05:41:48Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-08T06:10:34Z",
+      "privacy": "public",
+      "views": 7,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/kwt1QX_FbM4"
     },
     "Bk5aUYJHBrQ": {
@@ -16121,14 +16122,14 @@
       "url": "https://youtube.com/shorts/ScEXTbGGT2I"
     },
     "mOMQdcXTTjs": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT35S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -16143,6 +16144,54 @@
       "likes": 0,
       "comments": 0,
       "url": "https://youtube.com/shorts/mOMQdcXTTjs"
+    },
+    "3XrnZX5Qj3M": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT29S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Raccoons Ate the Treat, Then Kept Picking the Locks Anyway",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "It already ate the treat. It kept picking the locks anyway.",
+      "published_at": "2026-12-08T06:26:58Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/3XrnZX5Qj3M"
+    },
+    "_Ai-ao8hvrg": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Humpback Whales Swim Up to Boats and Blow Bubble Rings",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Whales swim up to boats and blow smoke rings. Nobody knows why.",
+      "published_at": "2026-12-08T06:28:44Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/_Ai-ao8hvrg"
     },
     "CSItqxYC0Os": {
       "upload_status": "processed",
@@ -17291,8 +17340,8 @@
       "hook": "Germany's wild boars are still radioactive. Deer in the same forests mostly aren't.",
       "published_at": "2026-12-08T03:00:33Z",
       "privacy": "public",
-      "views": 19,
-      "likes": 0,
+      "views": 169,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/FUZqc29jSsw"
     },
