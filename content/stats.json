@@ -1,23 +1,27 @@
 {
-  "updated_at": "2026-12-09T01:27:53+00:00",
+  "updated_at": "2026-12-09T02:33:38+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 122,
     "channel_views": 183311,
-    "video_count": 629
+    "video_count": 630
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/QL_oCMqyvZw"
+      "https://youtube.com/shorts/EwPit__RJQc"
     ],
     "made_for_kids": [],
-    "not_processed": [],
+    "not_processed": [
+      "https://youtube.com/shorts/EwPit__RJQc"
+    ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": []
+    "sd_only": [
+      "https://youtube.com/shorts/EwPit__RJQc"
+    ]
   },
   "retention": {
     "videos_with_data": 594,
@@ -88,8 +92,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 628,
-  "total_views": 183735,
+  "total_videos": 629,
+  "total_views": 183760,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -102,8 +106,8 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 492,
-      "avg_views": 319,
+      "videos": 493,
+      "avg_views": 318,
       "best_views": 1507
     },
     "human body": {
@@ -134,7 +138,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 612,
+      "videos": 613,
       "avg_views": 289,
       "over_1500": 3
     },
@@ -146,7 +150,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 542,
+      "videos": 543,
       "avg_views": 268
     },
     "en-US-BrianNeural": {
@@ -11676,7 +11680,7 @@
       "hook": "Scientists heated gold hotter than the Sun. It didn't melt.",
       "published_at": "2026-12-08T05:30:20Z",
       "privacy": "public",
-      "views": 62,
+      "views": 60,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/-lkO-OWKZ_c"
@@ -11698,11 +11702,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Webb found a planet that isn't round. It's shaped like a lemon.",
-      "published_at": "2026-12-09T00:41:26Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-09T01:30:24Z",
+      "privacy": "public",
+      "views": 4,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/QL_oCMqyvZw"
     },
     "DiUXmN1HIoA": {
@@ -12788,7 +12792,7 @@
       "hook": "These wolves ate all their island's deer. They didn't starve.",
       "published_at": "2026-12-01T05:30:01Z",
       "privacy": "public",
-      "views": 1147,
+      "views": 1148,
       "likes": 10,
       "comments": 1,
       "url": "https://youtube.com/shorts/cjywKxp6wa8",
@@ -12956,7 +12960,7 @@
       "hook": "Male beetles in Australia keep choosing the wrong partner. It's made of glass.",
       "published_at": "2026-12-01T06:40:12Z",
       "privacy": "public",
-      "views": 612,
+      "views": 613,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/594DmZPTkxc",
@@ -14496,7 +14500,7 @@
       "hook": "A fourteen-foot python lost her whole nest. The thief weighed twenty pounds.",
       "published_at": "2026-12-04T22:50:22Z",
       "privacy": "public",
-      "views": 304,
+      "views": 305,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/3V9l3dqbMG4",
@@ -14664,7 +14668,7 @@
       "hook": "This frog catches fish in pitch-black water. Its eyes are tiny.",
       "published_at": "2026-12-05T02:15:06Z",
       "privacy": "public",
-      "views": 843,
+      "views": 844,
       "likes": 18,
       "comments": 1,
       "url": "https://youtube.com/shorts/u64JlLlKttw",
@@ -14832,7 +14836,7 @@
       "hook": "These bats sabotage each other's hunts without ever touching.",
       "published_at": "2026-12-05T03:10:39Z",
       "privacy": "public",
-      "views": 252,
+      "views": 251,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/d8xSQStdV2A",
@@ -15364,7 +15368,7 @@
       "hook": "That still, patient bird by the river is a far bigger killer than it looks.",
       "published_at": "2026-12-06T01:30:29Z",
       "privacy": "public",
-      "views": 286,
+      "views": 285,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/0ytB67yQjfQ",
@@ -15392,7 +15396,7 @@
       "hook": "When this hawk can't kill its prey in the air, it uses water.",
       "published_at": "2026-12-06T02:50:16Z",
       "privacy": "public",
-      "views": 255,
+      "views": 256,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/cMUFqnTNB-o",
@@ -15672,7 +15676,7 @@
       "hook": "This bird kills snakes, and it never needs to bite them.",
       "published_at": "2026-12-07T00:30:11Z",
       "privacy": "public",
-      "views": 338,
+      "views": 337,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/J2DT1Lxaq1M",
@@ -15924,7 +15928,7 @@
       "hook": "The five best-selling phones ever. Number one isn't an iPhone. It isn't even a smartphone.",
       "published_at": "2026-12-08T06:30:09Z",
       "privacy": "public",
-      "views": 285,
+      "views": 281,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/hjWl_G1JQtA"
@@ -15948,7 +15952,7 @@
       "hook": "Fish that touch these tentacles die. One little fish moves in and lives there.",
       "published_at": "2026-12-07T02:40:39Z",
       "privacy": "public",
-      "views": 150,
+      "views": 148,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/3kga4jRSvrw",
@@ -16056,7 +16060,7 @@
       "hook": "Most predators back off from a skunk. One hunts them and doesn't care about the spray.",
       "published_at": "2026-12-08T04:20:26Z",
       "privacy": "public",
-      "views": 291,
+      "views": 293,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/EtNTo93h72s"
@@ -17440,7 +17444,7 @@
       "hook": "Some army ants march in a perfect circle until every one of them is dead.",
       "published_at": "2026-12-08T01:20:39Z",
       "privacy": "public",
-      "views": 185,
+      "views": 184,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/qVrAOL9LfYU"
@@ -17568,7 +17572,7 @@
       "hook": "In Japan's rice fields, a turtle can end up as an insect's dinner.",
       "published_at": "2026-12-09T01:10:29Z",
       "privacy": "public",
-      "views": 4,
+      "views": 30,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/NAclJpbhQhs"
@@ -17596,6 +17600,30 @@
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Mgxbx--9t80"
+    },
+    "EwPit__RJQc": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "This Earwig Mom Guards Her Eggs for Months. Then Her Babies Eat Her",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "The earwig is one of the insect world's best mothers. It ends badly for her.",
+      "published_at": "2026-12-09T02:33:26Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/EwPit__RJQc"
     },
     "y5-MSH3z9d0": {
       "upload_status": "processed",
