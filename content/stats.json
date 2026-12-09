@@ -1,28 +1,23 @@
 {
-  "updated_at": "2026-12-09T00:41:37+00:00",
+  "updated_at": "2026-12-09T01:27:53+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 122,
     "channel_views": 183311,
-    "video_count": 628
+    "video_count": 629
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/QL_oCMqyvZw",
-      "https://youtube.com/shorts/NAclJpbhQhs"
-    ],
-    "made_for_kids": [],
-    "not_processed": [
       "https://youtube.com/shorts/QL_oCMqyvZw"
     ],
+    "made_for_kids": [],
+    "not_processed": [],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": [
-      "https://youtube.com/shorts/QL_oCMqyvZw"
-    ]
+    "sd_only": []
   },
   "retention": {
     "videos_with_data": 594,
@@ -11687,14 +11682,14 @@
       "url": "https://youtube.com/shorts/-lkO-OWKZ_c"
     },
     "QL_oCMqyvZw": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT27S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -14501,7 +14496,7 @@
       "hook": "A fourteen-foot python lost her whole nest. The thief weighed twenty pounds.",
       "published_at": "2026-12-04T22:50:22Z",
       "privacy": "public",
-      "views": 305,
+      "views": 304,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/3V9l3dqbMG4",
@@ -14837,7 +14832,7 @@
       "hook": "These bats sabotage each other's hunts without ever touching.",
       "published_at": "2026-12-05T03:10:39Z",
       "privacy": "public",
-      "views": 251,
+      "views": 252,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/d8xSQStdV2A",
@@ -15677,7 +15672,7 @@
       "hook": "This bird kills snakes, and it never needs to bite them.",
       "published_at": "2026-12-07T00:30:11Z",
       "privacy": "public",
-      "views": 337,
+      "views": 338,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/J2DT1Lxaq1M",
@@ -16137,7 +16132,7 @@
       "hook": "These dolphins got away from the attack. It killed them anyway.",
       "published_at": "2026-12-08T06:10:34Z",
       "privacy": "public",
-      "views": 287,
+      "views": 285,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/kwt1QX_FbM4"
@@ -17257,7 +17252,7 @@
       "hook": "Lions killed 19 cows in one study. Not one had eyes painted on its rear.",
       "published_at": "2026-12-06T21:20:36Z",
       "privacy": "public",
-      "views": 13,
+      "views": 14,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/JgCOcZ-b3IY",
@@ -17421,7 +17416,7 @@
       "hook": "A golf course in Australia had a water hazard nobody wanted to fish a ball out of.",
       "published_at": "2026-12-08T01:00:36Z",
       "privacy": "public",
-      "views": 320,
+      "views": 324,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/VYuESDAqeD8"
@@ -17469,7 +17464,7 @@
       "hook": "Germany's wild boars are still radioactive. Deer in the same forests mostly aren't.",
       "published_at": "2026-12-08T03:00:33Z",
       "privacy": "public",
-      "views": 327,
+      "views": 319,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/FUZqc29jSsw"
@@ -17571,11 +17566,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "In Japan's rice fields, a turtle can end up as an insect's dinner.",
-      "published_at": "2026-12-09T00:36:28Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-09T01:10:29Z",
+      "privacy": "public",
+      "views": 4,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/NAclJpbhQhs"
     },
     "Mgxbx--9t80": {
