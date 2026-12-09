@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T00:58:04+00:00",
+  "updated_at": "2026-12-09T01:01:06+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
@@ -10,17 +10,18 @@
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/wdj91lYNomk"
+      "https://youtube.com/shorts/wdj91lYNomk",
+      "https://youtube.com/shorts/dK9q_ggXUUQ"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/wdj91lYNomk"
+      "https://youtube.com/shorts/dK9q_ggXUUQ"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/wdj91lYNomk"
+      "https://youtube.com/shorts/dK9q_ggXUUQ"
     ]
   },
   "retention": {
@@ -90,8 +91,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 213,
-  "total_views": 38691,
+  "total_videos": 214,
+  "total_views": 38683,
   "by_topic": {
     "earth": {
       "videos": 20,
@@ -109,8 +110,8 @@
       "best_views": 1014
     },
     "animals": {
-      "videos": 36,
-      "avg_views": 362,
+      "videos": 37,
+      "avg_views": 352,
       "best_views": 1429
     },
     "body": {
@@ -126,15 +127,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 213,
-      "avg_views": 182,
+      "videos": 214,
+      "avg_views": 181,
       "over_1500": 0
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 212,
-      "avg_views": 178
+      "videos": 213,
+      "avg_views": 177
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -169,7 +170,7 @@
     {
       "title": "What If You Tried to Outswim a Crocodile?",
       "topic": "animals",
-      "views": 1193,
+      "views": 1191,
       "hook": "What if a crocodile chased you in the water? Swimming is the worst choice you could make."
     },
     {
@@ -5795,7 +5796,7 @@
       "hook": "What if you woke up mid-surgery? The worst part: you couldn't move.",
       "published_at": "2026-12-05T21:50:09Z",
       "privacy": "public",
-      "views": 696,
+      "views": 695,
       "likes": 10,
       "comments": 1,
       "url": "https://youtube.com/shorts/VinH43RIS_E",
@@ -5823,7 +5824,7 @@
       "hook": "What if a crocodile chased you in the water? Swimming is the worst choice you could make.",
       "published_at": "2026-12-06T11:20:04Z",
       "privacy": "public",
-      "views": 1193,
+      "views": 1191,
       "likes": 13,
       "comments": 1,
       "url": "https://youtube.com/shorts/UBpM2Fl-3z4",
@@ -5959,7 +5960,7 @@
       "hook": "What if an elephant charged at you? The loud one is usually not the one to fear.",
       "published_at": "2026-12-08T02:15:17Z",
       "privacy": "public",
-      "views": 849,
+      "views": 850,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/83Aa7Py3hoo"
@@ -6007,7 +6008,7 @@
       "hook": "What if a rattlesnake bit you? The worst move is waiting to see if it hurts.",
       "published_at": "2026-12-08T03:30:38Z",
       "privacy": "public",
-      "views": 881,
+      "views": 866,
       "likes": 17,
       "comments": 1,
       "url": "https://youtube.com/shorts/Mi5lFlFU7dk"
@@ -6079,20 +6080,20 @@
       "hook": "What if a mountain lion was watching you? Running is the worst thing you could do.",
       "published_at": "2026-12-08T15:00:33Z",
       "privacy": "public",
-      "views": 50,
+      "views": 57,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/qehclPCqoks"
     },
     "wdj91lYNomk": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT38S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -6107,6 +6108,30 @@
       "likes": 0,
       "comments": 0,
       "url": "https://youtube.com/shorts/wdj91lYNomk"
+    },
+    "dK9q_ggXUUQ": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Wild Orca Swam Up to You?",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a wild orca swam right up to you? History is on your side.",
+      "published_at": "2026-12-09T01:00:56Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/dK9q_ggXUUQ"
     },
     "JQsV6ol2g_Q": {
       "upload_status": "processed",
@@ -6127,7 +6152,7 @@
       "hook": "What if a great white shark bit you? It might not even want you.",
       "published_at": "2026-12-08T23:10:29Z",
       "privacy": "public",
-      "views": 166,
+      "views": 168,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/JQsV6ol2g_Q"
