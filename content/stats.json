@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T00:36:37+00:00",
+  "updated_at": "2026-12-09T00:41:37+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
@@ -10,17 +10,18 @@
   },
   "diagnosis": {
     "not_public": [
+      "https://youtube.com/shorts/QL_oCMqyvZw",
       "https://youtube.com/shorts/NAclJpbhQhs"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/NAclJpbhQhs"
+      "https://youtube.com/shorts/QL_oCMqyvZw"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/NAclJpbhQhs"
+      "https://youtube.com/shorts/QL_oCMqyvZw"
     ]
   },
   "retention": {
@@ -92,8 +93,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 627,
-  "total_views": 183720,
+  "total_videos": 628,
+  "total_views": 183735,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -121,8 +122,8 @@
       "best_views": 1115
     },
     "space": {
-      "videos": 40,
-      "avg_views": 254,
+      "videos": 41,
+      "avg_views": 248,
       "best_views": 1513
     },
     "technology": {
@@ -138,8 +139,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 611,
-      "avg_views": 290,
+      "videos": 612,
+      "avg_views": 289,
       "over_1500": 3
     },
     "punch": {
@@ -150,8 +151,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 541,
-      "avg_views": 269
+      "videos": 542,
+      "avg_views": 268
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -11685,6 +11686,30 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/-lkO-OWKZ_c"
     },
+    "QL_oCMqyvZw": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Webb Found a Planet Shaped Like a Lemon With an 8-Hour Year",
+      "topic": "space",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Webb found a planet that isn't round. It's shaped like a lemon.",
+      "published_at": "2026-12-09T00:41:26Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/QL_oCMqyvZw"
+    },
     "DiUXmN1HIoA": {
       "upload_status": "processed",
       "rejection_reason": null,
@@ -15904,7 +15929,7 @@
       "hook": "The five best-selling phones ever. Number one isn't an iPhone. It isn't even a smartphone.",
       "published_at": "2026-12-08T06:30:09Z",
       "privacy": "public",
-      "views": 281,
+      "views": 285,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/hjWl_G1JQtA"
@@ -15928,7 +15953,7 @@
       "hook": "Fish that touch these tentacles die. One little fish moves in and lives there.",
       "published_at": "2026-12-07T02:40:39Z",
       "privacy": "public",
-      "views": 148,
+      "views": 150,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/3kga4jRSvrw",
@@ -15956,7 +15981,7 @@
       "hook": "America's national bird has a habit Benjamin Franklin called bad moral character.",
       "published_at": "2026-12-08T04:00:00Z",
       "privacy": "public",
-      "views": 203,
+      "views": 207,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/3O3nnP0XJl4"
@@ -16112,7 +16137,7 @@
       "hook": "These dolphins got away from the attack. It killed them anyway.",
       "published_at": "2026-12-08T06:10:34Z",
       "privacy": "public",
-      "views": 288,
+      "views": 287,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/kwt1QX_FbM4"
@@ -17232,7 +17257,7 @@
       "hook": "Lions killed 19 cows in one study. Not one had eyes painted on its rear.",
       "published_at": "2026-12-06T21:20:36Z",
       "privacy": "public",
-      "views": 14,
+      "views": 13,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/JgCOcZ-b3IY",
@@ -17396,7 +17421,7 @@
       "hook": "A golf course in Australia had a water hazard nobody wanted to fish a ball out of.",
       "published_at": "2026-12-08T01:00:36Z",
       "privacy": "public",
-      "views": 323,
+      "views": 320,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/VYuESDAqeD8"
@@ -17420,7 +17445,7 @@
       "hook": "Some army ants march in a perfect circle until every one of them is dead.",
       "published_at": "2026-12-08T01:20:39Z",
       "privacy": "public",
-      "views": 184,
+      "views": 185,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/qVrAOL9LfYU"
@@ -17444,7 +17469,7 @@
       "hook": "Germany's wild boars are still radioactive. Deer in the same forests mostly aren't.",
       "published_at": "2026-12-08T03:00:33Z",
       "privacy": "public",
-      "views": 319,
+      "views": 327,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/FUZqc29jSsw"
@@ -17530,14 +17555,14 @@
       "subscribers_gained": 0
     },
     "NAclJpbhQhs": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT30S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -17572,7 +17597,7 @@
       "hook": "A family of four shared their house with over two thousand venomous spiders.",
       "published_at": "2026-12-08T22:50:01Z",
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Mgxbx--9t80"
