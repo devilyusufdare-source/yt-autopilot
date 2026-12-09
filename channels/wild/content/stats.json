@@ -1,27 +1,26 @@
 {
-  "updated_at": "2026-12-09T01:01:06+00:00",
+  "updated_at": "2026-12-09T11:57:19+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
-    "subscribers": 29,
-    "channel_views": 38370,
-    "video_count": 212
+    "subscribers": 32,
+    "channel_views": 38541,
+    "video_count": 214
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/wdj91lYNomk",
-      "https://youtube.com/shorts/dK9q_ggXUUQ"
+      "https://youtube.com/shorts/s5n3ftqj9Tc"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/dK9q_ggXUUQ"
+      "https://youtube.com/shorts/s5n3ftqj9Tc"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/dK9q_ggXUUQ"
+      "https://youtube.com/shorts/s5n3ftqj9Tc"
     ]
   },
   "retention": {
@@ -91,13 +90,13 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 214,
-  "total_views": 38683,
+  "total_videos": 215,
+  "total_views": 41100,
   "by_topic": {
     "earth": {
       "videos": 20,
       "avg_views": 245,
-      "best_views": 1208
+      "best_views": 1209
     },
     "space": {
       "videos": 52,
@@ -110,8 +109,8 @@
       "best_views": 1014
     },
     "animals": {
-      "videos": 37,
-      "avg_views": 352,
+      "videos": 38,
+      "avg_views": 406,
       "best_views": 1429
     },
     "body": {
@@ -127,15 +126,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 214,
-      "avg_views": 181,
+      "videos": 215,
+      "avg_views": 191,
       "over_1500": 0
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 213,
-      "avg_views": 177
+      "videos": 214,
+      "avg_views": 187
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -164,13 +163,13 @@
     {
       "title": "What If the Siberian Traps Erupted Again?",
       "topic": "earth",
-      "views": 1208,
+      "views": 1209,
       "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano."
     },
     {
       "title": "What If You Tried to Outswim a Crocodile?",
       "topic": "animals",
-      "views": 1191,
+      "views": 1200,
       "hook": "What if a crocodile chased you in the water? Swimming is the worst choice you could make."
     },
     {
@@ -178,6 +177,12 @@
       "topic": "space",
       "views": 1097,
       "hook": "What if the Sun's gravity switched off? You wouldn't notice for eight minutes."
+    },
+    {
+      "title": "What If an Elephant Charged You?",
+      "topic": "animals",
+      "views": 1096,
+      "hook": "What if an elephant charged at you? The loud one is usually not the one to fear."
     },
     {
       "title": "What If the Sun's Core Switched Off?",
@@ -196,12 +201,6 @@
       "topic": "earth",
       "views": 1029,
       "hook": "What if the asteroid that killed the dinosaurs hit today? The worst part isn't the blast."
-    },
-    {
-      "title": "What If You Never Replaced Your Kitchen Sponge?",
-      "topic": "society",
-      "views": 1014,
-      "hook": "What if you never threw out your kitchen sponge? Cleaning it wouldn't save you."
     }
   ],
   "videos": {
@@ -1008,7 +1007,7 @@
       "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano.",
       "published_at": "2026-10-30T02:40:39Z",
       "privacy": "public",
-      "views": 1208,
+      "views": 1209,
       "likes": 17,
       "comments": 1,
       "url": "https://youtube.com/shorts/ZUqekDSPv74",
@@ -1680,7 +1679,7 @@
       "hook": "What if a country banned alcohol overnight? America did in 1920. It ended with the government poisoning drinks.",
       "published_at": "2026-12-04T22:40:14Z",
       "privacy": "public",
-      "views": 102,
+      "views": 104,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/T2X67q3FBNE",
@@ -1904,7 +1903,7 @@
       "hook": "What if you were frozen after death, to be woken later? About 200 people already are, in Arizona.",
       "published_at": "2026-11-13T07:40:15Z",
       "privacy": "public",
-      "views": 55,
+      "views": 56,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/kY4T69sD7NE",
@@ -1988,7 +1987,7 @@
       "hook": "What if Earth had an eighth continent? It already does. Ninety-five percent of it is underwater.",
       "published_at": "2026-11-13T10:30:07Z",
       "privacy": "public",
-      "views": 43,
+      "views": 44,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/CHUrhsz0PzU",
@@ -4088,7 +4087,7 @@
       "hook": "What if a plane took off and didn't land for two months? One did. It was tiny.",
       "published_at": "2026-11-22T21:20:12Z",
       "privacy": "public",
-      "views": 32,
+      "views": 34,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/XEtNh6GXHWY",
@@ -4368,7 +4367,7 @@
       "hook": "What if you lost a tooth and simply grew another? A trial in Japan is testing that.",
       "published_at": "2026-11-23T23:30:38Z",
       "privacy": "public",
-      "views": 93,
+      "views": 94,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/uA4BiNGtBCI",
@@ -5656,7 +5655,7 @@
       "hook": "What if a platypus stung you? It looks harmless, and morphine barely touched the pain.",
       "published_at": "2026-12-03T15:00:03Z",
       "privacy": "public",
-      "views": 8,
+      "views": 9,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/0ojpghLzrjM",
@@ -5712,7 +5711,7 @@
       "hook": "What if everyone peed in the pool? That chlorine smell you know is the clue.",
       "published_at": "2026-12-03T16:30:11Z",
       "privacy": "public",
-      "views": 39,
+      "views": 40,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/H1RXlqdjLnE",
@@ -5768,7 +5767,7 @@
       "hook": "What if you ate a death cap mushroom? The scariest part is how good you'd feel.",
       "published_at": "2026-12-05T21:00:31Z",
       "privacy": "public",
-      "views": 220,
+      "views": 222,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/nzwX6f0htMw",
@@ -5796,7 +5795,7 @@
       "hook": "What if you woke up mid-surgery? The worst part: you couldn't move.",
       "published_at": "2026-12-05T21:50:09Z",
       "privacy": "public",
-      "views": 695,
+      "views": 700,
       "likes": 10,
       "comments": 1,
       "url": "https://youtube.com/shorts/VinH43RIS_E",
@@ -5824,7 +5823,7 @@
       "hook": "What if a crocodile chased you in the water? Swimming is the worst choice you could make.",
       "published_at": "2026-12-06T11:20:04Z",
       "privacy": "public",
-      "views": 1191,
+      "views": 1200,
       "likes": 13,
       "comments": 1,
       "url": "https://youtube.com/shorts/UBpM2Fl-3z4",
@@ -5908,7 +5907,7 @@
       "hook": "What if a skunk sprayed you? Tomato juice won't save you, and your nose will lie to you.",
       "published_at": "2026-12-06T22:30:30Z",
       "privacy": "public",
-      "views": 386,
+      "views": 389,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/-Novs_pWlhg",
@@ -5936,8 +5935,8 @@
       "hook": "What if you never went to the dentist? The worst moment is when the pain stops.",
       "published_at": "2026-12-07T09:20:17Z",
       "privacy": "public",
-      "views": 29,
-      "likes": 0,
+      "views": 31,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Ag7lasyZ-9k"
     },
@@ -5960,7 +5959,7 @@
       "hook": "What if an elephant charged at you? The loud one is usually not the one to fear.",
       "published_at": "2026-12-08T02:15:17Z",
       "privacy": "public",
-      "views": 850,
+      "views": 1096,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/83Aa7Py3hoo"
@@ -5984,7 +5983,7 @@
       "hook": "What if a box jellyfish stung you? You probably wouldn't even see it coming.",
       "published_at": "2026-12-08T01:20:12Z",
       "privacy": "public",
-      "views": 33,
+      "views": 35,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/RG8uI8Mf1Qk"
@@ -6008,8 +6007,8 @@
       "hook": "What if a rattlesnake bit you? The worst move is waiting to see if it hurts.",
       "published_at": "2026-12-08T03:30:38Z",
       "privacy": "public",
-      "views": 866,
-      "likes": 17,
+      "views": 1002,
+      "likes": 19,
       "comments": 1,
       "url": "https://youtube.com/shorts/Mi5lFlFU7dk"
     },
@@ -6056,8 +6055,8 @@
       "hook": "What if a kangaroo wanted to fight you? Standing tall is exactly the wrong thing to do.",
       "published_at": "2026-12-07T13:30:34Z",
       "privacy": "public",
-      "views": 859,
-      "likes": 5,
+      "views": 860,
+      "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/itZSn8IZYB0"
     },
@@ -6080,8 +6079,8 @@
       "hook": "What if a mountain lion was watching you? Running is the worst thing you could do.",
       "published_at": "2026-12-08T15:00:33Z",
       "privacy": "public",
-      "views": 57,
-      "likes": 2,
+      "views": 120,
+      "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/qehclPCqoks"
     },
@@ -6102,14 +6101,38 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if a cassowary kicked you? The real danger is one single toe.",
-      "published_at": "2026-12-09T00:57:58Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
+      "published_at": "2026-12-09T02:15:39Z",
+      "privacy": "public",
+      "views": 687,
+      "likes": 10,
+      "comments": 1,
       "url": "https://youtube.com/shorts/wdj91lYNomk"
     },
     "dK9q_ggXUUQ": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT33S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Wild Orca Swam Up to You?",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a wild orca swam right up to you? History is on your side.",
+      "published_at": "2026-12-09T01:30:21Z",
+      "privacy": "public",
+      "views": 844,
+      "likes": 10,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/dK9q_ggXUUQ"
+    },
+    "s5n3ftqj9Tc": {
       "upload_status": "uploaded",
       "rejection_reason": null,
       "made_for_kids": false,
@@ -6121,17 +6144,17 @@
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
-      "title": "What If a Wild Orca Swam Up to You?",
+      "title": "What If a Vampire Bat Bit You?",
       "topic": "animals",
       "style": "classic",
       "voice": "en-US-AndrewNeural",
-      "hook": "What if a wild orca swam right up to you? History is on your side.",
-      "published_at": "2026-12-09T01:00:56Z",
+      "hook": "What if a vampire bat bit you in your sleep? You might not even feel it.",
+      "published_at": "2026-12-09T11:57:14Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/dK9q_ggXUUQ"
+      "url": "https://youtube.com/shorts/s5n3ftqj9Tc"
     },
     "JQsV6ol2g_Q": {
       "upload_status": "processed",
@@ -6152,9 +6175,9 @@
       "hook": "What if a great white shark bit you? It might not even want you.",
       "published_at": "2026-12-08T23:10:29Z",
       "privacy": "public",
-      "views": 168,
-      "likes": 2,
-      "comments": 1,
+      "views": 575,
+      "likes": 7,
+      "comments": 2,
       "url": "https://youtube.com/shorts/JQsV6ol2g_Q"
     }
   }
