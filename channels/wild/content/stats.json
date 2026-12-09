@@ -1,27 +1,21 @@
 {
-  "updated_at": "2026-12-09T15:34:33+00:00",
+  "updated_at": "2026-12-09T18:02:28+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 33,
-    "channel_views": 38541,
-    "video_count": 215
+    "channel_views": 40446,
+    "video_count": 216
   },
   "diagnosis": {
-    "not_public": [
-      "https://youtube.com/shorts/dodzWlk_ZjQ"
-    ],
+    "not_public": [],
     "made_for_kids": [],
-    "not_processed": [
-      "https://youtube.com/shorts/dodzWlk_ZjQ"
-    ],
+    "not_processed": [],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": [
-      "https://youtube.com/shorts/dodzWlk_ZjQ"
-    ]
+    "sd_only": []
   },
   "retention": {
     "videos_with_data": 199,
@@ -91,7 +85,7 @@
   },
   "retention_note": null,
   "total_videos": 216,
-  "total_views": 41354,
+  "total_views": 41446,
   "by_topic": {
     "earth": {
       "videos": 20,
@@ -110,7 +104,7 @@
     },
     "animals": {
       "videos": 38,
-      "avg_views": 412,
+      "avg_views": 415,
       "best_views": 1429
     },
     "body": {
@@ -127,14 +121,14 @@
   "by_style": {
     "classic": {
       "videos": 216,
-      "avg_views": 191,
+      "avg_views": 192,
       "over_1500": 0
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
       "videos": 215,
-      "avg_views": 187
+      "avg_views": 188
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -169,7 +163,7 @@
     {
       "title": "What If You Tried to Outswim a Crocodile?",
       "topic": "animals",
-      "views": 1202,
+      "views": 1203,
       "hook": "What if a crocodile chased you in the water? Swimming is the worst choice you could make."
     },
     {
@@ -1819,7 +1813,7 @@
       "hook": "What if goats ate a whole island? In the Galapagos they nearly did. The fix was traitor goats.",
       "published_at": "2026-12-06T02:15:12Z",
       "privacy": "public",
-      "views": 101,
+      "views": 102,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/0VevH_1ufGk",
@@ -5543,7 +5537,7 @@
       "hook": "What if you never cleaned your cat's litter box? The smell is the least of it.",
       "published_at": "2026-12-02T10:20:30Z",
       "privacy": "public",
-      "views": 115,
+      "views": 116,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/6Ff3znxgges",
@@ -5795,7 +5789,7 @@
       "hook": "What if you woke up mid-surgery? The worst part: you couldn't move.",
       "published_at": "2026-12-05T21:50:09Z",
       "privacy": "public",
-      "views": 701,
+      "views": 703,
       "likes": 10,
       "comments": 1,
       "url": "https://youtube.com/shorts/VinH43RIS_E",
@@ -5823,7 +5817,7 @@
       "hook": "What if a crocodile chased you in the water? Swimming is the worst choice you could make.",
       "published_at": "2026-12-06T11:20:04Z",
       "privacy": "public",
-      "views": 1202,
+      "views": 1203,
       "likes": 13,
       "comments": 1,
       "url": "https://youtube.com/shorts/UBpM2Fl-3z4",
@@ -6055,7 +6049,7 @@
       "hook": "What if a kangaroo wanted to fight you? Standing tall is exactly the wrong thing to do.",
       "published_at": "2026-12-07T13:30:34Z",
       "privacy": "public",
-      "views": 870,
+      "views": 871,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/itZSn8IZYB0"
@@ -6079,7 +6073,7 @@
       "hook": "What if a mountain lion was watching you? Running is the worst thing you could do.",
       "published_at": "2026-12-08T15:00:33Z",
       "privacy": "public",
-      "views": 164,
+      "views": 237,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/qehclPCqoks"
@@ -6103,7 +6097,7 @@
       "hook": "What if a cassowary kicked you? The real danger is one single toe.",
       "published_at": "2026-12-09T02:15:39Z",
       "privacy": "public",
-      "views": 691,
+      "views": 696,
       "likes": 10,
       "comments": 1,
       "url": "https://youtube.com/shorts/wdj91lYNomk"
@@ -6127,7 +6121,7 @@
       "hook": "What if a wild orca swam right up to you? History is on your side.",
       "published_at": "2026-12-09T01:30:21Z",
       "privacy": "public",
-      "views": 853,
+      "views": 855,
       "likes": 10,
       "comments": 1,
       "url": "https://youtube.com/shorts/dK9q_ggXUUQ"
@@ -6151,20 +6145,20 @@
       "hook": "What if a vampire bat bit you in your sleep? You might not even feel it.",
       "published_at": "2026-12-09T12:20:03Z",
       "privacy": "public",
-      "views": 26,
+      "views": 31,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/s5n3ftqj9Tc"
     },
     "dodzWlk_ZjQ": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT30S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -6173,8 +6167,8 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if a blue-ringed octopus bit you? You probably wouldn't even feel it.",
-      "published_at": "2026-12-09T15:34:27Z",
-      "privacy": "private",
+      "published_at": "2026-12-09T16:30:20Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -6199,7 +6193,7 @@
       "hook": "What if a great white shark bit you? It might not even want you.",
       "published_at": "2026-12-08T23:10:29Z",
       "privacy": "public",
-      "views": 717,
+      "views": 718,
       "likes": 8,
       "comments": 2,
       "url": "https://youtube.com/shorts/JQsV6ol2g_Q"
