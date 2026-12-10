@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-10T14:56:20+00:00",
+  "updated_at": "2026-12-10T17:22:51+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 33,
     "channel_views": 41584,
-    "video_count": 220
+    "video_count": 221
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/g0P-857nIGo"
+      "https://youtube.com/shorts/8Os8_1KpcV8"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/g0P-857nIGo"
+      "https://youtube.com/shorts/8Os8_1KpcV8"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/g0P-857nIGo"
+      "https://youtube.com/shorts/8Os8_1KpcV8"
     ]
   },
   "retention": {
@@ -38,7 +38,7 @@
       {
         "title": "What If Your Heart Ran on Plutonium? In the 1970s, Thousands Did",
         "avg_view_percent": 471.5,
-        "views": 25
+        "views": 26
       },
       {
         "title": "What If You Lived Inside a Cave on the Moon?",
@@ -90,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 221,
-  "total_views": 43459,
+  "total_videos": 222,
+  "total_views": 43837,
   "by_topic": {
     "earth": {
       "videos": 20,
@@ -109,13 +109,13 @@
       "best_views": 1014
     },
     "animals": {
-      "videos": 42,
-      "avg_views": 421,
+      "videos": 43,
+      "avg_views": 418,
       "best_views": 1429
     },
     "body": {
       "videos": 61,
-      "avg_views": 154,
+      "avg_views": 155,
       "best_views": 983
     },
     "technology": {
@@ -126,15 +126,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 221,
+      "videos": 222,
       "avg_views": 197,
       "over_1500": 0
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 220,
-      "avg_views": 193
+      "videos": 221,
+      "avg_views": 194
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -149,16 +149,16 @@
       "hook": "What if every mosquito on Earth went extinct tomorrow? Scientists have actually studied this."
     },
     {
+      "title": "What If a Silverback Gorilla Charged You?",
+      "topic": "animals",
+      "views": 1333,
+      "hook": "What if a silverback gorilla charged you? Running is the worst thing you could do."
+    },
+    {
       "title": "What If Earth Stopped Spinning?",
       "topic": "space",
       "views": 1282,
       "hook": "What if Earth stopped spinning? Suddenly, you would not feel the stop. You'd feel the speed."
-    },
-    {
-      "title": "What If a Silverback Gorilla Charged You?",
-      "topic": "animals",
-      "views": 1245,
-      "hook": "What if a silverback gorilla charged you? Running is the worst thing you could do."
     },
     {
       "title": "What If You Raised a Chimp With Your Baby? In 1931 a Scientist Did",
@@ -4087,7 +4087,7 @@
       "hook": "What if a plane took off and didn't land for two months? One did. It was tiny.",
       "published_at": "2026-11-22T21:20:12Z",
       "privacy": "public",
-      "views": 37,
+      "views": 38,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/XEtNh6GXHWY",
@@ -4395,7 +4395,7 @@
       "hook": "What if the device keeping your heart beating ran on plutonium? For thousands of people, it did.",
       "published_at": "2026-11-23T23:50:38Z",
       "privacy": "public",
-      "views": 25,
+      "views": 26,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/OpmJ3yfz1lc",
@@ -6099,7 +6099,7 @@
       "hook": "What if a mountain lion was watching you? Running is the worst thing you could do.",
       "published_at": "2026-12-08T15:00:33Z",
       "privacy": "public",
-      "views": 285,
+      "views": 286,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/qehclPCqoks"
@@ -6147,7 +6147,7 @@
       "hook": "What if a wild orca swam right up to you? History is on your side.",
       "published_at": "2026-12-09T01:30:21Z",
       "privacy": "public",
-      "views": 870,
+      "views": 992,
       "likes": 14,
       "comments": 2,
       "url": "https://youtube.com/shorts/dK9q_ggXUUQ"
@@ -6171,7 +6171,7 @@
       "hook": "What if a vampire bat bit you in your sleep? You might not even feel it.",
       "published_at": "2026-12-09T12:20:03Z",
       "privacy": "public",
-      "views": 218,
+      "views": 282,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/s5n3ftqj9Tc"
@@ -6195,7 +6195,7 @@
       "hook": "What if a blue-ringed octopus bit you? You probably wouldn't even feel it.",
       "published_at": "2026-12-09T16:30:20Z",
       "privacy": "public",
-      "views": 64,
+      "views": 89,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/dodzWlk_ZjQ"
@@ -6219,8 +6219,8 @@
       "hook": "What if a silverback gorilla charged you? Running is the worst thing you could do.",
       "published_at": "2026-12-10T02:15:37Z",
       "privacy": "public",
-      "views": 1245,
-      "likes": 25,
+      "views": 1333,
+      "likes": 26,
       "comments": 1,
       "url": "https://youtube.com/shorts/9qtG2HHWedQ"
     },
@@ -6243,7 +6243,7 @@
       "hook": "What if a polar bear stalked you? Playing dead is the worst thing you could do.",
       "published_at": "2026-12-10T02:40:31Z",
       "privacy": "public",
-      "views": 109,
+      "views": 122,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/08cOKmf8Wrw"
@@ -6267,7 +6267,7 @@
       "hook": "What if a great white shark bit you? It might not even want you.",
       "published_at": "2026-12-08T23:10:29Z",
       "privacy": "public",
-      "views": 796,
+      "views": 798,
       "likes": 8,
       "comments": 2,
       "url": "https://youtube.com/shorts/JQsV6ol2g_Q"
@@ -6291,7 +6291,7 @@
       "hook": "What if a black mamba bit you? It's named for a color you'd only see up close.",
       "published_at": "2026-12-10T08:50:23Z",
       "privacy": "public",
-      "views": 13,
+      "views": 17,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/w4cM9KzvN30"
@@ -6315,20 +6315,20 @@
       "hook": "What if a rhino charged you? It might not even know what you are.",
       "published_at": "2026-12-10T04:50:17Z",
       "privacy": "public",
-      "views": 159,
+      "views": 161,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/rotkayuEDsA"
     },
     "g0P-857nIGo": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT34S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -6337,12 +6337,36 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if a cat bit your hand? The tiny hole is the dangerous part.",
-      "published_at": "2026-12-10T14:56:16Z",
+      "published_at": "2026-12-10T15:20:19Z",
+      "privacy": "public",
+      "views": 55,
+      "likes": 1,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/g0P-857nIGo"
+    },
+    "8Os8_1KpcV8": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If an Ostrich Attacked You?",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if an ostrich attacked you? You can't outrun it, and the beak isn't the problem.",
+      "published_at": "2026-12-10T17:22:45Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/g0P-857nIGo"
+      "url": "https://youtube.com/shorts/8Os8_1KpcV8"
     }
   }
 }
