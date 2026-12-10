@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T12:19:34+00:00",
+  "updated_at": "2026-12-10T14:56:20+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
@@ -9,13 +9,19 @@
     "video_count": 220
   },
   "diagnosis": {
-    "not_public": [],
+    "not_public": [
+      "https://youtube.com/shorts/g0P-857nIGo"
+    ],
     "made_for_kids": [],
-    "not_processed": [],
+    "not_processed": [
+      "https://youtube.com/shorts/g0P-857nIGo"
+    ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": []
+    "sd_only": [
+      "https://youtube.com/shorts/g0P-857nIGo"
+    ]
   },
   "retention": {
     "videos_with_data": 204,
@@ -84,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 220,
-  "total_views": 43290,
+  "total_videos": 221,
+  "total_views": 43459,
   "by_topic": {
     "earth": {
       "videos": 20,
@@ -104,12 +110,12 @@
     },
     "animals": {
       "videos": 42,
-      "avg_views": 417,
+      "avg_views": 421,
       "best_views": 1429
     },
     "body": {
-      "videos": 60,
-      "avg_views": 156,
+      "videos": 61,
+      "avg_views": 154,
       "best_views": 983
     },
     "technology": {
@@ -120,14 +126,14 @@
   },
   "by_style": {
     "classic": {
-      "videos": 220,
+      "videos": 221,
       "avg_views": 197,
       "over_1500": 0
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 219,
+      "videos": 220,
       "avg_views": 193
     },
     "en-US-EricNeural": {
@@ -149,6 +155,12 @@
       "hook": "What if Earth stopped spinning? Suddenly, you would not feel the stop. You'd feel the speed."
     },
     {
+      "title": "What If a Silverback Gorilla Charged You?",
+      "topic": "animals",
+      "views": 1245,
+      "hook": "What if a silverback gorilla charged you? Running is the worst thing you could do."
+    },
+    {
       "title": "What If You Raised a Chimp With Your Baby? In 1931 a Scientist Did",
       "topic": "animals",
       "views": 1230,
@@ -157,7 +169,7 @@
     {
       "title": "What If You Tried to Outswim a Crocodile?",
       "topic": "animals",
-      "views": 1227,
+      "views": 1228,
       "hook": "What if a crocodile chased you in the water? Swimming is the worst choice you could make."
     },
     {
@@ -165,12 +177,6 @@
       "topic": "earth",
       "views": 1215,
       "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano."
-    },
-    {
-      "title": "What If a Silverback Gorilla Charged You?",
-      "topic": "animals",
-      "views": 1165,
-      "hook": "What if a silverback gorilla charged you? Running is the worst thing you could do."
     },
     {
       "title": "What If the Sun's Gravity Vanished but It Kept Shining?",
@@ -5817,7 +5823,7 @@
       "hook": "What if a crocodile chased you in the water? Swimming is the worst choice you could make.",
       "published_at": "2026-12-06T11:20:04Z",
       "privacy": "public",
-      "views": 1227,
+      "views": 1228,
       "likes": 13,
       "comments": 1,
       "url": "https://youtube.com/shorts/UBpM2Fl-3z4",
@@ -6041,7 +6047,7 @@
       "hook": "What if your car went into a lake? Calling for help is the wrong first move.",
       "published_at": "2026-12-08T11:40:27Z",
       "privacy": "public",
-      "views": 26,
+      "views": 29,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/9vot-rkVkOs"
@@ -6141,7 +6147,7 @@
       "hook": "What if a wild orca swam right up to you? History is on your side.",
       "published_at": "2026-12-09T01:30:21Z",
       "privacy": "public",
-      "views": 854,
+      "views": 870,
       "likes": 14,
       "comments": 2,
       "url": "https://youtube.com/shorts/dK9q_ggXUUQ"
@@ -6165,7 +6171,7 @@
       "hook": "What if a vampire bat bit you in your sleep? You might not even feel it.",
       "published_at": "2026-12-09T12:20:03Z",
       "privacy": "public",
-      "views": 172,
+      "views": 218,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/s5n3ftqj9Tc"
@@ -6189,7 +6195,7 @@
       "hook": "What if a blue-ringed octopus bit you? You probably wouldn't even feel it.",
       "published_at": "2026-12-09T16:30:20Z",
       "privacy": "public",
-      "views": 56,
+      "views": 64,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/dodzWlk_ZjQ"
@@ -6213,8 +6219,8 @@
       "hook": "What if a silverback gorilla charged you? Running is the worst thing you could do.",
       "published_at": "2026-12-10T02:15:37Z",
       "privacy": "public",
-      "views": 1165,
-      "likes": 23,
+      "views": 1245,
+      "likes": 25,
       "comments": 1,
       "url": "https://youtube.com/shorts/9qtG2HHWedQ"
     },
@@ -6261,7 +6267,7 @@
       "hook": "What if a great white shark bit you? It might not even want you.",
       "published_at": "2026-12-08T23:10:29Z",
       "privacy": "public",
-      "views": 795,
+      "views": 796,
       "likes": 8,
       "comments": 2,
       "url": "https://youtube.com/shorts/JQsV6ol2g_Q"
@@ -6285,9 +6291,9 @@
       "hook": "What if a black mamba bit you? It's named for a color you'd only see up close.",
       "published_at": "2026-12-10T08:50:23Z",
       "privacy": "public",
-      "views": 1,
+      "views": 13,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/w4cM9KzvN30"
     },
     "rotkayuEDsA": {
@@ -6309,10 +6315,34 @@
       "hook": "What if a rhino charged you? It might not even know what you are.",
       "published_at": "2026-12-10T04:50:17Z",
       "privacy": "public",
-      "views": 157,
+      "views": 159,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/rotkayuEDsA"
+    },
+    "g0P-857nIGo": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Cat Bit Your Hand?",
+      "topic": "body",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a cat bit your hand? The tiny hole is the dangerous part.",
+      "published_at": "2026-12-10T14:56:16Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/g0P-857nIGo"
     }
   }
 }
