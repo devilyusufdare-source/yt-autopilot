@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T18:02:32+00:00",
+  "updated_at": "2026-12-10T01:30:36+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
@@ -9,25 +9,32 @@
     "video_count": 639
   },
   "diagnosis": {
-    "not_public": [],
+    "not_public": [
+      "https://youtube.com/shorts/SfZ2O-qlHno",
+      "https://youtube.com/shorts/Kn--DVv4ukc"
+    ],
     "made_for_kids": [],
-    "not_processed": [],
+    "not_processed": [
+      "https://youtube.com/shorts/SfZ2O-qlHno"
+    ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": []
+    "sd_only": [
+      "https://youtube.com/shorts/SfZ2O-qlHno"
+    ]
   },
   "retention": {
-    "videos_with_data": 594,
-    "avg_view_percent": 55.1,
+    "videos_with_data": 607,
+    "avg_view_percent": 55.0,
     "by_topic": {
-      "psychology": 65.4,
-      "science": 57.0,
+      "psychology": 65.9,
+      "science": 56.9,
       "animals": 53.1,
-      "human body": 74.6,
-      "history": 55.4,
-      "space": 62.3,
-      "technology": 78.4,
+      "human body": 74.4,
+      "history": 55.2,
+      "space": 62.4,
+      "technology": 75.1,
       "games": 23.8
     },
     "best": [
@@ -86,8 +93,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 637,
-  "total_views": 185853,
+  "total_videos": 639,
+  "total_views": 185940,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -95,13 +102,13 @@
       "best_views": 364
     },
     "science": {
-      "videos": 37,
-      "avg_views": 196,
+      "videos": 38,
+      "avg_views": 191,
       "best_views": 1648
     },
     "animals": {
-      "videos": 500,
-      "avg_views": 318,
+      "videos": 501,
+      "avg_views": 317,
       "best_views": 1507
     },
     "human body": {
@@ -116,7 +123,7 @@
     },
     "space": {
       "videos": 42,
-      "avg_views": 244,
+      "avg_views": 245,
       "best_views": 1513
     },
     "technology": {
@@ -132,7 +139,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 621,
+      "videos": 623,
       "avg_views": 288,
       "over_1500": 3
     },
@@ -144,8 +151,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 551,
-      "avg_views": 268
+      "videos": 553,
+      "avg_views": 267
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -814,8 +821,8 @@
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/OpQgaCam59s",
-      "avg_view_seconds": 18.0,
-      "avg_view_percent": 72.9,
+      "avg_view_seconds": 17.0,
+      "avg_view_percent": 69.8,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -1790,7 +1797,7 @@
       "hook": "This bug eats turtles. And snakes. And ducklings.",
       "published_at": "2026-11-09T20:00:15Z",
       "privacy": "public",
-      "views": 360,
+      "views": 361,
       "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/lbhBeVsyfDY",
@@ -2154,7 +2161,7 @@
       "hook": "This fish eats birds, breathes air, and crawls to the next pond when it's done.",
       "published_at": "2026-11-10T18:00:36Z",
       "privacy": "public",
-      "views": 120,
+      "views": 121,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/IN5A3Mj60ok",
@@ -3054,8 +3061,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/LUQJVqXc1zI",
-      "avg_view_seconds": 31.0,
-      "avg_view_percent": 83.0,
+      "avg_view_seconds": 32.0,
+      "avg_view_percent": 85.8,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5374,7 +5381,7 @@
       "hook": "Songbirds migrate at night to avoid hawks. Something else is waiting.",
       "published_at": "2026-11-07T12:10:31Z",
       "privacy": "public",
-      "views": 26,
+      "views": 28,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/_tgT8z8IjDw",
@@ -6242,7 +6249,7 @@
       "hook": "The five highest bridges on Earth. All five were built by the same country.",
       "published_at": "2026-11-15T03:10:20Z",
       "privacy": "public",
-      "views": 98,
+      "views": 100,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/Fo0DQwKYbGI",
@@ -6303,7 +6310,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/LBLOnSws_pw",
       "avg_view_seconds": 14.0,
-      "avg_view_percent": 45.2,
+      "avg_view_percent": 45.3,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -6555,7 +6562,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/00WR-lhcyaY",
       "avg_view_seconds": 14.0,
-      "avg_view_percent": 45.5,
+      "avg_view_percent": 45.4,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -6779,7 +6786,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/8T6_3ddh1vU",
       "avg_view_seconds": 34.0,
-      "avg_view_percent": 112.1,
+      "avg_view_percent": 110.2,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -7474,7 +7481,7 @@
       "hook": "A turtle stomps the ground, and worms come up to it.",
       "published_at": "2026-11-18T02:40:03Z",
       "privacy": "public",
-      "views": 946,
+      "views": 948,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/Zubwd7G6EI0",
@@ -7502,12 +7509,12 @@
       "hook": "Dead seals kept washing ashore with one perfect spiral cut.",
       "published_at": "2026-11-18T03:10:17Z",
       "privacy": "public",
-      "views": 200,
+      "views": 201,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/vi3MeY9XEsg",
       "avg_view_seconds": 17.0,
-      "avg_view_percent": 58.7,
+      "avg_view_percent": 57.2,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -7955,7 +7962,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/axMrOJmzu9k",
       "avg_view_seconds": 27.0,
-      "avg_view_percent": 78.3,
+      "avg_view_percent": 78.2,
       "shares": 4,
       "subscribers_gained": 0
     },
@@ -7982,8 +7989,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Mvn2FYFBrMI",
-      "avg_view_seconds": 21.0,
-      "avg_view_percent": 60.6,
+      "avg_view_seconds": 22.0,
+      "avg_view_percent": 63.5,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -8039,7 +8046,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/q18WSuE5NJ0",
       "avg_view_seconds": 14.0,
-      "avg_view_percent": 55.8,
+      "avg_view_percent": 55.5,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -8459,7 +8466,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/Ug9-r7Udzfc",
       "avg_view_seconds": 17.0,
-      "avg_view_percent": 45.9,
+      "avg_view_percent": 45.8,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -9298,8 +9305,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/q7Xrh9ngS_g",
-      "avg_view_seconds": 24.0,
-      "avg_view_percent": 58.5,
+      "avg_view_seconds": 23.0,
+      "avg_view_percent": 55.4,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -9914,8 +9921,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/P0RPkGAHSH4",
-      "avg_view_seconds": 17.0,
-      "avg_view_percent": 42.6,
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 34.5,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -9971,7 +9978,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/JwVcRJq2hPA",
       "avg_view_seconds": 16.0,
-      "avg_view_percent": 35.8,
+      "avg_view_percent": 35.2,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -10474,8 +10481,8 @@
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/2k6-MnJn4jo",
-      "avg_view_seconds": 26.0,
-      "avg_view_percent": 73.1,
+      "avg_view_seconds": 29.0,
+      "avg_view_percent": 80.9,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -10503,7 +10510,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/TeMMQqzlU0o",
       "avg_view_seconds": 14.0,
-      "avg_view_percent": 33.4,
+      "avg_view_percent": 33.3,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -10722,7 +10729,7 @@
       "hook": "Wolves grabbed a newborn bison calf. Then the herd turned around.",
       "published_at": "2026-11-26T03:40:28Z",
       "privacy": "public",
-      "views": 1052,
+      "views": 1053,
       "likes": 8,
       "comments": 1,
       "url": "https://youtube.com/shorts/WwM1elNJYko",
@@ -10918,7 +10925,7 @@
       "hook": "Wolves kill foxes. One night near Rome, it went the other way.",
       "published_at": "2026-11-20T22:20:27Z",
       "privacy": "public",
-      "views": 50,
+      "views": 51,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/tJd06ONsRyk",
@@ -11062,8 +11069,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/XfuLF-Fu2jY",
-      "avg_view_seconds": 0.0,
-      "avg_view_percent": 0.0,
+      "avg_view_seconds": 8.0,
+      "avg_view_percent": 22.4,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -11231,7 +11238,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/T16pVAdMJmQ",
       "avg_view_seconds": 17.0,
-      "avg_view_percent": 51.4,
+      "avg_view_percent": 51.3,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -11338,7 +11345,7 @@
       "hook": "This bug bites people on the face at night. The bite isn't what makes you sick.",
       "published_at": "2026-11-28T01:20:38Z",
       "privacy": "public",
-      "views": 948,
+      "views": 950,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/1iiZqlQloIQ",
@@ -11427,7 +11434,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/hSVl0GvMFhU",
       "avg_view_seconds": 12.0,
-      "avg_view_percent": 40.9,
+      "avg_view_percent": 40.8,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -11454,8 +11461,8 @@
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/9yc3VhmAdI8",
-      "avg_view_seconds": 11.0,
-      "avg_view_percent": 40.9,
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 52.0,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -11483,7 +11490,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/lyhjfpvAhx4",
       "avg_view_seconds": 29.0,
-      "avg_view_percent": 108.2,
+      "avg_view_percent": 107.4,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -11594,8 +11601,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/kM5hMhxNNK8",
-      "avg_view_seconds": 8.0,
-      "avg_view_percent": 27.9,
+      "avg_view_seconds": 7.0,
+      "avg_view_percent": 26.6,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -11674,10 +11681,14 @@
       "hook": "Scientists heated gold hotter than the Sun. It didn't melt.",
       "published_at": "2026-12-08T05:30:20Z",
       "privacy": "public",
-      "views": 82,
+      "views": 96,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/-lkO-OWKZ_c"
+      "url": "https://youtube.com/shorts/-lkO-OWKZ_c",
+      "avg_view_seconds": 25.0,
+      "avg_view_percent": 88.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "QL_oCMqyvZw": {
       "upload_status": "processed",
@@ -11698,7 +11709,7 @@
       "hook": "Webb found a planet that isn't round. It's shaped like a lemon.",
       "published_at": "2026-12-09T01:30:24Z",
       "privacy": "public",
-      "views": 52,
+      "views": 66,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/QL_oCMqyvZw"
@@ -11722,7 +11733,7 @@
       "hook": "Polar bears don't make this list. Number one is barely visible to your eye.",
       "published_at": "2026-12-01T05:10:22Z",
       "privacy": "public",
-      "views": 938,
+      "views": 939,
       "likes": 14,
       "comments": 1,
       "url": "https://youtube.com/shorts/DiUXmN1HIoA",
@@ -11842,6 +11853,30 @@
       "avg_view_percent": 121.6,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "SfZ2O-qlHno": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Some Sand Dunes Sing Louder Than a Motorcycle, for 15 Minutes",
+      "topic": "science",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "In a few deserts, the sand itself starts to sing.",
+      "published_at": "2026-12-10T01:30:23Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/SfZ2O-qlHno"
     },
     "COLUcCiSS2c": {
       "upload_status": "processed",
@@ -12142,12 +12177,12 @@
       "hook": "Most insects fear spider webs. One spider walks in on purpose.",
       "published_at": "2026-11-29T21:20:26Z",
       "privacy": "public",
-      "views": 1031,
+      "views": 1032,
       "likes": 13,
       "comments": 1,
       "url": "https://youtube.com/shorts/24qxYOwBGaU",
       "avg_view_seconds": 15.0,
-      "avg_view_percent": 58.4,
+      "avg_view_percent": 58.1,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -12174,8 +12209,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/vBD7Hv2bn1U",
-      "avg_view_seconds": 5.0,
-      "avg_view_percent": 18.9,
+      "avg_view_seconds": 8.0,
+      "avg_view_percent": 29.3,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -12231,7 +12266,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/8QXs84Q0To8",
       "avg_view_seconds": 15.0,
-      "avg_view_percent": 60.5,
+      "avg_view_percent": 60.8,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -12258,8 +12293,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/hYRWisCQ6lQ",
-      "avg_view_seconds": 10.0,
-      "avg_view_percent": 34.7,
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 41.1,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -12343,7 +12378,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/V3W20ZyvvBw",
       "avg_view_seconds": 18.0,
-      "avg_view_percent": 57.7,
+      "avg_view_percent": 57.0,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -12483,7 +12518,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/gm-QMoIknF8",
       "avg_view_seconds": 18.0,
-      "avg_view_percent": 72.0,
+      "avg_view_percent": 71.9,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -12650,8 +12685,8 @@
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/3glD8_1pTnU",
-      "avg_view_seconds": 19.0,
-      "avg_view_percent": 63.0,
+      "avg_view_seconds": 18.0,
+      "avg_view_percent": 59.4,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -12707,7 +12742,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/X9etiBJPXEs",
       "avg_view_seconds": 13.0,
-      "avg_view_percent": 49.5,
+      "avg_view_percent": 49.4,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -13210,8 +13245,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/EETdzQ5jh5s",
-      "avg_view_seconds": 7.0,
-      "avg_view_percent": 28.5,
+      "avg_view_seconds": 5.0,
+      "avg_view_percent": 22.5,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -13546,8 +13581,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/F_yxY-ylII8",
-      "avg_view_seconds": 11.0,
-      "avg_view_percent": 38.5,
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 41.5,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -13659,7 +13694,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/LUMGoOZeYH0",
       "avg_view_seconds": 12.0,
-      "avg_view_percent": 46.4,
+      "avg_view_percent": 46.6,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -13826,8 +13861,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/FHllyuPXvZ8",
-      "avg_view_seconds": 9.0,
-      "avg_view_percent": 29.1,
+      "avg_view_seconds": 8.0,
+      "avg_view_percent": 26.4,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -13994,8 +14029,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/9v25MDXm9NY",
-      "avg_view_seconds": 16.0,
-      "avg_view_percent": 53.6,
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 51.2,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -14051,7 +14086,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/gij3sfD6xXw",
       "avg_view_seconds": 11.0,
-      "avg_view_percent": 36.5,
+      "avg_view_percent": 37.6,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -14387,7 +14422,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/Z8me2QNyWHE",
       "avg_view_seconds": 14.0,
-      "avg_view_percent": 50.8,
+      "avg_view_percent": 53.1,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -14410,7 +14445,7 @@
       "hook": "The five youngest monarchs in history. Number one was crowned before he was born.",
       "published_at": "2026-11-26T20:40:35Z",
       "privacy": "public",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/KIMdvM7R0DI",
@@ -14443,7 +14478,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/VUwiKtsgwQM",
       "avg_view_seconds": 9.0,
-      "avg_view_percent": 36.1,
+      "avg_view_percent": 36.2,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -14494,7 +14529,7 @@
       "hook": "A fourteen-foot python lost her whole nest. The thief weighed twenty pounds.",
       "published_at": "2026-12-04T22:50:22Z",
       "privacy": "public",
-      "views": 305,
+      "views": 308,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/3V9l3dqbMG4",
@@ -14550,7 +14585,7 @@
       "hook": "Some female frogs escape a male's grip by doing nothing.",
       "published_at": "2026-12-05T00:00:19Z",
       "privacy": "public",
-      "views": 310,
+      "views": 311,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/HD2YPg2RcVY",
@@ -14634,7 +14669,7 @@
       "hook": "The deadliest thing near this shark isn't the shark.",
       "published_at": "2026-12-05T00:20:34Z",
       "privacy": "public",
-      "views": 302,
+      "views": 303,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/6-BT93c7WpU",
@@ -14807,7 +14842,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/hPWR7Qr9zz4",
       "avg_view_seconds": 21.0,
-      "avg_view_percent": 64.6,
+      "avg_view_percent": 63.8,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -14830,7 +14865,7 @@
       "hook": "These bats sabotage each other's hunts without ever touching.",
       "published_at": "2026-12-05T03:10:39Z",
       "privacy": "public",
-      "views": 251,
+      "views": 253,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/d8xSQStdV2A",
@@ -15058,8 +15093,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/hkXXBpq6cxw",
-      "avg_view_seconds": 0.0,
-      "avg_view_percent": 0.0,
+      "avg_view_seconds": 6.0,
+      "avg_view_percent": 23.2,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -15171,7 +15206,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/tn6xJwwLRDY",
       "avg_view_seconds": 14.0,
-      "avg_view_percent": 52.5,
+      "avg_view_percent": 52.7,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -15278,7 +15313,7 @@
       "hook": "Some chimpanzees make weapons, and it isn't the big males.",
       "published_at": "2026-11-27T22:10:31Z",
       "privacy": "public",
-      "views": 27,
+      "views": 28,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/3IMQEB2rmEY",
@@ -15338,8 +15373,8 @@
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/v3AaudOTiMA",
-      "avg_view_seconds": 12.0,
-      "avg_view_percent": 40.0,
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 39.9,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -15362,7 +15397,7 @@
       "hook": "That still, patient bird by the river is a far bigger killer than it looks.",
       "published_at": "2026-12-06T01:30:29Z",
       "privacy": "public",
-      "views": 285,
+      "views": 286,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/0ytB67yQjfQ",
@@ -15394,8 +15429,8 @@
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/cMUFqnTNB-o",
-      "avg_view_seconds": 12.0,
-      "avg_view_percent": 46.6,
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 46.1,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -15647,7 +15682,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/mp96ntvspD0",
       "avg_view_seconds": 11.0,
-      "avg_view_percent": 42.0,
+      "avg_view_percent": 39.8,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -15670,12 +15705,12 @@
       "hook": "This bird kills snakes, and it never needs to bite them.",
       "published_at": "2026-12-07T00:30:11Z",
       "privacy": "public",
-      "views": 339,
+      "views": 338,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/J2DT1Lxaq1M",
       "avg_view_seconds": 19.0,
-      "avg_view_percent": 65.7,
+      "avg_view_percent": 65.8,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -15702,8 +15737,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/kAw_4Wj6Asc",
-      "avg_view_seconds": 16.0,
-      "avg_view_percent": 53.6,
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 50.3,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -15730,8 +15765,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/fW-QbpsW-xw",
-      "avg_view_seconds": 11.0,
-      "avg_view_percent": 44.0,
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 44.9,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -15871,7 +15906,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/MGlI_SDQhjM",
       "avg_view_seconds": 19.0,
-      "avg_view_percent": 59.8,
+      "avg_view_percent": 59.9,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -15894,12 +15929,12 @@
       "hook": "This hawk wears an owl's face, and it hunts with its ears.",
       "published_at": "2026-12-07T01:40:22Z",
       "privacy": "public",
-      "views": 204,
+      "views": 203,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/7KBQo0bmMYY",
       "avg_view_seconds": 9.0,
-      "avg_view_percent": 34.6,
+      "avg_view_percent": 38.0,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -15925,7 +15960,11 @@
       "views": 285,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/hjWl_G1JQtA"
+      "url": "https://youtube.com/shorts/hjWl_G1JQtA",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 32.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "3kga4jRSvrw": {
       "upload_status": "processed",
@@ -15950,8 +15989,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/3kga4jRSvrw",
-      "avg_view_seconds": 14.0,
-      "avg_view_percent": 50.5,
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 38.6,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -15974,10 +16013,14 @@
       "hook": "America's national bird has a habit Benjamin Franklin called bad moral character.",
       "published_at": "2026-12-08T04:00:00Z",
       "privacy": "public",
-      "views": 214,
+      "views": 215,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/3O3nnP0XJl4"
+      "url": "https://youtube.com/shorts/3O3nnP0XJl4",
+      "avg_view_seconds": 17.0,
+      "avg_view_percent": 64.0,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "k-4t-9VRt5Q": {
       "upload_status": "processed",
@@ -16054,10 +16097,14 @@
       "hook": "Most predators back off from a skunk. One hunts them and doesn't care about the spray.",
       "published_at": "2026-12-08T04:20:26Z",
       "privacy": "public",
-      "views": 321,
+      "views": 318,
       "likes": 5,
       "comments": 1,
-      "url": "https://youtube.com/shorts/EtNTo93h72s"
+      "url": "https://youtube.com/shorts/EtNTo93h72s",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 55.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "aZRlbn7PyeQ": {
       "upload_status": "processed",
@@ -16081,7 +16128,11 @@
       "views": 211,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/aZRlbn7PyeQ"
+      "url": "https://youtube.com/shorts/aZRlbn7PyeQ",
+      "avg_view_seconds": 7.0,
+      "avg_view_percent": 22.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "nU5Xo3gU-Hk": {
       "upload_status": "processed",
@@ -16130,10 +16181,14 @@
       "hook": "These dolphins got away from the attack. It killed them anyway.",
       "published_at": "2026-12-08T06:10:34Z",
       "privacy": "public",
-      "views": 289,
+      "views": 290,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/kwt1QX_FbM4"
+      "url": "https://youtube.com/shorts/kwt1QX_FbM4",
+      "avg_view_seconds": 7.0,
+      "avg_view_percent": 26.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "Bk5aUYJHBrQ": {
       "upload_status": "processed",
@@ -16206,7 +16261,7 @@
       "hook": "Three brothers left home and kept walking. Nine months later, no African mammal had ever gone farther.",
       "published_at": "2026-12-08T07:10:29Z",
       "privacy": "public",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/mOMQdcXTTjs"
@@ -16326,7 +16381,7 @@
       "hook": "Monkeys that survived a deadly outbreak turned into germaphobes.",
       "published_at": "2026-12-09T08:30:21Z",
       "privacy": "public",
-      "views": 229,
+      "views": 235,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/gKAad0J_iOY"
@@ -16350,9 +16405,9 @@
       "hook": "These cute monkeys turn into hunters when the fruit runs out.",
       "published_at": "2026-12-09T13:30:05Z",
       "privacy": "public",
-      "views": 249,
+      "views": 259,
       "likes": 2,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/7QF14vTBANU"
     },
     "CSItqxYC0Os": {
@@ -16402,10 +16457,34 @@
       "hook": "This spider has no venom at all. It still kills.",
       "published_at": "2026-12-09T13:50:07Z",
       "privacy": "public",
+      "views": 2,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/TJ2eihe5-7Y"
+    },
+    "Kn--DVv4ukc": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT29S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "A 19-Inch Trout Was Caught With 19 Shrews in Its Stomach",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "A trout's stomach held nineteen animals covered in fur.",
+      "published_at": "2026-12-10T01:29:03Z",
+      "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/TJ2eihe5-7Y"
+      "url": "https://youtube.com/shorts/Kn--DVv4ukc"
     },
     "VAHBFzaup4g": {
       "upload_status": "processed",
@@ -16459,7 +16538,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/nJPNEKD7ztE",
       "avg_view_seconds": 17.0,
-      "avg_view_percent": 68.0,
+      "avg_view_percent": 68.2,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -16594,7 +16673,7 @@
       "hook": "The five longest stays on the Moon. The first landing doesn't even make the list.",
       "published_at": "2026-12-09T04:00:13Z",
       "privacy": "public",
-      "views": 43,
+      "views": 63,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/SvTsF6_b4Xg"
@@ -16674,12 +16753,12 @@
       "hook": "This eagle's chicks get dinner by pulling it out of their parent's throat.",
       "published_at": "2026-12-03T14:10:29Z",
       "privacy": "public",
-      "views": 463,
+      "views": 464,
       "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/3JMGu8xct2Y",
       "avg_view_seconds": 12.0,
-      "avg_view_percent": 43.8,
+      "avg_view_percent": 43.5,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -16702,7 +16781,7 @@
       "hook": "After her crime, this bird makes the sound of a killer.",
       "published_at": "2026-12-03T16:30:18Z",
       "privacy": "public",
-      "views": 157,
+      "views": 158,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/lRQHlGkhBCM",
@@ -16982,7 +17061,7 @@
       "hook": "A rattlesnake can make you think it's closer than it really is.",
       "published_at": "2026-12-04T21:40:08Z",
       "privacy": "public",
-      "views": 272,
+      "views": 274,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/nhFhije9nYk",
@@ -17014,8 +17093,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/0J5CZmf-v9M",
-      "avg_view_seconds": 16.0,
-      "avg_view_percent": 53.8,
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 41.9,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -17210,8 +17289,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/TYPbLk5IAIE",
-      "avg_view_seconds": 25.0,
-      "avg_view_percent": 91.5,
+      "avg_view_seconds": 21.0,
+      "avg_view_percent": 77.9,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -17238,8 +17317,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/pClwLy8dT80",
-      "avg_view_seconds": 9.0,
-      "avg_view_percent": 37.5,
+      "avg_view_seconds": 29.0,
+      "avg_view_percent": 116.5,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -17350,8 +17429,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/JgCOcZ-b3IY",
-      "avg_view_seconds": 19.0,
-      "avg_view_percent": 63.3,
+      "avg_view_seconds": 26.0,
+      "avg_view_percent": 88.7,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -17435,7 +17514,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/U_a9eoiMwRY",
       "avg_view_seconds": 13.0,
-      "avg_view_percent": 43.6,
+      "avg_view_percent": 44.3,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -17489,7 +17568,11 @@
       "views": 11,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/sKl3_NuuKME"
+      "url": "https://youtube.com/shorts/sKl3_NuuKME",
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 44.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "VYuESDAqeD8": {
       "upload_status": "processed",
@@ -17513,7 +17596,11 @@
       "views": 329,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/VYuESDAqeD8"
+      "url": "https://youtube.com/shorts/VYuESDAqeD8",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 36.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "qVrAOL9LfYU": {
       "upload_status": "processed",
@@ -17534,10 +17621,14 @@
       "hook": "Some army ants march in a perfect circle until every one of them is dead.",
       "published_at": "2026-12-08T01:20:39Z",
       "privacy": "public",
-      "views": 193,
+      "views": 194,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/qVrAOL9LfYU"
+      "url": "https://youtube.com/shorts/qVrAOL9LfYU",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 43.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "FUZqc29jSsw": {
       "upload_status": "processed",
@@ -17558,10 +17649,14 @@
       "hook": "Germany's wild boars are still radioactive. Deer in the same forests mostly aren't.",
       "published_at": "2026-12-08T03:00:33Z",
       "privacy": "public",
-      "views": 321,
+      "views": 323,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/FUZqc29jSsw"
+      "url": "https://youtube.com/shorts/FUZqc29jSsw",
+      "avg_view_seconds": 20.0,
+      "avg_view_percent": 69.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "TBeY5Pgwnes": {
       "upload_status": "processed",
@@ -17585,7 +17680,11 @@
       "views": 262,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/TBeY5Pgwnes"
+      "url": "https://youtube.com/shorts/TBeY5Pgwnes",
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 49.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "DN6jpzoIDp8": {
       "upload_status": "processed",
@@ -17662,7 +17761,7 @@
       "hook": "In Japan's rice fields, a turtle can end up as an insect's dinner.",
       "published_at": "2026-12-09T01:10:29Z",
       "privacy": "public",
-      "views": 148,
+      "views": 144,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/NAclJpbhQhs"
@@ -17686,7 +17785,7 @@
       "hook": "A family of four shared their house with over two thousand venomous spiders.",
       "published_at": "2026-12-08T22:50:01Z",
       "privacy": "public",
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Mgxbx--9t80"
@@ -17710,7 +17809,7 @@
       "hook": "The earwig is one of the insect world's best mothers. It ends badly for her.",
       "published_at": "2026-12-09T03:00:20Z",
       "privacy": "public",
-      "views": 184,
+      "views": 181,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/EwPit__RJQc"
@@ -17734,7 +17833,7 @@
       "hook": "This hunter doesn't kill all of its prey. It keeps some alive for later.",
       "published_at": "2026-12-09T04:30:31Z",
       "privacy": "public",
-      "views": 179,
+      "views": 171,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/4VhoMlsP6og"
@@ -17758,7 +17857,7 @@
       "hook": "Scientists keep finding young seals with eels stuck up their noses.",
       "published_at": "2026-12-09T04:50:18Z",
       "privacy": "public",
-      "views": 283,
+      "views": 277,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/o8YzQgHgKK8"
@@ -17782,7 +17881,7 @@
       "hook": "Lions take down buffalo. A fully grown giraffe makes them think twice.",
       "published_at": "2026-12-09T05:10:22Z",
       "privacy": "public",
-      "views": 285,
+      "views": 290,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/Ypq1L22A5EY"
@@ -17806,7 +17905,7 @@
       "hook": "This little yellow fish can empty an aquarium without biting anyone.",
       "published_at": "2026-12-09T08:10:38Z",
       "privacy": "public",
-      "views": 207,
+      "views": 213,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/UuMbbqpomzE"
