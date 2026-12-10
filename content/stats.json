@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T12:19:41+00:00",
+  "updated_at": "2026-12-10T15:30:25+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
@@ -9,13 +9,19 @@
     "video_count": 654
   },
   "diagnosis": {
-    "not_public": [],
+    "not_public": [
+      "https://youtube.com/shorts/-4sCL-nt2-o"
+    ],
     "made_for_kids": [],
-    "not_processed": [],
+    "not_processed": [
+      "https://youtube.com/shorts/-4sCL-nt2-o"
+    ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": []
+    "sd_only": [
+      "https://youtube.com/shorts/-4sCL-nt2-o"
+    ]
   },
   "retention": {
     "videos_with_data": 607,
@@ -86,8 +92,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 652,
-  "total_views": 187911,
+  "total_videos": 653,
+  "total_views": 188215,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -96,11 +102,11 @@
     },
     "science": {
       "videos": 38,
-      "avg_views": 191,
+      "avg_views": 192,
       "best_views": 1648
     },
     "animals": {
-      "videos": 512,
+      "videos": 513,
       "avg_views": 314,
       "best_views": 1507
     },
@@ -116,7 +122,7 @@
     },
     "space": {
       "videos": 44,
-      "avg_views": 234,
+      "avg_views": 235,
       "best_views": 1513
     },
     "technology": {
@@ -132,7 +138,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 636,
+      "videos": 637,
       "avg_views": 285,
       "over_1500": 3
     },
@@ -144,7 +150,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 566,
+      "videos": 567,
       "avg_views": 264
     },
     "en-US-BrianNeural": {
@@ -2826,7 +2832,7 @@
       "hook": "A moray eel bites you twice. The second bite comes from its throat.",
       "published_at": "2026-11-11T18:00:18Z",
       "privacy": "public",
-      "views": 1000,
+      "views": 1001,
       "likes": 8,
       "comments": 1,
       "url": "https://youtube.com/shorts/f32tutRUWsE",
@@ -6410,7 +6416,7 @@
       "hook": "This animal drinks alcohol at night and stays sober.",
       "published_at": "2026-11-17T02:40:40Z",
       "privacy": "public",
-      "views": 111,
+      "views": 112,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/JbZTIQHiuT0",
@@ -9546,7 +9552,7 @@
       "hook": "Every candle you've ever lit was making diamonds.",
       "published_at": "2026-12-03T15:50:33Z",
       "privacy": "public",
-      "views": 147,
+      "views": 148,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/qQMofjotrME",
@@ -11226,7 +11232,7 @@
       "hook": "Chimpanzees nearly emptied a forest of monkeys. It took teamwork.",
       "published_at": "2026-11-21T00:20:14Z",
       "privacy": "public",
-      "views": 956,
+      "views": 957,
       "likes": 12,
       "comments": 1,
       "url": "https://youtube.com/shorts/T16pVAdMJmQ",
@@ -11702,7 +11708,7 @@
       "hook": "Webb found a planet that isn't round. It's shaped like a lemon.",
       "published_at": "2026-12-09T01:30:24Z",
       "privacy": "public",
-      "views": 71,
+      "views": 80,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/QL_oCMqyvZw"
@@ -11866,7 +11872,7 @@
       "hook": "In a few deserts, the sand itself starts to sing.",
       "published_at": "2026-12-10T02:40:33Z",
       "privacy": "public",
-      "views": 15,
+      "views": 29,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/SfZ2O-qlHno"
@@ -12894,7 +12900,7 @@
       "hook": "A shark's tracking tag suddenly got warm, deep underwater.",
       "published_at": "2026-11-24T02:50:09Z",
       "privacy": "public",
-      "views": 514,
+      "views": 515,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/lYnIq7kMPdg",
@@ -13062,7 +13068,7 @@
       "hook": "The spider in your bathroom corner hunts redbacks.",
       "published_at": "2026-12-01T07:00:26Z",
       "privacy": "public",
-      "views": 974,
+      "views": 975,
       "likes": 11,
       "comments": 1,
       "url": "https://youtube.com/shorts/2b2AuzoEgFo",
@@ -15218,7 +15224,7 @@
       "hook": "A spider waits on the water. It isn't hunting flies.",
       "published_at": "2026-12-06T00:50:08Z",
       "privacy": "public",
-      "views": 325,
+      "views": 326,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/tn6xJwwLRDY",
@@ -15442,7 +15448,7 @@
       "hook": "When this hawk can't kill its prey in the air, it uses water.",
       "published_at": "2026-12-06T02:50:16Z",
       "privacy": "public",
-      "views": 257,
+      "views": 258,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/cMUFqnTNB-o",
@@ -15750,7 +15756,7 @@
       "hook": "The most feared vipers in Central and South America have their own predator. It's another snake.",
       "published_at": "2026-12-07T00:50:09Z",
       "privacy": "public",
-      "views": 331,
+      "views": 333,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/kAw_4Wj6Asc",
@@ -16398,7 +16404,7 @@
       "hook": "Monkeys that survived a deadly outbreak turned into germaphobes.",
       "published_at": "2026-12-09T08:30:21Z",
       "privacy": "public",
-      "views": 248,
+      "views": 247,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/gKAad0J_iOY"
@@ -16498,7 +16504,7 @@
       "hook": "A trout's stomach held nineteen animals covered in fur.",
       "published_at": "2026-12-10T02:15:24Z",
       "privacy": "public",
-      "views": 164,
+      "views": 168,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Kn--DVv4ukc"
@@ -16546,7 +16552,7 @@
       "hook": "A sawfish's saw can feel fish it can't see.",
       "published_at": "2026-12-10T07:40:07Z",
       "privacy": "public",
-      "views": 140,
+      "views": 173,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/dGZxx4NwstA"
@@ -16570,7 +16576,7 @@
       "hook": "In Sicily, grass snakes keep losing their tails.",
       "published_at": "2026-12-10T08:00:06Z",
       "privacy": "public",
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/53cj4FqQvKQ"
@@ -16810,7 +16816,7 @@
       "hook": "The five longest stays on the Moon. The first landing doesn't even make the list.",
       "published_at": "2026-12-09T04:00:13Z",
       "privacy": "public",
-      "views": 73,
+      "views": 79,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/SvTsF6_b4Xg"
@@ -17610,7 +17616,7 @@
       "hook": "Lions killed 19 cows in one study. Not one had eyes painted on its rear.",
       "published_at": "2026-12-06T21:20:36Z",
       "privacy": "public",
-      "views": 17,
+      "views": 19,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/JgCOcZ-b3IY",
@@ -17946,7 +17952,7 @@
       "hook": "In Japan's rice fields, a turtle can end up as an insect's dinner.",
       "published_at": "2026-12-09T01:10:29Z",
       "privacy": "public",
-      "views": 152,
+      "views": 203,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/NAclJpbhQhs"
@@ -17994,7 +18000,7 @@
       "hook": "The earwig is one of the insect world's best mothers. It ends badly for her.",
       "published_at": "2026-12-09T03:00:20Z",
       "privacy": "public",
-      "views": 189,
+      "views": 235,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/EwPit__RJQc"
@@ -18018,7 +18024,7 @@
       "hook": "This hunter doesn't kill all of its prey. It keeps some alive for later.",
       "published_at": "2026-12-09T04:30:31Z",
       "privacy": "public",
-      "views": 172,
+      "views": 211,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/4VhoMlsP6og"
@@ -18162,8 +18168,8 @@
       "hook": "These five-pound animals go to war, and the leaders barely fight.",
       "published_at": "2026-12-10T05:50:05Z",
       "privacy": "public",
-      "views": 76,
-      "likes": 3,
+      "views": 124,
+      "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/Ew47bIvYItc"
     },
@@ -18186,7 +18192,7 @@
       "hook": "Blue whales sing across the ocean. Their one predator hears almost nothing.",
       "published_at": "2026-12-10T06:30:23Z",
       "privacy": "public",
-      "views": 241,
+      "views": 277,
       "likes": 4,
       "comments": 2,
       "url": "https://youtube.com/shorts/B3wJYfjv-V4"
@@ -18210,7 +18216,7 @@
       "hook": "This chick can't fly. It jumps off the cliff anyway.",
       "published_at": "2026-12-10T06:50:06Z",
       "privacy": "public",
-      "views": 110,
+      "views": 116,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/y7l2MLCNOHc"
@@ -18242,6 +18248,30 @@
       "avg_view_percent": 51.3,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "-4sCL-nt2-o": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "A Stork Flew Home With a 30-Inch Spear Through Its Neck",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "In 1822, a stork landed in Germany with a spear through its neck.",
+      "published_at": "2026-12-10T15:30:14Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/-4sCL-nt2-o"
     },
     "91RksZPLfHU": {
       "upload_status": "processed",
