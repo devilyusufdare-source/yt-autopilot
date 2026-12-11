@@ -1,28 +1,21 @@
 {
-  "updated_at": "2026-12-11T04:25:02+00:00",
+  "updated_at": "2026-12-11T05:27:55+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 124,
-    "channel_views": 188011,
-    "video_count": 655
+    "channel_views": 188670,
+    "video_count": 657
   },
   "diagnosis": {
-    "not_public": [
-      "https://youtube.com/shorts/9tygHAH1eug",
-      "https://youtube.com/shorts/MoVL5W7L0Ks"
-    ],
+    "not_public": [],
     "made_for_kids": [],
-    "not_processed": [
-      "https://youtube.com/shorts/MoVL5W7L0Ks"
-    ],
+    "not_processed": [],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": [
-      "https://youtube.com/shorts/MoVL5W7L0Ks"
-    ]
+    "sd_only": []
   },
   "retention": {
     "videos_with_data": 621,
@@ -94,7 +87,7 @@
   },
   "retention_note": null,
   "total_videos": 655,
-  "total_views": 188579,
+  "total_views": 188614,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -140,7 +133,7 @@
   "by_style": {
     "classic": {
       "videos": 639,
-      "avg_views": 284,
+      "avg_views": 285,
       "over_1500": 3
     },
     "punch": {
@@ -11877,7 +11870,7 @@
       "hook": "In a few deserts, the sand itself starts to sing.",
       "published_at": "2026-12-10T02:40:33Z",
       "privacy": "public",
-      "views": 62,
+      "views": 61,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/SfZ2O-qlHno"
@@ -14613,7 +14606,7 @@
       "hook": "Some female frogs escape a male's grip by doing nothing.",
       "published_at": "2026-12-05T00:00:19Z",
       "privacy": "public",
-      "views": 314,
+      "views": 316,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/HD2YPg2RcVY",
@@ -17005,7 +16998,7 @@
       "hook": "After her crime, this bird makes the sound of a killer.",
       "published_at": "2026-12-03T16:30:18Z",
       "privacy": "public",
-      "views": 158,
+      "views": 159,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/lRQHlGkhBCM",
@@ -18225,7 +18218,7 @@
       "hook": "These five-pound animals go to war, and the leaders barely fight.",
       "published_at": "2026-12-10T05:50:05Z",
       "privacy": "public",
-      "views": 232,
+      "views": 235,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/Ew47bIvYItc"
@@ -18403,22 +18396,22 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "For years, these chimps and gorillas met in peace. Some even ate together.",
-      "published_at": "2026-12-11T04:23:16Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
+      "published_at": "2026-12-11T04:50:16Z",
+      "privacy": "public",
+      "views": 26,
+      "likes": 1,
       "comments": 0,
       "url": "https://youtube.com/shorts/9tygHAH1eug"
     },
     "MoVL5W7L0Ks": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT30S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -18427,9 +18420,9 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "On some tropical islands, seabirds nest in a tree that can kill them.",
-      "published_at": "2026-12-11T04:24:51Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-11T05:10:31Z",
+      "privacy": "public",
+      "views": 4,
       "likes": 0,
       "comments": 0,
       "url": "https://youtube.com/shorts/MoVL5W7L0Ks"
