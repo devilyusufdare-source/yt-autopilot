@@ -1,27 +1,28 @@
 {
-  "updated_at": "2026-12-11T07:08:50+00:00",
+  "updated_at": "2026-12-11T07:51:35+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 124,
     "channel_views": 188670,
-    "video_count": 659
+    "video_count": 660
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/A-kkRz6bWSY",
-      "https://youtube.com/shorts/7FZga5pb08w"
+      "https://youtube.com/shorts/7FZga5pb08w",
+      "https://youtube.com/shorts/UinczK6H16Y",
+      "https://youtube.com/shorts/SRbUElT2kzk"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/7FZga5pb08w"
+      "https://youtube.com/shorts/UinczK6H16Y"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/7FZga5pb08w"
+      "https://youtube.com/shorts/UinczK6H16Y"
     ]
   },
   "retention": {
@@ -93,8 +94,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 659,
-  "total_views": 188870,
+  "total_videos": 661,
+  "total_views": 188975,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -107,8 +108,8 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 519,
-      "avg_views": 312,
+      "videos": 520,
+      "avg_views": 311,
       "best_views": 1507
     },
     "human body": {
@@ -117,8 +118,8 @@
       "best_views": 1384
     },
     "history": {
-      "videos": 23,
-      "avg_views": 91,
+      "videos": 24,
+      "avg_views": 88,
       "best_views": 1115
     },
     "space": {
@@ -139,8 +140,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 643,
-      "avg_views": 283,
+      "videos": 645,
+      "avg_views": 282,
       "over_1500": 3
     },
     "punch": {
@@ -151,8 +152,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 573,
-      "avg_views": 263
+      "videos": 575,
+      "avg_views": 262
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -11877,7 +11878,7 @@
       "hook": "In a few deserts, the sand itself starts to sing.",
       "published_at": "2026-12-10T02:40:33Z",
       "privacy": "public",
-      "views": 62,
+      "views": 66,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/SfZ2O-qlHno"
@@ -16237,7 +16238,7 @@
       "hook": "The gentlest ape on Earth. Five of them turned on one male.",
       "published_at": "2026-11-29T19:40:19Z",
       "privacy": "public",
-      "views": 209,
+      "views": 211,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/Bk5aUYJHBrQ",
@@ -16557,7 +16558,7 @@
       "hook": "A viper that lives in the desert was caught eating fish.",
       "published_at": "2026-12-10T07:20:19Z",
       "privacy": "public",
-      "views": 307,
+      "views": 308,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/XC8MVhu0MIc"
@@ -16581,7 +16582,7 @@
       "hook": "A sawfish's saw can feel fish it can't see.",
       "published_at": "2026-12-10T07:40:07Z",
       "privacy": "public",
-      "views": 184,
+      "views": 185,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/dGZxx4NwstA"
@@ -16681,7 +16682,7 @@
       "hook": "This half-inch fish is as loud as a jet.",
       "published_at": "2026-12-10T09:10:16Z",
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/z8j0IdTYSz0"
@@ -16845,7 +16846,7 @@
       "hook": "The five longest stays on the Moon. The first landing doesn't even make the list.",
       "published_at": "2026-12-09T04:00:13Z",
       "privacy": "public",
-      "views": 90,
+      "views": 91,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/SvTsF6_b4Xg",
@@ -18371,22 +18372,22 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Coyotes were killing their sheep. So ranchers hired a llama.",
-      "published_at": "2026-12-11T07:07:06Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-11T07:30:09Z",
+      "privacy": "public",
+      "views": 6,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/A-kkRz6bWSY"
     },
     "7FZga5pb08w": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT31S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -18401,6 +18402,30 @@
       "likes": 0,
       "comments": 0,
       "url": "https://youtube.com/shorts/7FZga5pb08w"
+    },
+    "UinczK6H16Y": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Sweden Builds a Giant Straw Goat Every Christmas. It Keeps Burning",
+      "topic": "history",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Every Christmas, a Swedish town builds a giant straw goat. And people keep burning it down.",
+      "published_at": "2026-12-11T07:51:24Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/UinczK6H16Y"
     },
     "91RksZPLfHU": {
       "upload_status": "processed",
@@ -18458,6 +18483,30 @@
       "shares": 0,
       "subscribers_gained": 0
     },
+    "SRbUElT2kzk": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT29S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "A Python Swallows Its Prey Whole. The Skeleton Never Comes Out",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "A python swallows animals whole. So where do all the bones go?",
+      "published_at": "2026-12-11T07:49:39Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/SRbUElT2kzk"
+    },
     "9tygHAH1eug": {
       "upload_status": "processed",
       "rejection_reason": null,
@@ -18477,8 +18526,8 @@
       "hook": "For years, these chimps and gorillas met in peace. Some even ate together.",
       "published_at": "2026-12-11T04:50:16Z",
       "privacy": "public",
-      "views": 210,
-      "likes": 4,
+      "views": 246,
+      "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/9tygHAH1eug"
     },
@@ -18501,7 +18550,7 @@
       "hook": "On some tropical islands, seabirds nest in a tree that can kill them.",
       "published_at": "2026-12-11T05:10:31Z",
       "privacy": "public",
-      "views": 55,
+      "views": 86,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/MoVL5W7L0Ks"
@@ -18525,8 +18574,8 @@
       "hook": "In the Amazon, a harmless-looking plant stem is full of tiny open jaws.",
       "published_at": "2026-12-11T06:40:19Z",
       "privacy": "public",
-      "views": 9,
-      "likes": 0,
+      "views": 31,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/O9rPqE8uuFA"
     },
