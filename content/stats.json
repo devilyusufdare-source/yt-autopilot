@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-11T08:35:15+00:00",
+  "updated_at": "2026-12-11T09:09:49+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 124,
     "channel_views": 188670,
-    "video_count": 662
+    "video_count": 664
   },
   "diagnosis": {
     "not_public": [
       "https://youtube.com/shorts/srFr044vUxU",
-      "https://youtube.com/shorts/UinczK6H16Y",
-      "https://youtube.com/shorts/y57Uqs7oBG4"
+      "https://youtube.com/shorts/lIcwWv1B6IM",
+      "https://youtube.com/shorts/vFq842-WCqM"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/srFr044vUxU"
+      "https://youtube.com/shorts/vFq842-WCqM"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/srFr044vUxU"
+      "https://youtube.com/shorts/vFq842-WCqM"
     ]
   },
   "retention": {
@@ -94,8 +94,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 663,
-  "total_views": 189667,
+  "total_videos": 665,
+  "total_views": 189579,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -108,8 +108,8 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 521,
-      "avg_views": 312,
+      "videos": 523,
+      "avg_views": 311,
       "best_views": 1507
     },
     "human body": {
@@ -140,8 +140,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 647,
-      "avg_views": 283,
+      "videos": 649,
+      "avg_views": 282,
       "over_1500": 3
     },
     "punch": {
@@ -152,8 +152,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 577,
-      "avg_views": 262
+      "videos": 579,
+      "avg_views": 261
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -5718,7 +5718,7 @@
       "hook": "This newt can kill almost anything that swallows it. Except one snake.",
       "published_at": "2026-11-16T03:10:04Z",
       "privacy": "public",
-      "views": 109,
+      "views": 111,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/s-Oargwa64E",
@@ -12990,7 +12990,7 @@
       "hook": "You top out around 20,000 hertz. Bats don't even win this one.",
       "published_at": "2026-12-05T01:20:29Z",
       "privacy": "public",
-      "views": 264,
+      "views": 265,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/0t_bs7KQ8QY",
@@ -16434,7 +16434,7 @@
       "hook": "Monkeys that survived a deadly outbreak turned into germaphobes.",
       "published_at": "2026-12-09T08:30:21Z",
       "privacy": "public",
-      "views": 256,
+      "views": 260,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/gKAad0J_iOY"
@@ -16458,7 +16458,7 @@
       "hook": "These cute monkeys turn into hunters when the fruit runs out.",
       "published_at": "2026-12-09T13:30:05Z",
       "privacy": "public",
-      "views": 262,
+      "views": 264,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/7QF14vTBANU"
@@ -16534,7 +16534,7 @@
       "hook": "A trout's stomach held nineteen animals covered in fur.",
       "published_at": "2026-12-10T02:15:24Z",
       "privacy": "public",
-      "views": 161,
+      "views": 162,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Kn--DVv4ukc"
@@ -16606,7 +16606,7 @@
       "hook": "In Sicily, grass snakes keep losing their tails.",
       "published_at": "2026-12-10T08:00:06Z",
       "privacy": "public",
-      "views": 5,
+      "views": 8,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/53cj4FqQvKQ"
@@ -17744,14 +17744,14 @@
       "subscribers_gained": 0
     },
     "srFr044vUxU": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT43S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -18178,7 +18178,7 @@
       "hook": "This little yellow fish can empty an aquarium without biting anyone.",
       "published_at": "2026-12-09T08:10:38Z",
       "privacy": "public",
-      "views": 220,
+      "views": 221,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/UuMbbqpomzE"
@@ -18226,7 +18226,7 @@
       "hook": "Scientists played a crying baby to crocodiles. The water started moving.",
       "published_at": "2026-12-10T05:30:18Z",
       "privacy": "public",
-      "views": 287,
+      "views": 288,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/jr5vkTmpU-w"
@@ -18250,7 +18250,7 @@
       "hook": "These five-pound animals go to war, and the leaders barely fight.",
       "published_at": "2026-12-10T05:50:05Z",
       "privacy": "public",
-      "views": 234,
+      "views": 237,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/Ew47bIvYItc"
@@ -18275,7 +18275,7 @@
       "published_at": "2026-12-10T06:30:23Z",
       "privacy": "public",
       "views": 284,
-      "likes": 5,
+      "likes": 6,
       "comments": 2,
       "url": "https://youtube.com/shorts/B3wJYfjv-V4"
     },
@@ -18374,7 +18374,7 @@
       "hook": "A photographer in Minnesota saw one duck leading seventy-six ducklings.",
       "published_at": "2026-12-11T07:00:34Z",
       "privacy": "public",
-      "views": 245,
+      "views": 280,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/1hYfECwwbuQ"
@@ -18444,11 +18444,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Every Christmas, a Swedish town builds a giant straw goat. And people keep burning it down.",
-      "published_at": "2026-12-11T07:51:24Z",
-      "privacy": "private",
+      "published_at": "2026-12-11T08:40:26Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/UinczK6H16Y"
     },
     "91RksZPLfHU": {
@@ -18526,7 +18526,7 @@
       "hook": "A python swallows animals whole. So where do all the bones go?",
       "published_at": "2026-12-11T08:20:16Z",
       "privacy": "public",
-      "views": 2,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/SRbUElT2kzk"
@@ -18550,8 +18550,8 @@
       "hook": "For years, these chimps and gorillas met in peace. Some even ate together.",
       "published_at": "2026-12-11T04:50:16Z",
       "privacy": "public",
-      "views": 246,
-      "likes": 5,
+      "views": 283,
+      "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/9tygHAH1eug"
     },
@@ -18572,12 +18572,60 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "This starfish is covered in venomous spines. And it runs away from a snail.",
-      "published_at": "2026-12-11T08:32:57Z",
+      "published_at": "2026-12-11T09:00:33Z",
+      "privacy": "public",
+      "views": 2,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/y57Uqs7oBG4"
+    },
+    "lIcwWv1B6IM": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT27S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "This Fish Can Carry a Worm as Heavy as Itself",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This little fish can carry a worm that weighs as much as it does.",
+      "published_at": "2026-12-11T09:08:09Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/y57Uqs7oBG4"
+      "url": "https://youtube.com/shorts/lIcwWv1B6IM"
+    },
+    "vFq842-WCqM": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "A Jaguar Turned Up on an Island. Old Photos Showed How Far It Swam",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "A camera caught a jaguar on an island. So how did it get there?",
+      "published_at": "2026-12-11T09:09:38Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/vFq842-WCqM"
     },
     "MoVL5W7L0Ks": {
       "upload_status": "processed",
@@ -18622,8 +18670,8 @@
       "hook": "In the Amazon, a harmless-looking plant stem is full of tiny open jaws.",
       "published_at": "2026-12-11T06:40:19Z",
       "privacy": "public",
-      "views": 194,
-      "likes": 2,
+      "views": 12,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/O9rPqE8uuFA"
     },
