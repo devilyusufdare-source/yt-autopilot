@@ -1,23 +1,27 @@
 {
-  "updated_at": "2026-12-11T15:46:28+00:00",
+  "updated_at": "2026-12-11T18:45:15+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 35,
     "channel_views": 44836,
-    "video_count": 225
+    "video_count": 226
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/QZo5Tkf4ZiI"
+      "https://youtube.com/shorts/45-XR9zr7PE"
     ],
     "made_for_kids": [],
-    "not_processed": [],
+    "not_processed": [
+      "https://youtube.com/shorts/45-XR9zr7PE"
+    ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": []
+    "sd_only": [
+      "https://youtube.com/shorts/45-XR9zr7PE"
+    ]
   },
   "retention": {
     "videos_with_data": 209,
@@ -86,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 226,
-  "total_views": 45357,
+  "total_videos": 227,
+  "total_views": 45582,
   "by_topic": {
     "earth": {
       "videos": 20,
@@ -105,13 +109,13 @@
       "best_views": 1014
     },
     "animals": {
-      "videos": 46,
-      "avg_views": 405,
+      "videos": 47,
+      "avg_views": 399,
       "best_views": 1429
     },
     "body": {
       "videos": 62,
-      "avg_views": 166,
+      "avg_views": 168,
       "best_views": 983
     },
     "technology": {
@@ -122,14 +126,14 @@
   },
   "by_style": {
     "classic": {
-      "videos": 226,
+      "videos": 227,
       "avg_views": 201,
       "over_1500": 0
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 225,
+      "videos": 226,
       "avg_views": 197
     },
     "en-US-EricNeural": {
@@ -1171,7 +1175,7 @@
       "hook": "What if one fish was added to Africa's biggest lake? Hundreds of species disappeared.",
       "published_at": "2026-11-02T19:30:30Z",
       "privacy": "public",
-      "views": 112,
+      "views": 114,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/V1bjB6HEpF8",
@@ -6155,7 +6159,7 @@
       "hook": "What if a wild orca swam right up to you? History is on your side.",
       "published_at": "2026-12-09T01:30:21Z",
       "privacy": "public",
-      "views": 998,
+      "views": 1004,
       "likes": 14,
       "comments": 2,
       "url": "https://youtube.com/shorts/dK9q_ggXUUQ",
@@ -6255,7 +6259,7 @@
       "hook": "What if a polar bear stalked you? Playing dead is the worst thing you could do.",
       "published_at": "2026-12-10T02:40:31Z",
       "privacy": "public",
-      "views": 196,
+      "views": 200,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/08cOKmf8Wrw"
@@ -6307,10 +6311,34 @@
       "hook": "What if a black mamba bit you? It's named for a color you'd only see up close.",
       "published_at": "2026-12-10T08:50:23Z",
       "privacy": "public",
-      "views": 45,
+      "views": 49,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/w4cM9KzvN30"
+    },
+    "45-XR9zr7PE": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If You Got Too Close to a Bison?",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if you walked up to a bison for a photo? It looks calm. That's the trap.",
+      "published_at": "2026-12-11T18:45:11Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/45-XR9zr7PE"
     },
     "rotkayuEDsA": {
       "upload_status": "processed",
@@ -6355,8 +6383,8 @@
       "hook": "What if a cat bit your hand? The tiny hole is the dangerous part.",
       "published_at": "2026-12-10T15:20:19Z",
       "privacy": "public",
-      "views": 344,
-      "likes": 11,
+      "views": 362,
+      "likes": 10,
       "comments": 1,
       "url": "https://youtube.com/shorts/g0P-857nIGo"
     },
@@ -6379,8 +6407,8 @@
       "hook": "What if an ostrich attacked you? You can't outrun it, and the beak isn't the problem.",
       "published_at": "2026-12-10T17:50:35Z",
       "privacy": "public",
-      "views": 154,
-      "likes": 0,
+      "views": 200,
+      "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/8Os8_1KpcV8"
     },
@@ -6403,7 +6431,7 @@
       "hook": "What if an alligator grabbed you? Your first instinct is the wrong one.",
       "published_at": "2026-12-11T05:20:02Z",
       "privacy": "public",
-      "views": 75,
+      "views": 99,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/T6fTn3_yp40"
@@ -6427,8 +6455,8 @@
       "hook": "What if you never pulled out a splinter? Your body would go to war.",
       "published_at": "2026-12-11T05:40:36Z",
       "privacy": "public",
-      "views": 548,
-      "likes": 3,
+      "views": 648,
+      "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/pSpUkj5RqvE"
     },
@@ -6451,7 +6479,7 @@
       "hook": "What if a brown recluse bit you? You probably wouldn't notice.",
       "published_at": "2026-12-11T10:10:04Z",
       "privacy": "public",
-      "views": 48,
+      "views": 49,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/BDC6odmrgTU"
@@ -6473,11 +6501,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if a black bear came into your tent? Playing dead is the wrong move.",
-      "published_at": "2026-12-11T15:44:44Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-11T16:30:28Z",
+      "privacy": "public",
+      "views": 20,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/QZo5Tkf4ZiI"
     }
   }
