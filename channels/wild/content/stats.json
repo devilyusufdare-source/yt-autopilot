@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T15:44:48+00:00",
+  "updated_at": "2026-12-11T15:46:28+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
@@ -13,15 +13,11 @@
       "https://youtube.com/shorts/QZo5Tkf4ZiI"
     ],
     "made_for_kids": [],
-    "not_processed": [
-      "https://youtube.com/shorts/QZo5Tkf4ZiI"
-    ],
+    "not_processed": [],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": [
-      "https://youtube.com/shorts/QZo5Tkf4ZiI"
-    ]
+    "sd_only": []
   },
   "retention": {
     "videos_with_data": 209,
@@ -91,7 +87,7 @@
   },
   "retention_note": null,
   "total_videos": 226,
-  "total_views": 45327,
+  "total_views": 45357,
   "by_topic": {
     "earth": {
       "videos": 20,
@@ -151,7 +147,7 @@
     {
       "title": "What If a Silverback Gorilla Charged You?",
       "topic": "animals",
-      "views": 1421,
+      "views": 1427,
       "hook": "What if a silverback gorilla charged you? Running is the worst thing you could do."
     },
     {
@@ -5767,7 +5763,7 @@
       "hook": "What if you ate a death cap mushroom? The scariest part is how good you'd feel.",
       "published_at": "2026-12-05T21:00:31Z",
       "privacy": "public",
-      "views": 224,
+      "views": 225,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/nzwX6f0htMw",
@@ -5851,7 +5847,7 @@
       "hook": "What if you ate a slice of moldy bread? The fuzzy spot is the smallest part.",
       "published_at": "2026-12-06T21:00:23Z",
       "privacy": "public",
-      "views": 949,
+      "views": 950,
       "likes": 5,
       "comments": 2,
       "url": "https://youtube.com/shorts/ehaDMNqL82Y",
@@ -6159,7 +6155,7 @@
       "hook": "What if a wild orca swam right up to you? History is on your side.",
       "published_at": "2026-12-09T01:30:21Z",
       "privacy": "public",
-      "views": 1000,
+      "views": 998,
       "likes": 14,
       "comments": 2,
       "url": "https://youtube.com/shorts/dK9q_ggXUUQ",
@@ -6235,7 +6231,7 @@
       "hook": "What if a silverback gorilla charged you? Running is the worst thing you could do.",
       "published_at": "2026-12-10T02:15:37Z",
       "privacy": "public",
-      "views": 1421,
+      "views": 1427,
       "likes": 27,
       "comments": 1,
       "url": "https://youtube.com/shorts/9qtG2HHWedQ"
@@ -6259,7 +6255,7 @@
       "hook": "What if a polar bear stalked you? Playing dead is the worst thing you could do.",
       "published_at": "2026-12-10T02:40:31Z",
       "privacy": "public",
-      "views": 194,
+      "views": 196,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/08cOKmf8Wrw"
@@ -6311,7 +6307,7 @@
       "hook": "What if a black mamba bit you? It's named for a color you'd only see up close.",
       "published_at": "2026-12-10T08:50:23Z",
       "privacy": "public",
-      "views": 44,
+      "views": 45,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/w4cM9KzvN30"
@@ -6359,7 +6355,7 @@
       "hook": "What if a cat bit your hand? The tiny hole is the dangerous part.",
       "published_at": "2026-12-10T15:20:19Z",
       "privacy": "public",
-      "views": 342,
+      "views": 344,
       "likes": 11,
       "comments": 1,
       "url": "https://youtube.com/shorts/g0P-857nIGo"
@@ -6383,7 +6379,7 @@
       "hook": "What if an ostrich attacked you? You can't outrun it, and the beak isn't the problem.",
       "published_at": "2026-12-10T17:50:35Z",
       "privacy": "public",
-      "views": 152,
+      "views": 154,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/8Os8_1KpcV8"
@@ -6407,7 +6403,7 @@
       "hook": "What if an alligator grabbed you? Your first instinct is the wrong one.",
       "published_at": "2026-12-11T05:20:02Z",
       "privacy": "public",
-      "views": 58,
+      "views": 75,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/T6fTn3_yp40"
@@ -6461,14 +6457,14 @@
       "url": "https://youtube.com/shorts/BDC6odmrgTU"
     },
     "QZo5Tkf4ZiI": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT34S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
