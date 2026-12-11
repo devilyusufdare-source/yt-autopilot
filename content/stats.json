@@ -1,21 +1,27 @@
 {
-  "updated_at": "2026-12-11T15:46:27+00:00",
+  "updated_at": "2026-12-11T16:34:41+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 124,
-    "channel_views": 188670,
+    "channel_views": 190295,
     "video_count": 671
   },
   "diagnosis": {
-    "not_public": [],
+    "not_public": [
+      "https://youtube.com/shorts/bHcIchCdtcs"
+    ],
     "made_for_kids": [],
-    "not_processed": [],
+    "not_processed": [
+      "https://youtube.com/shorts/bHcIchCdtcs"
+    ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": []
+    "sd_only": [
+      "https://youtube.com/shorts/bHcIchCdtcs"
+    ]
   },
   "retention": {
     "videos_with_data": 621,
@@ -86,8 +92,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 669,
-  "total_views": 191145,
+  "total_videos": 670,
+  "total_views": 191152,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -100,8 +106,8 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 527,
-      "avg_views": 311,
+      "videos": 528,
+      "avg_views": 310,
       "best_views": 1507
     },
     "human body": {
@@ -132,7 +138,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 653,
+      "videos": 654,
       "avg_views": 282,
       "over_1500": 3
     },
@@ -144,7 +150,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 583,
+      "videos": 584,
       "avg_views": 262
     },
     "en-US-BrianNeural": {
@@ -16574,7 +16580,7 @@
       "hook": "A sawfish's saw can feel fish it can't see.",
       "published_at": "2026-12-10T07:40:07Z",
       "privacy": "public",
-      "views": 188,
+      "views": 189,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/dGZxx4NwstA"
@@ -16598,7 +16604,7 @@
       "hook": "In Sicily, grass snakes keep losing their tails.",
       "published_at": "2026-12-10T08:00:06Z",
       "privacy": "public",
-      "views": 8,
+      "views": 9,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/53cj4FqQvKQ"
@@ -16674,7 +16680,7 @@
       "hook": "This half-inch fish is as loud as a jet.",
       "published_at": "2026-12-10T09:10:16Z",
       "privacy": "public",
-      "views": 6,
+      "views": 7,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/z8j0IdTYSz0"
@@ -16698,9 +16704,9 @@
       "hook": "A hurricane made these monkeys nicer. It saved their lives.",
       "published_at": "2026-12-11T13:30:13Z",
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/J7sdE1VM6X0"
     },
     "nJPNEKD7ztE": {
@@ -16730,6 +16736,30 @@
       "avg_view_percent": 68.2,
       "shares": 0,
       "subscribers_gained": 1
+    },
+    "bHcIchCdtcs": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Lizards Are Vanishing From Islands No Snake Should Be Able to Reach",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Off Ibiza, lizards are vanishing from islands no snake can reach.",
+      "published_at": "2026-12-11T16:34:30Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/bHcIchCdtcs"
     },
     "OmcEi3oZKz8": {
       "upload_status": "processed",
@@ -18566,7 +18596,7 @@
       "hook": "For years, these chimps and gorillas met in peace. Some even ate together.",
       "published_at": "2026-12-11T04:50:16Z",
       "privacy": "public",
-      "views": 310,
+      "views": 313,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/9tygHAH1eug"
