@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-11T07:51:35+00:00",
+  "updated_at": "2026-12-11T08:35:15+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 124,
     "channel_views": 188670,
-    "video_count": 660
+    "video_count": 662
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/7FZga5pb08w",
+      "https://youtube.com/shorts/srFr044vUxU",
       "https://youtube.com/shorts/UinczK6H16Y",
-      "https://youtube.com/shorts/SRbUElT2kzk"
+      "https://youtube.com/shorts/y57Uqs7oBG4"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/UinczK6H16Y"
+      "https://youtube.com/shorts/srFr044vUxU"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/UinczK6H16Y"
+      "https://youtube.com/shorts/srFr044vUxU"
     ]
   },
   "retention": {
@@ -94,8 +94,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 661,
-  "total_views": 188975,
+  "total_videos": 663,
+  "total_views": 189667,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -108,8 +108,8 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 520,
-      "avg_views": 311,
+      "videos": 521,
+      "avg_views": 312,
       "best_views": 1507
     },
     "human body": {
@@ -118,8 +118,8 @@
       "best_views": 1384
     },
     "history": {
-      "videos": 24,
-      "avg_views": 88,
+      "videos": 25,
+      "avg_views": 84,
       "best_views": 1115
     },
     "space": {
@@ -140,8 +140,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 645,
-      "avg_views": 282,
+      "videos": 647,
+      "avg_views": 283,
       "over_1500": 3
     },
     "punch": {
@@ -152,7 +152,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 575,
+      "videos": 577,
       "avg_views": 262
     },
     "en-US-BrianNeural": {
@@ -16434,7 +16434,7 @@
       "hook": "Monkeys that survived a deadly outbreak turned into germaphobes.",
       "published_at": "2026-12-09T08:30:21Z",
       "privacy": "public",
-      "views": 254,
+      "views": 256,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/gKAad0J_iOY"
@@ -17743,6 +17743,30 @@
       "shares": 0,
       "subscribers_gained": 0
     },
+    "srFr044vUxU": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "The 5 Tallest Churches on Earth, Ranked (#1 Took 144 Years)",
+      "topic": "history",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "The five tallest churches on Earth. Number one was started in 1882 and only topped out this year.",
+      "published_at": "2026-12-11T08:35:04Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/srFr044vUxU"
+    },
     "TxValGbuqZU": {
       "upload_status": "processed",
       "rejection_reason": null,
@@ -18178,7 +18202,7 @@
       "hook": "On one Australian island, many of the snakes have no eyes.",
       "published_at": "2026-12-10T04:00:39Z",
       "privacy": "public",
-      "views": 224,
+      "views": 225,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/jUJ-XOVaNSw"
@@ -18350,8 +18374,8 @@
       "hook": "A photographer in Minnesota saw one duck leading seventy-six ducklings.",
       "published_at": "2026-12-11T07:00:34Z",
       "privacy": "public",
-      "views": 2,
-      "likes": 0,
+      "views": 245,
+      "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/1hYfECwwbuQ"
     },
@@ -18396,22 +18420,22 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "On a beach in Oregon, something like a flower was swallowing a bird.",
-      "published_at": "2026-12-11T07:08:41Z",
-      "privacy": "private",
+      "published_at": "2026-12-11T08:00:20Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/7FZga5pb08w"
     },
     "UinczK6H16Y": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT36S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -18500,11 +18524,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "A python swallows animals whole. So where do all the bones go?",
-      "published_at": "2026-12-11T07:49:39Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-11T08:20:16Z",
+      "privacy": "public",
+      "views": 2,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/SRbUElT2kzk"
     },
     "9tygHAH1eug": {
@@ -18531,6 +18555,30 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/9tygHAH1eug"
     },
+    "y57Uqs7oBG4": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT29S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "A Starfish Covered in Venomous Spines Runs From a Snail",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This starfish is covered in venomous spines. And it runs away from a snail.",
+      "published_at": "2026-12-11T08:32:57Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/y57Uqs7oBG4"
+    },
     "MoVL5W7L0Ks": {
       "upload_status": "processed",
       "rejection_reason": null,
@@ -18550,8 +18598,8 @@
       "hook": "On some tropical islands, seabirds nest in a tree that can kill them.",
       "published_at": "2026-12-11T05:10:31Z",
       "privacy": "public",
-      "views": 86,
-      "likes": 0,
+      "views": 367,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/MoVL5W7L0Ks"
     },
@@ -18574,8 +18622,8 @@
       "hook": "In the Amazon, a harmless-looking plant stem is full of tiny open jaws.",
       "published_at": "2026-12-11T06:40:19Z",
       "privacy": "public",
-      "views": 31,
-      "likes": 1,
+      "views": 194,
+      "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/O9rPqE8uuFA"
     },
