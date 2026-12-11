@@ -1,44 +1,45 @@
 {
-  "updated_at": "2026-12-10T17:22:51+00:00",
+  "updated_at": "2026-12-11T04:52:44+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
-    "subscribers": 33,
-    "channel_views": 41584,
-    "video_count": 221
+    "subscribers": 35,
+    "channel_views": 44113,
+    "video_count": 222
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/8Os8_1KpcV8"
+      "https://youtube.com/shorts/T6fTn3_yp40",
+      "https://youtube.com/shorts/pSpUkj5RqvE"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/8Os8_1KpcV8"
+      "https://youtube.com/shorts/pSpUkj5RqvE"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/8Os8_1KpcV8"
+      "https://youtube.com/shorts/pSpUkj5RqvE"
     ]
   },
   "retention": {
-    "videos_with_data": 204,
-    "avg_view_percent": 54.7,
+    "videos_with_data": 209,
+    "avg_view_percent": 54.4,
     "by_topic": {
       "earth": 59.7,
       "space": 55.8,
-      "society": 52.1,
-      "animals": 51.9,
-      "body": 48.2,
-      "technology": 69.6
+      "society": 51.8,
+      "animals": 51.4,
+      "body": 48.1,
+      "technology": 67.7
     },
     "best": [
       {
         "title": "What If Your Heart Ran on Plutonium? In the 1970s, Thousands Did",
         "avg_view_percent": 471.5,
-        "views": 26
+        "views": 27
       },
       {
         "title": "What If You Lived Inside a Cave on the Moon?",
@@ -73,6 +74,11 @@
         "views": 5
       },
       {
+        "title": "What If One Spade Could Switch Off a Country's Internet? In 2011 It Did",
+        "avg_view_percent": 11.8,
+        "views": 2
+      },
+      {
         "title": "What If Earth Were 5% Closer to the Sun? The Oceans Would Leak Into Space",
         "avg_view_percent": 13.6,
         "views": 5
@@ -81,17 +87,12 @@
         "title": "What If You Swam in a Pool on the Moon? You Could Leap Like a Dolphin",
         "avg_view_percent": 13.7,
         "views": 7
-      },
-      {
-        "title": "What If a Computer Said Five Nukes Were Coming? In 1983 One Did",
-        "avg_view_percent": 14.0,
-        "views": 8
       }
     ]
   },
   "retention_note": null,
-  "total_videos": 222,
-  "total_views": 43837,
+  "total_videos": 224,
+  "total_views": 44266,
   "by_topic": {
     "earth": {
       "videos": 20,
@@ -105,16 +106,16 @@
     },
     "society": {
       "videos": 18,
-      "avg_views": 119,
+      "avg_views": 120,
       "best_views": 1014
     },
     "animals": {
-      "videos": 43,
-      "avg_views": 418,
+      "videos": 44,
+      "avg_views": 414,
       "best_views": 1429
     },
     "body": {
-      "videos": 61,
+      "videos": 62,
       "avg_views": 155,
       "best_views": 983
     },
@@ -126,14 +127,14 @@
   },
   "by_style": {
     "classic": {
-      "videos": 222,
-      "avg_views": 197,
+      "videos": 224,
+      "avg_views": 198,
       "over_1500": 0
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 221,
+      "videos": 223,
       "avg_views": 194
     },
     "en-US-EricNeural": {
@@ -151,7 +152,7 @@
     {
       "title": "What If a Silverback Gorilla Charged You?",
       "topic": "animals",
-      "views": 1333,
+      "views": 1390,
       "hook": "What if a silverback gorilla charged you? Running is the worst thing you could do."
     },
     {
@@ -187,7 +188,7 @@
     {
       "title": "What If an Elephant Charged You?",
       "topic": "animals",
-      "views": 1096,
+      "views": 1095,
       "hook": "What if an elephant charged at you? The loud one is usually not the one to fear."
     },
     {
@@ -1012,7 +1013,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/ZUqekDSPv74",
       "avg_view_seconds": 29.0,
-      "avg_view_percent": 79.1,
+      "avg_view_percent": 78.9,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -1427,7 +1428,7 @@
       "hook": "What if you had a chimpanzee's muscles? You'd be stronger. Just not the way the internet says.",
       "published_at": "2026-11-12T08:10:36Z",
       "privacy": "public",
-      "views": 66,
+      "views": 67,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/tT9xVmnTaBE",
@@ -1683,8 +1684,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/T2X67q3FBNE",
-      "avg_view_seconds": 41.0,
-      "avg_view_percent": 102.0,
+      "avg_view_seconds": 40.0,
+      "avg_view_percent": 99.3,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -3279,8 +3280,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/rohSocsXH2M",
-      "avg_view_seconds": 7.0,
-      "avg_view_percent": 17.0,
+      "avg_view_seconds": 5.0,
+      "avg_view_percent": 11.8,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4227,7 +4228,7 @@
       "hook": "What if Earth's magnetic field disappeared? Not the movie version. The real one is stranger.",
       "published_at": "2026-11-17T11:40:07Z",
       "privacy": "public",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/vOcdQlrviSg",
@@ -4371,8 +4372,8 @@
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/uA4BiNGtBCI",
-      "avg_view_seconds": 33.0,
-      "avg_view_percent": 76.7,
+      "avg_view_seconds": 29.0,
+      "avg_view_percent": 68.1,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4395,7 +4396,7 @@
       "hook": "What if the device keeping your heart beating ran on plutonium? For thousands of people, it did.",
       "published_at": "2026-11-23T23:50:38Z",
       "privacy": "public",
-      "views": 26,
+      "views": 27,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/OpmJ3yfz1lc",
@@ -5408,7 +5409,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/5mVeq80C7As",
       "avg_view_seconds": 18.0,
-      "avg_view_percent": 56.4,
+      "avg_view_percent": 56.5,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5543,7 +5544,7 @@
       "hook": "What if you never cleaned your cat's litter box? The smell is the least of it.",
       "published_at": "2026-12-02T10:20:30Z",
       "privacy": "public",
-      "views": 117,
+      "views": 118,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/6Ff3znxgges",
@@ -5659,8 +5660,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/0ojpghLzrjM",
-      "avg_view_seconds": 11.0,
-      "avg_view_percent": 32.4,
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 25.3,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5711,12 +5712,12 @@
       "hook": "What if everyone peed in the pool? That chlorine smell you know is the clue.",
       "published_at": "2026-12-03T16:30:11Z",
       "privacy": "public",
-      "views": 41,
+      "views": 42,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/H1RXlqdjLnE",
-      "avg_view_seconds": 9.0,
-      "avg_view_percent": 27.0,
+      "avg_view_seconds": 8.0,
+      "avg_view_percent": 23.8,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5771,8 +5772,8 @@
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/nzwX6f0htMw",
-      "avg_view_seconds": 20.0,
-      "avg_view_percent": 67.4,
+      "avg_view_seconds": 19.0,
+      "avg_view_percent": 65.5,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5800,7 +5801,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/VinH43RIS_E",
       "avg_view_seconds": 26.0,
-      "avg_view_percent": 91.3,
+      "avg_view_percent": 91.1,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5828,7 +5829,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/UBpM2Fl-3z4",
       "avg_view_seconds": 18.0,
-      "avg_view_percent": 58.3,
+      "avg_view_percent": 58.4,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5856,7 +5857,7 @@
       "comments": 2,
       "url": "https://youtube.com/shorts/ehaDMNqL82Y",
       "avg_view_seconds": 13.0,
-      "avg_view_percent": 42.1,
+      "avg_view_percent": 42.2,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5884,9 +5885,9 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/MsW1rmDH-6M",
       "avg_view_seconds": 13.0,
-      "avg_view_percent": 45.0,
+      "avg_view_percent": 44.9,
       "shares": 0,
-      "subscribers_gained": 1
+      "subscribers_gained": 2
     },
     "-Novs_pWlhg": {
       "upload_status": "processed",
@@ -5912,7 +5913,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/-Novs_pWlhg",
       "avg_view_seconds": 12.0,
-      "avg_view_percent": 43.5,
+      "avg_view_percent": 43.2,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5939,8 +5940,8 @@
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Ag7lasyZ-9k",
-      "avg_view_seconds": 4.0,
-      "avg_view_percent": 16.1,
+      "avg_view_seconds": 6.0,
+      "avg_view_percent": 21.3,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5963,12 +5964,12 @@
       "hook": "What if an elephant charged at you? The loud one is usually not the one to fear.",
       "published_at": "2026-12-08T02:15:17Z",
       "privacy": "public",
-      "views": 1096,
+      "views": 1095,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/83Aa7Py3hoo",
-      "avg_view_seconds": 17.0,
-      "avg_view_percent": 51.3,
+      "avg_view_seconds": 20.0,
+      "avg_view_percent": 59.5,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -5995,8 +5996,8 @@
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/RG8uI8Mf1Qk",
-      "avg_view_seconds": 16.0,
-      "avg_view_percent": 54.2,
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 48.3,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -6023,8 +6024,8 @@
       "likes": 19,
       "comments": 1,
       "url": "https://youtube.com/shorts/Mi5lFlFU7dk",
-      "avg_view_seconds": 24.0,
-      "avg_view_percent": 75.0,
+      "avg_view_seconds": 23.0,
+      "avg_view_percent": 70.3,
       "shares": 0,
       "subscribers_gained": 2
     },
@@ -6047,10 +6048,14 @@
       "hook": "What if your car went into a lake? Calling for help is the wrong first move.",
       "published_at": "2026-12-08T11:40:27Z",
       "privacy": "public",
-      "views": 29,
+      "views": 27,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/9vot-rkVkOs"
+      "url": "https://youtube.com/shorts/9vot-rkVkOs",
+      "avg_view_seconds": 7.0,
+      "avg_view_percent": 23.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "itZSn8IZYB0": {
       "upload_status": "processed",
@@ -6076,7 +6081,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/itZSn8IZYB0",
       "avg_view_seconds": 10.0,
-      "avg_view_percent": 30.5,
+      "avg_view_percent": 30.4,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -6102,7 +6107,11 @@
       "views": 286,
       "likes": 4,
       "comments": 1,
-      "url": "https://youtube.com/shorts/qehclPCqoks"
+      "url": "https://youtube.com/shorts/qehclPCqoks",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 45.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "wdj91lYNomk": {
       "upload_status": "processed",
@@ -6126,7 +6135,11 @@
       "views": 731,
       "likes": 10,
       "comments": 1,
-      "url": "https://youtube.com/shorts/wdj91lYNomk"
+      "url": "https://youtube.com/shorts/wdj91lYNomk",
+      "avg_view_seconds": 25.0,
+      "avg_view_percent": 66.6,
+      "shares": 0,
+      "subscribers_gained": 2
     },
     "dK9q_ggXUUQ": {
       "upload_status": "processed",
@@ -6147,10 +6160,14 @@
       "hook": "What if a wild orca swam right up to you? History is on your side.",
       "published_at": "2026-12-09T01:30:21Z",
       "privacy": "public",
-      "views": 992,
+      "views": 995,
       "likes": 14,
       "comments": 2,
-      "url": "https://youtube.com/shorts/dK9q_ggXUUQ"
+      "url": "https://youtube.com/shorts/dK9q_ggXUUQ",
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 42.6,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "s5n3ftqj9Tc": {
       "upload_status": "processed",
@@ -6171,7 +6188,7 @@
       "hook": "What if a vampire bat bit you in your sleep? You might not even feel it.",
       "published_at": "2026-12-09T12:20:03Z",
       "privacy": "public",
-      "views": 282,
+      "views": 329,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/s5n3ftqj9Tc"
@@ -6219,7 +6236,7 @@
       "hook": "What if a silverback gorilla charged you? Running is the worst thing you could do.",
       "published_at": "2026-12-10T02:15:37Z",
       "privacy": "public",
-      "views": 1333,
+      "views": 1390,
       "likes": 26,
       "comments": 1,
       "url": "https://youtube.com/shorts/9qtG2HHWedQ"
@@ -6243,8 +6260,8 @@
       "hook": "What if a polar bear stalked you? Playing dead is the worst thing you could do.",
       "published_at": "2026-12-10T02:40:31Z",
       "privacy": "public",
-      "views": 122,
-      "likes": 1,
+      "views": 176,
+      "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/08cOKmf8Wrw"
     },
@@ -6267,10 +6284,14 @@
       "hook": "What if a great white shark bit you? It might not even want you.",
       "published_at": "2026-12-08T23:10:29Z",
       "privacy": "public",
-      "views": 798,
+      "views": 805,
       "likes": 8,
       "comments": 2,
-      "url": "https://youtube.com/shorts/JQsV6ol2g_Q"
+      "url": "https://youtube.com/shorts/JQsV6ol2g_Q",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 42.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "w4cM9KzvN30": {
       "upload_status": "processed",
@@ -6291,7 +6312,7 @@
       "hook": "What if a black mamba bit you? It's named for a color you'd only see up close.",
       "published_at": "2026-12-10T08:50:23Z",
       "privacy": "public",
-      "views": 17,
+      "views": 29,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/w4cM9KzvN30"
@@ -6315,8 +6336,8 @@
       "hook": "What if a rhino charged you? It might not even know what you are.",
       "published_at": "2026-12-10T04:50:17Z",
       "privacy": "public",
-      "views": 161,
-      "likes": 2,
+      "views": 187,
+      "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/rotkayuEDsA"
     },
@@ -6339,12 +6360,60 @@
       "hook": "What if a cat bit your hand? The tiny hole is the dangerous part.",
       "published_at": "2026-12-10T15:20:19Z",
       "privacy": "public",
-      "views": 55,
-      "likes": 1,
+      "views": 219,
+      "likes": 8,
       "comments": 1,
       "url": "https://youtube.com/shorts/g0P-857nIGo"
     },
     "8Os8_1KpcV8": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT32S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If an Ostrich Attacked You?",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if an ostrich attacked you? You can't outrun it, and the beak isn't the problem.",
+      "published_at": "2026-12-10T17:50:35Z",
+      "privacy": "public",
+      "views": 57,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/8Os8_1KpcV8"
+    },
+    "T6fTn3_yp40": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT34S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If an Alligator Grabbed You?",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if an alligator grabbed you? Your first instinct is the wrong one.",
+      "published_at": "2026-12-11T04:51:03Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/T6fTn3_yp40"
+    },
+    "pSpUkj5RqvE": {
       "upload_status": "uploaded",
       "rejection_reason": null,
       "made_for_kids": false,
@@ -6356,17 +6425,17 @@
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
-      "title": "What If an Ostrich Attacked You?",
-      "topic": "animals",
+      "title": "What If You Never Pulled Out a Splinter?",
+      "topic": "body",
       "style": "classic",
       "voice": "en-US-AndrewNeural",
-      "hook": "What if an ostrich attacked you? You can't outrun it, and the beak isn't the problem.",
-      "published_at": "2026-12-10T17:22:45Z",
+      "hook": "What if you never pulled out a splinter? Your body would go to war.",
+      "published_at": "2026-12-11T04:52:39Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/8Os8_1KpcV8"
+      "url": "https://youtube.com/shorts/pSpUkj5RqvE"
     }
   }
 }
