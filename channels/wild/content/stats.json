@@ -1,38 +1,38 @@
 {
-  "updated_at": "2026-12-11T18:45:15+00:00",
+  "updated_at": "2026-12-12T04:37:13+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 35,
     "channel_views": 44836,
-    "video_count": 226
+    "video_count": 227
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/45-XR9zr7PE"
+      "https://youtube.com/shorts/gyANUifK-8o"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/45-XR9zr7PE"
+      "https://youtube.com/shorts/gyANUifK-8o"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/45-XR9zr7PE"
+      "https://youtube.com/shorts/gyANUifK-8o"
     ]
   },
   "retention": {
-    "videos_with_data": 209,
+    "videos_with_data": 214,
     "avg_view_percent": 54.4,
     "by_topic": {
       "earth": 59.7,
-      "space": 55.8,
+      "space": 55.9,
       "society": 51.8,
-      "animals": 51.4,
-      "body": 48.1,
-      "technology": 67.7
+      "animals": 51.1,
+      "body": 48.4,
+      "technology": 67.8
     },
     "best": [
       {
@@ -90,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 227,
-  "total_views": 45582,
+  "total_videos": 228,
+  "total_views": 46178,
   "by_topic": {
     "earth": {
       "videos": 20,
@@ -109,13 +109,13 @@
       "best_views": 1014
     },
     "animals": {
-      "videos": 47,
+      "videos": 48,
       "avg_views": 399,
-      "best_views": 1429
+      "best_views": 1441
     },
     "body": {
       "videos": 62,
-      "avg_views": 168,
+      "avg_views": 171,
       "best_views": 983
     },
     "technology": {
@@ -126,15 +126,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 227,
-      "avg_views": 201,
+      "videos": 228,
+      "avg_views": 203,
       "over_1500": 0
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 226,
-      "avg_views": 197
+      "videos": 227,
+      "avg_views": 199
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -143,16 +143,16 @@
   },
   "top_videos": [
     {
+      "title": "What If a Silverback Gorilla Charged You?",
+      "topic": "animals",
+      "views": 1441,
+      "hook": "What if a silverback gorilla charged you? Running is the worst thing you could do."
+    },
+    {
       "title": "What If Every Mosquito Went Extinct?",
       "topic": "animals",
       "views": 1429,
       "hook": "What if every mosquito on Earth went extinct tomorrow? Scientists have actually studied this."
-    },
-    {
-      "title": "What If a Silverback Gorilla Charged You?",
-      "topic": "animals",
-      "views": 1427,
-      "hook": "What if a silverback gorilla charged you? Running is the worst thing you could do."
     },
     {
       "title": "What If Earth Stopped Spinning?",
@@ -163,7 +163,7 @@
     {
       "title": "What If You Raised a Chimp With Your Baby? In 1931 a Scientist Did",
       "topic": "animals",
-      "views": 1230,
+      "views": 1231,
       "hook": "What if you raised a chimp alongside your baby? In 1931 a psychologist did. It backfired."
     },
     {
@@ -1091,7 +1091,7 @@
       "hook": "What if an animal frozen for 46,000 years came back to life? One did.",
       "published_at": "2026-11-02T02:40:20Z",
       "privacy": "public",
-      "views": 66,
+      "views": 67,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/Z0QgS6RgYvM",
@@ -1796,7 +1796,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/Rah2iae5ex8",
       "avg_view_seconds": 16.0,
-      "avg_view_percent": 43.3,
+      "avg_view_percent": 42.7,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -1823,8 +1823,8 @@
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/0VevH_1ufGk",
-      "avg_view_seconds": 31.0,
-      "avg_view_percent": 64.3,
+      "avg_view_seconds": 30.0,
+      "avg_view_percent": 62.6,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -1903,7 +1903,7 @@
       "hook": "What if you were frozen after death, to be woken later? About 200 people already are, in Arizona.",
       "published_at": "2026-11-13T07:40:15Z",
       "privacy": "public",
-      "views": 56,
+      "views": 57,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/kY4T69sD7NE",
@@ -3167,8 +3167,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/YMuek63kT5Q",
-      "avg_view_seconds": 12.0,
-      "avg_view_percent": 30.4,
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 35.3,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -3219,7 +3219,7 @@
       "hook": "What if you could never make another memory? One man lived that way for 55 years.",
       "published_at": "2026-11-15T18:30:12Z",
       "privacy": "public",
-      "views": 14,
+      "views": 15,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/6MwRUYxhTM8",
@@ -3723,7 +3723,7 @@
       "hook": "What if you raised a chimp alongside your baby? In 1931 a psychologist did. It backfired.",
       "published_at": "2026-11-21T18:50:10Z",
       "privacy": "public",
-      "views": 1230,
+      "views": 1231,
       "likes": 21,
       "comments": 1,
       "url": "https://youtube.com/shorts/hAffA8OTw7w",
@@ -4091,8 +4091,8 @@
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/XEtNh6GXHWY",
-      "avg_view_seconds": 14.0,
-      "avg_view_percent": 34.9,
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 33.5,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -4371,8 +4371,8 @@
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/uA4BiNGtBCI",
-      "avg_view_seconds": 29.0,
-      "avg_view_percent": 68.1,
+      "avg_view_seconds": 30.0,
+      "avg_view_percent": 69.0,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4815,12 +4815,12 @@
       "hook": "What if you never changed your socks? Your feet sweat more than you think.",
       "published_at": "2026-11-26T23:00:11Z",
       "privacy": "public",
-      "views": 149,
+      "views": 150,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/UqxuPkg__aU",
       "avg_view_seconds": 13.0,
-      "avg_view_percent": 36.2,
+      "avg_view_percent": 36.8,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5435,8 +5435,8 @@
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/PILo9gjoMGk",
-      "avg_view_seconds": 21.0,
-      "avg_view_percent": 65.3,
+      "avg_view_seconds": 22.0,
+      "avg_view_percent": 67.8,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5548,7 +5548,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/6Ff3znxgges",
       "avg_view_seconds": 20.0,
-      "avg_view_percent": 55.8,
+      "avg_view_percent": 55.5,
       "shares": 4,
       "subscribers_gained": 0
     },
@@ -5767,7 +5767,7 @@
       "hook": "What if you ate a death cap mushroom? The scariest part is how good you'd feel.",
       "published_at": "2026-12-05T21:00:31Z",
       "privacy": "public",
-      "views": 225,
+      "views": 226,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/nzwX6f0htMw",
@@ -5800,7 +5800,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/VinH43RIS_E",
       "avg_view_seconds": 26.0,
-      "avg_view_percent": 91.1,
+      "avg_view_percent": 90.6,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5827,8 +5827,8 @@
       "likes": 13,
       "comments": 1,
       "url": "https://youtube.com/shorts/UBpM2Fl-3z4",
-      "avg_view_seconds": 18.0,
-      "avg_view_percent": 58.4,
+      "avg_view_seconds": 17.0,
+      "avg_view_percent": 57.4,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5856,7 +5856,7 @@
       "comments": 2,
       "url": "https://youtube.com/shorts/ehaDMNqL82Y",
       "avg_view_seconds": 13.0,
-      "avg_view_percent": 42.2,
+      "avg_view_percent": 42.0,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5883,8 +5883,8 @@
       "likes": 15,
       "comments": 1,
       "url": "https://youtube.com/shorts/MsW1rmDH-6M",
-      "avg_view_seconds": 13.0,
-      "avg_view_percent": 44.9,
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 44.6,
       "shares": 0,
       "subscribers_gained": 2
     },
@@ -5907,12 +5907,12 @@
       "hook": "What if a skunk sprayed you? Tomato juice won't save you, and your nose will lie to you.",
       "published_at": "2026-12-06T22:30:30Z",
       "privacy": "public",
-      "views": 395,
+      "views": 396,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/-Novs_pWlhg",
       "avg_view_seconds": 12.0,
-      "avg_view_percent": 43.2,
+      "avg_view_percent": 42.6,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5968,7 +5968,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/83Aa7Py3hoo",
       "avg_view_seconds": 20.0,
-      "avg_view_percent": 59.5,
+      "avg_view_percent": 59.4,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -5996,7 +5996,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/RG8uI8Mf1Qk",
       "avg_view_seconds": 14.0,
-      "avg_view_percent": 48.3,
+      "avg_view_percent": 47.8,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -6019,7 +6019,7 @@
       "hook": "What if a rattlesnake bit you? The worst move is waiting to see if it hurts.",
       "published_at": "2026-12-08T03:30:38Z",
       "privacy": "public",
-      "views": 1006,
+      "views": 1008,
       "likes": 19,
       "comments": 1,
       "url": "https://youtube.com/shorts/Mi5lFlFU7dk",
@@ -6051,8 +6051,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/9vot-rkVkOs",
-      "avg_view_seconds": 7.0,
-      "avg_view_percent": 23.9,
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 30.3,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -6079,8 +6079,8 @@
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/itZSn8IZYB0",
-      "avg_view_seconds": 10.0,
-      "avg_view_percent": 30.4,
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 32.8,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -6107,8 +6107,8 @@
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/qehclPCqoks",
-      "avg_view_seconds": 15.0,
-      "avg_view_percent": 45.4,
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 36.0,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -6131,14 +6131,14 @@
       "hook": "What if a cassowary kicked you? The real danger is one single toe.",
       "published_at": "2026-12-09T02:15:39Z",
       "privacy": "public",
-      "views": 731,
+      "views": 732,
       "likes": 10,
       "comments": 1,
       "url": "https://youtube.com/shorts/wdj91lYNomk",
-      "avg_view_seconds": 25.0,
-      "avg_view_percent": 66.6,
+      "avg_view_seconds": 24.0,
+      "avg_view_percent": 64.2,
       "shares": 0,
-      "subscribers_gained": 2
+      "subscribers_gained": 3
     },
     "dK9q_ggXUUQ": {
       "upload_status": "processed",
@@ -6159,14 +6159,14 @@
       "hook": "What if a wild orca swam right up to you? History is on your side.",
       "published_at": "2026-12-09T01:30:21Z",
       "privacy": "public",
-      "views": 1004,
+      "views": 1014,
       "likes": 14,
       "comments": 2,
       "url": "https://youtube.com/shorts/dK9q_ggXUUQ",
       "avg_view_seconds": 14.0,
-      "avg_view_percent": 42.6,
+      "avg_view_percent": 43.7,
       "shares": 0,
-      "subscribers_gained": 1
+      "subscribers_gained": 2
     },
     "s5n3ftqj9Tc": {
       "upload_status": "processed",
@@ -6187,10 +6187,14 @@
       "hook": "What if a vampire bat bit you in your sleep? You might not even feel it.",
       "published_at": "2026-12-09T12:20:03Z",
       "privacy": "public",
-      "views": 426,
+      "views": 425,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/s5n3ftqj9Tc"
+      "url": "https://youtube.com/shorts/s5n3ftqj9Tc",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 35.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "dodzWlk_ZjQ": {
       "upload_status": "processed",
@@ -6214,7 +6218,11 @@
       "views": 92,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/dodzWlk_ZjQ"
+      "url": "https://youtube.com/shorts/dodzWlk_ZjQ",
+      "avg_view_seconds": 19.0,
+      "avg_view_percent": 64.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "9qtG2HHWedQ": {
       "upload_status": "processed",
@@ -6235,10 +6243,14 @@
       "hook": "What if a silverback gorilla charged you? Running is the worst thing you could do.",
       "published_at": "2026-12-10T02:15:37Z",
       "privacy": "public",
-      "views": 1427,
+      "views": 1441,
       "likes": 27,
       "comments": 1,
-      "url": "https://youtube.com/shorts/9qtG2HHWedQ"
+      "url": "https://youtube.com/shorts/9qtG2HHWedQ",
+      "avg_view_seconds": 25.0,
+      "avg_view_percent": 87.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "08cOKmf8Wrw": {
       "upload_status": "processed",
@@ -6259,10 +6271,14 @@
       "hook": "What if a polar bear stalked you? Playing dead is the worst thing you could do.",
       "published_at": "2026-12-10T02:40:31Z",
       "privacy": "public",
-      "views": 200,
-      "likes": 2,
+      "views": 219,
+      "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/08cOKmf8Wrw"
+      "url": "https://youtube.com/shorts/08cOKmf8Wrw",
+      "avg_view_seconds": 16.0,
+      "avg_view_percent": 47.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "JQsV6ol2g_Q": {
       "upload_status": "processed",
@@ -6283,12 +6299,12 @@
       "hook": "What if a great white shark bit you? It might not even want you.",
       "published_at": "2026-12-08T23:10:29Z",
       "privacy": "public",
-      "views": 806,
+      "views": 807,
       "likes": 8,
       "comments": 2,
       "url": "https://youtube.com/shorts/JQsV6ol2g_Q",
       "avg_view_seconds": 15.0,
-      "avg_view_percent": 42.7,
+      "avg_view_percent": 42.8,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -6311,20 +6327,20 @@
       "hook": "What if a black mamba bit you? It's named for a color you'd only see up close.",
       "published_at": "2026-12-10T08:50:23Z",
       "privacy": "public",
-      "views": 49,
+      "views": 50,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/w4cM9KzvN30"
     },
     "45-XR9zr7PE": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT32S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -6333,12 +6349,36 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if you walked up to a bison for a photo? It looks calm. That's the trap.",
-      "published_at": "2026-12-11T18:45:11Z",
+      "published_at": "2026-12-11T19:10:07Z",
+      "privacy": "public",
+      "views": 185,
+      "likes": 6,
+      "comments": 2,
+      "url": "https://youtube.com/shorts/45-XR9zr7PE"
+    },
+    "gyANUifK-8o": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Wolf Pack Found You in the Woods?",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a wolf pack found you in the woods? The numbers say something surprising.",
+      "published_at": "2026-12-12T04:37:07Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/45-XR9zr7PE"
+      "url": "https://youtube.com/shorts/gyANUifK-8o"
     },
     "rotkayuEDsA": {
       "upload_status": "processed",
@@ -6362,7 +6402,11 @@
       "views": 196,
       "likes": 4,
       "comments": 1,
-      "url": "https://youtube.com/shorts/rotkayuEDsA"
+      "url": "https://youtube.com/shorts/rotkayuEDsA",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 37.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "g0P-857nIGo": {
       "upload_status": "processed",
@@ -6383,8 +6427,8 @@
       "hook": "What if a cat bit your hand? The tiny hole is the dangerous part.",
       "published_at": "2026-12-10T15:20:19Z",
       "privacy": "public",
-      "views": 362,
-      "likes": 10,
+      "views": 406,
+      "likes": 11,
       "comments": 1,
       "url": "https://youtube.com/shorts/g0P-857nIGo"
     },
@@ -6407,7 +6451,7 @@
       "hook": "What if an ostrich attacked you? You can't outrun it, and the beak isn't the problem.",
       "published_at": "2026-12-10T17:50:35Z",
       "privacy": "public",
-      "views": 200,
+      "views": 250,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/8Os8_1KpcV8"
@@ -6431,7 +6475,7 @@
       "hook": "What if an alligator grabbed you? Your first instinct is the wrong one.",
       "published_at": "2026-12-11T05:20:02Z",
       "privacy": "public",
-      "views": 99,
+      "views": 167,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/T6fTn3_yp40"
@@ -6455,8 +6499,8 @@
       "hook": "What if you never pulled out a splinter? Your body would go to war.",
       "published_at": "2026-12-11T05:40:36Z",
       "privacy": "public",
-      "views": 648,
-      "likes": 4,
+      "views": 790,
+      "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/pSpUkj5RqvE"
     },
@@ -6479,7 +6523,7 @@
       "hook": "What if a brown recluse bit you? You probably wouldn't notice.",
       "published_at": "2026-12-11T10:10:04Z",
       "privacy": "public",
-      "views": 49,
+      "views": 82,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/BDC6odmrgTU"
@@ -6503,8 +6547,8 @@
       "hook": "What if a black bear came into your tent? Playing dead is the wrong move.",
       "published_at": "2026-12-11T16:30:28Z",
       "privacy": "public",
-      "views": 20,
-      "likes": 0,
+      "views": 40,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/QZo5Tkf4ZiI"
     }
