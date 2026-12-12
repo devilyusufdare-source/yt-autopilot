@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-12T15:04:03+00:00",
+  "updated_at": "2026-12-12T17:25:10+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 35,
-    "channel_views": 45982,
-    "video_count": 230
+    "channel_views": 46707,
+    "video_count": 231
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/xP6d-tTWGAo"
+      "https://youtube.com/shorts/xUzciPYtkQs"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/xP6d-tTWGAo"
+      "https://youtube.com/shorts/xUzciPYtkQs"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/xP6d-tTWGAo"
+      "https://youtube.com/shorts/xUzciPYtkQs"
     ]
   },
   "retention": {
@@ -90,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 231,
-  "total_views": 46950,
+  "total_videos": 232,
+  "total_views": 47159,
   "by_topic": {
     "earth": {
       "videos": 20,
@@ -109,9 +109,9 @@
       "best_views": 1014
     },
     "animals": {
-      "videos": 51,
-      "avg_views": 388,
-      "best_views": 1459
+      "videos": 52,
+      "avg_views": 385,
+      "best_views": 1461
     },
     "body": {
       "videos": 62,
@@ -126,14 +126,14 @@
   },
   "by_style": {
     "classic": {
-      "videos": 231,
+      "videos": 232,
       "avg_views": 203,
       "over_1500": 0
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 230,
+      "videos": 231,
       "avg_views": 200
     },
     "en-US-EricNeural": {
@@ -145,7 +145,7 @@
     {
       "title": "What If a Silverback Gorilla Charged You?",
       "topic": "animals",
-      "views": 1459,
+      "views": 1461,
       "hook": "What if a silverback gorilla charged you? Running is the worst thing you could do."
     },
     {
@@ -5039,7 +5039,7 @@
       "hook": "What if your dog ate your chocolate? Nothing might happen for hours. That's the trap.",
       "published_at": "2026-11-28T11:20:15Z",
       "privacy": "public",
-      "views": 25,
+      "views": 26,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/z-HvsyDyddE",
@@ -6131,7 +6131,7 @@
       "hook": "What if a cassowary kicked you? The real danger is one single toe.",
       "published_at": "2026-12-09T02:15:39Z",
       "privacy": "public",
-      "views": 732,
+      "views": 738,
       "likes": 10,
       "comments": 1,
       "url": "https://youtube.com/shorts/wdj91lYNomk",
@@ -6159,7 +6159,7 @@
       "hook": "What if a wild orca swam right up to you? History is on your side.",
       "published_at": "2026-12-09T01:30:21Z",
       "privacy": "public",
-      "views": 1016,
+      "views": 1011,
       "likes": 14,
       "comments": 2,
       "url": "https://youtube.com/shorts/dK9q_ggXUUQ",
@@ -6243,7 +6243,7 @@
       "hook": "What if a silverback gorilla charged you? Running is the worst thing you could do.",
       "published_at": "2026-12-10T02:15:37Z",
       "privacy": "public",
-      "views": 1459,
+      "views": 1461,
       "likes": 27,
       "comments": 1,
       "url": "https://youtube.com/shorts/9qtG2HHWedQ",
@@ -6351,7 +6351,7 @@
       "hook": "What if you walked up to a bison for a photo? It looks calm. That's the trap.",
       "published_at": "2026-12-11T19:10:07Z",
       "privacy": "public",
-      "views": 253,
+      "views": 259,
       "likes": 8,
       "comments": 2,
       "url": "https://youtube.com/shorts/45-XR9zr7PE"
@@ -6375,8 +6375,8 @@
       "hook": "What if a wolf pack found you in the woods? The numbers say something surprising.",
       "published_at": "2026-12-12T05:00:05Z",
       "privacy": "public",
-      "views": 116,
-      "likes": 6,
+      "views": 202,
+      "likes": 8,
       "comments": 1,
       "url": "https://youtube.com/shorts/gyANUifK-8o"
     },
@@ -6399,7 +6399,7 @@
       "hook": "What if a tiger stalked you? In one forest, people fought back with a second face.",
       "published_at": "2026-12-12T07:10:05Z",
       "privacy": "public",
-      "views": 14,
+      "views": 20,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/fMF4Ccm7WEo"
@@ -6423,20 +6423,20 @@
       "hook": "What if a wild boar charged you? Every year it kills more people than sharks do.",
       "published_at": "2026-12-12T10:40:17Z",
       "privacy": "public",
-      "views": 71,
-      "likes": 0,
+      "views": 77,
+      "likes": 1,
       "comments": 2,
       "url": "https://youtube.com/shorts/yffbdE3cIAI"
     },
     "xP6d-tTWGAo": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT33S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -6445,12 +6445,36 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if an anaconda wrapped around you? Your breathing wouldn't be what fails first.",
-      "published_at": "2026-12-12T15:03:57Z",
+      "published_at": "2026-12-12T16:30:25Z",
+      "privacy": "public",
+      "views": 18,
+      "likes": 3,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/xP6d-tTWGAo"
+    },
+    "xUzciPYtkQs": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Lion Charged You?",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a lion charged you? Running is the one thing you can't do.",
+      "published_at": "2026-12-12T17:25:06Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/xP6d-tTWGAo"
+      "url": "https://youtube.com/shorts/xUzciPYtkQs"
     },
     "rotkayuEDsA": {
       "upload_status": "processed",
@@ -6499,7 +6523,7 @@
       "hook": "What if a cat bit your hand? The tiny hole is the dangerous part.",
       "published_at": "2026-12-10T15:20:19Z",
       "privacy": "public",
-      "views": 455,
+      "views": 473,
       "likes": 12,
       "comments": 1,
       "url": "https://youtube.com/shorts/g0P-857nIGo"
@@ -6523,7 +6547,7 @@
       "hook": "What if an ostrich attacked you? You can't outrun it, and the beak isn't the problem.",
       "published_at": "2026-12-10T17:50:35Z",
       "privacy": "public",
-      "views": 335,
+      "views": 349,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/8Os8_1KpcV8"
@@ -6547,8 +6571,8 @@
       "hook": "What if an alligator grabbed you? Your first instinct is the wrong one.",
       "published_at": "2026-12-11T05:20:02Z",
       "privacy": "public",
-      "views": 358,
-      "likes": 4,
+      "views": 405,
+      "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/T6fTn3_yp40"
     },
@@ -6571,7 +6595,7 @@
       "hook": "What if you never pulled out a splinter? Your body would go to war.",
       "published_at": "2026-12-11T05:40:36Z",
       "privacy": "public",
-      "views": 857,
+      "views": 854,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/pSpUkj5RqvE"
@@ -6595,7 +6619,7 @@
       "hook": "What if a brown recluse bit you? You probably wouldn't notice.",
       "published_at": "2026-12-11T10:10:04Z",
       "privacy": "public",
-      "views": 105,
+      "views": 106,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/BDC6odmrgTU"
@@ -6619,7 +6643,7 @@
       "hook": "What if a black bear came into your tent? Playing dead is the wrong move.",
       "published_at": "2026-12-11T16:30:28Z",
       "privacy": "public",
-      "views": 88,
+      "views": 94,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/QZo5Tkf4ZiI"
