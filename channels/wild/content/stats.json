@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-12T06:39:45+00:00",
+  "updated_at": "2026-12-12T10:10:03+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 35,
-    "channel_views": 44836,
-    "video_count": 228
+    "channel_views": 45982,
+    "video_count": 229
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/fMF4Ccm7WEo"
+      "https://youtube.com/shorts/yffbdE3cIAI"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/fMF4Ccm7WEo"
+      "https://youtube.com/shorts/yffbdE3cIAI"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/fMF4Ccm7WEo"
+      "https://youtube.com/shorts/yffbdE3cIAI"
     ]
   },
   "retention": {
@@ -90,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 229,
-  "total_views": 46290,
+  "total_videos": 230,
+  "total_views": 46459,
   "by_topic": {
     "earth": {
       "videos": 20,
@@ -109,9 +109,9 @@
       "best_views": 1014
     },
     "animals": {
-      "videos": 49,
-      "avg_views": 393,
-      "best_views": 1444
+      "videos": 50,
+      "avg_views": 388,
+      "best_views": 1448
     },
     "body": {
       "videos": 62,
@@ -126,14 +126,14 @@
   },
   "by_style": {
     "classic": {
-      "videos": 229,
+      "videos": 230,
       "avg_views": 202,
       "over_1500": 0
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 228,
+      "videos": 229,
       "avg_views": 198
     },
     "en-US-EricNeural": {
@@ -145,7 +145,7 @@
     {
       "title": "What If a Silverback Gorilla Charged You?",
       "topic": "animals",
-      "views": 1444,
+      "views": 1448,
       "hook": "What if a silverback gorilla charged you? Running is the worst thing you could do."
     },
     {
@@ -5907,8 +5907,8 @@
       "hook": "What if a skunk sprayed you? Tomato juice won't save you, and your nose will lie to you.",
       "published_at": "2026-12-06T22:30:30Z",
       "privacy": "public",
-      "views": 396,
-      "likes": 1,
+      "views": 397,
+      "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/-Novs_pWlhg",
       "avg_view_seconds": 12.0,
@@ -6243,7 +6243,7 @@
       "hook": "What if a silverback gorilla charged you? Running is the worst thing you could do.",
       "published_at": "2026-12-10T02:15:37Z",
       "privacy": "public",
-      "views": 1444,
+      "views": 1448,
       "likes": 27,
       "comments": 1,
       "url": "https://youtube.com/shorts/9qtG2HHWedQ",
@@ -6327,7 +6327,7 @@
       "hook": "What if a black mamba bit you? It's named for a color you'd only see up close.",
       "published_at": "2026-12-10T08:50:23Z",
       "privacy": "public",
-      "views": 50,
+      "views": 51,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/w4cM9KzvN30"
@@ -6351,7 +6351,7 @@
       "hook": "What if you walked up to a bison for a photo? It looks calm. That's the trap.",
       "published_at": "2026-12-11T19:10:07Z",
       "privacy": "public",
-      "views": 193,
+      "views": 206,
       "likes": 6,
       "comments": 2,
       "url": "https://youtube.com/shorts/45-XR9zr7PE"
@@ -6375,20 +6375,20 @@
       "hook": "What if a wolf pack found you in the woods? The numbers say something surprising.",
       "published_at": "2026-12-12T05:00:05Z",
       "privacy": "public",
-      "views": 38,
-      "likes": 4,
+      "views": 64,
+      "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/gyANUifK-8o"
     },
     "fMF4Ccm7WEo": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT34S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -6397,12 +6397,36 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if a tiger stalked you? In one forest, people fought back with a second face.",
-      "published_at": "2026-12-12T06:39:39Z",
+      "published_at": "2026-12-12T07:10:05Z",
+      "privacy": "public",
+      "views": 12,
+      "likes": 1,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/fMF4Ccm7WEo"
+    },
+    "yffbdE3cIAI": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Wild Boar Charged You?",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a wild boar charged you? Every year it kills more people than sharks do.",
+      "published_at": "2026-12-12T10:09:57Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/fMF4Ccm7WEo"
+      "url": "https://youtube.com/shorts/yffbdE3cIAI"
     },
     "rotkayuEDsA": {
       "upload_status": "processed",
@@ -6451,7 +6475,7 @@
       "hook": "What if a cat bit your hand? The tiny hole is the dangerous part.",
       "published_at": "2026-12-10T15:20:19Z",
       "privacy": "public",
-      "views": 423,
+      "views": 421,
       "likes": 11,
       "comments": 1,
       "url": "https://youtube.com/shorts/g0P-857nIGo"
@@ -6475,7 +6499,7 @@
       "hook": "What if an ostrich attacked you? You can't outrun it, and the beak isn't the problem.",
       "published_at": "2026-12-10T17:50:35Z",
       "privacy": "public",
-      "views": 250,
+      "views": 290,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/8Os8_1KpcV8"
@@ -6499,7 +6523,7 @@
       "hook": "What if an alligator grabbed you? Your first instinct is the wrong one.",
       "published_at": "2026-12-11T05:20:02Z",
       "privacy": "public",
-      "views": 192,
+      "views": 252,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/T6fTn3_yp40"
@@ -6523,7 +6547,7 @@
       "hook": "What if you never pulled out a splinter? Your body would go to war.",
       "published_at": "2026-12-11T05:40:36Z",
       "privacy": "public",
-      "views": 790,
+      "views": 792,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/pSpUkj5RqvE"
@@ -6547,7 +6571,7 @@
       "hook": "What if a brown recluse bit you? You probably wouldn't notice.",
       "published_at": "2026-12-11T10:10:04Z",
       "privacy": "public",
-      "views": 82,
+      "views": 86,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/BDC6odmrgTU"
@@ -6571,7 +6595,7 @@
       "hook": "What if a black bear came into your tent? Playing dead is the wrong move.",
       "published_at": "2026-12-11T16:30:28Z",
       "privacy": "public",
-      "views": 53,
+      "views": 61,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/QZo5Tkf4ZiI"
