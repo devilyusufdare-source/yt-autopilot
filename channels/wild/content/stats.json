@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-12T04:37:13+00:00",
+  "updated_at": "2026-12-12T06:39:45+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 35,
     "channel_views": 44836,
-    "video_count": 227
+    "video_count": 228
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/gyANUifK-8o"
+      "https://youtube.com/shorts/fMF4Ccm7WEo"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/gyANUifK-8o"
+      "https://youtube.com/shorts/fMF4Ccm7WEo"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/gyANUifK-8o"
+      "https://youtube.com/shorts/fMF4Ccm7WEo"
     ]
   },
   "retention": {
@@ -90,13 +90,13 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 228,
-  "total_views": 46178,
+  "total_videos": 229,
+  "total_views": 46290,
   "by_topic": {
     "earth": {
       "videos": 20,
       "avg_views": 246,
-      "best_views": 1217
+      "best_views": 1218
     },
     "space": {
       "videos": 52,
@@ -109,9 +109,9 @@
       "best_views": 1014
     },
     "animals": {
-      "videos": 48,
-      "avg_views": 399,
-      "best_views": 1441
+      "videos": 49,
+      "avg_views": 393,
+      "best_views": 1444
     },
     "body": {
       "videos": 62,
@@ -126,15 +126,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 228,
-      "avg_views": 203,
+      "videos": 229,
+      "avg_views": 202,
       "over_1500": 0
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 227,
-      "avg_views": 199
+      "videos": 228,
+      "avg_views": 198
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -145,7 +145,7 @@
     {
       "title": "What If a Silverback Gorilla Charged You?",
       "topic": "animals",
-      "views": 1441,
+      "views": 1444,
       "hook": "What if a silverback gorilla charged you? Running is the worst thing you could do."
     },
     {
@@ -175,7 +175,7 @@
     {
       "title": "What If the Siberian Traps Erupted Again?",
       "topic": "earth",
-      "views": 1217,
+      "views": 1218,
       "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano."
     },
     {
@@ -1007,7 +1007,7 @@
       "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano.",
       "published_at": "2026-10-30T02:40:39Z",
       "privacy": "public",
-      "views": 1217,
+      "views": 1218,
       "likes": 17,
       "comments": 1,
       "url": "https://youtube.com/shorts/ZUqekDSPv74",
@@ -6159,7 +6159,7 @@
       "hook": "What if a wild orca swam right up to you? History is on your side.",
       "published_at": "2026-12-09T01:30:21Z",
       "privacy": "public",
-      "views": 1014,
+      "views": 1016,
       "likes": 14,
       "comments": 2,
       "url": "https://youtube.com/shorts/dK9q_ggXUUQ",
@@ -6187,7 +6187,7 @@
       "hook": "What if a vampire bat bit you in your sleep? You might not even feel it.",
       "published_at": "2026-12-09T12:20:03Z",
       "privacy": "public",
-      "views": 425,
+      "views": 426,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/s5n3ftqj9Tc",
@@ -6243,7 +6243,7 @@
       "hook": "What if a silverback gorilla charged you? Running is the worst thing you could do.",
       "published_at": "2026-12-10T02:15:37Z",
       "privacy": "public",
-      "views": 1441,
+      "views": 1444,
       "likes": 27,
       "comments": 1,
       "url": "https://youtube.com/shorts/9qtG2HHWedQ",
@@ -6271,7 +6271,7 @@
       "hook": "What if a polar bear stalked you? Playing dead is the worst thing you could do.",
       "published_at": "2026-12-10T02:40:31Z",
       "privacy": "public",
-      "views": 219,
+      "views": 223,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/08cOKmf8Wrw",
@@ -6351,12 +6351,36 @@
       "hook": "What if you walked up to a bison for a photo? It looks calm. That's the trap.",
       "published_at": "2026-12-11T19:10:07Z",
       "privacy": "public",
-      "views": 185,
+      "views": 193,
       "likes": 6,
       "comments": 2,
       "url": "https://youtube.com/shorts/45-XR9zr7PE"
     },
     "gyANUifK-8o": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT31S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Wolf Pack Found You in the Woods?",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a wolf pack found you in the woods? The numbers say something surprising.",
+      "published_at": "2026-12-12T05:00:05Z",
+      "privacy": "public",
+      "views": 38,
+      "likes": 4,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/gyANUifK-8o"
+    },
+    "fMF4Ccm7WEo": {
       "upload_status": "uploaded",
       "rejection_reason": null,
       "made_for_kids": false,
@@ -6368,17 +6392,17 @@
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
-      "title": "What If a Wolf Pack Found You in the Woods?",
+      "title": "What If a Tiger Stalked You?",
       "topic": "animals",
       "style": "classic",
       "voice": "en-US-AndrewNeural",
-      "hook": "What if a wolf pack found you in the woods? The numbers say something surprising.",
-      "published_at": "2026-12-12T04:37:07Z",
+      "hook": "What if a tiger stalked you? In one forest, people fought back with a second face.",
+      "published_at": "2026-12-12T06:39:39Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/gyANUifK-8o"
+      "url": "https://youtube.com/shorts/fMF4Ccm7WEo"
     },
     "rotkayuEDsA": {
       "upload_status": "processed",
@@ -6427,7 +6451,7 @@
       "hook": "What if a cat bit your hand? The tiny hole is the dangerous part.",
       "published_at": "2026-12-10T15:20:19Z",
       "privacy": "public",
-      "views": 406,
+      "views": 423,
       "likes": 11,
       "comments": 1,
       "url": "https://youtube.com/shorts/g0P-857nIGo"
@@ -6475,7 +6499,7 @@
       "hook": "What if an alligator grabbed you? Your first instinct is the wrong one.",
       "published_at": "2026-12-11T05:20:02Z",
       "privacy": "public",
-      "views": 167,
+      "views": 192,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/T6fTn3_yp40"
@@ -6547,7 +6571,7 @@
       "hook": "What if a black bear came into your tent? Playing dead is the wrong move.",
       "published_at": "2026-12-11T16:30:28Z",
       "privacy": "public",
-      "views": 40,
+      "views": 53,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/QZo5Tkf4ZiI"
