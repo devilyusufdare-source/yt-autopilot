@@ -1,29 +1,27 @@
 {
-  "updated_at": "2026-12-12T10:34:13+00:00",
+  "updated_at": "2026-12-12T12:22:47+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 125,
     "channel_views": 191462,
-    "video_count": 681
+    "video_count": 685
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/wMSnAanowXc",
-      "https://youtube.com/shorts/G4FNo7Erlus",
-      "https://youtube.com/shorts/6hAdSjVm3Xk",
-      "https://youtube.com/shorts/tHfzT2P1DIA"
+      "https://youtube.com/shorts/BgZ8gJqwhAo",
+      "https://youtube.com/shorts/EN7BMhHA1co"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/wMSnAanowXc"
+      "https://youtube.com/shorts/BgZ8gJqwhAo"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/wMSnAanowXc"
+      "https://youtube.com/shorts/BgZ8gJqwhAo"
     ]
   },
   "retention": {
@@ -95,8 +93,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 683,
-  "total_views": 193019,
+  "total_videos": 685,
+  "total_views": 194214,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -109,8 +107,8 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 539,
-      "avg_views": 306,
+      "videos": 540,
+      "avg_views": 308,
       "best_views": 1507
     },
     "human body": {
@@ -119,18 +117,18 @@
       "best_views": 1384
     },
     "history": {
-      "videos": 26,
-      "avg_views": 98,
+      "videos": 27,
+      "avg_views": 95,
       "best_views": 1115
     },
     "space": {
       "videos": 44,
-      "avg_views": 235,
+      "avg_views": 236,
       "best_views": 1513
     },
     "technology": {
       "videos": 15,
-      "avg_views": 144,
+      "avg_views": 145,
       "best_views": 301
     },
     "games": {
@@ -141,8 +139,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 667,
-      "avg_views": 279,
+      "videos": 669,
+      "avg_views": 280,
       "over_1500": 3
     },
     "punch": {
@@ -153,8 +151,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 597,
-      "avg_views": 259
+      "videos": 599,
+      "avg_views": 260
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -1463,7 +1461,7 @@
       "hook": "Only five computers on Earth are this fast. Number one is brand new.",
       "published_at": "2026-11-03T15:00:10Z",
       "privacy": "public",
-      "views": 23,
+      "views": 24,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/DpnhUFqNzQc",
@@ -6503,7 +6501,7 @@
       "hook": "A male bee tries to mate with this lump.",
       "published_at": "2026-11-08T16:50:16Z",
       "privacy": "public",
-      "views": 461,
+      "views": 462,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/L9krOxCwGWg",
@@ -8659,7 +8657,7 @@
       "hook": "Something is plucking this spider's web. It isn't dinner. It's the hunter.",
       "published_at": "2026-11-10T21:00:34Z",
       "privacy": "public",
-      "views": 64,
+      "views": 65,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/GCFkHUEL_oA",
@@ -12721,14 +12719,14 @@
       "url": "https://youtube.com/shorts/_cHyKnQjoiw"
     },
     "wMSnAanowXc": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT29S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -12737,11 +12735,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "This Roman cup is green, until you shine a light inside it.",
-      "published_at": "2026-12-12T10:34:00Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-12T11:20:21Z",
+      "privacy": "public",
+      "views": 1,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/wMSnAanowXc"
     },
     "3glD8_1pTnU": {
@@ -13015,7 +13013,7 @@
       "hook": "ChatGPT's growth shocked the whole tech world. It's only number two.",
       "published_at": "2026-12-04T21:00:20Z",
       "privacy": "public",
-      "views": 205,
+      "views": 206,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/IbWU89CILzY",
@@ -15703,7 +15701,7 @@
       "hook": "This pond hunter breathes through a snorkel, and drinks its prey.",
       "published_at": "2026-12-06T23:00:06Z",
       "privacy": "public",
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/J10Y0wcyqMs",
@@ -16627,7 +16625,7 @@
       "hook": "A viper that lives in the desert was caught eating fish.",
       "published_at": "2026-12-10T07:20:19Z",
       "privacy": "public",
-      "views": 308,
+      "views": 309,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/XC8MVhu0MIc",
@@ -16835,7 +16833,7 @@
       "hook": "Off Ibiza, lizards are vanishing from islands no snake can reach.",
       "published_at": "2026-12-11T18:00:23Z",
       "privacy": "public",
-      "views": 6,
+      "views": 8,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/bHcIchCdtcs"
@@ -16999,8 +16997,8 @@
       "hook": "Wolves aren't supposed to hunt in the sea. In Alaska, one did.",
       "published_at": "2026-12-12T08:40:02Z",
       "privacy": "public",
-      "views": 227,
-      "likes": 5,
+      "views": 254,
+      "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/CaBlEoOvifo"
     },
@@ -17107,7 +17105,7 @@
       "hook": "The five longest total eclipses of this century. Number one is already over.",
       "published_at": "2026-12-10T09:40:39Z",
       "privacy": "public",
-      "views": 6,
+      "views": 7,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/LZjojK6A3A4"
@@ -17131,8 +17129,8 @@
       "hook": "The Amazon's most feared fish is famous for something it almost certainly doesn't do.",
       "published_at": "2026-12-12T09:10:27Z",
       "privacy": "public",
-      "views": 8,
-      "likes": 0,
+      "views": 84,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/IkOGeEPPrw0"
     },
@@ -17211,8 +17209,8 @@
       "hook": "Knock this ant off a treetop and it flies back. Without wings.",
       "published_at": "2026-12-12T09:30:13Z",
       "privacy": "public",
-      "views": 4,
-      "likes": 0,
+      "views": 250,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/K1_M_EEdNRE"
     },
@@ -17263,8 +17261,8 @@
       "hook": "The biggest threat to these eggs is the father guarding them.",
       "published_at": "2026-12-12T09:50:22Z",
       "privacy": "public",
-      "views": 56,
-      "likes": 0,
+      "views": 279,
+      "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/vtmtYZ9LdoY"
     },
@@ -17287,8 +17285,8 @@
       "hook": "Every spring, one Canadian field turns into a moving carpet of snakes.",
       "published_at": "2026-12-12T10:10:17Z",
       "privacy": "public",
-      "views": 9,
-      "likes": 0,
+      "views": 288,
+      "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/GFYM4h7mwkc"
     },
@@ -17309,11 +17307,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Scientists study the deep sea by looking inside one fish's stomach.",
-      "published_at": "2026-12-12T10:07:32Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
+      "published_at": "2026-12-12T10:40:09Z",
+      "privacy": "public",
+      "views": 268,
+      "likes": 4,
+      "comments": 1,
       "url": "https://youtube.com/shorts/G4FNo7Erlus"
     },
     "_WGgiL9O45k": {
@@ -17361,11 +17359,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Under your lawn there's a pantry full of food that is still alive.",
-      "published_at": "2026-12-12T10:08:50Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-12T11:00:01Z",
+      "privacy": "public",
+      "views": 2,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/6hAdSjVm3Xk"
     },
     "-R8EwEsb9-s": {
@@ -17413,11 +17411,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "That dead mouse on your doorstep is only a small part of the story.",
-      "published_at": "2026-12-12T10:32:40Z",
-      "privacy": "private",
+      "published_at": "2026-12-12T12:00:23Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/tHfzT2P1DIA"
     },
     "_53QIS8NovU": {
@@ -18332,7 +18330,7 @@
       "published_at": "2026-12-12T08:20:24Z",
       "privacy": "public",
       "views": 264,
-      "likes": 1,
+      "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/g4EJlGNq8zU"
     },
@@ -18532,6 +18530,30 @@
       "shares": 0,
       "subscribers_gained": 0
     },
+    "BgZ8gJqwhAo": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "The 5 Highest Skydives Ever, Ranked (Baumgartner Isn't #1)",
+      "topic": "history",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Felix Baumgartner's famous space jump is only number two.",
+      "published_at": "2026-12-12T12:22:36Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/BgZ8gJqwhAo"
+    },
     "jUJ-XOVaNSw": {
       "upload_status": "processed",
       "rejection_reason": null,
@@ -18607,7 +18629,7 @@
       "hook": "These five-pound animals go to war, and the leaders barely fight.",
       "published_at": "2026-12-10T05:50:05Z",
       "privacy": "public",
-      "views": 239,
+      "views": 241,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/Ew47bIvYItc",
@@ -18743,7 +18765,7 @@
       "hook": "A photographer in Minnesota saw one duck leading seventy-six ducklings.",
       "published_at": "2026-12-11T07:00:34Z",
       "privacy": "public",
-      "views": 335,
+      "views": 336,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/1hYfECwwbuQ"
@@ -18895,7 +18917,7 @@
       "hook": "A python swallows animals whole. So where do all the bones go?",
       "published_at": "2026-12-11T08:20:16Z",
       "privacy": "public",
-      "views": 226,
+      "views": 231,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/SRbUElT2kzk"
@@ -18919,7 +18941,7 @@
       "hook": "For years, these chimps and gorillas met in peace. Some even ate together.",
       "published_at": "2026-12-11T04:50:16Z",
       "privacy": "public",
-      "views": 328,
+      "views": 330,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/9tygHAH1eug"
@@ -19135,7 +19157,7 @@
       "hook": "A fox's pounce works far better in one compass direction.",
       "published_at": "2026-12-12T04:40:18Z",
       "privacy": "public",
-      "views": 252,
+      "views": 254,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/B2XGFBAenvk"
@@ -19159,10 +19181,34 @@
       "hook": "Scientists thought no sharks lived in Antarctica. A camera proved them wrong.",
       "published_at": "2026-12-12T07:30:33Z",
       "privacy": "public",
-      "views": 300,
+      "views": 352,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/yDSQjOeL-YA"
+    },
+    "EN7BMhHA1co": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT31S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Inuit Hunters Say Polar Bears Kill Walruses With Ice Blocks",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "A full-grown walrus is too big for most polar bears. Unless the bear picks up a weapon.",
+      "published_at": "2026-12-12T12:20:25Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/EN7BMhHA1co"
     },
     "SUtsfcR8bGA": {
       "upload_status": "processed",
