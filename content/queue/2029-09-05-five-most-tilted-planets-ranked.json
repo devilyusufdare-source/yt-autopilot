@@ -1,0 +1,73 @@
+{
+  "format": "ranking",
+  "topic": "space",
+  "id": "2029-09-05-five-most-tilted-planets-ranked",
+  "subject": "planets solar system",
+  "title": "The 5 Most Tilted Planets, Ranked (Earth Doesn't Make the List)",
+  "ranking_by": "axial tilt (obliquity to orbit) in degrees, NASA planetary fact sheet",
+  "scenes": [
+    {
+      "text": "Earth's tilt gives us every season we have. It doesn't even make the top five.",
+      "keywords": "earth rotating space"
+    },
+    {
+      "text": "Number five: Mars. Twenty-five degrees, almost exactly like Earth, so Mars has seasons too.",
+      "keywords": "mars planet",
+      "rank": 5,
+      "label": "Mars · 25.2°"
+    },
+    {
+      "text": "Number four: Saturn. Nearly twenty-seven degrees, which is why we see its rings from different angles.",
+      "keywords": "saturn planet",
+      "rank": 4,
+      "label": "Saturn · 26.7°"
+    },
+    {
+      "text": "Number three: Neptune. Twenty-eight degrees, and each of its seasons lasts more than forty years.",
+      "keywords": "neptune planet",
+      "rank": 3,
+      "label": "Neptune · 28.3°"
+    },
+    {
+      "text": "Number two: Uranus. Ninety-eight degrees. It rolls around the Sun on its side.",
+      "keywords": "uranus planet",
+      "rank": 2,
+      "label": "Uranus · 97.8°"
+    },
+    {
+      "text": "Number one: Venus. One hundred seventy-seven degrees. It's flipped upside down, so it spins backwards.",
+      "keywords": "venus planet",
+      "rank": 1,
+      "label": "Venus · 177.4°"
+    }
+  ],
+  "description": "The planets with the biggest axial tilt, from Mars to Venus, using NASA's planetary fact sheet.\nEarth's 23.4 degrees is only sixth; Venus is tilted 177 degrees, so it spins backwards.\nWhich of these surprised you most?",
+  "tags": [
+    "axial tilt",
+    "planets",
+    "venus",
+    "uranus",
+    "neptune",
+    "saturn",
+    "mars",
+    "solar system",
+    "space facts",
+    "ranked",
+    "top 5",
+    "shorts facts"
+  ],
+  "hashtags": [
+    "#shorts",
+    "#space",
+    "#planets",
+    "#ranked"
+  ],
+  "sources": [
+    "https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html",
+    "https://sciencenotes.org/axial-tilt-of-the-planets-in-the-solar-system/",
+    "https://science.nasa.gov/missions/hubble/nasa-no-spring-picnic-on-neptune/"
+  ],
+  "thumbnail_text": "5 MOST TILTED PLANETS",
+  "priority": 6,
+  "first_comment": "Which one gets your number one? And what should we rank next?"
+}
