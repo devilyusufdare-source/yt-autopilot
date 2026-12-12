@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-12T07:54:09+00:00",
+  "updated_at": "2026-12-12T08:46:48+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 125,
     "channel_views": 191462,
-    "video_count": 675
+    "video_count": 677
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/CaBlEoOvifo",
-      "https://youtube.com/shorts/g4EJlGNq8zU"
+      "https://youtube.com/shorts/IkOGeEPPrw0",
+      "https://youtube.com/shorts/K1_M_EEdNRE"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/CaBlEoOvifo"
+      "https://youtube.com/shorts/K1_M_EEdNRE"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/CaBlEoOvifo"
+      "https://youtube.com/shorts/K1_M_EEdNRE"
     ]
   },
   "retention": {
@@ -93,8 +93,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 675,
-  "total_views": 191801,
+  "total_videos": 677,
+  "total_views": 192289,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -107,8 +107,8 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 532,
-      "avg_views": 309,
+      "videos": 534,
+      "avg_views": 308,
       "best_views": 1507
     },
     "human body": {
@@ -118,7 +118,7 @@
     },
     "history": {
       "videos": 25,
-      "avg_views": 101,
+      "avg_views": 102,
       "best_views": 1115
     },
     "space": {
@@ -128,7 +128,7 @@
     },
     "technology": {
       "videos": 15,
-      "avg_views": 131,
+      "avg_views": 144,
       "best_views": 301
     },
     "games": {
@@ -139,7 +139,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 659,
+      "videos": 661,
       "avg_views": 281,
       "over_1500": 3
     },
@@ -151,7 +151,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 589,
+      "videos": 591,
       "avg_views": 261
     },
     "en-US-BrianNeural": {
@@ -8657,7 +8657,7 @@
       "hook": "Something is plucking this spider's web. It isn't dinner. It's the hunter.",
       "published_at": "2026-11-10T21:00:34Z",
       "privacy": "public",
-      "views": 63,
+      "views": 64,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/GCFkHUEL_oA",
@@ -12713,7 +12713,7 @@
       "hook": "A thirteen-thousand-ton machine walked across Ohio. It had no wheels.",
       "published_at": "2026-12-12T06:40:34Z",
       "privacy": "public",
-      "views": 75,
+      "views": 275,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/_cHyKnQjoiw"
@@ -13157,7 +13157,7 @@
       "hook": "On one Hawaiian island, a caterpillar hunts like a spider.",
       "published_at": "2026-12-01T08:10:37Z",
       "privacy": "public",
-      "views": 980,
+      "views": 981,
       "likes": 8,
       "comments": 1,
       "url": "https://youtube.com/shorts/XBi0_hqjlqA",
@@ -16955,14 +16955,14 @@
       "subscribers_gained": 0
     },
     "CaBlEoOvifo": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT29S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -16971,11 +16971,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Wolves aren't supposed to hunt in the sea. In Alaska, one did.",
-      "published_at": "2026-12-12T07:53:59Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-12T08:40:02Z",
+      "privacy": "public",
+      "views": 6,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/CaBlEoOvifo"
     },
     "aN2pcfNjOkY": {
@@ -17081,10 +17081,34 @@
       "hook": "The five longest total eclipses of this century. Number one is already over.",
       "published_at": "2026-12-10T09:40:39Z",
       "privacy": "public",
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/LZjojK6A3A4"
+    },
+    "IkOGeEPPrw0": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT33S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "The Amazon's Most Feared Fish Is Famous for Something It Doesn't Do",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "The Amazon's most feared fish is famous for something it almost certainly doesn't do.",
+      "published_at": "2026-12-12T08:45:08Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/IkOGeEPPrw0"
     },
     "3JMGu8xct2Y": {
       "upload_status": "processed",
@@ -17141,6 +17165,30 @@
       "avg_view_percent": 51.7,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "K1_M_EEdNRE": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Knock This Ant Off a Treetop and It Steers Itself Back, Backwards",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Knock this ant off a treetop and it flies back. Without wings.",
+      "published_at": "2026-12-12T08:46:38Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/K1_M_EEdNRE"
     },
     "PXVQE8MFDkM": {
       "upload_status": "processed",
@@ -17889,7 +17937,7 @@
       "hook": "The five tallest churches on Earth. Number one was started in 1882 and only topped out this year.",
       "published_at": "2026-12-11T09:20:26Z",
       "privacy": "public",
-      "views": 224,
+      "views": 257,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/srFr044vUxU"
@@ -18135,11 +18183,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "The biggest fish ever caught on a rod weighed as much as a small car.",
-      "published_at": "2026-12-12T07:52:47Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-12T08:20:24Z",
+      "privacy": "public",
+      "views": 8,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/g4EJlGNq8zU"
     },
     "NAclJpbhQhs": {
@@ -18441,7 +18489,7 @@
       "hook": "Blue whales sing across the ocean. Their one predator hears almost nothing.",
       "published_at": "2026-12-10T06:30:23Z",
       "privacy": "public",
-      "views": 291,
+      "views": 314,
       "likes": 7,
       "comments": 2,
       "url": "https://youtube.com/shorts/B3wJYfjv-V4",
@@ -18469,7 +18517,7 @@
       "hook": "This chick can't fly. It jumps off the cliff anyway.",
       "published_at": "2026-12-10T06:50:06Z",
       "privacy": "public",
-      "views": 258,
+      "views": 259,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/y7l2MLCNOHc",
@@ -18549,7 +18597,7 @@
       "hook": "A photographer in Minnesota saw one duck leading seventy-six ducklings.",
       "published_at": "2026-12-11T07:00:34Z",
       "privacy": "public",
-      "views": 334,
+      "views": 335,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/1hYfECwwbuQ"
@@ -18597,7 +18645,7 @@
       "hook": "On a beach in Oregon, something like a flower was swallowing a bird.",
       "published_at": "2026-12-11T08:00:20Z",
       "privacy": "public",
-      "views": 220,
+      "views": 222,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/7FZga5pb08w"
@@ -18701,7 +18749,7 @@
       "hook": "A python swallows animals whole. So where do all the bones go?",
       "published_at": "2026-12-11T08:20:16Z",
       "privacy": "public",
-      "views": 225,
+      "views": 226,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/SRbUElT2kzk"
@@ -18749,7 +18797,7 @@
       "hook": "This starfish is covered in venomous spines. And it runs away from a snail.",
       "published_at": "2026-12-11T09:00:33Z",
       "privacy": "public",
-      "views": 260,
+      "views": 256,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/y57Uqs7oBG4"
@@ -18797,7 +18845,7 @@
       "hook": "A camera caught a jaguar on an island. So how did it get there?",
       "published_at": "2026-12-11T10:00:12Z",
       "privacy": "public",
-      "views": 13,
+      "views": 14,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/vFq842-WCqM"
@@ -18869,7 +18917,7 @@
       "hook": "In the Amazon, a harmless-looking plant stem is full of tiny open jaws.",
       "published_at": "2026-12-11T06:40:19Z",
       "privacy": "public",
-      "views": 235,
+      "views": 236,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/O9rPqE8uuFA"
@@ -18941,7 +18989,7 @@
       "hook": "A fox's pounce works far better in one compass direction.",
       "published_at": "2026-12-12T04:40:18Z",
       "privacy": "public",
-      "views": 172,
+      "views": 212,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/B2XGFBAenvk"
@@ -18965,8 +19013,8 @@
       "hook": "Scientists thought no sharks lived in Antarctica. A camera proved them wrong.",
       "published_at": "2026-12-12T07:30:33Z",
       "privacy": "public",
-      "views": 12,
-      "likes": 0,
+      "views": 184,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/yDSQjOeL-YA"
     },
