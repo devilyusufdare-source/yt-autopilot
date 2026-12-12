@@ -1,26 +1,27 @@
 {
-  "updated_at": "2026-12-12T07:04:12+00:00",
+  "updated_at": "2026-12-12T07:54:09+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 125,
     "channel_views": 191462,
-    "video_count": 674
+    "video_count": 675
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/yDSQjOeL-YA"
+      "https://youtube.com/shorts/CaBlEoOvifo",
+      "https://youtube.com/shorts/g4EJlGNq8zU"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/yDSQjOeL-YA"
+      "https://youtube.com/shorts/CaBlEoOvifo"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/yDSQjOeL-YA"
+      "https://youtube.com/shorts/CaBlEoOvifo"
     ]
   },
   "retention": {
@@ -92,8 +93,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 673,
-  "total_views": 191634,
+  "total_videos": 675,
+  "total_views": 191801,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -106,8 +107,8 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 530,
-      "avg_views": 310,
+      "videos": 532,
+      "avg_views": 309,
       "best_views": 1507
     },
     "human body": {
@@ -127,7 +128,7 @@
     },
     "technology": {
       "videos": 15,
-      "avg_views": 127,
+      "avg_views": 131,
       "best_views": 301
     },
     "games": {
@@ -138,7 +139,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 657,
+      "videos": 659,
       "avg_views": 281,
       "over_1500": 3
     },
@@ -150,7 +151,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 587,
+      "videos": 589,
       "avg_views": 261
     },
     "en-US-BrianNeural": {
@@ -9720,7 +9721,7 @@
       "hook": "One tiger. 436 people. And two broken teeth explain it.",
       "published_at": "2026-11-12T19:20:03Z",
       "privacy": "public",
-      "views": 642,
+      "views": 644,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/HE8mLoU1rAs",
@@ -12712,7 +12713,7 @@
       "hook": "A thirteen-thousand-ton machine walked across Ohio. It had no wheels.",
       "published_at": "2026-12-12T06:40:34Z",
       "privacy": "public",
-      "views": 20,
+      "views": 75,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/_cHyKnQjoiw"
@@ -15452,7 +15453,7 @@
       "hook": "That still, patient bird by the river is a far bigger killer than it looks.",
       "published_at": "2026-12-06T01:30:29Z",
       "privacy": "public",
-      "views": 288,
+      "views": 289,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/0ytB67yQjfQ",
@@ -16953,6 +16954,30 @@
       "shares": 0,
       "subscribers_gained": 0
     },
+    "CaBlEoOvifo": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "A Wolf Dragged a Seal Twice Its Weight Out of the Sea",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Wolves aren't supposed to hunt in the sea. In Alaska, one did.",
+      "published_at": "2026-12-12T07:53:59Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/CaBlEoOvifo"
+    },
     "aN2pcfNjOkY": {
       "upload_status": "processed",
       "rejection_reason": null,
@@ -18093,6 +18118,30 @@
       "shares": 0,
       "subscribers_gained": 0
     },
+    "g4EJlGNq8zU": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT38S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "The 5 Biggest Fish Ever Caught on a Rod, Ranked (#1 Has Stood Since 1959)",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "The biggest fish ever caught on a rod weighed as much as a small car.",
+      "published_at": "2026-12-12T07:52:47Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/g4EJlGNq8zU"
+    },
     "NAclJpbhQhs": {
       "upload_status": "processed",
       "rejection_reason": null,
@@ -18548,7 +18597,7 @@
       "hook": "On a beach in Oregon, something like a flower was swallowing a bird.",
       "published_at": "2026-12-11T08:00:20Z",
       "privacy": "public",
-      "views": 181,
+      "views": 220,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/7FZga5pb08w"
@@ -18676,7 +18725,7 @@
       "hook": "For years, these chimps and gorillas met in peace. Some even ate together.",
       "published_at": "2026-12-11T04:50:16Z",
       "privacy": "public",
-      "views": 327,
+      "views": 328,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/9tygHAH1eug"
@@ -18700,7 +18749,7 @@
       "hook": "This starfish is covered in venomous spines. And it runs away from a snail.",
       "published_at": "2026-12-11T09:00:33Z",
       "privacy": "public",
-      "views": 256,
+      "views": 260,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/y57Uqs7oBG4"
@@ -18724,7 +18773,7 @@
       "hook": "This little fish can carry a worm that weighs as much as it does.",
       "published_at": "2026-12-11T09:40:32Z",
       "privacy": "public",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/lIcwWv1B6IM"
@@ -18820,7 +18869,7 @@
       "hook": "In the Amazon, a harmless-looking plant stem is full of tiny open jaws.",
       "published_at": "2026-12-11T06:40:19Z",
       "privacy": "public",
-      "views": 236,
+      "views": 235,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/O9rPqE8uuFA"
@@ -18892,20 +18941,20 @@
       "hook": "A fox's pounce works far better in one compass direction.",
       "published_at": "2026-12-12T04:40:18Z",
       "privacy": "public",
-      "views": 119,
-      "likes": 3,
+      "views": 172,
+      "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/B2XGFBAenvk"
     },
     "yDSQjOeL-YA": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT33S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -18914,11 +18963,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Scientists thought no sharks lived in Antarctica. A camera proved them wrong.",
-      "published_at": "2026-12-12T07:04:03Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-12T07:30:33Z",
+      "privacy": "public",
+      "views": 12,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/yDSQjOeL-YA"
     },
     "SUtsfcR8bGA": {
