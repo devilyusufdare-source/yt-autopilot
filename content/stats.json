@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T07:59:05+00:00",
+  "updated_at": "2026-12-13T08:01:19+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
@@ -10,17 +10,18 @@
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/R7bK0f2rw_w"
+      "https://youtube.com/shorts/R7bK0f2rw_w",
+      "https://youtube.com/shorts/JcWvfX5Gc3A"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/R7bK0f2rw_w"
+      "https://youtube.com/shorts/JcWvfX5Gc3A"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/R7bK0f2rw_w"
+      "https://youtube.com/shorts/JcWvfX5Gc3A"
     ]
   },
   "retention": {
@@ -92,8 +93,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 691,
-  "total_views": 195695,
+  "total_videos": 692,
+  "total_views": 195644,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -106,7 +107,7 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 546,
+      "videos": 547,
       "avg_views": 307,
       "best_views": 1507
     },
@@ -138,8 +139,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 675,
-      "avg_views": 280,
+      "videos": 676,
+      "avg_views": 279,
       "over_1500": 3
     },
     "punch": {
@@ -150,7 +151,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 605,
+      "videos": 606,
       "avg_views": 260
     },
     "en-US-BrianNeural": {
@@ -7508,7 +7509,7 @@
       "hook": "Dead seals kept washing ashore with one perfect spiral cut.",
       "published_at": "2026-11-18T03:10:17Z",
       "privacy": "public",
-      "views": 202,
+      "views": 203,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/vi3MeY9XEsg",
@@ -17508,9 +17509,9 @@
       "hook": "Watch your dog circle before it poops. It might be checking a compass.",
       "published_at": "2026-12-13T07:40:03Z",
       "privacy": "public",
-      "views": 80,
+      "views": 83,
       "likes": 1,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/gcrISfBNStE"
     },
     "x9pCkBDxsLE": {
@@ -17626,14 +17627,14 @@
       "subscribers_gained": 1
     },
     "R7bK0f2rw_w": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT27S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -17704,6 +17705,30 @@
       "avg_view_percent": 73.8,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "JcWvfX5Gc3A": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Pregnant Pipefish Fathers Absorb Some Babies From Smaller Mothers",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "In this fish, the father gets pregnant, and he decides which babies make it.",
+      "published_at": "2026-12-13T08:01:08Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/JcWvfX5Gc3A"
     },
     "0J5CZmf-v9M": {
       "upload_status": "processed",
@@ -18888,7 +18913,7 @@
       "hook": "Coyotes were killing their sheep. So ranchers hired a llama.",
       "published_at": "2026-12-11T07:30:09Z",
       "privacy": "public",
-      "views": 317,
+      "views": 304,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/A-kkRz6bWSY",
@@ -19096,7 +19121,7 @@
       "hook": "This little fish can carry a worm that weighs as much as it does.",
       "published_at": "2026-12-11T09:40:32Z",
       "privacy": "public",
-      "views": 12,
+      "views": 8,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/lIcwWv1B6IM"
@@ -19368,7 +19393,7 @@
       "hook": "Two eels, each under three feet long. Their prey was thirteen feet long.",
       "published_at": "2026-12-13T03:20:17Z",
       "privacy": "public",
-      "views": 334,
+      "views": 307,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/B9niRCdmwsQ"
@@ -19392,7 +19417,7 @@
       "hook": "A bird lighter than a nickel just set a record no one could measure before.",
       "published_at": "2026-12-13T05:20:13Z",
       "privacy": "public",
-      "views": 253,
+      "views": 242,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/ojnE7YjZagk"
