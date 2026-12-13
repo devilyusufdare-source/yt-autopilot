@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-13T06:13:49+00:00",
+  "updated_at": "2026-12-13T07:10:17+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 125,
     "channel_views": 194804,
-    "video_count": 690
+    "video_count": 691
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/LWF-Yny7sXY"
+      "https://youtube.com/shorts/gcrISfBNStE"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/LWF-Yny7sXY"
+      "https://youtube.com/shorts/gcrISfBNStE"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/LWF-Yny7sXY"
+      "https://youtube.com/shorts/gcrISfBNStE"
     ]
   },
   "retention": {
@@ -92,8 +92,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 689,
-  "total_views": 195155,
+  "total_videos": 690,
+  "total_views": 195468,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -106,7 +106,7 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 544,
+      "videos": 545,
       "avg_views": 307,
       "best_views": 1507
     },
@@ -138,7 +138,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 673,
+      "videos": 674,
       "avg_views": 280,
       "over_1500": 3
     },
@@ -150,7 +150,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 603,
+      "videos": 604,
       "avg_views": 260
     },
     "en-US-BrianNeural": {
@@ -12016,7 +12016,7 @@
       "hook": "A cougar turned up where none had been confirmed in over a century.",
       "published_at": "2026-11-29T09:20:25Z",
       "privacy": "public",
-      "views": 1178,
+      "views": 1180,
       "likes": 17,
       "comments": 1,
       "url": "https://youtube.com/shorts/prVQhmUE3lA",
@@ -17280,7 +17280,7 @@
       "hook": "The biggest threat to these eggs is the father guarding them.",
       "published_at": "2026-12-12T09:50:22Z",
       "privacy": "public",
-      "views": 332,
+      "views": 334,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/vtmtYZ9LdoY"
@@ -17328,7 +17328,7 @@
       "hook": "Scientists study the deep sea by looking inside one fish's stomach.",
       "published_at": "2026-12-12T10:40:09Z",
       "privacy": "public",
-      "views": 303,
+      "views": 302,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/G4FNo7Erlus"
@@ -17380,7 +17380,7 @@
       "hook": "Under your lawn there's a pantry full of food that is still alive.",
       "published_at": "2026-12-12T11:00:01Z",
       "privacy": "public",
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/6hAdSjVm3Xk"
@@ -17438,14 +17438,14 @@
       "url": "https://youtube.com/shorts/tHfzT2P1DIA"
     },
     "LWF-Yny7sXY": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT27S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -17454,10 +17454,10 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Hold a dead crow near living crows, and they'll mark you for weeks.",
-      "published_at": "2026-12-13T06:13:38Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
+      "published_at": "2026-12-13T06:40:35Z",
+      "privacy": "public",
+      "views": 172,
+      "likes": 2,
       "comments": 0,
       "url": "https://youtube.com/shorts/LWF-Yny7sXY"
     },
@@ -17488,6 +17488,30 @@
       "avg_view_percent": 44.2,
       "shares": 0,
       "subscribers_gained": 1
+    },
+    "gcrISfBNStE": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Dogs Line Up North to South to Poop, but Only on Calm Magnetic Days",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Watch your dog circle before it poops. It might be checking a compass.",
+      "published_at": "2026-12-13T07:10:07Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/gcrISfBNStE"
     },
     "x9pCkBDxsLE": {
       "upload_status": "processed",
@@ -19048,7 +19072,7 @@
       "hook": "This little fish can carry a worm that weighs as much as it does.",
       "published_at": "2026-12-11T09:40:32Z",
       "privacy": "public",
-      "views": 9,
+      "views": 8,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/lIcwWv1B6IM"
@@ -19248,7 +19272,7 @@
       "hook": "Scientists thought no sharks lived in Antarctica. A camera proved them wrong.",
       "published_at": "2026-12-12T07:30:33Z",
       "privacy": "public",
-      "views": 354,
+      "views": 353,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/yDSQjOeL-YA"
@@ -19272,7 +19296,7 @@
       "hook": "A full-grown walrus is too big for most polar bears. Unless the bear picks up a weapon.",
       "published_at": "2026-12-12T13:30:23Z",
       "privacy": "public",
-      "views": 8,
+      "views": 9,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/EN7BMhHA1co"
@@ -19320,7 +19344,7 @@
       "hook": "Two eels, each under three feet long. Their prey was thirteen feet long.",
       "published_at": "2026-12-13T03:20:17Z",
       "privacy": "public",
-      "views": 294,
+      "views": 307,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/B9niRCdmwsQ"
@@ -19344,7 +19368,7 @@
       "hook": "A bird lighter than a nickel just set a record no one could measure before.",
       "published_at": "2026-12-13T05:20:13Z",
       "privacy": "public",
-      "views": 117,
+      "views": 242,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/ojnE7YjZagk"
