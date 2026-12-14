@@ -1,27 +1,26 @@
 {
-  "updated_at": "2026-12-14T05:02:41+00:00",
+  "updated_at": "2026-12-14T05:55:38+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
-    "subscribers": 127,
+    "subscribers": 126,
     "channel_views": 197928,
-    "video_count": 703
+    "video_count": 705
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/1f6qtQvWL6U",
-      "https://youtube.com/shorts/ts_gbeNPJ7M"
+      "https://youtube.com/shorts/kwF7dLzpFZQ"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/ts_gbeNPJ7M"
+      "https://youtube.com/shorts/kwF7dLzpFZQ"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/ts_gbeNPJ7M"
+      "https://youtube.com/shorts/kwF7dLzpFZQ"
     ]
   },
   "retention": {
@@ -93,8 +92,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 703,
-  "total_views": 198403,
+  "total_videos": 704,
+  "total_views": 198668,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -107,7 +106,7 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 556,
+      "videos": 557,
       "avg_views": 306,
       "best_views": 1507
     },
@@ -139,7 +138,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 687,
+      "videos": 688,
       "avg_views": 279,
       "over_1500": 3
     },
@@ -151,7 +150,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 617,
+      "videos": 618,
       "avg_views": 259
     },
     "en-US-BrianNeural": {
@@ -17185,7 +17184,7 @@
       "hook": "The Amazon's most feared fish is famous for something it almost certainly doesn't do.",
       "published_at": "2026-12-12T09:10:27Z",
       "privacy": "public",
-      "views": 186,
+      "views": 191,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/IkOGeEPPrw0"
@@ -17317,7 +17316,7 @@
       "hook": "The biggest threat to these eggs is the father guarding them.",
       "published_at": "2026-12-12T09:50:22Z",
       "privacy": "public",
-      "views": 355,
+      "views": 353,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/vtmtYZ9LdoY"
@@ -17469,7 +17468,7 @@
       "hook": "That dead mouse on your doorstep is only a small part of the story.",
       "published_at": "2026-12-12T12:00:23Z",
       "privacy": "public",
-      "views": 20,
+      "views": 21,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/tHfzT2P1DIA"
@@ -17761,7 +17760,7 @@
       "hook": "In this fish, the father gets pregnant, and he decides which babies make it.",
       "published_at": "2026-12-13T08:50:26Z",
       "privacy": "public",
-      "views": 234,
+      "views": 233,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/JcWvfX5Gc3A"
@@ -17785,7 +17784,7 @@
       "hook": "Every summer, tiger sharks gather at one tiny atoll. They're waiting for birds.",
       "published_at": "2026-12-13T09:20:39Z",
       "privacy": "public",
-      "views": 295,
+      "views": 296,
       "likes": 3,
       "comments": 2,
       "url": "https://youtube.com/shorts/kzc2A7xKLAg"
@@ -17913,7 +17912,7 @@
       "hook": "A viper's head pops out of the leaves and strikes. It has no fangs at all.",
       "published_at": "2026-12-14T04:30:14Z",
       "privacy": "public",
-      "views": 24,
+      "views": 125,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/8oWchA8MTjU"
@@ -17937,8 +17936,8 @@
       "hook": "Africa's rarest predator has a sweet tooth, and flowers may need it.",
       "published_at": "2026-12-14T04:50:22Z",
       "privacy": "public",
-      "views": 33,
-      "likes": 0,
+      "views": 61,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/hXcEbwj1MW8"
     },
@@ -17959,11 +17958,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "This fish can't reach its prey, so it recruits a hitman.",
-      "published_at": "2026-12-14T05:01:08Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-14T05:30:09Z",
+      "privacy": "public",
+      "views": 27,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/1f6qtQvWL6U"
     },
     "nSoZ0iq1pOI": {
@@ -17995,6 +17994,30 @@
       "subscribers_gained": 0
     },
     "ts_gbeNPJ7M": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT26S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Baby Hoatzins Jump Into Rivers to Escape, Then Climb Back on Wing Claws",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "These baby birds escape danger by jumping out of the nest, on purpose.",
+      "published_at": "2026-12-14T05:50:08Z",
+      "privacy": "public",
+      "views": 4,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/ts_gbeNPJ7M"
+    },
+    "kwF7dLzpFZQ": {
       "upload_status": "uploaded",
       "rejection_reason": null,
       "made_for_kids": false,
@@ -18006,17 +18029,17 @@
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
-      "title": "Baby Hoatzins Jump Into Rivers to Escape, Then Climb Back on Wing Claws",
+      "title": "A Spider a Tenth of an Inch Long Builds a Bigger, Scarier Spider",
       "topic": "animals",
       "style": "classic",
       "voice": "en-US-AndrewNeural",
-      "hook": "These baby birds escape danger by jumping out of the nest, on purpose.",
-      "published_at": "2026-12-14T05:02:31Z",
+      "hook": "This spider builds a second spider. A bigger, scarier one.",
+      "published_at": "2026-12-14T05:55:28Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/ts_gbeNPJ7M"
+      "url": "https://youtube.com/shorts/kwF7dLzpFZQ"
     },
     "yG0G66LdnXU": {
       "upload_status": "processed",
@@ -18653,7 +18676,7 @@
       "hook": "The biggest fish ever caught on a rod weighed as much as a small car.",
       "published_at": "2026-12-12T08:20:24Z",
       "privacy": "public",
-      "views": 295,
+      "views": 294,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/g4EJlGNq8zU"
@@ -19149,7 +19172,7 @@
       "hook": "On a beach in Oregon, something like a flower was swallowing a bird.",
       "published_at": "2026-12-11T08:00:20Z",
       "privacy": "public",
-      "views": 225,
+      "views": 226,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/7FZga5pb08w",
@@ -19797,8 +19820,8 @@
       "hook": "Black widows are disappearing from parts of Florida. Something is hunting them.",
       "published_at": "2026-12-14T03:00:09Z",
       "privacy": "public",
-      "views": 164,
-      "likes": 0,
+      "views": 265,
+      "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/v0JCYr9uTJ4"
     }
