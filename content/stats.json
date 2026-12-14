@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-14T07:03:42+00:00",
+  "updated_at": "2026-12-14T07:43:04+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 126,
     "channel_views": 197928,
-    "video_count": 706
+    "video_count": 707
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/iGVEB_Nltwk"
+      "https://youtube.com/shorts/zA0v9pAc9d8"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/iGVEB_Nltwk"
+      "https://youtube.com/shorts/zA0v9pAc9d8"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/iGVEB_Nltwk"
+      "https://youtube.com/shorts/zA0v9pAc9d8"
     ]
   },
   "retention": {
@@ -92,8 +92,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 705,
-  "total_views": 199075,
+  "total_videos": 706,
+  "total_views": 199242,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -106,7 +106,7 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 557,
+      "videos": 558,
       "avg_views": 306,
       "best_views": 1507
     },
@@ -138,7 +138,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 689,
+      "videos": 690,
       "avg_views": 279,
       "over_1500": 3
     },
@@ -150,7 +150,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 619,
+      "videos": 620,
       "avg_views": 260
     },
     "en-US-BrianNeural": {
@@ -13138,14 +13138,14 @@
       "subscribers_gained": 0
     },
     "iGVEB_Nltwk": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT25S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -13154,11 +13154,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Doctors can cut away most of one organ in your body. It grows back.",
-      "published_at": "2026-12-14T07:03:31Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-14T07:30:11Z",
+      "privacy": "public",
+      "views": 8,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/iGVEB_Nltwk"
     },
     "2b2AuzoEgFo": {
@@ -17073,7 +17073,7 @@
       "published_at": "2026-12-12T08:40:02Z",
       "privacy": "public",
       "views": 295,
-      "likes": 4,
+      "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/CaBlEoOvifo"
     },
@@ -17208,7 +17208,7 @@
       "hook": "The Amazon's most feared fish is famous for something it almost certainly doesn't do.",
       "published_at": "2026-12-12T09:10:27Z",
       "privacy": "public",
-      "views": 186,
+      "views": 199,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/IkOGeEPPrw0"
@@ -17340,7 +17340,7 @@
       "hook": "The biggest threat to these eggs is the father guarding them.",
       "published_at": "2026-12-12T09:50:22Z",
       "privacy": "public",
-      "views": 355,
+      "views": 356,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/vtmtYZ9LdoY"
@@ -17440,7 +17440,7 @@
       "hook": "Under your lawn there's a pantry full of food that is still alive.",
       "published_at": "2026-12-12T11:00:01Z",
       "privacy": "public",
-      "views": 8,
+      "views": 9,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/6hAdSjVm3Xk"
@@ -17492,7 +17492,7 @@
       "hook": "That dead mouse on your doorstep is only a small part of the story.",
       "published_at": "2026-12-12T12:00:23Z",
       "privacy": "public",
-      "views": 20,
+      "views": 22,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/tHfzT2P1DIA"
@@ -17784,7 +17784,7 @@
       "hook": "In this fish, the father gets pregnant, and he decides which babies make it.",
       "published_at": "2026-12-13T08:50:26Z",
       "privacy": "public",
-      "views": 234,
+      "views": 235,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/JcWvfX5Gc3A"
@@ -17912,7 +17912,7 @@
       "hook": "In one Brazilian town, wild dolphins tell people exactly when to throw their nets.",
       "published_at": "2026-12-14T03:20:18Z",
       "privacy": "public",
-      "views": 343,
+      "views": 315,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/tChtPIOY39A"
@@ -17960,7 +17960,7 @@
       "hook": "Africa's rarest predator has a sweet tooth, and flowers may need it.",
       "published_at": "2026-12-14T04:50:22Z",
       "privacy": "public",
-      "views": 136,
+      "views": 192,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/hXcEbwj1MW8"
@@ -17984,7 +17984,7 @@
       "hook": "This fish can't reach its prey, so it recruits a hitman.",
       "published_at": "2026-12-14T05:30:09Z",
       "privacy": "public",
-      "views": 233,
+      "views": 232,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/1f6qtQvWL6U"
@@ -18036,7 +18036,7 @@
       "hook": "These baby birds escape danger by jumping out of the nest, on purpose.",
       "published_at": "2026-12-14T05:50:08Z",
       "privacy": "public",
-      "views": 8,
+      "views": 9,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/ts_gbeNPJ7M"
@@ -18060,10 +18060,34 @@
       "hook": "This spider builds a second spider. A bigger, scarier one.",
       "published_at": "2026-12-14T06:20:31Z",
       "privacy": "public",
-      "views": 19,
+      "views": 80,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/kwF7dLzpFZQ"
+    },
+    "zA0v9pAc9d8": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Male Hummingbirds Grow Dagger Bills, 69% Sharper, for Jousting",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This bird's beak is a sword. And the flowers aren't the target.",
+      "published_at": "2026-12-14T07:42:53Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/zA0v9pAc9d8"
     },
     "yG0G66LdnXU": {
       "upload_status": "processed",
@@ -19168,7 +19192,7 @@
       "hook": "Coyotes were killing their sheep. So ranchers hired a llama.",
       "published_at": "2026-12-11T07:30:09Z",
       "privacy": "public",
-      "views": 318,
+      "views": 319,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/A-kkRz6bWSY",
@@ -19844,7 +19868,7 @@
       "hook": "Black widows are disappearing from parts of Florida. Something is hunting them.",
       "published_at": "2026-12-14T03:00:09Z",
       "privacy": "public",
-      "views": 265,
+      "views": 316,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/v0JCYr9uTJ4"
