@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-14T04:29:26+00:00",
+  "updated_at": "2026-12-14T05:22:18+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 38,
     "channel_views": 51081,
-    "video_count": 237
+    "video_count": 238
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/dhZoXlgWikU"
+      "https://youtube.com/shorts/W1QD9xMnxm8"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/dhZoXlgWikU"
+      "https://youtube.com/shorts/W1QD9xMnxm8"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/dhZoXlgWikU"
+      "https://youtube.com/shorts/W1QD9xMnxm8"
     ]
   },
   "retention": {
@@ -90,17 +90,17 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 238,
-  "total_views": 51239,
+  "total_videos": 239,
+  "total_views": 51337,
   "by_topic": {
     "earth": {
       "videos": 21,
       "avg_views": 236,
-      "best_views": 1229
+      "best_views": 1228
     },
     "space": {
-      "videos": 53,
-      "avg_views": 135,
+      "videos": 54,
+      "avg_views": 132,
       "best_views": 1282
     },
     "society": {
@@ -110,7 +110,7 @@
     },
     "animals": {
       "videos": 53,
-      "avg_views": 443,
+      "avg_views": 445,
       "best_views": 1502
     },
     "body": {
@@ -126,15 +126,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 238,
+      "videos": 239,
       "avg_views": 215,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 237,
-      "avg_views": 212
+      "videos": 238,
+      "avg_views": 211
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -175,8 +175,14 @@
     {
       "title": "What If the Siberian Traps Erupted Again?",
       "topic": "earth",
-      "views": 1229,
+      "views": 1228,
       "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano."
+    },
+    {
+      "title": "What If a Lion Charged You?",
+      "topic": "animals",
+      "views": 1101,
+      "hook": "What if a lion charged you? Running is the one thing you can't do."
     },
     {
       "title": "What If the Sun's Gravity Vanished but It Kept Shining?",
@@ -189,12 +195,6 @@
       "topic": "animals",
       "views": 1095,
       "hook": "What if an elephant charged at you? The loud one is usually not the one to fear."
-    },
-    {
-      "title": "What If a Lion Charged You?",
-      "topic": "animals",
-      "views": 1089,
-      "hook": "What if a lion charged you? Running is the one thing you can't do."
     },
     {
       "title": "What If the Sun's Core Switched Off?",
@@ -1007,7 +1007,7 @@
       "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano.",
       "published_at": "2026-10-30T02:40:39Z",
       "privacy": "public",
-      "views": 1229,
+      "views": 1228,
       "likes": 18,
       "comments": 1,
       "url": "https://youtube.com/shorts/ZUqekDSPv74",
@@ -1427,7 +1427,7 @@
       "hook": "What if you had a chimpanzee's muscles? You'd be stronger. Just not the way the internet says.",
       "published_at": "2026-11-12T08:10:36Z",
       "privacy": "public",
-      "views": 68,
+      "views": 67,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/tT9xVmnTaBE",
@@ -4311,7 +4311,7 @@
       "hook": "What if you closed your eyes and could picture nothing at all? Millions can't, and never knew.",
       "published_at": "2026-11-17T23:40:02Z",
       "privacy": "public",
-      "views": 51,
+      "views": 52,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/AzRKI-WYycw",
@@ -6383,7 +6383,7 @@
       "hook": "What if a wolf pack found you in the woods? The numbers say something surprising.",
       "published_at": "2026-12-12T05:00:05Z",
       "privacy": "public",
-      "views": 912,
+      "views": 959,
       "likes": 15,
       "comments": 1,
       "url": "https://youtube.com/shorts/gyANUifK-8o",
@@ -6411,7 +6411,7 @@
       "hook": "What if a tiger stalked you? In one forest, people fought back with a second face.",
       "published_at": "2026-12-12T07:10:05Z",
       "privacy": "public",
-      "views": 210,
+      "views": 215,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/fMF4Ccm7WEo",
@@ -6439,7 +6439,7 @@
       "hook": "What if a wild boar charged you? Every year it kills more people than sharks do.",
       "published_at": "2026-12-12T10:40:17Z",
       "privacy": "public",
-      "views": 268,
+      "views": 269,
       "likes": 2,
       "comments": 2,
       "url": "https://youtube.com/shorts/yffbdE3cIAI"
@@ -6463,7 +6463,7 @@
       "hook": "What if an anaconda wrapped around you? Your breathing wouldn't be what fails first.",
       "published_at": "2026-12-12T16:30:25Z",
       "privacy": "public",
-      "views": 557,
+      "views": 562,
       "likes": 10,
       "comments": 1,
       "url": "https://youtube.com/shorts/xP6d-tTWGAo"
@@ -6487,7 +6487,7 @@
       "hook": "What if a lion charged you? Running is the one thing you can't do.",
       "published_at": "2026-12-12T17:50:23Z",
       "privacy": "public",
-      "views": 1089,
+      "views": 1101,
       "likes": 13,
       "comments": 1,
       "url": "https://youtube.com/shorts/xUzciPYtkQs"
@@ -6511,7 +6511,7 @@
       "hook": "What if you went skydiving on the Moon? Your parachute would be completely useless.",
       "published_at": "2026-12-13T03:50:06Z",
       "privacy": "public",
-      "views": 182,
+      "views": 183,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Wj6XfICevZA"
@@ -6611,7 +6611,7 @@
       "hook": "What if you fell into a crevasse? Your odds are better than you think.",
       "published_at": "2026-12-13T17:10:26Z",
       "privacy": "public",
-      "views": 29,
+      "views": 36,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Eeq3P6zONXM"
@@ -6635,20 +6635,20 @@
       "hook": "What if a horse kicked you? Even a gentle one can do it.",
       "published_at": "2026-12-14T03:10:12Z",
       "privacy": "public",
-      "views": 38,
-      "likes": 4,
+      "views": 56,
+      "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/qgH1eJPu6IY"
     },
     "dhZoXlgWikU": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT34S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -6657,11 +6657,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if a Gila monster bit you? The hard part is getting it to let go.",
-      "published_at": "2026-12-14T04:29:21Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-14T05:00:12Z",
+      "privacy": "public",
+      "views": 3,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/dhZoXlgWikU"
     },
     "g0P-857nIGo": {
@@ -6719,6 +6719,30 @@
       "avg_view_percent": 103.4,
       "shares": 0,
       "subscribers_gained": 1
+    },
+    "W1QD9xMnxm8": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If You Threw a Boomerang in Space?",
+      "topic": "space",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if you threw a boomerang in space? It depends which side of the door you're on.",
+      "published_at": "2026-12-14T05:22:13Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/W1QD9xMnxm8"
     },
     "T6fTn3_yp40": {
       "upload_status": "processed",
