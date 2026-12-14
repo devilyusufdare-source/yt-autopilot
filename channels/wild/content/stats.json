@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T10:57:13+00:00",
+  "updated_at": "2026-12-14T14:56:24+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
@@ -9,13 +9,19 @@
     "video_count": 240
   },
   "diagnosis": {
-    "not_public": [],
+    "not_public": [
+      "https://youtube.com/shorts/zkLRHsf4lOo"
+    ],
     "made_for_kids": [],
-    "not_processed": [],
+    "not_processed": [
+      "https://youtube.com/shorts/zkLRHsf4lOo"
+    ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": []
+    "sd_only": [
+      "https://youtube.com/shorts/zkLRHsf4lOo"
+    ]
   },
   "retention": {
     "videos_with_data": 223,
@@ -84,12 +90,12 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 240,
-  "total_views": 51550,
+  "total_videos": 241,
+  "total_views": 51814,
   "by_topic": {
     "earth": {
       "videos": 21,
-      "avg_views": 237,
+      "avg_views": 240,
       "best_views": 1229
     },
     "space": {
@@ -103,13 +109,13 @@
       "best_views": 1014
     },
     "animals": {
-      "videos": 54,
-      "avg_views": 439,
+      "videos": 55,
+      "avg_views": 434,
       "best_views": 1502
     },
     "body": {
       "videos": 64,
-      "avg_views": 169,
+      "avg_views": 170,
       "best_views": 984
     },
     "technology": {
@@ -120,15 +126,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 240,
+      "videos": 241,
       "avg_views": 215,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 239,
-      "avg_views": 211
+      "videos": 240,
+      "avg_views": 212
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -175,7 +181,7 @@
     {
       "title": "What If a Lion Charged You?",
       "topic": "animals",
-      "views": 1145,
+      "views": 1152,
       "hook": "What if a lion charged you? Running is the one thing you can't do."
     },
     {
@@ -469,7 +475,7 @@
       "hook": "What if a star exploded 50 light-years away? You wouldn't feel a thing, and that's the danger.",
       "published_at": "2026-10-27T14:00:17Z",
       "privacy": "public",
-      "views": 137,
+      "views": 138,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/S5qOoYJHgX8",
@@ -2513,7 +2519,7 @@
       "hook": "What if 90 percent of a country's women stopped for a day? Iceland did. Sausages sold out.",
       "published_at": "2026-11-09T02:50:12Z",
       "privacy": "public",
-      "views": 22,
+      "views": 23,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/dLKcX2ivoBg",
@@ -5341,7 +5347,7 @@
       "hook": "What if you kept a goldfish in a bowl? The bowl isn't too small yet.",
       "published_at": "2026-12-01T00:50:28Z",
       "privacy": "public",
-      "views": 858,
+      "views": 859,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/zrKcbb0JFXM",
@@ -5873,7 +5879,7 @@
       "hook": "What if a hippo charged at you? Running for the water would be a big mistake.",
       "published_at": "2026-12-06T21:50:36Z",
       "privacy": "public",
-      "views": 995,
+      "views": 998,
       "likes": 15,
       "comments": 1,
       "url": "https://youtube.com/shorts/MsW1rmDH-6M",
@@ -6377,7 +6383,7 @@
       "hook": "What if a wolf pack found you in the woods? The numbers say something surprising.",
       "published_at": "2026-12-12T05:00:05Z",
       "privacy": "public",
-      "views": 961,
+      "views": 983,
       "likes": 16,
       "comments": 1,
       "url": "https://youtube.com/shorts/gyANUifK-8o",
@@ -6433,7 +6439,7 @@
       "hook": "What if a wild boar charged you? Every year it kills more people than sharks do.",
       "published_at": "2026-12-12T10:40:17Z",
       "privacy": "public",
-      "views": 276,
+      "views": 277,
       "likes": 2,
       "comments": 2,
       "url": "https://youtube.com/shorts/yffbdE3cIAI"
@@ -6457,7 +6463,7 @@
       "hook": "What if an anaconda wrapped around you? Your breathing wouldn't be what fails first.",
       "published_at": "2026-12-12T16:30:25Z",
       "privacy": "public",
-      "views": 566,
+      "views": 584,
       "likes": 11,
       "comments": 1,
       "url": "https://youtube.com/shorts/xP6d-tTWGAo"
@@ -6481,7 +6487,7 @@
       "hook": "What if a lion charged you? Running is the one thing you can't do.",
       "published_at": "2026-12-12T17:50:23Z",
       "privacy": "public",
-      "views": 1145,
+      "views": 1152,
       "likes": 14,
       "comments": 1,
       "url": "https://youtube.com/shorts/xUzciPYtkQs"
@@ -6505,7 +6511,7 @@
       "hook": "What if you went skydiving on the Moon? Your parachute would be completely useless.",
       "published_at": "2026-12-13T03:50:06Z",
       "privacy": "public",
-      "views": 183,
+      "views": 185,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Wj6XfICevZA"
@@ -6557,7 +6563,7 @@
       "hook": "What if a power line fell next to you? Don't run. Running could kill you.",
       "published_at": "2026-12-13T05:50:17Z",
       "privacy": "public",
-      "views": 303,
+      "views": 307,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/E2KOOjeDVf8"
@@ -6581,7 +6587,7 @@
       "hook": "What if a funnel-web spider bit you? Your dog might shrug it off. You can't.",
       "published_at": "2026-12-13T15:00:13Z",
       "privacy": "public",
-      "views": 30,
+      "views": 34,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/YZa2RY2v5AU"
@@ -6605,8 +6611,8 @@
       "hook": "What if you fell into a crevasse? Your odds are better than you think.",
       "published_at": "2026-12-13T17:10:26Z",
       "privacy": "public",
-      "views": 45,
-      "likes": 1,
+      "views": 108,
+      "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/Eeq3P6zONXM"
     },
@@ -6629,8 +6635,8 @@
       "hook": "What if a horse kicked you? Even a gentle one can do it.",
       "published_at": "2026-12-14T03:10:12Z",
       "privacy": "public",
-      "views": 119,
-      "likes": 4,
+      "views": 181,
+      "likes": 8,
       "comments": 1,
       "url": "https://youtube.com/shorts/qgH1eJPu6IY"
     },
@@ -6653,7 +6659,7 @@
       "hook": "What if a Gila monster bit you? The hard part is getting it to let go.",
       "published_at": "2026-12-14T05:00:12Z",
       "privacy": "public",
-      "views": 20,
+      "views": 37,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/dhZoXlgWikU"
@@ -6677,7 +6683,7 @@
       "hook": "What if a cat bit your hand? The tiny hole is the dangerous part.",
       "published_at": "2026-12-10T15:20:19Z",
       "privacy": "public",
-      "views": 510,
+      "views": 511,
       "likes": 12,
       "comments": 1,
       "url": "https://youtube.com/shorts/g0P-857nIGo",
@@ -6733,7 +6739,7 @@
       "hook": "What if you threw a boomerang in space? It depends which side of the door you're on.",
       "published_at": "2026-12-14T05:50:29Z",
       "privacy": "public",
-      "views": 8,
+      "views": 16,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/W1QD9xMnxm8"
@@ -6813,10 +6819,34 @@
       "hook": "What if a giant centipede bit you? Technically, it wouldn't use its mouth.",
       "published_at": "2026-12-14T09:10:12Z",
       "privacy": "public",
-      "views": 16,
-      "likes": 0,
+      "views": 64,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Xs9GwChTmf4"
+    },
+    "zkLRHsf4lOo": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Dog Bit You?",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a dog bit you? It probably wouldn't be a stranger's dog.",
+      "published_at": "2026-12-14T14:56:19Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/zkLRHsf4lOo"
     },
     "BDC6odmrgTU": {
       "upload_status": "processed",
@@ -6837,7 +6867,7 @@
       "hook": "What if a brown recluse bit you? You probably wouldn't notice.",
       "published_at": "2026-12-11T10:10:04Z",
       "privacy": "public",
-      "views": 136,
+      "views": 137,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/BDC6odmrgTU",
