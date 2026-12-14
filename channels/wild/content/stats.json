@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-14T02:43:33+00:00",
+  "updated_at": "2026-12-14T04:29:26+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 38,
     "channel_views": 51081,
-    "video_count": 236
+    "video_count": 237
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/qgH1eJPu6IY"
+      "https://youtube.com/shorts/dhZoXlgWikU"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/qgH1eJPu6IY"
+      "https://youtube.com/shorts/dhZoXlgWikU"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/qgH1eJPu6IY"
+      "https://youtube.com/shorts/dhZoXlgWikU"
     ]
   },
   "retention": {
@@ -90,13 +90,13 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 237,
-  "total_views": 51167,
+  "total_videos": 238,
+  "total_views": 51239,
   "by_topic": {
     "earth": {
       "videos": 21,
       "avg_views": 236,
-      "best_views": 1228
+      "best_views": 1229
     },
     "space": {
       "videos": 53,
@@ -110,12 +110,12 @@
     },
     "animals": {
       "videos": 53,
-      "avg_views": 442,
-      "best_views": 1493
+      "avg_views": 443,
+      "best_views": 1502
     },
     "body": {
-      "videos": 63,
-      "avg_views": 172,
+      "videos": 64,
+      "avg_views": 169,
       "best_views": 983
     },
     "technology": {
@@ -126,14 +126,14 @@
   },
   "by_style": {
     "classic": {
-      "videos": 237,
-      "avg_views": 216,
-      "over_1500": 0
+      "videos": 238,
+      "avg_views": 215,
+      "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 236,
+      "videos": 237,
       "avg_views": 212
     },
     "en-US-EricNeural": {
@@ -145,7 +145,7 @@
     {
       "title": "What If a Silverback Gorilla Charged You?",
       "topic": "animals",
-      "views": 1493,
+      "views": 1502,
       "hook": "What if a silverback gorilla charged you? Running is the worst thing you could do."
     },
     {
@@ -175,7 +175,7 @@
     {
       "title": "What If the Siberian Traps Erupted Again?",
       "topic": "earth",
-      "views": 1228,
+      "views": 1229,
       "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano."
     },
     {
@@ -1007,7 +1007,7 @@
       "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano.",
       "published_at": "2026-10-30T02:40:39Z",
       "privacy": "public",
-      "views": 1228,
+      "views": 1229,
       "likes": 18,
       "comments": 1,
       "url": "https://youtube.com/shorts/ZUqekDSPv74",
@@ -1427,7 +1427,7 @@
       "hook": "What if you had a chimpanzee's muscles? You'd be stronger. Just not the way the internet says.",
       "published_at": "2026-11-12T08:10:36Z",
       "privacy": "public",
-      "views": 67,
+      "views": 68,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/tT9xVmnTaBE",
@@ -6243,7 +6243,7 @@
       "hook": "What if a silverback gorilla charged you? Running is the worst thing you could do.",
       "published_at": "2026-12-10T02:15:37Z",
       "privacy": "public",
-      "views": 1493,
+      "views": 1502,
       "likes": 28,
       "comments": 1,
       "url": "https://youtube.com/shorts/9qtG2HHWedQ",
@@ -6511,7 +6511,7 @@
       "hook": "What if you went skydiving on the Moon? Your parachute would be completely useless.",
       "published_at": "2026-12-13T03:50:06Z",
       "privacy": "public",
-      "views": 176,
+      "views": 182,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Wj6XfICevZA"
@@ -6563,7 +6563,7 @@
       "hook": "What if a power line fell next to you? Don't run. Running could kill you.",
       "published_at": "2026-12-13T05:50:17Z",
       "privacy": "public",
-      "views": 272,
+      "views": 286,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/E2KOOjeDVf8"
@@ -6587,7 +6587,7 @@
       "hook": "What if a funnel-web spider bit you? Your dog might shrug it off. You can't.",
       "published_at": "2026-12-13T15:00:13Z",
       "privacy": "public",
-      "views": 25,
+      "views": 28,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/YZa2RY2v5AU"
@@ -6617,14 +6617,14 @@
       "url": "https://youtube.com/shorts/Eeq3P6zONXM"
     },
     "qgH1eJPu6IY": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT34S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -6633,12 +6633,36 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if a horse kicked you? Even a gentle one can do it.",
-      "published_at": "2026-12-14T02:43:28Z",
+      "published_at": "2026-12-14T03:10:12Z",
+      "privacy": "public",
+      "views": 38,
+      "likes": 4,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/qgH1eJPu6IY"
+    },
+    "dhZoXlgWikU": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Gila Monster Bit You?",
+      "topic": "body",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a Gila monster bit you? The hard part is getting it to let go.",
+      "published_at": "2026-12-14T04:29:21Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/qgH1eJPu6IY"
+      "url": "https://youtube.com/shorts/dhZoXlgWikU"
     },
     "g0P-857nIGo": {
       "upload_status": "processed",
