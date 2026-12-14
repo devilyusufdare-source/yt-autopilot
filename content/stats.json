@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-14T04:01:50+00:00",
+  "updated_at": "2026-12-14T05:02:41+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
-    "subscribers": 126,
+    "subscribers": 127,
     "channel_views": 197928,
-    "video_count": 701
+    "video_count": 703
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/8oWchA8MTjU",
-      "https://youtube.com/shorts/hXcEbwj1MW8"
+      "https://youtube.com/shorts/1f6qtQvWL6U",
+      "https://youtube.com/shorts/ts_gbeNPJ7M"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/hXcEbwj1MW8"
+      "https://youtube.com/shorts/ts_gbeNPJ7M"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/hXcEbwj1MW8"
+      "https://youtube.com/shorts/ts_gbeNPJ7M"
     ]
   },
   "retention": {
@@ -93,8 +93,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 701,
-  "total_views": 197959,
+  "total_videos": 703,
+  "total_views": 198403,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -107,7 +107,7 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 554,
+      "videos": 556,
       "avg_views": 306,
       "best_views": 1507
     },
@@ -139,7 +139,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 685,
+      "videos": 687,
       "avg_views": 279,
       "over_1500": 3
     },
@@ -151,8 +151,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 615,
-      "avg_views": 260
+      "videos": 617,
+      "avg_views": 259
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -17317,7 +17317,7 @@
       "hook": "The biggest threat to these eggs is the father guarding them.",
       "published_at": "2026-12-12T09:50:22Z",
       "privacy": "public",
-      "views": 354,
+      "views": 355,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/vtmtYZ9LdoY"
@@ -17761,7 +17761,7 @@
       "hook": "In this fish, the father gets pregnant, and he decides which babies make it.",
       "published_at": "2026-12-13T08:50:26Z",
       "privacy": "public",
-      "views": 231,
+      "views": 234,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/JcWvfX5Gc3A"
@@ -17889,8 +17889,8 @@
       "hook": "In one Brazilian town, wild dolphins tell people exactly when to throw their nets.",
       "published_at": "2026-12-14T03:20:18Z",
       "privacy": "public",
-      "views": 69,
-      "likes": 3,
+      "views": 308,
+      "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/tChtPIOY39A"
     },
@@ -17911,22 +17911,22 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "A viper's head pops out of the leaves and strikes. It has no fangs at all.",
-      "published_at": "2026-12-14T04:00:05Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-14T04:30:14Z",
+      "privacy": "public",
+      "views": 24,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/8oWchA8MTjU"
     },
     "hXcEbwj1MW8": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT29S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -17935,12 +17935,36 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Africa's rarest predator has a sweet tooth, and flowers may need it.",
-      "published_at": "2026-12-14T04:01:39Z",
+      "published_at": "2026-12-14T04:50:22Z",
+      "privacy": "public",
+      "views": 33,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/hXcEbwj1MW8"
+    },
+    "1f6qtQvWL6U": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT28S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "This Fish Shakes Its Head at a Moray Eel, and the Hunt Begins",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This fish can't reach its prey, so it recruits a hitman.",
+      "published_at": "2026-12-14T05:01:08Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/hXcEbwj1MW8"
+      "url": "https://youtube.com/shorts/1f6qtQvWL6U"
     },
     "nSoZ0iq1pOI": {
       "upload_status": "processed",
@@ -17969,6 +17993,30 @@
       "avg_view_percent": 23.4,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "ts_gbeNPJ7M": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Baby Hoatzins Jump Into Rivers to Escape, Then Climb Back on Wing Claws",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "These baby birds escape danger by jumping out of the nest, on purpose.",
+      "published_at": "2026-12-14T05:02:31Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/ts_gbeNPJ7M"
     },
     "yG0G66LdnXU": {
       "upload_status": "processed",
@@ -18605,7 +18653,7 @@
       "hook": "The biggest fish ever caught on a rod weighed as much as a small car.",
       "published_at": "2026-12-12T08:20:24Z",
       "privacy": "public",
-      "views": 294,
+      "views": 295,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/g4EJlGNq8zU"
@@ -18933,7 +18981,7 @@
       "hook": "Blue whales sing across the ocean. Their one predator hears almost nothing.",
       "published_at": "2026-12-10T06:30:23Z",
       "privacy": "public",
-      "views": 316,
+      "views": 317,
       "likes": 7,
       "comments": 2,
       "url": "https://youtube.com/shorts/B3wJYfjv-V4",
@@ -19749,7 +19797,7 @@
       "hook": "Black widows are disappearing from parts of Florida. Something is hunting them.",
       "published_at": "2026-12-14T03:00:09Z",
       "privacy": "public",
-      "views": 22,
+      "views": 164,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/v0JCYr9uTJ4"
