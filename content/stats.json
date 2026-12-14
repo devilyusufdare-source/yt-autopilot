@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T10:46:27+00:00",
+  "updated_at": "2026-12-14T10:57:09+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
@@ -14,15 +14,11 @@
       "https://youtube.com/shorts/hfpQO_0TTGc"
     ],
     "made_for_kids": [],
-    "not_processed": [
-      "https://youtube.com/shorts/hfpQO_0TTGc"
-    ],
+    "not_processed": [],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": [
-      "https://youtube.com/shorts/hfpQO_0TTGc"
-    ]
+    "sd_only": []
   },
   "retention": {
     "videos_with_data": 660,
@@ -94,7 +90,7 @@
   },
   "retention_note": null,
   "total_videos": 711,
-  "total_views": 200315,
+  "total_views": 200388,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -103,7 +99,7 @@
     },
     "science": {
       "videos": 40,
-      "avg_views": 191,
+      "avg_views": 192,
       "best_views": 1648
     },
     "animals": {
@@ -140,7 +136,7 @@
   "by_style": {
     "classic": {
       "videos": 695,
-      "avg_views": 278,
+      "avg_views": 279,
       "over_1500": 3
     },
     "punch": {
@@ -6501,7 +6497,7 @@
       "hook": "A male bee tries to mate with this lump.",
       "published_at": "2026-11-08T16:50:16Z",
       "privacy": "public",
-      "views": 472,
+      "views": 473,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/L9krOxCwGWg",
@@ -13157,7 +13153,7 @@
       "hook": "Doctors can cut away most of one organ in your body. It grows back.",
       "published_at": "2026-12-14T07:30:11Z",
       "privacy": "public",
-      "views": 275,
+      "views": 276,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/iGVEB_Nltwk"
@@ -14721,7 +14717,7 @@
       "hook": "Some female frogs escape a male's grip by doing nothing.",
       "published_at": "2026-12-05T00:00:19Z",
       "privacy": "public",
-      "views": 320,
+      "views": 321,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/HD2YPg2RcVY",
@@ -15533,7 +15529,7 @@
       "hook": "That still, patient bird by the river is a far bigger killer than it looks.",
       "published_at": "2026-12-06T01:30:29Z",
       "privacy": "public",
-      "views": 290,
+      "views": 291,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/0ytB67yQjfQ",
@@ -17937,7 +17933,7 @@
       "hook": "A viper's head pops out of the leaves and strikes. It has no fangs at all.",
       "published_at": "2026-12-14T04:30:14Z",
       "privacy": "public",
-      "views": 180,
+      "views": 194,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/8oWchA8MTjU"
@@ -18085,7 +18081,7 @@
       "hook": "This bird's beak is a sword. And the flowers aren't the target.",
       "published_at": "2026-12-14T08:10:03Z",
       "privacy": "public",
-      "views": 183,
+      "views": 200,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/zA0v9pAc9d8"
@@ -18275,14 +18271,14 @@
       "subscribers_gained": 0
     },
     "hfpQO_0TTGc": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT26S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -19733,8 +19729,8 @@
       "hook": "One lake holds more water than all five Great Lakes combined. It's only number two.",
       "published_at": "2026-12-14T09:00:15Z",
       "privacy": "public",
-      "views": 24,
-      "likes": 0,
+      "views": 62,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/_xYvZdXU9QQ"
     },
