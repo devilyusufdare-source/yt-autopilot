@@ -1,0 +1,60 @@
+{
+  "format": "whatif",
+  "topic": "technology",
+  "id": "2028-11-21-what-if-you-grabbed-an-electric-fence",
+  "subject": "electric fence",
+  "title": "What If You Grabbed an Electric Fence?",
+  "scenes": [
+    {
+      "text": "What if you grabbed an electric fence? It carries over 5,000 volts, and you'd walk away.",
+      "keywords": "electric fence"
+    },
+    {
+      "text": "A farm fence charger pushes over 5,000 volts down the wire. Sheep fences often run around 7,000.",
+      "keywords": "electric fence farm"
+    },
+    {
+      "text": "But each pulse lasts a three-hundredth of a second or less.",
+      "keywords": "fence insulator"
+    },
+    {
+      "text": "And the current is tiny, under 300 milliamps, fired about once a second, with a pause between jolts.",
+      "keywords": "electric fence wire"
+    },
+    {
+      "text": "You'd feel a hard, painful snap. Cows learn to respect it so well that some won't cross even when it's switched off.",
+      "keywords": "cows behind fence"
+    },
+    {
+      "text": "Voltage isn't what makes electricity deadly. Current and time are. This fence keeps both tiny, so it bites and lets go.",
+      "keywords": "electric fence"
+    }
+  ],
+  "description": "What if you grabbed an electric fence? Farm fence chargers send over 5,000 volts down the wire, but each pulse lasts 1/300 of a second or less, at low current, about once a second.\nThat short, low-current pulse is what makes it a painful lesson rather than a lethal one. Livestock trained on it often respect the fence even when the power is off.\nWhat should we run through next?",
+  "tags": [
+    "electric fence",
+    "electricity",
+    "volts vs amps",
+    "farm fence",
+    "electric shock",
+    "how it works",
+    "technology",
+    "physics",
+    "what if",
+    "science explained",
+    "shorts facts"
+  ],
+  "hashtags": [
+    "#shorts",
+    "#whatif",
+    "#electricity",
+    "#science"
+  ],
+  "sources": [
+    "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/SPES/spes-688/spes-688.html",
+    "https://en.wikipedia.org/wiki/Electric_fence"
+  ],
+  "thumbnail_text": "GRAB A 5,000-VOLT FENCE?",
+  "priority": 6,
+  "first_comment": "Have you ever touched an electric fence by accident? How bad was it?"
+}
