@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-15T12:15:59+00:00",
+  "updated_at": "2026-12-15T13:21:17+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 127,
     "channel_views": 201042,
-    "video_count": 720
+    "video_count": 722
   },
   "diagnosis": {
     "not_public": [
       "https://youtube.com/shorts/AvXnCf0A5ak",
-      "https://youtube.com/shorts/hAIPJb6R0O4",
-      "https://youtube.com/shorts/hX3mTCmgExM"
+      "https://youtube.com/shorts/bpYYuvZozYo",
+      "https://youtube.com/shorts/6g8FijzM_Zs"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/hAIPJb6R0O4"
+      "https://youtube.com/shorts/6g8FijzM_Zs"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/hAIPJb6R0O4"
+      "https://youtube.com/shorts/6g8FijzM_Zs"
     ]
   },
   "retention": {
@@ -94,8 +94,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 721,
-  "total_views": 201543,
+  "total_videos": 723,
+  "total_views": 201685,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -108,7 +108,7 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 570,
+      "videos": 572,
       "avg_views": 302,
       "best_views": 1507
     },
@@ -140,7 +140,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 705,
+      "videos": 707,
       "avg_views": 276,
       "over_1500": 3
     },
@@ -152,8 +152,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 635,
-      "avg_views": 257
+      "videos": 637,
+      "avg_views": 256
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -13354,7 +13354,7 @@
       "hook": "There's a lake in Africa that could explode. Two million people live around it.",
       "published_at": "2026-12-15T10:50:11Z",
       "privacy": "public",
-      "views": 28,
+      "views": 49,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/GblDbqf1ZS4"
@@ -16374,7 +16374,7 @@
       "hook": "The gentlest ape on Earth. Five of them turned on one male.",
       "published_at": "2026-11-29T19:40:19Z",
       "privacy": "public",
-      "views": 212,
+      "views": 213,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/Bk5aUYJHBrQ",
@@ -17494,7 +17494,7 @@
       "hook": "Under your lawn there's a pantry full of food that is still alive.",
       "published_at": "2026-12-12T11:00:01Z",
       "privacy": "public",
-      "views": 9,
+      "views": 10,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/6hAdSjVm3Xk",
@@ -18006,7 +18006,7 @@
       "hook": "A viper's head pops out of the leaves and strikes. It has no fangs at all.",
       "published_at": "2026-12-14T04:30:14Z",
       "privacy": "public",
-      "views": 203,
+      "views": 204,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/8oWchA8MTjU"
@@ -18258,7 +18258,7 @@
       "hook": "This seal said hello to visitors. In English. With an accent.",
       "published_at": "2026-12-14T09:50:18Z",
       "privacy": "public",
-      "views": 9,
+      "views": 12,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/E8qA0FYDxVY"
@@ -18518,7 +18518,7 @@
       "hook": "She's six feet long. He's the size of a walnut. Same species.",
       "published_at": "2026-12-15T09:30:28Z",
       "privacy": "public",
-      "views": 165,
+      "views": 164,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/xzbLFhUldpc"
@@ -18542,7 +18542,7 @@
       "hook": "This vulture's favourite food grows on trees.",
       "published_at": "2026-12-15T11:10:10Z",
       "privacy": "public",
-      "views": 6,
+      "views": 110,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/KxxH1rU7beo"
@@ -18572,14 +18572,14 @@
       "url": "https://youtube.com/shorts/AvXnCf0A5ak"
     },
     "hAIPJb6R0O4": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT25S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -18588,12 +18588,36 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Most bats eat bugs or fruit. This one eats bats.",
-      "published_at": "2026-12-15T12:15:47Z",
+      "published_at": "2026-12-15T13:00:37Z",
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/hAIPJb6R0O4"
+    },
+    "bpYYuvZozYo": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT26S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Some Tiger Salamander Babies Grow Fangs and Start Eating the Others",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "In some ponds, a few of these babies grow a monster's head.",
+      "published_at": "2026-12-15T13:18:52Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/hAIPJb6R0O4"
+      "url": "https://youtube.com/shorts/bpYYuvZozYo"
     },
     "yErqYXfCIOI": {
       "upload_status": "processed",
@@ -18650,6 +18674,30 @@
       "avg_view_percent": 54.8,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "6g8FijzM_Zs": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "A Worm Smaller Than a Pinhead Uses Static Electricity to Catch Flies",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This worm has no eyes and no wings, yet it catches flying insects.",
+      "published_at": "2026-12-15T13:21:05Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/6g8FijzM_Zs"
     },
     "JgCOcZ-b3IY": {
       "upload_status": "processed",
@@ -19370,7 +19418,7 @@
       "hook": "Blue whales sing across the ocean. Their one predator hears almost nothing.",
       "published_at": "2026-12-10T06:30:23Z",
       "privacy": "public",
-      "views": 317,
+      "views": 318,
       "likes": 7,
       "comments": 2,
       "url": "https://youtube.com/shorts/B3wJYfjv-V4",
@@ -19930,7 +19978,7 @@
       "hook": "Two of the biggest countries on Earth can't even agree who's number three.",
       "published_at": "2026-12-13T15:00:15Z",
       "privacy": "public",
-      "views": 265,
+      "views": 248,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/4ZW61uvusbM"
@@ -20146,7 +20194,7 @@
       "hook": "Earth's tilt gives us every season we have. It doesn't even make the top five.",
       "published_at": "2026-12-15T12:00:15Z",
       "privacy": "public",
-      "views": 3,
+      "views": 16,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/ReVvs0IJzE8"
@@ -20274,8 +20322,8 @@
       "hook": "This ant has one last move against bigger enemies, and it only works once.",
       "published_at": "2026-12-15T09:00:13Z",
       "privacy": "public",
-      "views": 266,
-      "likes": 2,
+      "views": 274,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/-pixgKaECGE"
     },
@@ -20296,11 +20344,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "If this skunk does a handstand, you are next.",
-      "published_at": "2026-12-15T11:26:45Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-15T12:30:05Z",
+      "privacy": "public",
+      "views": 7,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/hX3mTCmgExM"
     }
   }
