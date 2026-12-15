@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-15T13:53:58+00:00",
+  "updated_at": "2026-12-15T14:44:22+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
-    "subscribers": 128,
+    "subscribers": 130,
     "channel_views": 201042,
-    "video_count": 724
+    "video_count": 726
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/6g8FijzM_Zs",
+      "https://youtube.com/shorts/IgFlER8Hnyw",
       "https://youtube.com/shorts/_2WVrybNDUg",
-      "https://youtube.com/shorts/k94hwjnxiYo"
+      "https://youtube.com/shorts/gfqH9wiEUfg"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/k94hwjnxiYo"
+      "https://youtube.com/shorts/IgFlER8Hnyw"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/k94hwjnxiYo"
+      "https://youtube.com/shorts/IgFlER8Hnyw"
     ]
   },
   "retention": {
@@ -94,8 +94,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 725,
-  "total_views": 201929,
+  "total_videos": 727,
+  "total_views": 202293,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -108,7 +108,7 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 574,
+      "videos": 575,
       "avg_views": 301,
       "best_views": 1507
     },
@@ -123,8 +123,8 @@
       "best_views": 1115
     },
     "space": {
-      "videos": 46,
-      "avg_views": 232,
+      "videos": 47,
+      "avg_views": 228,
       "best_views": 1513
     },
     "technology": {
@@ -140,7 +140,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 709,
+      "videos": 711,
       "avg_views": 275,
       "over_1500": 3
     },
@@ -152,7 +152,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 639,
+      "videos": 641,
       "avg_views": 256
     },
     "en-US-BrianNeural": {
@@ -13555,6 +13555,30 @@
       "shares": 0,
       "subscribers_gained": 0
     },
+    "IgFlER8Hnyw": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Saturn Has a Sponge-Shaped Moon, and It Zapped a Spacecraft",
+      "topic": "space",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Saturn has a moon that looks like a sponge, and it shot at a spacecraft.",
+      "published_at": "2026-12-15T14:44:09Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/IgFlER8Hnyw"
+    },
     "JBpnVxvYLEM": {
       "upload_status": "processed",
       "rejection_reason": null,
@@ -18566,7 +18590,7 @@
       "hook": "This cobra has two defences. The second one is acting.",
       "published_at": "2026-12-15T13:30:34Z",
       "privacy": "public",
-      "views": 1,
+      "views": 11,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/AvXnCf0A5ak"
@@ -18590,9 +18614,9 @@
       "hook": "Most bats eat bugs or fruit. This one eats bats.",
       "published_at": "2026-12-15T13:00:37Z",
       "privacy": "public",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
+      "views": 174,
+      "likes": 1,
+      "comments": 1,
       "url": "https://youtube.com/shorts/hAIPJb6R0O4"
     },
     "bpYYuvZozYo": {
@@ -18614,9 +18638,9 @@
       "hook": "In some ponds, a few of these babies grow a monster's head.",
       "published_at": "2026-12-15T13:50:36Z",
       "privacy": "public",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
+      "views": 13,
+      "likes": 1,
+      "comments": 1,
       "url": "https://youtube.com/shorts/bpYYuvZozYo"
     },
     "yErqYXfCIOI": {
@@ -18692,11 +18716,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "This worm has no eyes and no wings, yet it catches flying insects.",
-      "published_at": "2026-12-15T13:21:05Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-15T14:10:23Z",
+      "privacy": "public",
+      "views": 1,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/6g8FijzM_Zs"
     },
     "JgCOcZ-b3IY": {
@@ -18752,14 +18776,14 @@
       "url": "https://youtube.com/shorts/_2WVrybNDUg"
     },
     "k94hwjnxiYo": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT29S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -18768,8 +18792,8 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "This fly has no wings and lives on snow. When a leg freezes, it throws it away.",
-      "published_at": "2026-12-15T13:53:44Z",
-      "privacy": "private",
+      "published_at": "2026-12-15T14:40:35Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -18858,6 +18882,30 @@
       "avg_view_percent": 44.3,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "gfqH9wiEUfg": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT30S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Scientists Watched Bonobos Hunt for 10 Years. The Killers Were Mostly Female",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "One of our closest relatives hunts monkeys. The males aren't the ones doing it.",
+      "published_at": "2026-12-15T14:41:30Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/gfqH9wiEUfg"
     },
     "srFr044vUxU": {
       "upload_status": "processed",
@@ -20242,8 +20290,8 @@
       "hook": "Earth's tilt gives us every season we have. It doesn't even make the top five.",
       "published_at": "2026-12-15T12:00:15Z",
       "privacy": "public",
-      "views": 36,
-      "likes": 2,
+      "views": 76,
+      "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/ReVvs0IJzE8"
     },
@@ -20394,8 +20442,8 @@
       "hook": "If this skunk does a handstand, you are next.",
       "published_at": "2026-12-15T12:30:05Z",
       "privacy": "public",
-      "views": 65,
-      "likes": 0,
+      "views": 191,
+      "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/hX3mTCmgExM"
     }
