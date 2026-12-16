@@ -1,27 +1,28 @@
 {
-  "updated_at": "2026-12-16T22:15:38+00:00",
+  "updated_at": "2026-12-16T22:50:05+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 131,
     "channel_views": 203310,
-    "video_count": 742
+    "video_count": 743
   },
   "diagnosis": {
     "not_public": [
       "https://youtube.com/shorts/es4AIGKX7pA",
-      "https://youtube.com/shorts/8Thrx1GCUv0"
+      "https://youtube.com/shorts/-kD87RNkhLc",
+      "https://youtube.com/shorts/8-qwIObCCaE"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/es4AIGKX7pA"
+      "https://youtube.com/shorts/8-qwIObCCaE"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/es4AIGKX7pA"
+      "https://youtube.com/shorts/8-qwIObCCaE"
     ]
   },
   "retention": {
@@ -30,7 +31,7 @@
     "by_topic": {
       "psychology": 65.7,
       "science": 55.2,
-      "animals": 53.0,
+      "animals": 53.1,
       "human body": 72.7,
       "history": 51.8,
       "space": 60.8,
@@ -93,8 +94,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 742,
-  "total_views": 204214,
+  "total_videos": 744,
+  "total_views": 204399,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -107,7 +108,7 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 588,
+      "videos": 590,
       "avg_views": 297,
       "best_views": 1507
     },
@@ -128,8 +129,8 @@
     },
     "technology": {
       "videos": 16,
-      "avg_views": 139,
-      "best_views": 326
+      "avg_views": 140,
+      "best_views": 324
     },
     "games": {
       "videos": 1,
@@ -139,8 +140,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 726,
-      "avg_views": 272,
+      "videos": 728,
+      "avg_views": 271,
       "over_1500": 3
     },
     "punch": {
@@ -151,8 +152,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 656,
-      "avg_views": 253
+      "videos": 658,
+      "avg_views": 252
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -12717,12 +12718,12 @@
       "hook": "A thirteen-thousand-ton machine walked across Ohio. It had no wheels.",
       "published_at": "2026-12-12T06:40:34Z",
       "privacy": "public",
-      "views": 326,
+      "views": 324,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/_cHyKnQjoiw",
       "avg_view_seconds": 11.0,
-      "avg_view_percent": 37.7,
+      "avg_view_percent": 37.4,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -13633,7 +13634,7 @@
       "hook": "Two records are leaving the solar system, with a clock built into the cover.",
       "published_at": "2026-12-16T21:30:12Z",
       "privacy": "public",
-      "views": 4,
+      "views": 12,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/fSDnADhZOSU"
@@ -17297,12 +17298,12 @@
       "hook": "The Amazon's most feared fish is famous for something it almost certainly doesn't do.",
       "published_at": "2026-12-12T09:10:27Z",
       "privacy": "public",
-      "views": 202,
+      "views": 201,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/IkOGeEPPrw0",
       "avg_view_seconds": 11.0,
-      "avg_view_percent": 35.0,
+      "avg_view_percent": 34.9,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -18665,7 +18666,7 @@
       "hook": "This vulture's favourite food grows on trees.",
       "published_at": "2026-12-15T11:10:10Z",
       "privacy": "public",
-      "views": 292,
+      "views": 293,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/KxxH1rU7beo"
@@ -19029,8 +19030,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/srFr044vUxU",
-      "avg_view_seconds": 20.0,
-      "avg_view_percent": 46.9,
+      "avg_view_seconds": 19.0,
+      "avg_view_percent": 46.5,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -19105,7 +19106,7 @@
       "hook": "In one forest, tigers have to swim to hunt, and they do it almost every day.",
       "published_at": "2026-12-16T09:30:05Z",
       "privacy": "public",
-      "views": 111,
+      "views": 114,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/ivdWdvD036E"
@@ -19163,14 +19164,14 @@
       "url": "https://youtube.com/shorts/QhkgpD6Z7-I"
     },
     "es4AIGKX7pA": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT33S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -19242,6 +19243,30 @@
       "shares": 0,
       "subscribers_gained": 0
     },
+    "-kD87RNkhLc": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT31S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Musk Oxen Have a Wall Wolves Can't Break. Grizzlies Learned How",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Wolves can't break this wall of horns. Grizzly bears figured it out.",
+      "published_at": "2026-12-16T22:48:13Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/-kD87RNkhLc"
+    },
     "FUZqc29jSsw": {
       "upload_status": "processed",
       "rejection_reason": null,
@@ -19297,6 +19322,30 @@
       "avg_view_percent": 33.4,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "8-qwIObCCaE": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "This Tiny Fly Accelerates 5 Times Harder Than a Diving Falcon",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "A fly you could barely see beats a falcon at its own game.",
+      "published_at": "2026-12-16T22:49:53Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/8-qwIObCCaE"
     },
     "DN6jpzoIDp8": {
       "upload_status": "processed",
@@ -20269,7 +20318,7 @@
       "hook": "Two of the biggest countries on Earth can't even agree who's number three.",
       "published_at": "2026-12-13T15:00:15Z",
       "privacy": "public",
-      "views": 293,
+      "views": 294,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/4ZW61uvusbM",
@@ -20357,8 +20406,8 @@
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/yDSQjOeL-YA",
-      "avg_view_seconds": 66.0,
-      "avg_view_percent": 201.0,
+      "avg_view_seconds": 67.0,
+      "avg_view_percent": 204.1,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -20597,9 +20646,9 @@
       "hook": "The longest breath-hold on Earth isn't held by a whale. Not even close.",
       "published_at": "2026-12-16T22:10:10Z",
       "privacy": "public",
-      "views": 1,
+      "views": 35,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/1lGWQ0F4Mxo"
     },
     "KS48QzMQ-QI": {
@@ -20773,7 +20822,7 @@
       "hook": "Swallowing this little fish can kill a shark. It never bites.",
       "published_at": "2026-12-16T09:10:02Z",
       "privacy": "public",
-      "views": 666,
+      "views": 667,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/uxT4i5zOeJ8"
@@ -20821,7 +20870,7 @@
       "hook": "Dolphins off Australia eat octopus. First they throw it across the sea.",
       "published_at": "2026-12-16T13:10:09Z",
       "privacy": "public",
-      "views": 4,
+      "views": 7,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/fAFOj4gZRkk"
@@ -20845,7 +20894,7 @@
       "hook": "This shark's favorite food is other sharks. And it barely ever needs to hunt.",
       "published_at": "2026-12-16T21:00:36Z",
       "privacy": "public",
-      "views": 58,
+      "views": 193,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/QnQas2oTzTw"
@@ -20869,7 +20918,7 @@
       "hook": "An octopus once grew longer than a school bus. Its jaws still show how it ate.",
       "published_at": "2026-12-16T21:50:33Z",
       "privacy": "public",
-      "views": 6,
+      "views": 8,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/7SpFCqDprr4"
@@ -20891,11 +20940,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "In Russia's Far East, the biggest bears follow tigers around. Smaller bears should run.",
-      "published_at": "2026-12-16T22:12:29Z",
-      "privacy": "private",
+      "published_at": "2026-12-16T22:40:30Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/8Thrx1GCUv0"
     }
   }
