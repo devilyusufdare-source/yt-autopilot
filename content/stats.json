@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-16T08:44:21+00:00",
+  "updated_at": "2026-12-16T08:55:28+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 129,
     "channel_views": 203190,
-    "video_count": 732
+    "video_count": 733
   },
   "diagnosis": {
     "not_public": [
@@ -14,15 +14,11 @@
       "https://youtube.com/shorts/uxT4i5zOeJ8"
     ],
     "made_for_kids": [],
-    "not_processed": [
-      "https://youtube.com/shorts/ivdWdvD036E"
-    ],
+    "not_processed": [],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": [
-      "https://youtube.com/shorts/ivdWdvD036E"
-    ]
+    "sd_only": []
   },
   "retention": {
     "videos_with_data": 691,
@@ -94,7 +90,7 @@
   },
   "retention_note": null,
   "total_videos": 733,
-  "total_views": 203161,
+  "total_views": 203167,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -3813,7 +3809,7 @@
       "hook": "This mouse-sized mammal is venomous. And it keeps a living pantry.",
       "published_at": "2026-11-13T23:10:24Z",
       "privacy": "public",
-      "views": 20,
+      "views": 21,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/6vhduTC_Ms0",
@@ -6501,7 +6497,7 @@
       "hook": "A male bee tries to mate with this lump.",
       "published_at": "2026-11-08T16:50:16Z",
       "privacy": "public",
-      "views": 480,
+      "views": 477,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/L9krOxCwGWg",
@@ -16881,7 +16877,7 @@
       "hook": "This half-inch fish is as loud as a jet.",
       "published_at": "2026-12-10T09:10:16Z",
       "privacy": "public",
-      "views": 13,
+      "views": 12,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/z8j0IdTYSz0",
@@ -18685,7 +18681,7 @@
       "hook": "In some ponds, a few of these babies grow a monster's head.",
       "published_at": "2026-12-15T13:50:36Z",
       "privacy": "public",
-      "views": 297,
+      "views": 309,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/bpYYuvZozYo"
@@ -19035,14 +19031,14 @@
       "url": "https://youtube.com/shorts/Z_LE_g9BmuM"
     },
     "ivdWdvD036E": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT38S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -20549,7 +20545,7 @@
       "hook": "This ant has one last move against bigger enemies, and it only works once.",
       "published_at": "2026-12-15T09:00:13Z",
       "privacy": "public",
-      "views": 289,
+      "views": 286,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/-pixgKaECGE"
