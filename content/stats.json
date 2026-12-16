@@ -1,27 +1,21 @@
 {
-  "updated_at": "2026-12-16T05:02:42+00:00",
+  "updated_at": "2026-12-16T06:06:13+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 129,
     "channel_views": 203190,
-    "video_count": 732
+    "video_count": 733
   },
   "diagnosis": {
-    "not_public": [
-      "https://youtube.com/shorts/Z-_zW8fEEk4"
-    ],
+    "not_public": [],
     "made_for_kids": [],
-    "not_processed": [
-      "https://youtube.com/shorts/Z-_zW8fEEk4"
-    ],
+    "not_processed": [],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": [
-      "https://youtube.com/shorts/Z-_zW8fEEk4"
-    ]
+    "sd_only": []
   },
   "retention": {
     "videos_with_data": 691,
@@ -93,7 +87,7 @@
   },
   "retention_note": null,
   "total_videos": 731,
-  "total_views": 203130,
+  "total_views": 203140,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -6500,7 +6494,7 @@
       "hook": "A male bee tries to mate with this lump.",
       "published_at": "2026-11-08T16:50:16Z",
       "privacy": "public",
-      "views": 477,
+      "views": 480,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/L9krOxCwGWg",
@@ -20578,14 +20572,14 @@
       "url": "https://youtube.com/shorts/swCos66FLBI"
     },
     "Z-_zW8fEEk4": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT28S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -20594,11 +20588,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "For most of the year, this lizard doesn't exist. Only its eggs do.",
-      "published_at": "2026-12-16T05:02:29Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-16T05:30:09Z",
+      "privacy": "public",
+      "views": 7,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/Z-_zW8fEEk4"
     }
   }
