@@ -1,26 +1,27 @@
 {
-  "updated_at": "2026-12-16T08:42:19+00:00",
+  "updated_at": "2026-12-16T08:44:21+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 129,
     "channel_views": 203190,
-    "video_count": 733
+    "video_count": 732
   },
   "diagnosis": {
     "not_public": [
+      "https://youtube.com/shorts/ivdWdvD036E",
       "https://youtube.com/shorts/uxT4i5zOeJ8"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/uxT4i5zOeJ8"
+      "https://youtube.com/shorts/ivdWdvD036E"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/uxT4i5zOeJ8"
+      "https://youtube.com/shorts/ivdWdvD036E"
     ]
   },
   "retention": {
@@ -92,8 +93,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 732,
-  "total_views": 203173,
+  "total_videos": 733,
+  "total_views": 203161,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -106,7 +107,7 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 579,
+      "videos": 580,
       "avg_views": 300,
       "best_views": 1507
     },
@@ -138,7 +139,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 716,
+      "videos": 717,
       "avg_views": 274,
       "over_1500": 3
     },
@@ -150,7 +151,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 646,
+      "videos": 647,
       "avg_views": 255
     },
     "en-US-BrianNeural": {
@@ -3812,7 +3813,7 @@
       "hook": "This mouse-sized mammal is venomous. And it keeps a living pantry.",
       "published_at": "2026-11-13T23:10:24Z",
       "privacy": "public",
-      "views": 21,
+      "views": 20,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/6vhduTC_Ms0",
@@ -16880,7 +16881,7 @@
       "hook": "This half-inch fish is as loud as a jet.",
       "published_at": "2026-12-10T09:10:16Z",
       "privacy": "public",
-      "views": 12,
+      "views": 13,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/z8j0IdTYSz0",
@@ -18684,7 +18685,7 @@
       "hook": "In some ponds, a few of these babies grow a monster's head.",
       "published_at": "2026-12-15T13:50:36Z",
       "privacy": "public",
-      "views": 309,
+      "views": 297,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/bpYYuvZozYo"
@@ -19032,6 +19033,30 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Z_LE_g9BmuM"
+    },
+    "ivdWdvD036E": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "In One Forest, Tigers Swim Across About 5 Rivers Every Day",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "In one forest, tigers have to swim to hunt, and they do it almost every day.",
+      "published_at": "2026-12-16T08:44:10Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/ivdWdvD036E"
     },
     "sKl3_NuuKME": {
       "upload_status": "processed",
@@ -20602,14 +20627,14 @@
       "url": "https://youtube.com/shorts/Z-_zW8fEEk4"
     },
     "uxT4i5zOeJ8": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT33S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
