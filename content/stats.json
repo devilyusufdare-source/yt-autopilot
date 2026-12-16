@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T07:28:49+00:00",
+  "updated_at": "2026-12-16T08:42:19+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
@@ -9,13 +9,19 @@
     "video_count": 733
   },
   "diagnosis": {
-    "not_public": [],
+    "not_public": [
+      "https://youtube.com/shorts/uxT4i5zOeJ8"
+    ],
     "made_for_kids": [],
-    "not_processed": [],
+    "not_processed": [
+      "https://youtube.com/shorts/uxT4i5zOeJ8"
+    ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": []
+    "sd_only": [
+      "https://youtube.com/shorts/uxT4i5zOeJ8"
+    ]
   },
   "retention": {
     "videos_with_data": 691,
@@ -86,8 +92,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 731,
-  "total_views": 203145,
+  "total_videos": 732,
+  "total_views": 203173,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -100,8 +106,8 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 578,
-      "avg_views": 301,
+      "videos": 579,
+      "avg_views": 300,
       "best_views": 1507
     },
     "human body": {
@@ -132,8 +138,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 715,
-      "avg_views": 275,
+      "videos": 716,
+      "avg_views": 274,
       "over_1500": 3
     },
     "punch": {
@@ -144,8 +150,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 645,
-      "avg_views": 256
+      "videos": 646,
+      "avg_views": 255
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -3806,7 +3812,7 @@
       "hook": "This mouse-sized mammal is venomous. And it keeps a living pantry.",
       "published_at": "2026-11-13T23:10:24Z",
       "privacy": "public",
-      "views": 20,
+      "views": 21,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/6vhduTC_Ms0",
@@ -11870,7 +11876,7 @@
       "hook": "In a few deserts, the sand itself starts to sing.",
       "published_at": "2026-12-10T02:40:33Z",
       "privacy": "public",
-      "views": 111,
+      "views": 113,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/SfZ2O-qlHno",
@@ -12206,7 +12212,7 @@
       "hook": "Most insects fear spider webs. One spider walks in on purpose.",
       "published_at": "2026-11-29T21:20:26Z",
       "privacy": "public",
-      "views": 1036,
+      "views": 1037,
       "likes": 13,
       "comments": 1,
       "url": "https://youtube.com/shorts/24qxYOwBGaU",
@@ -12318,7 +12324,7 @@
       "hook": "This chick is blind, naked and a few days old. It's already a killer.",
       "published_at": "2026-11-29T23:10:31Z",
       "privacy": "public",
-      "views": 18,
+      "views": 21,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/hYRWisCQ6lQ",
@@ -12486,7 +12492,7 @@
       "hook": "A toad swallows this beetle whole. The beetle wins.",
       "published_at": "2026-11-24T00:00:38Z",
       "privacy": "public",
-      "views": 643,
+      "views": 644,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/wzYEu-w7Ww0",
@@ -18218,7 +18224,7 @@
       "hook": "This bird's beak is a sword. And the flowers aren't the target.",
       "published_at": "2026-12-14T08:10:03Z",
       "privacy": "public",
-      "views": 276,
+      "views": 278,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/zA0v9pAc9d8"
@@ -18606,7 +18612,7 @@
       "hook": "This vulture's favourite food grows on trees.",
       "published_at": "2026-12-15T11:10:10Z",
       "privacy": "public",
-      "views": 291,
+      "views": 292,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/KxxH1rU7beo"
@@ -18678,7 +18684,7 @@
       "hook": "In some ponds, a few of these babies grow a monster's head.",
       "published_at": "2026-12-15T13:50:36Z",
       "privacy": "public",
-      "views": 298,
+      "views": 309,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/bpYYuvZozYo"
@@ -20518,7 +20524,7 @@
       "hook": "This ant has one last move against bigger enemies, and it only works once.",
       "published_at": "2026-12-15T09:00:13Z",
       "privacy": "public",
-      "views": 286,
+      "views": 289,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/-pixgKaECGE"
@@ -20590,10 +20596,34 @@
       "hook": "For most of the year, this lizard doesn't exist. Only its eggs do.",
       "published_at": "2026-12-16T05:30:09Z",
       "privacy": "public",
-      "views": 9,
+      "views": 12,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Z-_zW8fEEk4"
+    },
+    "uxT4i5zOeJ8": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "A Shark Tried to Swallow This Fish. Both of Them Died",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Swallowing this little fish can kill a shark. It never bites.",
+      "published_at": "2026-12-16T08:42:09Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/uxT4i5zOeJ8"
     }
   }
 }
