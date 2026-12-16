@@ -1,26 +1,27 @@
 {
-  "updated_at": "2026-12-16T08:58:09+00:00",
+  "updated_at": "2026-12-16T11:59:15+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 40,
     "channel_views": 53786,
-    "video_count": 247
+    "video_count": 248
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/4PjAiJa3I_g"
+      "https://youtube.com/shorts/uPVLx0IV3Ps",
+      "https://youtube.com/shorts/taagmnr9q9U"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/4PjAiJa3I_g"
+      "https://youtube.com/shorts/taagmnr9q9U"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/4PjAiJa3I_g"
+      "https://youtube.com/shorts/taagmnr9q9U"
     ]
   },
   "retention": {
@@ -90,13 +91,13 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 248,
-  "total_views": 54215,
+  "total_videos": 250,
+  "total_views": 54280,
   "by_topic": {
     "earth": {
       "videos": 21,
       "avg_views": 244,
-      "best_views": 1231
+      "best_views": 1234
     },
     "space": {
       "videos": 54,
@@ -109,8 +110,8 @@
       "best_views": 1014
     },
     "animals": {
-      "videos": 60,
-      "avg_views": 430,
+      "videos": 62,
+      "avg_views": 417,
       "best_views": 1503
     },
     "body": {
@@ -126,15 +127,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 248,
-      "avg_views": 219,
+      "videos": 250,
+      "avg_views": 217,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 247,
-      "avg_views": 215
+      "videos": 249,
+      "avg_views": 214
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -163,20 +164,20 @@
     {
       "title": "What If a Lion Charged You?",
       "topic": "animals",
-      "views": 1241,
+      "views": 1245,
       "hook": "What if a lion charged you? Running is the one thing you can't do."
+    },
+    {
+      "title": "What If the Siberian Traps Erupted Again?",
+      "topic": "earth",
+      "views": 1234,
+      "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano."
     },
     {
       "title": "What If You Raised a Chimp With Your Baby? In 1931 a Scientist Did",
       "topic": "animals",
       "views": 1232,
       "hook": "What if you raised a chimp alongside your baby? In 1931 a psychologist did. It backfired."
-    },
-    {
-      "title": "What If the Siberian Traps Erupted Again?",
-      "topic": "earth",
-      "views": 1231,
-      "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano."
     },
     {
       "title": "What If You Tried to Outswim a Crocodile?",
@@ -1007,7 +1008,7 @@
       "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano.",
       "published_at": "2026-10-30T02:40:39Z",
       "privacy": "public",
-      "views": 1231,
+      "views": 1234,
       "likes": 18,
       "comments": 1,
       "url": "https://youtube.com/shorts/ZUqekDSPv74",
@@ -2043,7 +2044,7 @@
       "hook": "What if a loaded freight train ran away with nobody aboard? In 2001, one did. Carrying poison.",
       "published_at": "2026-11-06T21:20:30Z",
       "privacy": "public",
-      "views": 226,
+      "views": 227,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/h8DGqyZZFTU",
@@ -6495,8 +6496,8 @@
       "hook": "What if a lion charged you? Running is the one thing you can't do.",
       "published_at": "2026-12-12T17:50:23Z",
       "privacy": "public",
-      "views": 1241,
-      "likes": 14,
+      "views": 1245,
+      "likes": 15,
       "comments": 1,
       "url": "https://youtube.com/shorts/xUzciPYtkQs",
       "avg_view_seconds": 22.0,
@@ -6691,7 +6692,7 @@
       "hook": "What if a Gila monster bit you? The hard part is getting it to let go.",
       "published_at": "2026-12-14T05:00:12Z",
       "privacy": "public",
-      "views": 150,
+      "views": 151,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/dhZoXlgWikU",
@@ -6883,7 +6884,7 @@
       "hook": "What if a dog bit you? It probably wouldn't be a stranger's dog.",
       "published_at": "2026-12-14T15:20:30Z",
       "privacy": "public",
-      "views": 216,
+      "views": 217,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/zkLRHsf4lOo"
@@ -7011,7 +7012,7 @@
       "hook": "What if an elk charged you? In spring, the one to fear has no antlers.",
       "published_at": "2026-12-15T09:50:13Z",
       "privacy": "public",
-      "views": 86,
+      "views": 90,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/-xw8FRfBq_8"
@@ -7035,7 +7036,7 @@
       "hook": "What if a leopard seal swam up to you? It might try to feed you.",
       "published_at": "2026-12-15T11:20:25Z",
       "privacy": "public",
-      "views": 89,
+      "views": 95,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/nvizq17RORQ"
@@ -7083,12 +7084,60 @@
       "hook": "What if a bull shark swam up your river? It's done it 2,000 miles inland.",
       "published_at": "2026-12-15T15:10:20Z",
       "privacy": "public",
-      "views": 67,
+      "views": 72,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Zp4z4UKctF0"
     },
     "4PjAiJa3I_g": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT31S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Giant Panda Attacked You?",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a giant panda attacked you? The cuddly look is very misleading.",
+      "published_at": "2026-12-16T09:30:38Z",
+      "privacy": "public",
+      "views": 40,
+      "likes": 1,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/4PjAiJa3I_g"
+    },
+    "uPVLx0IV3Ps": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT35S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Wild Turkey Attacked You?",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a wild turkey attacked you? The worst thing you can do is run.",
+      "published_at": "2026-12-16T11:56:57Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/uPVLx0IV3Ps"
+    },
+    "taagmnr9q9U": {
       "upload_status": "uploaded",
       "rejection_reason": null,
       "made_for_kids": null,
@@ -7100,17 +7149,17 @@
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
-      "title": "What If a Giant Panda Attacked You?",
+      "title": "What If a Beaver Bit You?",
       "topic": "animals",
       "style": "classic",
       "voice": "en-US-AndrewNeural",
-      "hook": "What if a giant panda attacked you? The cuddly look is very misleading.",
-      "published_at": "2026-12-16T08:58:02Z",
+      "hook": "What if a beaver bit you? It sounds cute, until you see the teeth.",
+      "published_at": "2026-12-16T11:59:11Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/4PjAiJa3I_g"
+      "url": "https://youtube.com/shorts/taagmnr9q9U"
     }
   }
 }
