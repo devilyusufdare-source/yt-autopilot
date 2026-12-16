@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-16T23:29:46+00:00",
+  "updated_at": "2026-12-16T23:59:18+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
-    "subscribers": 132,
+    "subscribers": 134,
     "channel_views": 203310,
     "video_count": 745
   },
@@ -12,17 +12,18 @@
     "not_public": [
       "https://youtube.com/shorts/-kD87RNkhLc",
       "https://youtube.com/shorts/AHyZkUzhaDk",
-      "https://youtube.com/shorts/TYY8R4_EIgY"
+      "https://youtube.com/shorts/TYY8R4_EIgY",
+      "https://youtube.com/shorts/lXGoDLAW9Cc"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/TYY8R4_EIgY"
+      "https://youtube.com/shorts/lXGoDLAW9Cc"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/TYY8R4_EIgY"
+      "https://youtube.com/shorts/lXGoDLAW9Cc"
     ]
   },
   "retention": {
@@ -94,8 +95,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 746,
-  "total_views": 204610,
+  "total_videos": 747,
+  "total_views": 204857,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -108,7 +109,7 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 592,
+      "videos": 593,
       "avg_views": 296,
       "best_views": 1507
     },
@@ -140,7 +141,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 730,
+      "videos": 731,
       "avg_views": 271,
       "over_1500": 3
     },
@@ -152,7 +153,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 660,
+      "videos": 661,
       "avg_views": 252
     },
     "en-US-BrianNeural": {
@@ -13110,7 +13111,7 @@
       "hook": "Male beetles in Australia keep choosing the wrong partner. It's made of glass.",
       "published_at": "2026-12-01T06:40:12Z",
       "privacy": "public",
-      "views": 618,
+      "views": 620,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/594DmZPTkxc",
@@ -13166,7 +13167,7 @@
       "hook": "Doctors can cut away most of one organ in your body. It grows back.",
       "published_at": "2026-12-14T07:30:11Z",
       "privacy": "public",
-      "views": 346,
+      "views": 345,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/iGVEB_Nltwk",
@@ -17298,7 +17299,7 @@
       "hook": "The Amazon's most feared fish is famous for something it almost certainly doesn't do.",
       "published_at": "2026-12-12T09:10:27Z",
       "privacy": "public",
-      "views": 201,
+      "views": 202,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/IkOGeEPPrw0",
@@ -18138,7 +18139,7 @@
       "hook": "This fish can't reach its prey, so it recruits a hitman.",
       "published_at": "2026-12-14T05:30:09Z",
       "privacy": "public",
-      "views": 265,
+      "views": 266,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/1f6qtQvWL6U",
@@ -18738,7 +18739,7 @@
       "hook": "In some ponds, a few of these babies grow a monster's head.",
       "published_at": "2026-12-15T13:50:36Z",
       "privacy": "public",
-      "views": 331,
+      "views": 330,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/bpYYuvZozYo"
@@ -19106,7 +19107,7 @@
       "hook": "In one forest, tigers have to swim to hunt, and they do it almost every day.",
       "published_at": "2026-12-16T09:30:05Z",
       "privacy": "public",
-      "views": 113,
+      "views": 111,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/ivdWdvD036E"
@@ -19372,14 +19373,14 @@
       "url": "https://youtube.com/shorts/AHyZkUzhaDk"
     },
     "TYY8R4_EIgY": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT31S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -19394,6 +19395,30 @@
       "likes": 0,
       "comments": 0,
       "url": "https://youtube.com/shorts/TYY8R4_EIgY"
+    },
+    "lXGoDLAW9Cc": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "This Crab Growls at Predators Using Teeth Inside Its Stomach",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This crab growls at its enemies. The sound comes from its stomach.",
+      "published_at": "2026-12-16T23:59:07Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/lXGoDLAW9Cc"
     },
     "DN6jpzoIDp8": {
       "upload_status": "processed",
@@ -20694,8 +20719,8 @@
       "hook": "The longest breath-hold on Earth isn't held by a whale. Not even close.",
       "published_at": "2026-12-16T22:10:10Z",
       "privacy": "public",
-      "views": 191,
-      "likes": 3,
+      "views": 397,
+      "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/1lGWQ0F4Mxo"
     },
@@ -20894,7 +20919,7 @@
       "hook": "Lions rule the savanna. Their cubs still aren't safe from above.",
       "published_at": "2026-12-16T13:30:28Z",
       "privacy": "public",
-      "views": 65,
+      "views": 69,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/jDkNx6dpqNc"
@@ -20918,7 +20943,7 @@
       "hook": "Dolphins off Australia eat octopus. First they throw it across the sea.",
       "published_at": "2026-12-16T13:10:09Z",
       "privacy": "public",
-      "views": 7,
+      "views": 8,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/fAFOj4gZRkk"
@@ -20966,7 +20991,7 @@
       "hook": "An octopus once grew longer than a school bus. Its jaws still show how it ate.",
       "published_at": "2026-12-16T21:50:33Z",
       "privacy": "public",
-      "views": 52,
+      "views": 88,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/7SpFCqDprr4"
