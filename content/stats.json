@@ -1,23 +1,27 @@
 {
-  "updated_at": "2026-12-16T09:11:38+00:00",
+  "updated_at": "2026-12-16T10:24:56+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 129,
     "channel_views": 203190,
-    "video_count": 734
+    "video_count": 735
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/ivdWdvD036E"
+      "https://youtube.com/shorts/QhkgpD6Z7-I"
     ],
     "made_for_kids": [],
-    "not_processed": [],
+    "not_processed": [
+      "https://youtube.com/shorts/QhkgpD6Z7-I"
+    ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": []
+    "sd_only": [
+      "https://youtube.com/shorts/QhkgpD6Z7-I"
+    ]
   },
   "retention": {
     "videos_with_data": 691,
@@ -88,8 +92,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 733,
-  "total_views": 203175,
+  "total_videos": 734,
+  "total_views": 203211,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -102,8 +106,8 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 580,
-      "avg_views": 300,
+      "videos": 581,
+      "avg_views": 299,
       "best_views": 1507
     },
     "human body": {
@@ -134,7 +138,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 717,
+      "videos": 718,
       "avg_views": 274,
       "over_1500": 3
     },
@@ -146,8 +150,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 647,
-      "avg_views": 255
+      "videos": 648,
+      "avg_views": 254
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -7924,7 +7928,7 @@
       "hook": "A caterpillar fires its own poop five feet through the air. It has a good reason.",
       "published_at": "2026-11-19T00:00:22Z",
       "privacy": "public",
-      "views": 991,
+      "views": 992,
       "likes": 8,
       "comments": 1,
       "url": "https://youtube.com/shorts/qvqXjZ5X8GI",
@@ -11032,7 +11036,7 @@
       "hook": "This spider catches one firefly, then uses it to catch more.",
       "published_at": "2026-11-27T03:40:33Z",
       "privacy": "public",
-      "views": 947,
+      "views": 948,
       "likes": 9,
       "comments": 1,
       "url": "https://youtube.com/shorts/gt6OcmhFvRU",
@@ -16092,7 +16096,7 @@
       "hook": "Scientists kept fish out of water for eight months. Their bodies rebuilt themselves.",
       "published_at": "2026-12-07T02:15:15Z",
       "privacy": "public",
-      "views": 312,
+      "views": 313,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/MGlI_SDQhjM",
@@ -17380,7 +17384,7 @@
       "hook": "Some shark pups fight to the death before they are born.",
       "published_at": "2026-10-31T21:10:27Z",
       "privacy": "public",
-      "views": 55,
+      "views": 56,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/PXVQE8MFDkM",
@@ -19046,11 +19050,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "In one forest, tigers have to swim to hunt, and they do it almost every day.",
-      "published_at": "2026-12-16T08:44:10Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-16T09:30:05Z",
+      "privacy": "public",
+      "views": 2,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/ivdWdvD036E"
     },
     "sKl3_NuuKME": {
@@ -19080,6 +19084,30 @@
       "avg_view_percent": 37.5,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "QhkgpD6Z7-I": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "The World's Biggest Owl Doesn't Hunt Mice. It Wades Into Rivers",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "The biggest owl on Earth ignores mice. It goes fishing in freezing rivers.",
+      "published_at": "2026-12-16T10:24:44Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/QhkgpD6Z7-I"
     },
     "VYuESDAqeD8": {
       "upload_status": "processed",
@@ -20328,7 +20356,7 @@
       "hook": "Two eels, each under three feet long. Their prey was thirteen feet long.",
       "published_at": "2026-12-13T03:20:17Z",
       "privacy": "public",
-      "views": 356,
+      "views": 357,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/B9niRCdmwsQ",
@@ -20544,7 +20572,7 @@
       "hook": "This ant has one last move against bigger enemies, and it only works once.",
       "published_at": "2026-12-15T09:00:13Z",
       "privacy": "public",
-      "views": 289,
+      "views": 286,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/-pixgKaECGE"
@@ -20616,7 +20644,7 @@
       "hook": "For most of the year, this lizard doesn't exist. Only its eggs do.",
       "published_at": "2026-12-16T05:30:09Z",
       "privacy": "public",
-      "views": 12,
+      "views": 15,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Z-_zW8fEEk4"
@@ -20640,9 +20668,9 @@
       "hook": "Swallowing this little fish can kill a shark. It never bites.",
       "published_at": "2026-12-16T09:10:02Z",
       "privacy": "public",
-      "views": 0,
+      "views": 29,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/uxT4i5zOeJ8"
     }
   }
