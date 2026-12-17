@@ -1,26 +1,27 @@
 {
-  "updated_at": "2026-12-17T21:59:40+00:00",
+  "updated_at": "2026-12-17T22:49:27+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 136,
     "channel_views": 208899,
-    "video_count": 758
+    "video_count": 759
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/QYxnUpt2hSs"
+      "https://youtube.com/shorts/KPtkq-scbFc",
+      "https://youtube.com/shorts/Hc2n9TEThUc"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/QYxnUpt2hSs"
+      "https://youtube.com/shorts/Hc2n9TEThUc"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/QYxnUpt2hSs"
+      "https://youtube.com/shorts/Hc2n9TEThUc"
     ]
   },
   "retention": {
@@ -92,8 +93,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 757,
-  "total_views": 210285,
+  "total_videos": 759,
+  "total_views": 210348,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -106,8 +107,8 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 601,
-      "avg_views": 300,
+      "videos": 603,
+      "avg_views": 299,
       "best_views": 1548
     },
     "human body": {
@@ -138,8 +139,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 741,
-      "avg_views": 275,
+      "videos": 743,
+      "avg_views": 274,
       "over_1500": 4
     },
     "punch": {
@@ -150,7 +151,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 671,
+      "videos": 673,
       "avg_views": 256
     },
     "en-US-BrianNeural": {
@@ -13888,7 +13889,7 @@
       "hook": "Standing six feet from a sneeze? You're nowhere near out of range.",
       "published_at": "2026-12-17T07:50:37Z",
       "privacy": "public",
-      "views": 43,
+      "views": 46,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/QLxpX0TgwzU"
@@ -15984,7 +15985,7 @@
       "hook": "The most feared vipers in Central and South America have their own predator. It's another snake.",
       "published_at": "2026-12-07T00:50:09Z",
       "privacy": "public",
-      "views": 337,
+      "views": 338,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/kAw_4Wj6Asc",
@@ -16684,7 +16685,7 @@
       "hook": "These cute monkeys turn into hunters when the fruit runs out.",
       "published_at": "2026-12-09T13:30:05Z",
       "privacy": "public",
-      "views": 269,
+      "views": 273,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/7QF14vTBANU",
@@ -19597,6 +19598,54 @@
       "shares": 1,
       "subscribers_gained": 0
     },
+    "KPtkq-scbFc": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT28S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "This Chick Fools Its Foster Parents With a Fake Mouth",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This chick isn't theirs. It wears a disguise inside its mouth.",
+      "published_at": "2026-12-17T22:47:09Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/KPtkq-scbFc"
+    },
+    "Hc2n9TEThUc": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Tigers Hunt the Biggest Wild Cattle on Earth, but Pick Their Victims Carefully",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Tigers hunt the biggest wild cattle on Earth. They're picky about which ones.",
+      "published_at": "2026-12-17T22:49:14Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/Hc2n9TEThUc"
+    },
     "NAclJpbhQhs": {
       "upload_status": "processed",
       "rejection_reason": null,
@@ -20820,7 +20869,7 @@
       "hook": "The longest breath-hold on Earth isn't held by a whale. Not even close.",
       "published_at": "2026-12-16T22:10:10Z",
       "privacy": "public",
-      "views": 990,
+      "views": 989,
       "likes": 12,
       "comments": 1,
       "url": "https://youtube.com/shorts/1lGWQ0F4Mxo"
@@ -21056,7 +21105,7 @@
       "hook": "Lions rule the savanna. Their cubs still aren't safe from above.",
       "published_at": "2026-12-16T13:30:28Z",
       "privacy": "public",
-      "views": 272,
+      "views": 271,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/jDkNx6dpqNc"
@@ -21080,7 +21129,7 @@
       "hook": "Dolphins off Australia eat octopus. First they throw it across the sea.",
       "published_at": "2026-12-16T13:10:09Z",
       "privacy": "public",
-      "views": 58,
+      "views": 54,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/fAFOj4gZRkk"
@@ -21104,7 +21153,7 @@
       "hook": "This shark's favorite food is other sharks. And it barely ever needs to hunt.",
       "published_at": "2026-12-16T21:00:36Z",
       "privacy": "public",
-      "views": 207,
+      "views": 206,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/QnQas2oTzTw"
@@ -21176,7 +21225,7 @@
       "hook": "This fly's baby moves into a deadly spider. Then it waits.",
       "published_at": "2026-12-17T18:00:19Z",
       "privacy": "public",
-      "views": 337,
+      "views": 396,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/CTfRN_Ds1z4"
@@ -21224,7 +21273,7 @@
       "hook": "Eyeless sea urchins tore apart the animal that hunts them.",
       "published_at": "2026-12-17T18:30:29Z",
       "privacy": "public",
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/hj3vDqAb78Q"
@@ -21296,20 +21345,20 @@
       "hook": "Alligators are lone ambush hunters. So why were 60 of them taking turns?",
       "published_at": "2026-12-17T21:40:04Z",
       "privacy": "public",
-      "views": 0,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/R_3YLBmvQFo"
     },
     "QYxnUpt2hSs": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT34S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -21318,11 +21367,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Your bird feeder might be making a new species.",
-      "published_at": "2026-12-17T21:59:29Z",
-      "privacy": "private",
+      "published_at": "2026-12-17T22:30:19Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/QYxnUpt2hSs"
     }
   }
