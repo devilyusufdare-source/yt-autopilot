@@ -1,27 +1,26 @@
 {
-  "updated_at": "2026-12-17T18:09:56+00:00",
+  "updated_at": "2026-12-17T19:01:12+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 136,
     "channel_views": 208899,
-    "video_count": 753
+    "video_count": 755
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/ZiY91Ukjh_A",
-      "https://youtube.com/shorts/hj3vDqAb78Q"
+      "https://youtube.com/shorts/F1rX9Tsuj1o"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/hj3vDqAb78Q"
+      "https://youtube.com/shorts/F1rX9Tsuj1o"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/hj3vDqAb78Q"
+      "https://youtube.com/shorts/F1rX9Tsuj1o"
     ]
   },
   "retention": {
@@ -93,8 +92,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 753,
-  "total_views": 209542,
+  "total_videos": 754,
+  "total_views": 209547,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -107,7 +106,7 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 597,
+      "videos": 598,
       "avg_views": 301,
       "best_views": 1507
     },
@@ -139,7 +138,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 737,
+      "videos": 738,
       "avg_views": 275,
       "over_1500": 3
     },
@@ -151,8 +150,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 667,
-      "avg_views": 257
+      "videos": 668,
+      "avg_views": 256
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -19389,7 +19388,7 @@
       "hook": "The world's biggest ant never hunts, never fights, and can't see.",
       "published_at": "2026-12-17T00:30:08Z",
       "privacy": "public",
-      "views": 521,
+      "views": 515,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/AHyZkUzhaDk"
@@ -20845,9 +20844,9 @@
       "hook": "A record burp hit 112 decibels. It doesn't even make the top four.",
       "published_at": "2026-12-17T17:40:26Z",
       "privacy": "public",
-      "views": 3,
+      "views": 9,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/HpfpNpMTk-E"
     },
     "-pixgKaECGE": {
@@ -21109,9 +21108,9 @@
       "hook": "This fly's baby moves into a deadly spider. Then it waits.",
       "published_at": "2026-12-17T18:00:19Z",
       "privacy": "public",
-      "views": 2,
+      "views": 6,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/CTfRN_Ds1z4"
     },
     "ZiY91Ukjh_A": {
@@ -21131,14 +21130,38 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "These pelicans can fly away from anything. One killer still gets them.",
-      "published_at": "2026-12-17T18:03:05Z",
-      "privacy": "private",
+      "published_at": "2026-12-17T19:00:27Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
       "comments": 0,
       "url": "https://youtube.com/shorts/ZiY91Ukjh_A"
     },
     "hj3vDqAb78Q": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT28S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "80 Hungry Sea Urchins Tore Apart the Sea Star That Hunts Them",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Eyeless sea urchins tore apart the animal that hunts them.",
+      "published_at": "2026-12-17T18:30:29Z",
+      "privacy": "public",
+      "views": 1,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/hj3vDqAb78Q"
+    },
+    "F1rX9Tsuj1o": {
       "upload_status": "uploaded",
       "rejection_reason": null,
       "made_for_kids": false,
@@ -21150,17 +21173,17 @@
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
-      "title": "80 Hungry Sea Urchins Tore Apart the Sea Star That Hunts Them",
+      "title": "Elephants Killed Over 40 Rhinos. The Cure Was Bigger Elephants",
       "topic": "animals",
       "style": "classic",
       "voice": "en-US-AndrewNeural",
-      "hook": "Eyeless sea urchins tore apart the animal that hunts them.",
-      "published_at": "2026-12-17T18:09:40Z",
+      "hook": "Something killed over 40 rhinos in one park. Not poachers.",
+      "published_at": "2026-12-17T19:01:00Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/hj3vDqAb78Q"
+      "url": "https://youtube.com/shorts/F1rX9Tsuj1o"
     }
   }
 }
