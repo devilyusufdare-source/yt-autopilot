@@ -1,27 +1,26 @@
 {
-  "updated_at": "2026-12-17T17:29:20+00:00",
+  "updated_at": "2026-12-17T18:37:18+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 41,
     "channel_views": 55134,
-    "video_count": 253
+    "video_count": 255
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/YF1xbtCyTLA",
-      "https://youtube.com/shorts/TmmO573QYhE"
+      "https://youtube.com/shorts/vaVc2sUQ3ps"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/TmmO573QYhE"
+      "https://youtube.com/shorts/vaVc2sUQ3ps"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/TmmO573QYhE"
+      "https://youtube.com/shorts/vaVc2sUQ3ps"
     ]
   },
   "retention": {
@@ -91,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 255,
-  "total_views": 55168,
+  "total_videos": 256,
+  "total_views": 55172,
   "by_topic": {
     "earth": {
       "videos": 21,
@@ -110,8 +109,8 @@
       "best_views": 1014
     },
     "animals": {
-      "videos": 66,
-      "avg_views": 405,
+      "videos": 67,
+      "avg_views": 399,
       "best_views": 1504
     },
     "body": {
@@ -127,15 +126,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 255,
+      "videos": 256,
       "avg_views": 216,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 254,
-      "avg_views": 213
+      "videos": 255,
+      "avg_views": 212
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -7048,7 +7047,7 @@
       "hook": "What if a leopard seal swam up to you? It might try to feed you.",
       "published_at": "2026-12-15T11:20:25Z",
       "privacy": "public",
-      "views": 290,
+      "views": 291,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/nvizq17RORQ"
@@ -7096,7 +7095,7 @@
       "hook": "What if a bull shark swam up your river? It's done it 2,000 miles inland.",
       "published_at": "2026-12-15T15:10:20Z",
       "privacy": "public",
-      "views": 140,
+      "views": 141,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Zp4z4UKctF0"
@@ -7120,7 +7119,7 @@
       "hook": "What if a giant panda attacked you? The cuddly look is very misleading.",
       "published_at": "2026-12-16T09:30:38Z",
       "privacy": "public",
-      "views": 273,
+      "views": 274,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/4PjAiJa3I_g"
@@ -7262,14 +7261,38 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if a giraffe kicked you? The same kick can kill a lion.",
-      "published_at": "2026-12-17T17:26:59Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-17T17:50:18Z",
+      "privacy": "public",
+      "views": 1,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/YF1xbtCyTLA"
     },
     "TmmO573QYhE": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT37S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Slow Loris Bit You?",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a slow loris bit you? That big-eyed, cuddly-looking primate is venomous.",
+      "published_at": "2026-12-17T18:20:27Z",
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/TmmO573QYhE"
+    },
+    "vaVc2sUQ3ps": {
       "upload_status": "uploaded",
       "rejection_reason": null,
       "made_for_kids": null,
@@ -7281,17 +7304,17 @@
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
-      "title": "What If a Slow Loris Bit You?",
+      "title": "What If You Picked Up a Golden Poison Frog?",
       "topic": "animals",
       "style": "classic",
       "voice": "en-US-AndrewNeural",
-      "hook": "What if a slow loris bit you? That big-eyed, cuddly-looking primate is venomous.",
-      "published_at": "2026-12-17T17:29:13Z",
+      "hook": "What if you picked up a wild golden poison frog? It could kill ten people.",
+      "published_at": "2026-12-17T18:37:13Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/TmmO573QYhE"
+      "url": "https://youtube.com/shorts/vaVc2sUQ3ps"
     }
   }
 }
