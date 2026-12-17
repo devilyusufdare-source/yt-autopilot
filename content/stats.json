@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-17T17:16:15+00:00",
+  "updated_at": "2026-12-17T18:09:56+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 136,
     "channel_views": 208899,
-    "video_count": 751
+    "video_count": 753
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/HpfpNpMTk-E",
-      "https://youtube.com/shorts/CTfRN_Ds1z4"
+      "https://youtube.com/shorts/ZiY91Ukjh_A",
+      "https://youtube.com/shorts/hj3vDqAb78Q"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/HpfpNpMTk-E"
+      "https://youtube.com/shorts/hj3vDqAb78Q"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/HpfpNpMTk-E"
+      "https://youtube.com/shorts/hj3vDqAb78Q"
     ]
   },
   "retention": {
@@ -93,8 +93,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 751,
-  "total_views": 209525,
+  "total_videos": 753,
+  "total_views": 209542,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -107,13 +107,13 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 595,
-      "avg_views": 302,
+      "videos": 597,
+      "avg_views": 301,
       "best_views": 1507
     },
     "human body": {
       "videos": 17,
-      "avg_views": 291,
+      "avg_views": 292,
       "best_views": 1384
     },
     "history": {
@@ -139,8 +139,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 735,
-      "avg_views": 276,
+      "videos": 737,
+      "avg_views": 275,
       "over_1500": 3
     },
     "punch": {
@@ -151,7 +151,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 665,
+      "videos": 667,
       "avg_views": 257
     },
     "en-US-BrianNeural": {
@@ -13881,7 +13881,7 @@
       "hook": "Standing six feet from a sneeze? You're nowhere near out of range.",
       "published_at": "2026-12-17T07:50:37Z",
       "privacy": "public",
-      "views": 27,
+      "views": 38,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/QLxpX0TgwzU"
@@ -19365,7 +19365,7 @@
       "hook": "A fly you could barely see beats a falcon at its own game.",
       "published_at": "2026-12-16T23:20:24Z",
       "privacy": "public",
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/8-qwIObCCaE"
@@ -20765,7 +20765,7 @@
       "hook": "The longest breath-hold on Earth isn't held by a whale. Not even close.",
       "published_at": "2026-12-16T22:10:10Z",
       "privacy": "public",
-      "views": 992,
+      "views": 989,
       "likes": 12,
       "comments": 1,
       "url": "https://youtube.com/shorts/1lGWQ0F4Mxo"
@@ -20827,14 +20827,14 @@
       "subscribers_gained": 0
     },
     "HpfpNpMTk-E": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT37S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -20843,9 +20843,9 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "A record burp hit 112 decibels. It doesn't even make the top four.",
-      "published_at": "2026-12-17T17:16:01Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-17T17:40:26Z",
+      "privacy": "public",
+      "views": 3,
       "likes": 0,
       "comments": 0,
       "url": "https://youtube.com/shorts/HpfpNpMTk-E"
@@ -21037,7 +21037,7 @@
       "hook": "This shark's favorite food is other sharks. And it barely ever needs to hunt.",
       "published_at": "2026-12-16T21:00:36Z",
       "privacy": "public",
-      "views": 202,
+      "views": 205,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/QnQas2oTzTw"
@@ -21107,12 +21107,60 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "This fly's baby moves into a deadly spider. Then it waits.",
-      "published_at": "2026-12-17T17:13:55Z",
+      "published_at": "2026-12-17T18:00:19Z",
+      "privacy": "public",
+      "views": 2,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/CTfRN_Ds1z4"
+    },
+    "ZiY91Ukjh_A": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT31S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "River Otters Drowned 73 Pelicans at One California Lagoon",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "These pelicans can fly away from anything. One killer still gets them.",
+      "published_at": "2026-12-17T18:03:05Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/CTfRN_Ds1z4"
+      "url": "https://youtube.com/shorts/ZiY91Ukjh_A"
+    },
+    "hj3vDqAb78Q": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "80 Hungry Sea Urchins Tore Apart the Sea Star That Hunts Them",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Eyeless sea urchins tore apart the animal that hunts them.",
+      "published_at": "2026-12-17T18:09:40Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/hj3vDqAb78Q"
     }
   }
 }
