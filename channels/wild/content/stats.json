@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-17T18:37:18+00:00",
+  "updated_at": "2026-12-17T19:26:04+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
-    "subscribers": 41,
+    "subscribers": 42,
     "channel_views": 55134,
-    "video_count": 255
+    "video_count": 256
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/vaVc2sUQ3ps"
+      "https://youtube.com/shorts/syhcedh_J2w"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/vaVc2sUQ3ps"
+      "https://youtube.com/shorts/syhcedh_J2w"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/vaVc2sUQ3ps"
+      "https://youtube.com/shorts/syhcedh_J2w"
     ]
   },
   "retention": {
@@ -90,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 256,
-  "total_views": 55172,
+  "total_videos": 257,
+  "total_views": 55173,
   "by_topic": {
     "earth": {
       "videos": 21,
@@ -114,8 +114,8 @@
       "best_views": 1504
     },
     "body": {
-      "videos": 66,
-      "avg_views": 169,
+      "videos": 67,
+      "avg_views": 167,
       "best_views": 985
     },
     "technology": {
@@ -126,15 +126,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 256,
-      "avg_views": 216,
+      "videos": 257,
+      "avg_views": 215,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 255,
-      "avg_views": 212
+      "videos": 256,
+      "avg_views": 211
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -6467,7 +6467,7 @@
       "hook": "What if an anaconda wrapped around you? Your breathing wouldn't be what fails first.",
       "published_at": "2026-12-12T16:30:25Z",
       "privacy": "public",
-      "views": 612,
+      "views": 613,
       "likes": 11,
       "comments": 1,
       "url": "https://youtube.com/shorts/xP6d-tTWGAo",
@@ -6663,7 +6663,7 @@
       "hook": "What if a horse kicked you? Even a gentle one can do it.",
       "published_at": "2026-12-14T03:10:12Z",
       "privacy": "public",
-      "views": 903,
+      "views": 904,
       "likes": 18,
       "comments": 1,
       "url": "https://youtube.com/shorts/qgH1eJPu6IY",
@@ -7047,7 +7047,7 @@
       "hook": "What if a leopard seal swam up to you? It might try to feed you.",
       "published_at": "2026-12-15T11:20:25Z",
       "privacy": "public",
-      "views": 291,
+      "views": 288,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/nvizq17RORQ"
@@ -7095,7 +7095,7 @@
       "hook": "What if a bull shark swam up your river? It's done it 2,000 miles inland.",
       "published_at": "2026-12-15T15:10:20Z",
       "privacy": "public",
-      "views": 141,
+      "views": 142,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Zp4z4UKctF0"
@@ -7293,6 +7293,30 @@
       "url": "https://youtube.com/shorts/TmmO573QYhE"
     },
     "vaVc2sUQ3ps": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT38S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If You Picked Up a Golden Poison Frog?",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if you picked up a wild golden poison frog? It could kill ten people.",
+      "published_at": "2026-12-17T19:00:37Z",
+      "privacy": "public",
+      "views": 1,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/vaVc2sUQ3ps"
+    },
+    "syhcedh_J2w": {
       "upload_status": "uploaded",
       "rejection_reason": null,
       "made_for_kids": null,
@@ -7304,17 +7328,17 @@
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
-      "title": "What If You Picked Up a Golden Poison Frog?",
-      "topic": "animals",
+      "title": "What If You Only Used 10% of Your Brain?",
+      "topic": "body",
       "style": "classic",
       "voice": "en-US-AndrewNeural",
-      "hook": "What if you picked up a wild golden poison frog? It could kill ten people.",
-      "published_at": "2026-12-17T18:37:13Z",
+      "hook": "What if you really used only ten percent of your brain? The other ninety would be wasted.",
+      "published_at": "2026-12-17T19:25:59Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/vaVc2sUQ3ps"
+      "url": "https://youtube.com/shorts/syhcedh_J2w"
     }
   }
 }
