@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T16:47:17+00:00",
+  "updated_at": "2026-12-18T17:56:10+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
@@ -10,17 +10,19 @@
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/cEMoh9mJaV0"
+      "https://youtube.com/shorts/UgKvnYNGgyA",
+      "https://youtube.com/shorts/cEMoh9mJaV0",
+      "https://youtube.com/shorts/VkzIE1WMO-E"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/cEMoh9mJaV0"
+      "https://youtube.com/shorts/UgKvnYNGgyA"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/cEMoh9mJaV0"
+      "https://youtube.com/shorts/UgKvnYNGgyA"
     ]
   },
   "retention": {
@@ -92,8 +94,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 766,
-  "total_views": 212111,
+  "total_videos": 768,
+  "total_views": 212241,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -102,11 +104,11 @@
     },
     "science": {
       "videos": 42,
-      "avg_views": 192,
+      "avg_views": 193,
       "best_views": 1648
     },
     "animals": {
-      "videos": 608,
+      "videos": 610,
       "avg_views": 299,
       "best_views": 1699
     },
@@ -138,8 +140,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 750,
-      "avg_views": 274,
+      "videos": 752,
+      "avg_views": 273,
       "over_1500": 4
     },
     "punch": {
@@ -150,8 +152,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 680,
-      "avg_views": 256
+      "videos": 682,
+      "avg_views": 255
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -14136,7 +14138,7 @@
       "hook": "The tip of the Washington Monument was once shown off at Tiffany's.",
       "published_at": "2026-12-18T00:30:38Z",
       "privacy": "public",
-      "views": 106,
+      "views": 98,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/a5rEcoC5qu0"
@@ -14888,7 +14890,7 @@
       "hook": "Baby blue crabs have one deadly enemy. It isn't a fish.",
       "published_at": "2026-12-04T23:10:18Z",
       "privacy": "public",
-      "views": 536,
+      "views": 537,
       "likes": 8,
       "comments": 1,
       "url": "https://youtube.com/shorts/_n1OaOURUPU",
@@ -16400,7 +16402,7 @@
       "hook": "This python swallowed a whole deer. It still went hungry.",
       "published_at": "2026-12-08T05:10:25Z",
       "privacy": "public",
-      "views": 219,
+      "views": 220,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/aZRlbn7PyeQ",
@@ -17380,7 +17382,7 @@
       "hook": "This eagle's chicks get dinner by pulling it out of their parent's throat.",
       "published_at": "2026-12-03T14:10:29Z",
       "privacy": "public",
-      "views": 464,
+      "views": 465,
       "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/3JMGu8xct2Y",
@@ -17968,7 +17970,7 @@
       "hook": "In this fish, the father gets pregnant, and he decides which babies make it.",
       "published_at": "2026-12-13T08:50:26Z",
       "privacy": "public",
-      "views": 254,
+      "views": 255,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/JcWvfX5Gc3A",
@@ -19640,7 +19642,7 @@
       "hook": "This chick isn't theirs. It wears a disguise inside its mouth.",
       "published_at": "2026-12-18T00:00:21Z",
       "privacy": "public",
-      "views": 431,
+      "views": 461,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/KPtkq-scbFc"
@@ -19664,7 +19666,7 @@
       "hook": "Tigers hunt the biggest wild cattle on Earth. They're picky about which ones.",
       "published_at": "2026-12-17T23:20:37Z",
       "privacy": "public",
-      "views": 29,
+      "views": 31,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Hc2n9TEThUc"
@@ -19744,7 +19746,7 @@
       "hook": "This fish has the blood sugar of a diabetic, and it's perfectly healthy.",
       "published_at": "2026-12-18T00:50:27Z",
       "privacy": "public",
-      "views": 37,
+      "views": 40,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/kEmVmxJA4Wk"
@@ -19824,7 +19826,7 @@
       "hook": "The little silver bug in your bathroom can go a year without eating.",
       "published_at": "2026-12-18T03:10:26Z",
       "privacy": "public",
-      "views": 30,
+      "views": 33,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/fotT5sUbIiI"
@@ -19904,10 +19906,34 @@
       "hook": "The platypus has no stomach. Not a small one. None.",
       "published_at": "2026-12-18T07:40:20Z",
       "privacy": "public",
-      "views": 6,
+      "views": 7,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/MDCTDNwpTOs"
+    },
+    "UgKvnYNGgyA": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Wildfire Hits, and 350 Species Can Hide in One Tortoise's Burrow",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "When fire sweeps a Florida forest, rattlesnakes and frogs hide in the same hole.",
+      "published_at": "2026-12-18T17:56:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/UgKvnYNGgyA"
     },
     "UuMbbqpomzE": {
       "upload_status": "processed",
@@ -20880,7 +20906,7 @@
       "hook": "Every record on this list is older than the World Wide Web. And nobody can touch them.",
       "published_at": "2026-12-15T18:00:27Z",
       "privacy": "public",
-      "views": 4,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/2a6LL8nJ7OU",
@@ -21176,7 +21202,7 @@
       "hook": "The five tallest waves ever measured. Not one of them came from the open ocean.",
       "published_at": "2026-12-18T02:40:16Z",
       "privacy": "public",
-      "views": 80,
+      "views": 100,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/tB-gBqV-cR4"
@@ -21368,7 +21394,7 @@
       "hook": "These pelicans can fly away from anything. One killer still gets them.",
       "published_at": "2026-12-17T19:00:27Z",
       "privacy": "public",
-      "views": 87,
+      "views": 86,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/ZiY91Ukjh_A"
@@ -21416,7 +21442,7 @@
       "hook": "Something killed over 40 rhinos in one park. Not poachers.",
       "published_at": "2026-12-17T20:00:38Z",
       "privacy": "public",
-      "views": 4,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/F1rX9Tsuj1o"
@@ -21464,7 +21490,7 @@
       "hook": "Alligators are lone ambush hunters. So why were 60 of them taking turns?",
       "published_at": "2026-12-17T21:40:04Z",
       "privacy": "public",
-      "views": 4,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/R_3YLBmvQFo"
@@ -21512,20 +21538,20 @@
       "hook": "This spider walks straight into a crowd of ants, holding a dead one. And it works.",
       "published_at": "2026-12-18T07:10:31Z",
       "privacy": "public",
-      "views": 425,
+      "views": 505,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/hS-d2g0J9LU"
     },
     "cEMoh9mJaV0": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT31S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -21540,6 +21566,30 @@
       "likes": 0,
       "comments": 0,
       "url": "https://youtube.com/shorts/cEMoh9mJaV0"
+    },
+    "VkzIE1WMO-E": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT32S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Grab This Gecko, and You're Left Holding Its Skin",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Grab this gecko, and you're left holding its skin.",
+      "published_at": "2026-12-18T17:53:37Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/VkzIE1WMO-E"
     }
   }
 }
