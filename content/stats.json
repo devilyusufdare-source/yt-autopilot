@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:10:12+00:00",
+  "updated_at": "2026-12-18T21:16:00+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
@@ -14,15 +14,11 @@
       "https://youtube.com/shorts/IIgHqoVP0jc"
     ],
     "made_for_kids": [],
-    "not_processed": [
-      "https://youtube.com/shorts/IIgHqoVP0jc"
-    ],
+    "not_processed": [],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": [
-      "https://youtube.com/shorts/IIgHqoVP0jc"
-    ]
+    "sd_only": []
   },
   "retention": {
     "videos_with_data": 726,
@@ -94,7 +90,7 @@
   },
   "retention_note": null,
   "total_videos": 772,
-  "total_views": 212858,
+  "total_views": 212880,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -13641,7 +13637,7 @@
       "hook": "Two records are leaving the solar system, with a clock built into the cover.",
       "published_at": "2026-12-16T21:30:12Z",
       "privacy": "public",
-      "views": 261,
+      "views": 262,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/fSDnADhZOSU",
@@ -13893,7 +13889,7 @@
       "hook": "Standing six feet from a sneeze? You're nowhere near out of range.",
       "published_at": "2026-12-17T07:50:37Z",
       "privacy": "public",
-      "views": 77,
+      "views": 74,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/QLxpX0TgwzU"
@@ -14141,7 +14137,7 @@
       "hook": "The tip of the Washington Monument was once shown off at Tiffany's.",
       "published_at": "2026-12-18T00:30:38Z",
       "privacy": "public",
-      "views": 132,
+      "views": 127,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/a5rEcoC5qu0"
@@ -19729,7 +19725,7 @@
       "hook": "Tigers hunt the biggest wild cattle on Earth. They're picky about which ones.",
       "published_at": "2026-12-17T23:20:37Z",
       "privacy": "public",
-      "views": 32,
+      "views": 34,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Hc2n9TEThUc"
@@ -19969,7 +19965,7 @@
       "hook": "The platypus has no stomach. Not a small one. None.",
       "published_at": "2026-12-18T07:40:20Z",
       "privacy": "public",
-      "views": 6,
+      "views": 9,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/MDCTDNwpTOs"
@@ -19993,7 +19989,7 @@
       "hook": "When fire sweeps a Florida forest, rattlesnakes and frogs hide in the same hole.",
       "published_at": "2026-12-18T18:20:28Z",
       "privacy": "public",
-      "views": 168,
+      "views": 176,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/UgKvnYNGgyA"
@@ -21681,7 +21677,7 @@
       "hook": "One bee that lived in 1990 is still wrecking hives today.",
       "published_at": "2026-12-18T18:00:12Z",
       "privacy": "public",
-      "views": 251,
+      "views": 258,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/cEMoh9mJaV0"
@@ -21705,7 +21701,7 @@
       "hook": "Grab this gecko, and you're left holding its skin.",
       "published_at": "2026-12-18T19:00:38Z",
       "privacy": "public",
-      "views": 81,
+      "views": 90,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/VkzIE1WMO-E"
@@ -21735,14 +21731,14 @@
       "url": "https://youtube.com/shorts/NCJ6BBGyVSE"
     },
     "IIgHqoVP0jc": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT33S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
