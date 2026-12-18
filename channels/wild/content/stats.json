@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-18T08:53:19+00:00",
+  "updated_at": "2026-12-18T16:58:44+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 43,
-    "channel_views": 55221,
-    "video_count": 257
+    "channel_views": 55285,
+    "video_count": 258
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/-3tQvHXHWnc"
+      "https://youtube.com/shorts/saFaregNf2c"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/-3tQvHXHWnc"
+      "https://youtube.com/shorts/saFaregNf2c"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/-3tQvHXHWnc"
+      "https://youtube.com/shorts/saFaregNf2c"
     ]
   },
   "retention": {
@@ -32,7 +32,7 @@
       "society": 50.8,
       "animals": 53.8,
       "body": 47.8,
-      "technology": 67.5
+      "technology": 67.4
     },
     "best": [
       {
@@ -90,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 258,
-  "total_views": 55272,
+  "total_videos": 259,
+  "total_views": 55300,
   "by_topic": {
     "earth": {
       "videos": 22,
@@ -114,8 +114,8 @@
       "best_views": 1504
     },
     "body": {
-      "videos": 67,
-      "avg_views": 167,
+      "videos": 68,
+      "avg_views": 165,
       "best_views": 985
     },
     "technology": {
@@ -126,15 +126,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 258,
+      "videos": 259,
       "avg_views": 214,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 257,
-      "avg_views": 211
+      "videos": 258,
+      "avg_views": 210
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -1941,14 +1941,14 @@
       "subscribers_gained": 0
     },
     "-3tQvHXHWnc": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT45S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -1957,11 +1957,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if a capital city had to be abandoned? One was in 1997. Officially, it's still the capital.",
-      "published_at": "2026-12-18T08:53:14Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-18T09:20:13Z",
+      "privacy": "public",
+      "views": 3,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/-3tQvHXHWnc"
     },
     "San75yns9OM": {
@@ -2179,7 +2179,7 @@
       "hook": "What if you lived at 5,000 meters, in half the oxygen? 50,000 people do.",
       "published_at": "2026-11-13T21:00:11Z",
       "privacy": "public",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/W4W11A9P1d4",
@@ -6491,12 +6491,12 @@
       "hook": "What if an anaconda wrapped around you? Your breathing wouldn't be what fails first.",
       "published_at": "2026-12-12T16:30:25Z",
       "privacy": "public",
-      "views": 617,
+      "views": 622,
       "likes": 11,
       "comments": 1,
       "url": "https://youtube.com/shorts/xP6d-tTWGAo",
       "avg_view_seconds": 24.0,
-      "avg_view_percent": 74.4,
+      "avg_view_percent": 74.7,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -6524,7 +6524,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/xUzciPYtkQs",
       "avg_view_seconds": 22.0,
-      "avg_view_percent": 73.0,
+      "avg_view_percent": 73.1,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -6608,7 +6608,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/E2KOOjeDVf8",
       "avg_view_seconds": 18.0,
-      "avg_view_percent": 61.7,
+      "avg_view_percent": 61.2,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -6659,7 +6659,7 @@
       "hook": "What if you fell into a crevasse? Your odds are better than you think.",
       "published_at": "2026-12-13T17:10:26Z",
       "privacy": "public",
-      "views": 196,
+      "views": 197,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/Eeq3P6zONXM",
@@ -6967,7 +6967,7 @@
       "hook": "What if you touched a giant hogweed? At first, you might feel nothing. Then the sun comes out.",
       "published_at": "2026-12-15T09:30:15Z",
       "privacy": "public",
-      "views": 20,
+      "views": 22,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Ph5tFLtnSTo",
@@ -7163,7 +7163,7 @@
       "hook": "What if a giant panda attacked you? The cuddly look is very misleading.",
       "published_at": "2026-12-16T09:30:38Z",
       "privacy": "public",
-      "views": 279,
+      "views": 282,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/4PjAiJa3I_g"
@@ -7187,7 +7187,7 @@
       "hook": "What if a wild turkey attacked you? The worst thing you can do is run.",
       "published_at": "2026-12-16T12:20:12Z",
       "privacy": "public",
-      "views": 30,
+      "views": 32,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/uPVLx0IV3Ps"
@@ -7235,7 +7235,7 @@
       "hook": "What if a bull charged you? Taking off your red shirt won't help.",
       "published_at": "2026-12-16T15:00:35Z",
       "privacy": "public",
-      "views": 136,
+      "views": 137,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/T06vga85EFU"
@@ -7283,7 +7283,7 @@
       "hook": "What if a muskox charged you? Forget the bear rules. Rangers say run.",
       "published_at": "2026-12-17T09:20:11Z",
       "privacy": "public",
-      "views": 17,
+      "views": 20,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Htacv1nLOTQ"
@@ -7307,7 +7307,7 @@
       "hook": "What if a giraffe kicked you? The same kick can kill a lion.",
       "published_at": "2026-12-17T17:50:18Z",
       "privacy": "public",
-      "views": 35,
+      "views": 38,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/YF1xbtCyTLA"
@@ -7331,7 +7331,7 @@
       "hook": "What if a slow loris bit you? That big-eyed, cuddly-looking primate is venomous.",
       "published_at": "2026-12-17T18:20:27Z",
       "privacy": "public",
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/TmmO573QYhE"
@@ -7355,7 +7355,7 @@
       "hook": "What if you picked up a wild golden poison frog? It could kill ten people.",
       "published_at": "2026-12-17T19:00:37Z",
       "privacy": "public",
-      "views": 11,
+      "views": 14,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/vaVc2sUQ3ps"
@@ -7383,6 +7383,30 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/syhcedh_J2w"
+    },
+    "saFaregNf2c": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If You Ate a Whole Bag of Sugar-Free Gummy Bears?",
+      "topic": "body",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if you ate a whole bag of sugar-free gummy bears? The missing sugar isn't the problem.",
+      "published_at": "2026-12-18T16:58:37Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/saFaregNf2c"
     }
   }
 }
