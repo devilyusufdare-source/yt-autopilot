@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-18T16:58:44+00:00",
+  "updated_at": "2026-12-18T18:14:48+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 43,
     "channel_views": 55285,
-    "video_count": 258
+    "video_count": 259
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/saFaregNf2c"
+      "https://youtube.com/shorts/oaUxMKQkhek"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/saFaregNf2c"
+      "https://youtube.com/shorts/oaUxMKQkhek"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/saFaregNf2c"
+      "https://youtube.com/shorts/oaUxMKQkhek"
     ]
   },
   "retention": {
@@ -90,7 +90,7 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 259,
+  "total_videos": 260,
   "total_views": 55300,
   "by_topic": {
     "earth": {
@@ -114,8 +114,8 @@
       "best_views": 1504
     },
     "body": {
-      "videos": 68,
-      "avg_views": 165,
+      "videos": 69,
+      "avg_views": 162,
       "best_views": 985
     },
     "technology": {
@@ -126,15 +126,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 259,
-      "avg_views": 214,
+      "videos": 260,
+      "avg_views": 213,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 258,
-      "avg_views": 210
+      "videos": 259,
+      "avg_views": 209
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -2019,6 +2019,30 @@
       "avg_view_percent": 81.5,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "oaUxMKQkhek": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If Your Gut Brewed Its Own Alcohol? One Man Blew 0.2% With No Drinks",
+      "topic": "body",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if your gut brewed its own alcohol? For a few people, it does. Ask the police.",
+      "published_at": "2026-12-18T18:14:40Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/oaUxMKQkhek"
     },
     "BIt14NsOzWA": {
       "upload_status": "processed",
@@ -7385,14 +7409,14 @@
       "url": "https://youtube.com/shorts/syhcedh_J2w"
     },
     "saFaregNf2c": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT36S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -7401,11 +7425,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if you ate a whole bag of sugar-free gummy bears? The missing sugar isn't the problem.",
-      "published_at": "2026-12-18T16:58:37Z",
-      "privacy": "private",
+      "published_at": "2026-12-18T17:30:39Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/saFaregNf2c"
     }
   }
