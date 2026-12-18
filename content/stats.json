@@ -1,24 +1,28 @@
 {
-  "updated_at": "2026-12-18T21:16:00+00:00",
+  "updated_at": "2026-12-18T21:53:00+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 138,
     "channel_views": 211674,
-    "video_count": 773
+    "video_count": 774
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/yBqYkh5lYSc",
+      "https://youtube.com/shorts/bWdpfzP-eAA",
       "https://youtube.com/shorts/IIgHqoVP0jc"
     ],
     "made_for_kids": [],
-    "not_processed": [],
+    "not_processed": [
+      "https://youtube.com/shorts/bWdpfzP-eAA"
+    ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": []
+    "sd_only": [
+      "https://youtube.com/shorts/bWdpfzP-eAA"
+    ]
   },
   "retention": {
     "videos_with_data": 726,
@@ -89,8 +93,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 772,
-  "total_views": 212880,
+  "total_videos": 773,
+  "total_views": 213035,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -103,7 +107,7 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 613,
+      "videos": 614,
       "avg_views": 298,
       "best_views": 1701
     },
@@ -135,8 +139,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 756,
-      "avg_views": 273,
+      "videos": 757,
+      "avg_views": 272,
       "over_1500": 4
     },
     "punch": {
@@ -147,7 +151,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 686,
+      "videos": 687,
       "avg_views": 254
     },
     "en-US-BrianNeural": {
@@ -14159,11 +14163,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "The Statue of Liberty wasn't green when it was unveiled.",
-      "published_at": "2026-12-18T21:08:24Z",
-      "privacy": "private",
+      "published_at": "2026-12-18T21:40:39Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/yBqYkh5lYSc"
     },
     "O2zL5iipSFs": {
@@ -19989,7 +19993,7 @@
       "hook": "When fire sweeps a Florida forest, rattlesnakes and frogs hide in the same hole.",
       "published_at": "2026-12-18T18:20:28Z",
       "privacy": "public",
-      "views": 176,
+      "views": 236,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/UgKvnYNGgyA"
@@ -21326,6 +21330,30 @@
       "shares": 0,
       "subscribers_gained": 0
     },
+    "bWdpfzP-eAA": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "The 5 Longest Teeth Ever Measured, Ranked (None Are for Chewing)",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "The five longest teeth ever measured. Not one of them is used for chewing.",
+      "published_at": "2026-12-18T21:52:50Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/bWdpfzP-eAA"
+    },
     "jDkNx6dpqNc": {
       "upload_status": "processed",
       "rejection_reason": null,
@@ -21677,7 +21705,7 @@
       "hook": "One bee that lived in 1990 is still wrecking hives today.",
       "published_at": "2026-12-18T18:00:12Z",
       "privacy": "public",
-      "views": 258,
+      "views": 312,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/cEMoh9mJaV0"
@@ -21701,7 +21729,7 @@
       "hook": "Grab this gecko, and you're left holding its skin.",
       "published_at": "2026-12-18T19:00:38Z",
       "privacy": "public",
-      "views": 90,
+      "views": 131,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/VkzIE1WMO-E"
