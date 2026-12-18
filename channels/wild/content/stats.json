@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-18T18:14:48+00:00",
+  "updated_at": "2026-12-18T19:20:25+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 43,
     "channel_views": 55285,
-    "video_count": 259
+    "video_count": 260
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/oaUxMKQkhek"
+      "https://youtube.com/shorts/blSrN6ftjpw"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/oaUxMKQkhek"
+      "https://youtube.com/shorts/blSrN6ftjpw"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/oaUxMKQkhek"
+      "https://youtube.com/shorts/blSrN6ftjpw"
     ]
   },
   "retention": {
@@ -90,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 260,
-  "total_views": 55300,
+  "total_videos": 261,
+  "total_views": 55299,
   "by_topic": {
     "earth": {
       "videos": 22,
@@ -119,21 +119,21 @@
       "best_views": 985
     },
     "technology": {
-      "videos": 29,
-      "avg_views": 95,
+      "videos": 30,
+      "avg_views": 91,
       "best_views": 1048
     }
   },
   "by_style": {
     "classic": {
-      "videos": 260,
-      "avg_views": 213,
+      "videos": 261,
+      "avg_views": 212,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 259,
+      "videos": 260,
       "avg_views": 209
     },
     "en-US-EricNeural": {
@@ -2021,14 +2021,14 @@
       "subscribers_gained": 0
     },
     "oaUxMKQkhek": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT45S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -2037,11 +2037,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if your gut brewed its own alcohol? For a few people, it does. Ask the police.",
-      "published_at": "2026-12-18T18:14:40Z",
-      "privacy": "private",
+      "published_at": "2026-12-18T18:40:29Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/oaUxMKQkhek"
     },
     "BIt14NsOzWA": {
@@ -2071,6 +2071,30 @@
       "avg_view_percent": 14.0,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "blSrN6ftjpw": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If the Air Force Lost a Hydrogen Bomb? It Did in 1958. It's Still Missing",
+      "topic": "technology",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if the Air Force lost a hydrogen bomb and never found it? Georgia, 1958.",
+      "published_at": "2026-12-18T19:20:19Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/blSrN6ftjpw"
     },
     "h8DGqyZZFTU": {
       "upload_status": "processed",
@@ -2903,7 +2927,7 @@
       "hook": "What if 29 reindeer landed on an island with no wolves and no hunters? Paradise, for 19 years.",
       "published_at": "2026-11-11T02:15:16Z",
       "privacy": "public",
-      "views": 19,
+      "views": 18,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/ShUXEqiH32o",
