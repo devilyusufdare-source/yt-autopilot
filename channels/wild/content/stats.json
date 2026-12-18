@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:15:47+00:00",
+  "updated_at": "2026-12-18T22:51:46+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
@@ -9,13 +9,19 @@
     "video_count": 261
   },
   "diagnosis": {
-    "not_public": [],
+    "not_public": [
+      "https://youtube.com/shorts/9fxvvW2MUi8"
+    ],
     "made_for_kids": [],
-    "not_processed": [],
+    "not_processed": [
+      "https://youtube.com/shorts/9fxvvW2MUi8"
+    ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": []
+    "sd_only": [
+      "https://youtube.com/shorts/9fxvvW2MUi8"
+    ]
   },
   "retention": {
     "videos_with_data": 248,
@@ -84,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 261,
-  "total_views": 55329,
+  "total_videos": 262,
+  "total_views": 55350,
   "by_topic": {
     "earth": {
       "videos": 22,
@@ -93,8 +99,8 @@
       "best_views": 1245
     },
     "space": {
-      "videos": 55,
-      "avg_views": 131,
+      "videos": 56,
+      "avg_views": 129,
       "best_views": 1282
     },
     "society": {
@@ -114,21 +120,21 @@
     },
     "technology": {
       "videos": 30,
-      "avg_views": 91,
+      "avg_views": 92,
       "best_views": 1048
     }
   },
   "by_style": {
     "classic": {
-      "videos": 261,
-      "avg_views": 212,
+      "videos": 262,
+      "avg_views": 211,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 260,
-      "avg_views": 209
+      "videos": 261,
+      "avg_views": 208
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -1169,7 +1175,7 @@
       "hook": "What if one fish was added to Africa's biggest lake? Hundreds of species disappeared.",
       "published_at": "2026-11-02T19:30:30Z",
       "privacy": "public",
-      "views": 114,
+      "views": 115,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/V1bjB6HEpF8",
@@ -1953,7 +1959,7 @@
       "hook": "What if a capital city had to be abandoned? One was in 1997. Officially, it's still the capital.",
       "published_at": "2026-12-18T09:20:13Z",
       "privacy": "public",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/-3tQvHXHWnc"
@@ -2085,10 +2091,34 @@
       "hook": "What if the Air Force lost a hydrogen bomb and never found it? Georgia, 1958.",
       "published_at": "2026-12-18T19:50:18Z",
       "privacy": "public",
-      "views": 1,
+      "views": 2,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/blSrN6ftjpw"
+    },
+    "9fxvvW2MUi8": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If Astronauts Brought Back Moon Germs? NASA Locked Them in a Trailer",
+      "topic": "space",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if astronauts brought back Moon germs? In 1969, NASA locked its heroes in a trailer.",
+      "published_at": "2026-12-18T22:51:40Z",
+      "privacy": "private",
+      "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/blSrN6ftjpw"
+      "url": "https://youtube.com/shorts/9fxvvW2MUi8"
     },
     "h8DGqyZZFTU": {
       "upload_status": "processed",
@@ -6533,7 +6563,7 @@
       "hook": "What if an anaconda wrapped around you? Your breathing wouldn't be what fails first.",
       "published_at": "2026-12-12T16:30:25Z",
       "privacy": "public",
-      "views": 622,
+      "views": 623,
       "likes": 11,
       "comments": 1,
       "url": "https://youtube.com/shorts/xP6d-tTWGAo",
@@ -6589,7 +6619,7 @@
       "hook": "What if you went skydiving on the Moon? Your parachute would be completely useless.",
       "published_at": "2026-12-13T03:50:06Z",
       "privacy": "public",
-      "views": 200,
+      "views": 201,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Wj6XfICevZA",
@@ -6785,7 +6815,7 @@
       "hook": "What if a cat bit your hand? The tiny hole is the dangerous part.",
       "published_at": "2026-12-10T15:20:19Z",
       "privacy": "public",
-      "views": 518,
+      "views": 519,
       "likes": 12,
       "comments": 1,
       "url": "https://youtube.com/shorts/g0P-857nIGo",
@@ -7037,7 +7067,7 @@
       "hook": "What if a brown recluse bit you? You probably wouldn't notice.",
       "published_at": "2026-12-11T10:10:04Z",
       "privacy": "public",
-      "views": 151,
+      "views": 152,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/BDC6odmrgTU",
@@ -7121,7 +7151,7 @@
       "hook": "What if a leopard seal swam up to you? It might try to feed you.",
       "published_at": "2026-12-15T11:20:25Z",
       "privacy": "public",
-      "views": 288,
+      "views": 289,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/nvizq17RORQ",
@@ -7345,7 +7375,7 @@
       "hook": "What if a muskox charged you? Forget the bear rules. Rangers say run.",
       "published_at": "2026-12-17T09:20:11Z",
       "privacy": "public",
-      "views": 20,
+      "views": 21,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Htacv1nLOTQ"
@@ -7369,7 +7399,7 @@
       "hook": "What if a giraffe kicked you? The same kick can kill a lion.",
       "published_at": "2026-12-17T17:50:18Z",
       "privacy": "public",
-      "views": 56,
+      "views": 58,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/YF1xbtCyTLA"
@@ -7442,7 +7472,7 @@
       "published_at": "2026-12-17T19:50:32Z",
       "privacy": "public",
       "views": 7,
-      "likes": 0,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/syhcedh_J2w"
     },
@@ -7465,7 +7495,7 @@
       "hook": "What if you ate a whole bag of sugar-free gummy bears? The missing sugar isn't the problem.",
       "published_at": "2026-12-18T17:30:39Z",
       "privacy": "public",
-      "views": 0,
+      "views": 10,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/saFaregNf2c"
