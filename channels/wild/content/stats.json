@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-18T22:51:46+00:00",
+  "updated_at": "2026-12-19T08:41:05+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 43,
-    "channel_views": 55285,
-    "video_count": 261
+    "channel_views": 55354,
+    "video_count": 262
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/9fxvvW2MUi8"
+      "https://youtube.com/shorts/PINYuVLM0BQ"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/9fxvvW2MUi8"
+      "https://youtube.com/shorts/PINYuVLM0BQ"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/9fxvvW2MUi8"
+      "https://youtube.com/shorts/PINYuVLM0BQ"
     ]
   },
   "retention": {
@@ -90,12 +90,12 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 262,
-  "total_views": 55350,
+  "total_videos": 263,
+  "total_views": 55417,
   "by_topic": {
     "earth": {
-      "videos": 22,
-      "avg_views": 234,
+      "videos": 23,
+      "avg_views": 224,
       "best_views": 1245
     },
     "space": {
@@ -110,13 +110,13 @@
     },
     "animals": {
       "videos": 67,
-      "avg_views": 401,
+      "avg_views": 402,
       "best_views": 1504
     },
     "body": {
       "videos": 69,
-      "avg_views": 162,
-      "best_views": 985
+      "avg_views": 163,
+      "best_views": 986
     },
     "technology": {
       "videos": 30,
@@ -126,14 +126,14 @@
   },
   "by_style": {
     "classic": {
-      "videos": 262,
+      "videos": 263,
       "avg_views": 211,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 261,
+      "videos": 262,
       "avg_views": 208
     },
     "en-US-EricNeural": {
@@ -1959,7 +1959,7 @@
       "hook": "What if a capital city had to be abandoned? One was in 1997. Officially, it's still the capital.",
       "published_at": "2026-12-18T09:20:13Z",
       "privacy": "public",
-      "views": 4,
+      "views": 7,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/-3tQvHXHWnc"
@@ -2091,20 +2091,20 @@
       "hook": "What if the Air Force lost a hydrogen bomb and never found it? Georgia, 1958.",
       "published_at": "2026-12-18T19:50:18Z",
       "privacy": "public",
-      "views": 2,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/blSrN6ftjpw"
     },
     "9fxvvW2MUi8": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT43S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -2113,12 +2113,36 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if astronauts brought back Moon germs? In 1969, NASA locked its heroes in a trailer.",
-      "published_at": "2026-12-18T22:51:40Z",
+      "published_at": "2026-12-18T23:20:28Z",
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/9fxvvW2MUi8"
+    },
+    "PINYuVLM0BQ": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Lake Appeared in Death Valley? In 2024 People Kayaked on It",
+      "topic": "earth",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a lake appeared in Death Valley? In 2024, people kayaked the hottest place on Earth.",
+      "published_at": "2026-12-19T08:40:58Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/9fxvvW2MUi8"
+      "url": "https://youtube.com/shorts/PINYuVLM0BQ"
     },
     "h8DGqyZZFTU": {
       "upload_status": "processed",
@@ -4743,7 +4767,7 @@
       "hook": "What if you never cleaned your belly button? You'd be growing a tiny rainforest.",
       "published_at": "2026-11-25T21:10:16Z",
       "privacy": "public",
-      "views": 985,
+      "views": 986,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/xMq0LUr2j1E",
@@ -6479,7 +6503,7 @@
       "hook": "What if a wolf pack found you in the woods? The numbers say something surprising.",
       "published_at": "2026-12-12T05:00:05Z",
       "privacy": "public",
-      "views": 1058,
+      "views": 1059,
       "likes": 16,
       "comments": 1,
       "url": "https://youtube.com/shorts/gyANUifK-8o",
@@ -6563,7 +6587,7 @@
       "hook": "What if an anaconda wrapped around you? Your breathing wouldn't be what fails first.",
       "published_at": "2026-12-12T16:30:25Z",
       "privacy": "public",
-      "views": 623,
+      "views": 624,
       "likes": 11,
       "comments": 1,
       "url": "https://youtube.com/shorts/xP6d-tTWGAo",
@@ -6787,7 +6811,7 @@
       "hook": "What if a Gila monster bit you? The hard part is getting it to let go.",
       "published_at": "2026-12-14T05:00:12Z",
       "privacy": "public",
-      "views": 161,
+      "views": 163,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/dhZoXlgWikU",
@@ -6871,7 +6895,7 @@
       "hook": "What if you threw a boomerang in space? It depends which side of the door you're on.",
       "published_at": "2026-12-14T05:50:29Z",
       "privacy": "public",
-      "views": 37,
+      "views": 38,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/W1QD9xMnxm8",
@@ -6955,7 +6979,7 @@
       "hook": "What if a giant centipede bit you? Technically, it wouldn't use its mouth.",
       "published_at": "2026-12-14T09:10:12Z",
       "privacy": "public",
-      "views": 676,
+      "views": 677,
       "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/Xs9GwChTmf4",
@@ -7039,7 +7063,7 @@
       "hook": "What if you touched a giant hogweed? At first, you might feel nothing. Then the sun comes out.",
       "published_at": "2026-12-15T09:30:15Z",
       "privacy": "public",
-      "views": 23,
+      "views": 24,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Ph5tFLtnSTo",
@@ -7067,7 +7091,7 @@
       "hook": "What if a brown recluse bit you? You probably wouldn't notice.",
       "published_at": "2026-12-11T10:10:04Z",
       "privacy": "public",
-      "views": 152,
+      "views": 153,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/BDC6odmrgTU",
@@ -7235,7 +7259,7 @@
       "hook": "What if a giant panda attacked you? The cuddly look is very misleading.",
       "published_at": "2026-12-16T09:30:38Z",
       "privacy": "public",
-      "views": 282,
+      "views": 283,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/4PjAiJa3I_g",
@@ -7291,7 +7315,7 @@
       "hook": "What if a beaver bit you? It sounds cute, until you see the teeth.",
       "published_at": "2026-12-16T12:50:08Z",
       "privacy": "public",
-      "views": 14,
+      "views": 15,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/taagmnr9q9U",
@@ -7399,7 +7423,7 @@
       "hook": "What if a giraffe kicked you? The same kick can kill a lion.",
       "published_at": "2026-12-17T17:50:18Z",
       "privacy": "public",
-      "views": 58,
+      "views": 85,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/YF1xbtCyTLA"
@@ -7423,7 +7447,7 @@
       "hook": "What if a slow loris bit you? That big-eyed, cuddly-looking primate is venomous.",
       "published_at": "2026-12-17T18:20:27Z",
       "privacy": "public",
-      "views": 5,
+      "views": 7,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/TmmO573QYhE"
@@ -7447,7 +7471,7 @@
       "hook": "What if you picked up a wild golden poison frog? It could kill ten people.",
       "published_at": "2026-12-17T19:00:37Z",
       "privacy": "public",
-      "views": 16,
+      "views": 19,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/vaVc2sUQ3ps"
@@ -7471,7 +7495,7 @@
       "hook": "What if you really used only ten percent of your brain? The other ninety would be wasted.",
       "published_at": "2026-12-17T19:50:32Z",
       "privacy": "public",
-      "views": 7,
+      "views": 12,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/syhcedh_J2w"
@@ -7495,8 +7519,8 @@
       "hook": "What if you ate a whole bag of sugar-free gummy bears? The missing sugar isn't the problem.",
       "published_at": "2026-12-18T17:30:39Z",
       "privacy": "public",
-      "views": 10,
-      "likes": 0,
+      "views": 24,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/saFaregNf2c"
     }
