@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-19T16:07:20+00:00",
+  "updated_at": "2026-12-19T17:44:39+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 43,
-    "channel_views": 55354,
-    "video_count": 263
+    "channel_views": 55437,
+    "video_count": 264
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/4dqzGFL8Vkc"
+      "https://youtube.com/shorts/YhfNvF6Emno"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/4dqzGFL8Vkc"
+      "https://youtube.com/shorts/YhfNvF6Emno"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/4dqzGFL8Vkc"
+      "https://youtube.com/shorts/YhfNvF6Emno"
     ]
   },
   "retention": {
@@ -90,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 264,
-  "total_views": 55481,
+  "total_videos": 265,
+  "total_views": 55489,
   "by_topic": {
     "earth": {
       "videos": 24,
@@ -104,8 +104,8 @@
       "best_views": 1282
     },
     "society": {
-      "videos": 18,
-      "avg_views": 120,
+      "videos": 19,
+      "avg_views": 114,
       "best_views": 1014
     },
     "animals": {
@@ -126,15 +126,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 264,
-      "avg_views": 210,
+      "videos": 265,
+      "avg_views": 209,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 263,
-      "avg_views": 207
+      "videos": 264,
+      "avg_views": 206
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -2173,14 +2173,14 @@
       "subscribers_gained": 0
     },
     "4dqzGFL8Vkc": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT45S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -2189,11 +2189,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if the ground under your building turned to liquid? In 1964, Niigata, Japan found out.",
-      "published_at": "2026-12-19T16:07:15Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-19T16:30:06Z",
+      "privacy": "public",
+      "views": 4,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/4dqzGFL8Vkc"
     },
     "W4GbYWh6rmE": {
@@ -2223,6 +2223,30 @@
       "avg_view_percent": 29.8,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "YhfNvF6Emno": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If 10 Days Vanished From the Calendar? In 1582 They Did",
+      "topic": "society",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if ten days vanished from the calendar? In 1582 they did, overnight.",
+      "published_at": "2026-12-19T17:44:34Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/YhfNvF6Emno"
     },
     "ueBtcnj-Buc": {
       "upload_status": "processed",
@@ -6583,7 +6607,7 @@
       "hook": "What if a wild boar charged you? Every year it kills more people than sharks do.",
       "published_at": "2026-12-12T10:40:17Z",
       "privacy": "public",
-      "views": 281,
+      "views": 283,
       "likes": 3,
       "comments": 2,
       "url": "https://youtube.com/shorts/yffbdE3cIAI",
@@ -6611,7 +6635,7 @@
       "hook": "What if an anaconda wrapped around you? Your breathing wouldn't be what fails first.",
       "published_at": "2026-12-12T16:30:25Z",
       "privacy": "public",
-      "views": 624,
+      "views": 625,
       "likes": 11,
       "comments": 1,
       "url": "https://youtube.com/shorts/xP6d-tTWGAo",
@@ -7339,7 +7363,7 @@
       "hook": "What if a beaver bit you? It sounds cute, until you see the teeth.",
       "published_at": "2026-12-16T12:50:08Z",
       "privacy": "public",
-      "views": 15,
+      "views": 16,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/taagmnr9q9U",
