@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-19T17:44:39+00:00",
+  "updated_at": "2026-12-19T18:54:59+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 43,
     "channel_views": 55437,
-    "video_count": 264
+    "video_count": 265
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/YhfNvF6Emno"
+      "https://youtube.com/shorts/32wTm8y0QW8"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/YhfNvF6Emno"
+      "https://youtube.com/shorts/32wTm8y0QW8"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/YhfNvF6Emno"
+      "https://youtube.com/shorts/32wTm8y0QW8"
     ]
   },
   "retention": {
@@ -90,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 265,
-  "total_views": 55489,
+  "total_videos": 266,
+  "total_views": 55504,
   "by_topic": {
     "earth": {
       "videos": 24,
@@ -99,8 +99,8 @@
       "best_views": 1245
     },
     "space": {
-      "videos": 56,
-      "avg_views": 129,
+      "videos": 57,
+      "avg_views": 127,
       "best_views": 1282
     },
     "society": {
@@ -126,15 +126,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 265,
+      "videos": 266,
       "avg_views": 209,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 264,
-      "avg_views": 206
+      "videos": 265,
+      "avg_views": 205
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -1679,7 +1679,7 @@
       "hook": "What if a country banned alcohol overnight? America did in 1920. It ended with the government poisoning drinks.",
       "published_at": "2026-12-04T22:40:14Z",
       "privacy": "public",
-      "views": 104,
+      "views": 106,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/T2X67q3FBNE",
@@ -1959,7 +1959,7 @@
       "hook": "What if a capital city had to be abandoned? One was in 1997. Officially, it's still the capital.",
       "published_at": "2026-12-18T09:20:13Z",
       "privacy": "public",
-      "views": 8,
+      "views": 9,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/-3tQvHXHWnc"
@@ -2191,9 +2191,9 @@
       "hook": "What if the ground under your building turned to liquid? In 1964, Niigata, Japan found out.",
       "published_at": "2026-12-19T16:30:06Z",
       "privacy": "public",
-      "views": 4,
+      "views": 1,
       "likes": 0,
-      "comments": 1,
+      "comments": 0,
       "url": "https://youtube.com/shorts/4dqzGFL8Vkc"
     },
     "W4GbYWh6rmE": {
@@ -2225,14 +2225,14 @@
       "subscribers_gained": 0
     },
     "YhfNvF6Emno": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT38S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -2241,11 +2241,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if ten days vanished from the calendar? In 1582 they did, overnight.",
-      "published_at": "2026-12-19T17:44:34Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-19T18:10:38Z",
+      "privacy": "public",
+      "views": 1,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/YhfNvF6Emno"
     },
     "ueBtcnj-Buc": {
@@ -2303,6 +2303,30 @@
       "avg_view_percent": 51.4,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "32wTm8y0QW8": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Star Exploded Bright Enough to See at Noon? In 1054 One Did",
+      "topic": "space",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a star exploded so bright you saw it at noon? In 1054 it happened.",
+      "published_at": "2026-12-19T18:54:54Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/32wTm8y0QW8"
     },
     "W4W11A9P1d4": {
       "upload_status": "processed",
@@ -6859,7 +6883,7 @@
       "hook": "What if a Gila monster bit you? The hard part is getting it to let go.",
       "published_at": "2026-12-14T05:00:12Z",
       "privacy": "public",
-      "views": 163,
+      "views": 164,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/dhZoXlgWikU",
@@ -7519,7 +7543,7 @@
       "hook": "What if you picked up a wild golden poison frog? It could kill ten people.",
       "published_at": "2026-12-17T19:00:37Z",
       "privacy": "public",
-      "views": 20,
+      "views": 21,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/vaVc2sUQ3ps"
@@ -7543,7 +7567,7 @@
       "hook": "What if you really used only ten percent of your brain? The other ninety would be wasted.",
       "published_at": "2026-12-17T19:50:32Z",
       "privacy": "public",
-      "views": 15,
+      "views": 13,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/syhcedh_J2w"
@@ -7567,7 +7591,7 @@
       "hook": "What if you ate a whole bag of sugar-free gummy bears? The missing sugar isn't the problem.",
       "published_at": "2026-12-18T17:30:39Z",
       "privacy": "public",
-      "views": 55,
+      "views": 69,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/saFaregNf2c"
