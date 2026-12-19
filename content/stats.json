@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-19T06:29:45+00:00",
+  "updated_at": "2026-12-19T15:55:38+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
-    "subscribers": 137,
-    "channel_views": 212564,
-    "video_count": 781
+    "subscribers": 138,
+    "channel_views": 216251,
+    "video_count": 783
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/8Po-YzRpsG4",
-      "https://youtube.com/shorts/2oIjQA3l3VQ"
+      "https://youtube.com/shorts/y14_5AhQ5Ks",
+      "https://youtube.com/shorts/Q56QBJve4Yo"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/8Po-YzRpsG4"
+      "https://youtube.com/shorts/y14_5AhQ5Ks"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/8Po-YzRpsG4"
+      "https://youtube.com/shorts/y14_5AhQ5Ks"
     ]
   },
   "retention": {
@@ -93,8 +93,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 780,
-  "total_views": 215333,
+  "total_videos": 782,
+  "total_views": 216363,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -103,17 +103,17 @@
     },
     "science": {
       "videos": 43,
-      "avg_views": 189,
+      "avg_views": 190,
       "best_views": 1648
     },
     "animals": {
-      "videos": 621,
-      "avg_views": 298,
-      "best_views": 1712
+      "videos": 622,
+      "avg_views": 299,
+      "best_views": 1724
     },
     "human body": {
       "videos": 17,
-      "avg_views": 301,
+      "avg_views": 302,
       "best_views": 1384
     },
     "history": {
@@ -122,8 +122,8 @@
       "best_views": 1116
     },
     "space": {
-      "videos": 47,
-      "avg_views": 230,
+      "videos": 48,
+      "avg_views": 225,
       "best_views": 1513
     },
     "technology": {
@@ -139,8 +139,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 764,
-      "avg_views": 273,
+      "videos": 766,
+      "avg_views": 274,
       "over_1500": 4
     },
     "punch": {
@@ -151,8 +151,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 694,
-      "avg_views": 255
+      "videos": 696,
+      "avg_views": 256
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -179,7 +179,7 @@
     {
       "title": "Musk Oxen Have a Wall Wolves Can't Break. Grizzlies Learned How",
       "topic": "animals",
-      "views": 1712,
+      "views": 1724,
       "hook": "Wolves can't break this wall of horns. Grizzly bears figured it out."
     },
     {
@@ -5969,7 +5969,7 @@
       "hook": "A kangaroo chased by a dog runs straight for water.",
       "published_at": "2026-11-16T21:50:09Z",
       "privacy": "public",
-      "views": 512,
+      "views": 514,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/43nOUKvyDBI",
@@ -10561,7 +10561,7 @@
       "hook": "This spiny animal should die on a hot Australian afternoon. It doesn't.",
       "published_at": "2026-11-25T05:50:03Z",
       "privacy": "public",
-      "views": 35,
+      "views": 36,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/q08kkaiZFUM",
@@ -13249,7 +13249,7 @@
       "hook": "On one Hawaiian island, a caterpillar hunts like a spider.",
       "published_at": "2026-12-01T08:10:37Z",
       "privacy": "public",
-      "views": 988,
+      "views": 987,
       "likes": 8,
       "comments": 1,
       "url": "https://youtube.com/shorts/XBi0_hqjlqA",
@@ -13893,7 +13893,7 @@
       "hook": "Standing six feet from a sneeze? You're nowhere near out of range.",
       "published_at": "2026-12-17T07:50:37Z",
       "privacy": "public",
-      "views": 88,
+      "views": 94,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/QLxpX0TgwzU"
@@ -14421,6 +14421,30 @@
       "avg_view_percent": 41.8,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "y14_5AhQ5Ks": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Lightning on Mars Was Found by a Microphone, Not a Camera",
+      "topic": "space",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Lightning on Mars was found by a microphone, not a camera.",
+      "published_at": "2026-12-19T15:55:25Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/y14_5AhQ5Ks"
     },
     "dIxNYPu8QNw": {
       "upload_status": "processed",
@@ -15505,7 +15529,7 @@
       "hook": "A spider waits on the water. It isn't hunting flies.",
       "published_at": "2026-12-06T00:50:08Z",
       "privacy": "public",
-      "views": 328,
+      "views": 329,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/tn6xJwwLRDY",
@@ -17773,7 +17797,7 @@
       "hook": "Watch your dog circle before it poops. It might be checking a compass.",
       "published_at": "2026-12-13T07:40:03Z",
       "privacy": "public",
-      "views": 312,
+      "views": 313,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/gcrISfBNStE",
@@ -18557,7 +18581,7 @@
       "hook": "This is bird poop. Wait. It just moved.",
       "published_at": "2026-12-14T11:10:17Z",
       "privacy": "public",
-      "views": 0,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/hfpQO_0TTGc",
@@ -19397,7 +19421,7 @@
       "hook": "Wolves can't break this wall of horns. Grizzly bears figured it out.",
       "published_at": "2026-12-17T00:00:37Z",
       "privacy": "public",
-      "views": 1712,
+      "views": 1724,
       "likes": 18,
       "comments": 1,
       "url": "https://youtube.com/shorts/-kD87RNkhLc",
@@ -19705,7 +19729,7 @@
       "hook": "This chick isn't theirs. It wears a disguise inside its mouth.",
       "published_at": "2026-12-18T00:00:21Z",
       "privacy": "public",
-      "views": 482,
+      "views": 484,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/KPtkq-scbFc"
@@ -19729,7 +19753,7 @@
       "hook": "Tigers hunt the biggest wild cattle on Earth. They're picky about which ones.",
       "published_at": "2026-12-17T23:20:37Z",
       "privacy": "public",
-      "views": 41,
+      "views": 46,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Hc2n9TEThUc"
@@ -19809,7 +19833,7 @@
       "hook": "This fish has the blood sugar of a diabetic, and it's perfectly healthy.",
       "published_at": "2026-12-18T00:50:27Z",
       "privacy": "public",
-      "views": 71,
+      "views": 127,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/kEmVmxJA4Wk"
@@ -19889,7 +19913,7 @@
       "hook": "The little silver bug in your bathroom can go a year without eating.",
       "published_at": "2026-12-18T03:10:26Z",
       "privacy": "public",
-      "views": 51,
+      "views": 62,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/fotT5sUbIiI"
@@ -19913,7 +19937,7 @@
       "hook": "Scientists keep finding young seals with eels stuck up their noses.",
       "published_at": "2026-12-09T04:50:18Z",
       "privacy": "public",
-      "views": 301,
+      "views": 302,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/o8YzQgHgKK8",
@@ -19969,7 +19993,7 @@
       "hook": "The platypus has no stomach. Not a small one. None.",
       "published_at": "2026-12-18T07:40:20Z",
       "privacy": "public",
-      "views": 12,
+      "views": 18,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/MDCTDNwpTOs"
@@ -19993,7 +20017,7 @@
       "hook": "When fire sweeps a Florida forest, rattlesnakes and frogs hide in the same hole.",
       "published_at": "2026-12-18T18:20:28Z",
       "privacy": "public",
-      "views": 510,
+      "views": 519,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/UgKvnYNGgyA"
@@ -20045,7 +20069,7 @@
       "hook": "Box turtles eat mushrooms that would poison you. Nothing happens to them.",
       "published_at": "2026-12-18T19:20:22Z",
       "privacy": "public",
-      "views": 0,
+      "views": 2,
       "likes": 0,
       "comments": 2,
       "url": "https://youtube.com/shorts/QT7tOLeoAbs"
@@ -20069,7 +20093,7 @@
       "hook": "Hippos are supposed to eat only grass. Some have been caught eating meat.",
       "published_at": "2026-12-19T00:00:33Z",
       "privacy": "public",
-      "views": 928,
+      "views": 1016,
       "likes": 11,
       "comments": 1,
       "url": "https://youtube.com/shorts/hJAUuD-BXo8"
@@ -20093,8 +20117,8 @@
       "hook": "A lion can take down a buffalo. A forty-pound rodent can ruin it.",
       "published_at": "2026-12-19T00:30:36Z",
       "privacy": "public",
-      "views": 271,
-      "likes": 7,
+      "views": 481,
+      "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/ox3LNewQMRQ"
     },
@@ -20117,7 +20141,7 @@
       "hook": "A bald eagle was found floating dead in a Maine lake. It hadn't been shot.",
       "published_at": "2026-12-19T00:50:17Z",
       "privacy": "public",
-      "views": 59,
+      "views": 212,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/eyPf2-ql19Y"
@@ -20141,8 +20165,8 @@
       "hook": "Some spiders catch bats. And it happens almost everywhere.",
       "published_at": "2026-12-19T02:40:23Z",
       "privacy": "public",
-      "views": 342,
-      "likes": 3,
+      "views": 677,
+      "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/LcDvMLBtL0Q"
     },
@@ -20165,7 +20189,7 @@
       "hook": "Christopher Columbus was stranded for a year. The culprit was a clam.",
       "published_at": "2026-12-19T03:00:02Z",
       "privacy": "public",
-      "views": 5,
+      "views": 8,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/FoAFvjYvSNY"
@@ -20283,14 +20307,14 @@
       "subscribers_gained": 0
     },
     "8Po-YzRpsG4": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT29S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -20299,11 +20323,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "A scientist stopped feeding his ticks in 1984. They refused to die.",
-      "published_at": "2026-12-19T06:29:35Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-19T07:20:33Z",
+      "privacy": "public",
+      "views": 48,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/8Po-YzRpsG4"
     },
     "B3wJYfjv-V4": {
@@ -20333,6 +20357,30 @@
       "avg_view_percent": 50.5,
       "shares": 0,
       "subscribers_gained": 2
+    },
+    "Q56QBJve4Yo": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT28S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "These Birds Get So Drunk They Need a Cage to Sober Up",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "In northern Canada, there's a drunk tank for birds.",
+      "published_at": "2026-12-19T15:53:54Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/Q56QBJve4Yo"
     },
     "y7l2MLCNOHc": {
       "upload_status": "processed",
@@ -20829,7 +20877,7 @@
       "hook": "On coral reefs, big fish line up and let a tiny fish swim into their mouths.",
       "published_at": "2026-12-11T10:50:00Z",
       "privacy": "public",
-      "views": 8,
+      "views": 9,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/iKaK_O4yGuE",
@@ -21025,7 +21073,7 @@
       "hook": "This insect changes its whole personality in two hours, and it starts with its legs.",
       "published_at": "2026-12-12T16:30:09Z",
       "privacy": "public",
-      "views": 38,
+      "views": 44,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/IExrlwsSzrI",
@@ -21221,7 +21269,7 @@
       "hook": "The longest breath-hold on Earth isn't held by a whale. Not even close.",
       "published_at": "2026-12-16T22:10:10Z",
       "privacy": "public",
-      "views": 1031,
+      "views": 1033,
       "likes": 13,
       "comments": 1,
       "url": "https://youtube.com/shorts/1lGWQ0F4Mxo",
@@ -21305,7 +21353,7 @@
       "hook": "A record burp hit 112 decibels. It doesn't even make the top four.",
       "published_at": "2026-12-17T17:40:26Z",
       "privacy": "public",
-      "views": 114,
+      "views": 125,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/HpfpNpMTk-E"
@@ -21441,7 +21489,7 @@
       "hook": "The five tallest waves ever measured. Not one of them came from the open ocean.",
       "published_at": "2026-12-18T02:40:16Z",
       "privacy": "public",
-      "views": 144,
+      "views": 163,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/tB-gBqV-cR4"
@@ -21493,7 +21541,7 @@
       "hook": "The five longest teeth ever measured. Not one of them is used for chewing.",
       "published_at": "2026-12-18T22:20:35Z",
       "privacy": "public",
-      "views": 2,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/bWdpfzP-eAA"
@@ -21705,8 +21753,8 @@
       "hook": "Eyeless sea urchins tore apart the animal that hunts them.",
       "published_at": "2026-12-17T18:30:29Z",
       "privacy": "public",
-      "views": 27,
-      "likes": 1,
+      "views": 32,
+      "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/hj3vDqAb78Q"
     },
@@ -21729,7 +21777,7 @@
       "hook": "Something killed over 40 rhinos in one park. Not poachers.",
       "published_at": "2026-12-17T20:00:38Z",
       "privacy": "public",
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/F1rX9Tsuj1o"
@@ -21753,7 +21801,7 @@
       "hook": "In Florida, sharks get eaten by a freshwater animal.",
       "published_at": "2026-12-17T21:00:06Z",
       "privacy": "public",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/WZrGB6vwjDE"
@@ -21825,7 +21873,7 @@
       "hook": "This spider walks straight into a crowd of ants, holding a dead one. And it works.",
       "published_at": "2026-12-18T07:10:31Z",
       "privacy": "public",
-      "views": 514,
+      "views": 516,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/hS-d2g0J9LU"
@@ -21849,7 +21897,7 @@
       "hook": "One bee that lived in 1990 is still wrecking hives today.",
       "published_at": "2026-12-18T18:00:12Z",
       "privacy": "public",
-      "views": 486,
+      "views": 488,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/cEMoh9mJaV0"
@@ -21873,7 +21921,7 @@
       "hook": "Grab this gecko, and you're left holding its skin.",
       "published_at": "2026-12-18T19:00:38Z",
       "privacy": "public",
-      "views": 168,
+      "views": 172,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/VkzIE1WMO-E"
@@ -21897,7 +21945,7 @@
       "hook": "Hook a 100-pound tarpon in this channel, and the clock starts.",
       "published_at": "2026-12-18T20:00:01Z",
       "privacy": "public",
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "comments": 2,
       "url": "https://youtube.com/shorts/NCJ6BBGyVSE"
@@ -21943,11 +21991,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "America just found a new mammal. It was hiding in insect traps.",
-      "published_at": "2026-12-19T06:28:41Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-19T07:00:03Z",
+      "privacy": "public",
+      "views": 20,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/2oIjQA3l3VQ"
     }
   }
