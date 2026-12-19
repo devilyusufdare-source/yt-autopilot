@@ -1,27 +1,28 @@
 {
-  "updated_at": "2026-12-19T18:24:22+00:00",
+  "updated_at": "2026-12-19T19:22:52+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 138,
     "channel_views": 216251,
-    "video_count": 786
+    "video_count": 787
   },
   "diagnosis": {
     "not_public": [
       "https://youtube.com/shorts/W0F4vBDfmo0",
-      "https://youtube.com/shorts/BIVobf36Lus"
+      "https://youtube.com/shorts/SmbTyt2X9Do",
+      "https://youtube.com/shorts/GN78NP9OK0A"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/W0F4vBDfmo0"
+      "https://youtube.com/shorts/SmbTyt2X9Do"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/W0F4vBDfmo0"
+      "https://youtube.com/shorts/SmbTyt2X9Do"
     ]
   },
   "retention": {
@@ -93,8 +94,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 785,
-  "total_views": 216601,
+  "total_videos": 787,
+  "total_views": 216657,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -103,13 +104,13 @@
     },
     "science": {
       "videos": 43,
-      "avg_views": 190,
+      "avg_views": 191,
       "best_views": 1648
     },
     "animals": {
-      "videos": 624,
-      "avg_views": 299,
-      "best_views": 1724
+      "videos": 626,
+      "avg_views": 298,
+      "best_views": 1726
     },
     "human body": {
       "videos": 17,
@@ -139,8 +140,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 769,
-      "avg_views": 273,
+      "videos": 771,
+      "avg_views": 272,
       "over_1500": 4
     },
     "punch": {
@@ -151,8 +152,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 699,
-      "avg_views": 255
+      "videos": 701,
+      "avg_views": 254
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -179,7 +180,7 @@
     {
       "title": "Musk Oxen Have a Wall Wolves Can't Break. Grizzlies Learned How",
       "topic": "animals",
-      "views": 1724,
+      "views": 1726,
       "hook": "Wolves can't break this wall of horns. Grizzly bears figured it out."
     },
     {
@@ -18945,7 +18946,7 @@
       "hook": "This worm has no eyes and no wings, yet it catches flying insects.",
       "published_at": "2026-12-15T14:10:23Z",
       "privacy": "public",
-      "views": 32,
+      "views": 33,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/6g8FijzM_Zs",
@@ -19421,7 +19422,7 @@
       "hook": "Wolves can't break this wall of horns. Grizzly bears figured it out.",
       "published_at": "2026-12-17T00:00:37Z",
       "privacy": "public",
-      "views": 1724,
+      "views": 1726,
       "likes": 18,
       "comments": 1,
       "url": "https://youtube.com/shorts/-kD87RNkhLc",
@@ -19993,7 +19994,7 @@
       "hook": "The platypus has no stomach. Not a small one. None.",
       "published_at": "2026-12-18T07:40:20Z",
       "privacy": "public",
-      "views": 18,
+      "views": 21,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/MDCTDNwpTOs"
@@ -20117,7 +20118,7 @@
       "hook": "A lion can take down a buffalo. A forty-pound rodent can ruin it.",
       "published_at": "2026-12-19T00:30:36Z",
       "privacy": "public",
-      "views": 483,
+      "views": 473,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/ox3LNewQMRQ"
@@ -20377,7 +20378,7 @@
       "hook": "In northern Canada, there's a drunk tank for birds.",
       "published_at": "2026-12-19T16:30:24Z",
       "privacy": "public",
-      "views": 41,
+      "views": 68,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Q56QBJve4Yo"
@@ -20463,14 +20464,14 @@
       "url": "https://youtube.com/shorts/N2XSWSP3M1M"
     },
     "W0F4vBDfmo0": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT29S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -20485,6 +20486,30 @@
       "likes": 0,
       "comments": 0,
       "url": "https://youtube.com/shorts/W0F4vBDfmo0"
+    },
+    "SmbTyt2X9Do": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "This Bird Memorizes Its First Chicks, Then Attacks the Impostors",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This water bird turns on some of the chicks in its own nest.",
+      "published_at": "2026-12-19T19:22:41Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/SmbTyt2X9Do"
     },
     "-4sCL-nt2-o": {
       "upload_status": "processed",
@@ -21537,7 +21562,7 @@
       "hook": "The five tallest waves ever measured. Not one of them came from the open ocean.",
       "published_at": "2026-12-18T02:40:16Z",
       "privacy": "public",
-      "views": 173,
+      "views": 203,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/tB-gBqV-cR4"
@@ -21799,11 +21824,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Bill Gates paid 30 million dollars for a Leonardo notebook. It misses the top five.",
-      "published_at": "2026-12-19T18:22:54Z",
-      "privacy": "private",
+      "published_at": "2026-12-19T19:00:22Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/BIVobf36Lus"
     },
     "hj3vDqAb78Q": {
@@ -21969,7 +21994,7 @@
       "hook": "One bee that lived in 1990 is still wrecking hives today.",
       "published_at": "2026-12-18T18:00:12Z",
       "privacy": "public",
-      "views": 490,
+      "views": 491,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/cEMoh9mJaV0"
@@ -22017,7 +22042,7 @@
       "hook": "Hook a 100-pound tarpon in this channel, and the clock starts.",
       "published_at": "2026-12-18T20:00:01Z",
       "privacy": "public",
-      "views": 3,
+      "views": 5,
       "likes": 0,
       "comments": 2,
       "url": "https://youtube.com/shorts/NCJ6BBGyVSE"
@@ -22069,6 +22094,30 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/2oIjQA3l3VQ"
+    },
+    "GN78NP9OK0A": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT32S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Some Moose Turn Ghost-White by Spring. Tens of Thousands of Ticks Did It",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Some moose turn ghost-white by spring. Snow has nothing to do with it.",
+      "published_at": "2026-12-19T19:20:32Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/GN78NP9OK0A"
     }
   }
 }
