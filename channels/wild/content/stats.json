@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T08:47:39+00:00",
+  "updated_at": "2026-12-20T09:16:09+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
@@ -13,15 +13,11 @@
       "https://youtube.com/shorts/F78eXDq8uhU"
     ],
     "made_for_kids": [],
-    "not_processed": [
-      "https://youtube.com/shorts/F78eXDq8uhU"
-    ],
+    "not_processed": [],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": [
-      "https://youtube.com/shorts/F78eXDq8uhU"
-    ]
+    "sd_only": []
   },
   "retention": {
     "videos_with_data": 253,
@@ -91,12 +87,12 @@
   },
   "retention_note": null,
   "total_videos": 268,
-  "total_views": 55762,
+  "total_views": 55791,
   "by_topic": {
     "earth": {
       "videos": 24,
       "avg_views": 216,
-      "best_views": 1245
+      "best_views": 1246
     },
     "space": {
       "videos": 57,
@@ -115,7 +111,7 @@
     },
     "body": {
       "videos": 69,
-      "avg_views": 165,
+      "avg_views": 166,
       "best_views": 986
     },
     "technology": {
@@ -169,7 +165,7 @@
     {
       "title": "What If the Siberian Traps Erupted Again?",
       "topic": "earth",
-      "views": 1245,
+      "views": 1246,
       "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano."
     },
     {
@@ -1007,7 +1003,7 @@
       "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano.",
       "published_at": "2026-10-30T02:40:39Z",
       "privacy": "public",
-      "views": 1245,
+      "views": 1246,
       "likes": 18,
       "comments": 1,
       "url": "https://youtube.com/shorts/ZUqekDSPv74",
@@ -2191,7 +2187,7 @@
       "hook": "What if the ground under your building turned to liquid? In 1964, Niigata, Japan found out.",
       "published_at": "2026-12-19T16:30:06Z",
       "privacy": "public",
-      "views": 11,
+      "views": 12,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/4dqzGFL8Vkc"
@@ -2243,7 +2239,7 @@
       "hook": "What if ten days vanished from the calendar? In 1582 they did, overnight.",
       "published_at": "2026-12-19T18:10:38Z",
       "privacy": "public",
-      "views": 37,
+      "views": 42,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/YhfNvF6Emno"
@@ -2409,14 +2405,14 @@
       "subscribers_gained": 0
     },
     "F78eXDq8uhU": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT39S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -6679,7 +6675,7 @@
       "hook": "What if a wild boar charged you? Every year it kills more people than sharks do.",
       "published_at": "2026-12-12T10:40:17Z",
       "privacy": "public",
-      "views": 288,
+      "views": 287,
       "likes": 3,
       "comments": 2,
       "url": "https://youtube.com/shorts/yffbdE3cIAI",
@@ -6931,7 +6927,7 @@
       "hook": "What if a Gila monster bit you? The hard part is getting it to let go.",
       "published_at": "2026-12-14T05:00:12Z",
       "privacy": "public",
-      "views": 168,
+      "views": 170,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/dhZoXlgWikU",
@@ -7659,7 +7655,7 @@
       "hook": "What if you ate a whole bag of sugar-free gummy bears? The missing sugar isn't the problem.",
       "published_at": "2026-12-18T17:30:39Z",
       "privacy": "public",
-      "views": 176,
+      "views": 197,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/saFaregNf2c"
