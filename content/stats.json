@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-20T01:55:58+00:00",
+  "updated_at": "2026-12-20T06:38:13+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 139,
     "channel_views": 216251,
-    "video_count": 794
+    "video_count": 796
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/Unqy7tSGANw",
-      "https://youtube.com/shorts/veXvBdR4W3U"
+      "https://youtube.com/shorts/WABuF8oEIng",
+      "https://youtube.com/shorts/802b5eMD_FI"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/Unqy7tSGANw"
+      "https://youtube.com/shorts/802b5eMD_FI"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/Unqy7tSGANw"
+      "https://youtube.com/shorts/802b5eMD_FI"
     ]
   },
   "retention": {
@@ -93,8 +93,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 793,
-  "total_views": 217638,
+  "total_videos": 795,
+  "total_views": 218392,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -103,11 +103,11 @@
     },
     "science": {
       "videos": 43,
-      "avg_views": 191,
+      "avg_views": 192,
       "best_views": 1648
     },
     "animals": {
-      "videos": 631,
+      "videos": 632,
       "avg_views": 297,
       "best_views": 1728
     },
@@ -122,8 +122,8 @@
       "best_views": 1116
     },
     "space": {
-      "videos": 48,
-      "avg_views": 229,
+      "videos": 49,
+      "avg_views": 225,
       "best_views": 1513
     },
     "technology": {
@@ -139,8 +139,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 777,
-      "avg_views": 271,
+      "videos": 779,
+      "avg_views": 272,
       "over_1500": 4
     },
     "punch": {
@@ -151,7 +151,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 707,
+      "videos": 709,
       "avg_views": 254
     },
     "en-US-BrianNeural": {
@@ -4289,7 +4289,7 @@
       "hook": "An orca killed a great white shark in under two minutes.",
       "published_at": "2026-10-19T02:10:18Z",
       "privacy": "public",
-      "views": 840,
+      "views": 841,
       "likes": 9,
       "comments": 1,
       "url": "https://youtube.com/shorts/GqUvFhc7Slk",
@@ -6557,7 +6557,7 @@
       "hook": "These baby spiders never hunt. They still grow fast.",
       "published_at": "2026-11-17T03:20:27Z",
       "privacy": "public",
-      "views": 961,
+      "views": 963,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/00WR-lhcyaY",
@@ -7761,7 +7761,7 @@
       "hook": "On one Pacific island, the top predator has no bones. And it hunts birds.",
       "published_at": "2026-11-09T16:30:32Z",
       "privacy": "public",
-      "views": 349,
+      "views": 351,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/32p1FHP1L48",
@@ -8657,7 +8657,7 @@
       "hook": "Something is plucking this spider's web. It isn't dinner. It's the hunter.",
       "published_at": "2026-11-10T21:00:34Z",
       "privacy": "public",
-      "views": 68,
+      "views": 69,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/GCFkHUEL_oA",
@@ -11233,7 +11233,7 @@
       "hook": "Chimpanzees nearly emptied a forest of monkeys. It took teamwork.",
       "published_at": "2026-11-21T00:20:14Z",
       "privacy": "public",
-      "views": 958,
+      "views": 960,
       "likes": 12,
       "comments": 1,
       "url": "https://youtube.com/shorts/T16pVAdMJmQ",
@@ -12577,7 +12577,7 @@
       "hook": "Most snails hide when attacked. This one fights back.",
       "published_at": "2026-11-30T02:40:00Z",
       "privacy": "public",
-      "views": 585,
+      "views": 586,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/YK6cJsk-y4s",
@@ -13893,7 +13893,7 @@
       "hook": "Standing six feet from a sneeze? You're nowhere near out of range.",
       "published_at": "2026-12-17T07:50:37Z",
       "privacy": "public",
-      "views": 94,
+      "views": 95,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/QLxpX0TgwzU",
@@ -14449,20 +14449,20 @@
       "hook": "Lightning on Mars was found by a microphone, not a camera.",
       "published_at": "2026-12-19T17:00:06Z",
       "privacy": "public",
-      "views": 181,
-      "likes": 1,
+      "views": 236,
+      "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/y14_5AhQ5Ks"
     },
     "Unqy7tSGANw": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT31S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -14471,11 +14471,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "A glass thread as thin as a hair outran Japan's internet.",
-      "published_at": "2026-12-20T01:55:47Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-20T02:40:25Z",
+      "privacy": "public",
+      "views": 10,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/Unqy7tSGANw"
     },
     "dIxNYPu8QNw": {
@@ -18893,7 +18893,7 @@
       "hook": "In some ponds, a few of these babies grow a monster's head.",
       "published_at": "2026-12-15T13:50:36Z",
       "privacy": "public",
-      "views": 350,
+      "views": 351,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/bpYYuvZozYo",
@@ -19705,7 +19705,7 @@
       "hook": "This animal has no eyes. It can still see where to hide.",
       "published_at": "2026-12-17T02:15:21Z",
       "privacy": "public",
-      "views": 14,
+      "views": 15,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/SLvna1aZlR8",
@@ -19873,7 +19873,7 @@
       "hook": "This fish has the blood sugar of a diabetic, and it's perfectly healthy.",
       "published_at": "2026-12-18T00:50:27Z",
       "privacy": "public",
-      "views": 156,
+      "views": 179,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/kEmVmxJA4Wk",
@@ -19957,7 +19957,7 @@
       "hook": "The little silver bug in your bathroom can go a year without eating.",
       "published_at": "2026-12-18T03:10:26Z",
       "privacy": "public",
-      "views": 78,
+      "views": 82,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/fotT5sUbIiI",
@@ -20069,7 +20069,7 @@
       "hook": "When fire sweeps a Florida forest, rattlesnakes and frogs hide in the same hole.",
       "published_at": "2026-12-18T18:20:28Z",
       "privacy": "public",
-      "views": 579,
+      "views": 588,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/UgKvnYNGgyA"
@@ -20145,7 +20145,7 @@
       "hook": "Hippos are supposed to eat only grass. Some have been caught eating meat.",
       "published_at": "2026-12-19T00:00:33Z",
       "privacy": "public",
-      "views": 1125,
+      "views": 1152,
       "likes": 12,
       "comments": 1,
       "url": "https://youtube.com/shorts/hJAUuD-BXo8"
@@ -20169,7 +20169,7 @@
       "hook": "A lion can take down a buffalo. A forty-pound rodent can ruin it.",
       "published_at": "2026-12-19T00:30:36Z",
       "privacy": "public",
-      "views": 475,
+      "views": 479,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/ox3LNewQMRQ"
@@ -20193,7 +20193,7 @@
       "hook": "A bald eagle was found floating dead in a Maine lake. It hadn't been shot.",
       "published_at": "2026-12-19T00:50:17Z",
       "privacy": "public",
-      "views": 322,
+      "views": 408,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/eyPf2-ql19Y"
@@ -20217,7 +20217,7 @@
       "hook": "Some spiders catch bats. And it happens almost everywhere.",
       "published_at": "2026-12-19T02:40:23Z",
       "privacy": "public",
-      "views": 682,
+      "views": 691,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/LcDvMLBtL0Q"
@@ -20241,7 +20241,7 @@
       "hook": "Christopher Columbus was stranded for a year. The culprit was a clam.",
       "published_at": "2026-12-19T03:00:02Z",
       "privacy": "public",
-      "views": 14,
+      "views": 16,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/FoAFvjYvSNY"
@@ -20377,7 +20377,7 @@
       "hook": "A scientist stopped feeding his ticks in 1984. They refused to die.",
       "published_at": "2026-12-19T07:20:33Z",
       "privacy": "public",
-      "views": 124,
+      "views": 138,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/8Po-YzRpsG4"
@@ -20429,7 +20429,7 @@
       "hook": "In northern Canada, there's a drunk tank for birds.",
       "published_at": "2026-12-19T16:30:24Z",
       "privacy": "public",
-      "views": 253,
+      "views": 335,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/Q56QBJve4Yo"
@@ -20509,7 +20509,7 @@
       "hook": "A hidden camera in South Africa caught a rhino with a passenger.",
       "published_at": "2026-12-19T18:00:33Z",
       "privacy": "public",
-      "views": 8,
+      "views": 13,
       "likes": 0,
       "comments": 2,
       "url": "https://youtube.com/shorts/N2XSWSP3M1M"
@@ -20533,7 +20533,7 @@
       "hook": "In the Arizona desert, something is digging wells. It isn't people.",
       "published_at": "2026-12-19T19:30:03Z",
       "privacy": "public",
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/W0F4vBDfmo0"
@@ -20557,7 +20557,7 @@
       "hook": "This water bird turns on some of the chicks in its own nest.",
       "published_at": "2026-12-19T20:30:36Z",
       "privacy": "public",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/SmbTyt2X9Do"
@@ -20637,7 +20637,7 @@
       "hook": "The biggest antelope on Earth has a warning sound. It comes from its knees.",
       "published_at": "2026-12-19T21:00:17Z",
       "privacy": "public",
-      "views": 0,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/tVUmnQz3pvg"
@@ -20685,7 +20685,7 @@
       "hook": "Coyotes were killing their sheep. So ranchers hired a llama.",
       "published_at": "2026-12-11T07:30:09Z",
       "privacy": "public",
-      "views": 326,
+      "views": 327,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/A-kkRz6bWSY",
@@ -20737,7 +20737,7 @@
       "hook": "On a beach in Oregon, something like a flower was swallowing a bird.",
       "published_at": "2026-12-11T08:00:20Z",
       "privacy": "public",
-      "views": 229,
+      "views": 230,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/7FZga5pb08w",
@@ -20877,8 +20877,8 @@
       "hook": "When it rains in the desert, some rattlesnakes crawl out and lie flat.",
       "published_at": "2026-12-20T00:00:12Z",
       "privacy": "public",
-      "views": 273,
-      "likes": 2,
+      "views": 402,
+      "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/ItDYOzYGd7o"
     },
@@ -21095,11 +21095,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Every autumn, a 30-metre gap in the mountains turns into an insect highway.",
-      "published_at": "2026-12-20T01:54:23Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-20T02:15:29Z",
+      "privacy": "public",
+      "views": 169,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/veXvBdR4W3U"
     },
     "iKaK_O4yGuE": {
@@ -21157,6 +21157,30 @@
       "avg_view_percent": 19.3,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "WABuF8oEIng": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT26S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "This Carnivore Weighs Less Than a Candy Bar, and Mice Fear It",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This hunter weighs less than a candy bar.",
+      "published_at": "2026-12-20T06:36:22Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/WABuF8oEIng"
     },
     "4ZW61uvusbM": {
       "upload_status": "processed",
@@ -21513,7 +21537,7 @@
       "hook": "The longest breath-hold on Earth isn't held by a whale. Not even close.",
       "published_at": "2026-12-16T22:10:10Z",
       "privacy": "public",
-      "views": 1035,
+      "views": 1038,
       "likes": 14,
       "comments": 1,
       "url": "https://youtube.com/shorts/1lGWQ0F4Mxo",
@@ -21737,7 +21761,7 @@
       "hook": "The five tallest waves ever measured. Not one of them came from the open ocean.",
       "published_at": "2026-12-18T02:40:16Z",
       "privacy": "public",
-      "views": 216,
+      "views": 245,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/tB-gBqV-cR4",
@@ -22093,7 +22117,7 @@
       "hook": "In Florida, sharks get eaten by a freshwater animal.",
       "published_at": "2026-12-17T21:00:06Z",
       "privacy": "public",
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/WZrGB6vwjDE",
@@ -22186,6 +22210,30 @@
       "shares": 0,
       "subscribers_gained": 0
     },
+    "802b5eMD_FI": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "The 5 Farthest Galaxies Ever Confirmed, Ranked (#1 Is 13.5 Billion Years Back)",
+      "topic": "space",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "The five farthest galaxies ever confirmed. Number one's light is nine billion years older than Earth.",
+      "published_at": "2026-12-20T06:38:02Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/802b5eMD_FI"
+    },
     "cEMoh9mJaV0": {
       "upload_status": "processed",
       "rejection_reason": null,
@@ -22229,8 +22277,8 @@
       "hook": "Grab this gecko, and you're left holding its skin.",
       "published_at": "2026-12-18T19:00:38Z",
       "privacy": "public",
-      "views": 176,
-      "likes": 0,
+      "views": 234,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/VkzIE1WMO-E"
     },
@@ -22301,7 +22349,7 @@
       "hook": "America just found a new mammal. It was hiding in insect traps.",
       "published_at": "2026-12-19T07:00:03Z",
       "privacy": "public",
-      "views": 31,
+      "views": 36,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/2oIjQA3l3VQ"
@@ -22325,7 +22373,7 @@
       "hook": "Some moose turn ghost-white by spring. Snow has nothing to do with it.",
       "published_at": "2026-12-19T20:00:33Z",
       "privacy": "public",
-      "views": 3,
+      "views": 15,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/GN78NP9OK0A"
