@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-20T20:39:13+00:00",
+  "updated_at": "2026-12-20T21:31:10+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 140,
     "channel_views": 219579,
-    "video_count": 804
+    "video_count": 806
   },
   "diagnosis": {
     "not_public": [
       "https://youtube.com/shorts/-y2hevRqwfo",
-      "https://youtube.com/shorts/IHEe9aXx6us",
-      "https://youtube.com/shorts/8mo34LdzRJg"
+      "https://youtube.com/shorts/EpPW6mb1lk0",
+      "https://youtube.com/shorts/NxNNT0WB4Gs"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/-y2hevRqwfo"
+      "https://youtube.com/shorts/NxNNT0WB4Gs"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/-y2hevRqwfo"
+      "https://youtube.com/shorts/NxNNT0WB4Gs"
     ]
   },
   "retention": {
@@ -94,8 +94,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 804,
-  "total_views": 220518,
+  "total_videos": 806,
+  "total_views": 220636,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -108,9 +108,9 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 640,
+      "videos": 641,
       "avg_views": 296,
-      "best_views": 1740
+      "best_views": 1736
     },
     "human body": {
       "videos": 18,
@@ -118,8 +118,8 @@
       "best_views": 1384
     },
     "history": {
-      "videos": 30,
-      "avg_views": 92,
+      "videos": 31,
+      "avg_views": 89,
       "best_views": 1116
     },
     "space": {
@@ -140,7 +140,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 788,
+      "videos": 790,
       "avg_views": 271,
       "over_1500": 4
     },
@@ -152,8 +152,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 718,
-      "avg_views": 254
+      "videos": 720,
+      "avg_views": 253
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -180,7 +180,7 @@
     {
       "title": "Musk Oxen Have a Wall Wolves Can't Break. Grizzlies Learned How",
       "topic": "animals",
-      "views": 1740,
+      "views": 1736,
       "hook": "Wolves can't break this wall of horns. Grizzly bears figured it out."
     },
     {
@@ -14792,14 +14792,14 @@
       "subscribers_gained": 0
     },
     "-y2hevRqwfo": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT32S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -16598,7 +16598,7 @@
       "hook": "The gentlest ape on Earth. Five of them turned on one male.",
       "published_at": "2026-11-29T19:40:19Z",
       "privacy": "public",
-      "views": 214,
+      "views": 215,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/Bk5aUYJHBrQ",
@@ -19482,7 +19482,7 @@
       "hook": "Wolves can't break this wall of horns. Grizzly bears figured it out.",
       "published_at": "2026-12-17T00:00:37Z",
       "privacy": "public",
-      "views": 1740,
+      "views": 1736,
       "likes": 18,
       "comments": 1,
       "url": "https://youtube.com/shorts/-kD87RNkhLc",
@@ -19734,7 +19734,7 @@
       "hook": "This animal has no eyes. It can still see where to hide.",
       "published_at": "2026-12-17T02:15:21Z",
       "privacy": "public",
-      "views": 16,
+      "views": 15,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/SLvna1aZlR8",
@@ -20590,7 +20590,7 @@
       "hook": "In the Arizona desert, something is digging wells. It isn't people.",
       "published_at": "2026-12-19T19:30:03Z",
       "privacy": "public",
-      "views": 6,
+      "views": 7,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/W0F4vBDfmo0"
@@ -21234,7 +21234,7 @@
       "hook": "This hunter weighs less than a candy bar.",
       "published_at": "2026-12-20T07:00:18Z",
       "privacy": "public",
-      "views": 36,
+      "views": 40,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/WABuF8oEIng"
@@ -21258,7 +21258,7 @@
       "hook": "Most seagulls steal your chips. This one swallows rabbits.",
       "published_at": "2026-12-20T16:30:31Z",
       "privacy": "public",
-      "views": 123,
+      "views": 140,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/-9HWrhv7P3Y"
@@ -21282,7 +21282,7 @@
       "hook": "A two-metre lizard lets termites babysit its eggs.",
       "published_at": "2026-12-20T17:00:35Z",
       "privacy": "public",
-      "views": 16,
+      "views": 13,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/7nL_aTWrk-Q"
@@ -21306,7 +21306,7 @@
       "hook": "The world's biggest heron is a great fisher. Keeping the fish is the hard part.",
       "published_at": "2026-12-20T18:00:01Z",
       "privacy": "public",
-      "views": 128,
+      "views": 173,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/7B5mvA2ZKvQ"
@@ -21330,8 +21330,8 @@
       "hook": "Almost every pit viper in the Americas gives birth to live babies. The biggest one doesn't.",
       "published_at": "2026-12-20T19:00:37Z",
       "privacy": "public",
-      "views": 49,
-      "likes": 0,
+      "views": 92,
+      "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/HBZ_m_c-84A"
     },
@@ -21410,7 +21410,7 @@
       "hook": "This owl goes to sleep with its dinner still in its claws.",
       "published_at": "2026-12-20T19:30:08Z",
       "privacy": "public",
-      "views": 4,
+      "views": 7,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/IYAxykyM9BM"
@@ -21434,7 +21434,7 @@
       "hook": "This hawk's best hunting trick is walking behind a honey badger.",
       "published_at": "2026-12-20T20:00:01Z",
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/XmnsljM1rjA"
@@ -21456,11 +21456,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "This eagle chooses its victim long before the victim can see it.",
-      "published_at": "2026-12-20T19:39:22Z",
-      "privacy": "private",
+      "published_at": "2026-12-20T21:00:05Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/IHEe9aXx6us"
     },
     "8mo34LdzRJg": {
@@ -21480,12 +21480,36 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "This antelope's escape plan is to disappear underwater.",
-      "published_at": "2026-12-20T20:36:58Z",
+      "published_at": "2026-12-20T21:20:10Z",
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/8mo34LdzRJg"
+    },
+    "EpPW6mb1lk0": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT29S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "This Deer Never Grows Antlers. It Fights With Fangs",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This deer never grows antlers, and it doesn't need them.",
+      "published_at": "2026-12-20T21:27:52Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/8mo34LdzRJg"
+      "url": "https://youtube.com/shorts/EpPW6mb1lk0"
     },
     "B2XGFBAenvk": {
       "upload_status": "processed",
@@ -22482,8 +22506,8 @@
       "hook": "The five farthest galaxies ever confirmed. Number one's light is nine billion years older than Earth.",
       "published_at": "2026-12-20T07:30:36Z",
       "privacy": "public",
-      "views": 94,
-      "likes": 2,
+      "views": 100,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/802b5eMD_FI"
     },
@@ -22534,7 +22558,7 @@
       "hook": "Grab this gecko, and you're left holding its skin.",
       "published_at": "2026-12-18T19:00:38Z",
       "privacy": "public",
-      "views": 545,
+      "views": 546,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/VkzIE1WMO-E",
@@ -22618,7 +22642,7 @@
       "hook": "America just found a new mammal. It was hiding in insect traps.",
       "published_at": "2026-12-19T07:00:03Z",
       "privacy": "public",
-      "views": 53,
+      "views": 54,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/2oIjQA3l3VQ",
@@ -22626,6 +22650,30 @@
       "avg_view_percent": 78.8,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "NxNNT0WB4Gs": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "The 5 Biggest Lottery Jackpots Ever Won, Ranked (#1 Came From a Gas Station)",
+      "topic": "history",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "The biggest lottery prize in history was sold at a small gas station.",
+      "published_at": "2026-12-20T21:30:59Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/NxNNT0WB4Gs"
     },
     "GN78NP9OK0A": {
       "upload_status": "processed",
@@ -22646,7 +22694,7 @@
       "hook": "Some moose turn ghost-white by spring. Snow has nothing to do with it.",
       "published_at": "2026-12-19T20:00:33Z",
       "privacy": "public",
-      "views": 22,
+      "views": 25,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/GN78NP9OK0A"
