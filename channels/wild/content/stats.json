@@ -1,38 +1,38 @@
 {
-  "updated_at": "2026-12-20T18:56:04+00:00",
+  "updated_at": "2026-12-20T22:29:24+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 43,
     "channel_views": 55836,
-    "video_count": 270
+    "video_count": 271
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/ItecI_fm8po"
+      "https://youtube.com/shorts/p6RTyL1kMPw"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/ItecI_fm8po"
+      "https://youtube.com/shorts/p6RTyL1kMPw"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/ItecI_fm8po"
+      "https://youtube.com/shorts/p6RTyL1kMPw"
     ]
   },
   "retention": {
-    "videos_with_data": 253,
-    "avg_view_percent": 54.6,
+    "videos_with_data": 256,
+    "avg_view_percent": 54.3,
     "by_topic": {
       "earth": 58.4,
       "space": 56.1,
       "society": 50.8,
-      "animals": 53.0,
-      "body": 49.5,
-      "technology": 67.4
+      "animals": 53.3,
+      "body": 49.0,
+      "technology": 65.4
     },
     "best": [
       {
@@ -63,6 +63,11 @@
     ],
     "worst": [
       {
+        "title": "What If the Air Force Lost a Hydrogen Bomb? It Did in 1958. It's Still Missing",
+        "avg_view_percent": 9.3,
+        "views": 12
+      },
+      {
         "title": "What If a Particle Beam Went Through Your Head? In 1978 One Did",
         "avg_view_percent": 10.3,
         "views": 5
@@ -81,21 +86,16 @@
         "title": "What If You Swam in a Pool on the Moon? You Could Leap Like a Dolphin",
         "avg_view_percent": 13.7,
         "views": 7
-      },
-      {
-        "title": "What If a Computer Said Five Nukes Were Coming? In 1983 One Did",
-        "avg_view_percent": 14.0,
-        "views": 8
       }
     ]
   },
   "retention_note": null,
-  "total_videos": 271,
-  "total_views": 56075,
+  "total_videos": 272,
+  "total_views": 56214,
   "by_topic": {
     "earth": {
-      "videos": 24,
-      "avg_views": 216,
+      "videos": 25,
+      "avg_views": 208,
       "best_views": 1246
     },
     "space": {
@@ -110,12 +110,12 @@
     },
     "animals": {
       "videos": 69,
-      "avg_views": 393,
+      "avg_views": 394,
       "best_views": 1504
     },
     "body": {
       "videos": 69,
-      "avg_views": 167,
+      "avg_views": 168,
       "best_views": 986
     },
     "technology": {
@@ -126,14 +126,14 @@
   },
   "by_style": {
     "classic": {
-      "videos": 271,
+      "videos": 272,
       "avg_views": 207,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 270,
+      "videos": 271,
       "avg_views": 204
     },
     "en-US-EricNeural": {
@@ -559,7 +559,7 @@
       "hook": "What if you stood on Titan? It's the easiest place in the solar system to fly.",
       "published_at": "2026-10-28T02:30:11Z",
       "privacy": "public",
-      "views": 293,
+      "views": 296,
       "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/pf34SeLuJgk",
@@ -1175,12 +1175,12 @@
       "hook": "What if one fish was added to Africa's biggest lake? Hundreds of species disappeared.",
       "published_at": "2026-11-02T19:30:30Z",
       "privacy": "public",
-      "views": 116,
+      "views": 117,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/V1bjB6HEpF8",
       "avg_view_seconds": 24.0,
-      "avg_view_percent": 65.0,
+      "avg_view_percent": 65.5,
       "shares": 1,
       "subscribers_gained": 0
     },
@@ -1962,7 +1962,11 @@
       "views": 12,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/-3tQvHXHWnc"
+      "url": "https://youtube.com/shorts/-3tQvHXHWnc",
+      "avg_view_seconds": 26.0,
+      "avg_view_percent": 59.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "San75yns9OM": {
       "upload_status": "processed",
@@ -2042,7 +2046,11 @@
       "views": 1,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/oaUxMKQkhek"
+      "url": "https://youtube.com/shorts/oaUxMKQkhek",
+      "avg_view_seconds": 0.0,
+      "avg_view_percent": 0.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "BIt14NsOzWA": {
       "upload_status": "processed",
@@ -2094,7 +2102,11 @@
       "views": 12,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/blSrN6ftjpw"
+      "url": "https://youtube.com/shorts/blSrN6ftjpw",
+      "avg_view_seconds": 4.0,
+      "avg_view_percent": 9.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "9fxvvW2MUi8": {
       "upload_status": "processed",
@@ -2115,7 +2127,7 @@
       "hook": "What if astronauts brought back Moon germs? In 1969, NASA locked its heroes in a trailer.",
       "published_at": "2026-12-18T23:20:28Z",
       "privacy": "public",
-      "views": 10,
+      "views": 11,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/9fxvvW2MUi8"
@@ -2139,7 +2151,7 @@
       "hook": "What if a lake appeared in Death Valley? In 2024, people kayaked the hottest place on Earth.",
       "published_at": "2026-12-19T09:10:05Z",
       "privacy": "public",
-      "views": 17,
+      "views": 18,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/PINYuVLM0BQ"
@@ -2191,7 +2203,7 @@
       "hook": "What if the ground under your building turned to liquid? In 1964, Niigata, Japan found out.",
       "published_at": "2026-12-19T16:30:06Z",
       "privacy": "public",
-      "views": 14,
+      "views": 16,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/4dqzGFL8Vkc"
@@ -2427,7 +2439,7 @@
       "hook": "What if five cats were let loose on an island? It took 42 years to undo.",
       "published_at": "2026-12-20T09:20:35Z",
       "privacy": "public",
-      "views": 166,
+      "views": 220,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/F78eXDq8uhU"
@@ -2593,14 +2605,14 @@
       "url": "https://youtube.com/shorts/vz-JYSLDo2k"
     },
     "ItecI_fm8po": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT49S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -2609,11 +2621,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if one tick bite made you allergic to meat for years? In America, one already does.",
-      "published_at": "2026-12-20T18:55:59Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-20T19:20:01Z",
+      "privacy": "public",
+      "views": 8,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/ItecI_fm8po"
     },
     "Z7bCR86xvPA": {
@@ -2727,6 +2739,30 @@
       "avg_view_percent": 35.7,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "p6RTyL1kMPw": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If an Earthquake Built the Tallest Dam on Earth? It Did, and 5 Million Live Below It",
+      "topic": "earth",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if an earthquake built the tallest dam on Earth? It did. Nobody can take it down.",
+      "published_at": "2026-12-20T22:29:19Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/p6RTyL1kMPw"
     },
     "BN6tRrVJNQs": {
       "upload_status": "processed",
@@ -4623,7 +4659,7 @@
       "hook": "What if you closed your eyes and could picture nothing at all? Millions can't, and never knew.",
       "published_at": "2026-11-17T23:40:02Z",
       "privacy": "public",
-      "views": 52,
+      "views": 53,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/AzRKI-WYycw",
@@ -6079,7 +6115,7 @@
       "hook": "What if you ate a death cap mushroom? The scariest part is how good you'd feel.",
       "published_at": "2026-12-05T21:00:31Z",
       "privacy": "public",
-      "views": 230,
+      "views": 231,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/nzwX6f0htMw",
@@ -6751,7 +6787,7 @@
       "hook": "What if a wild boar charged you? Every year it kills more people than sharks do.",
       "published_at": "2026-12-12T10:40:17Z",
       "privacy": "public",
-      "views": 288,
+      "views": 289,
       "likes": 3,
       "comments": 2,
       "url": "https://youtube.com/shorts/yffbdE3cIAI",
@@ -6784,7 +6820,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/xP6d-tTWGAo",
       "avg_view_seconds": 24.0,
-      "avg_view_percent": 74.2,
+      "avg_view_percent": 74.0,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -7003,12 +7039,12 @@
       "hook": "What if a Gila monster bit you? The hard part is getting it to let go.",
       "published_at": "2026-12-14T05:00:12Z",
       "privacy": "public",
-      "views": 172,
+      "views": 173,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/dhZoXlgWikU",
       "avg_view_seconds": 11.0,
-      "avg_view_percent": 34.1,
+      "avg_view_percent": 33.6,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -7260,7 +7296,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/Ph5tFLtnSTo",
       "avg_view_seconds": 17.0,
-      "avg_view_percent": 50.8,
+      "avg_view_percent": 49.7,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -7283,12 +7319,12 @@
       "hook": "What if a brown recluse bit you? You probably wouldn't notice.",
       "published_at": "2026-12-11T10:10:04Z",
       "privacy": "public",
-      "views": 153,
+      "views": 154,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/BDC6odmrgTU",
       "avg_view_seconds": 21.0,
-      "avg_view_percent": 62.1,
+      "avg_view_percent": 62.3,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -7451,12 +7487,12 @@
       "hook": "What if a giant panda attacked you? The cuddly look is very misleading.",
       "published_at": "2026-12-16T09:30:38Z",
       "privacy": "public",
-      "views": 288,
+      "views": 289,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/4PjAiJa3I_g",
-      "avg_view_seconds": 40.0,
-      "avg_view_percent": 130.5,
+      "avg_view_seconds": 39.0,
+      "avg_view_percent": 127.1,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -7483,8 +7519,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/uPVLx0IV3Ps",
-      "avg_view_seconds": 21.0,
-      "avg_view_percent": 61.1,
+      "avg_view_seconds": 22.0,
+      "avg_view_percent": 63.4,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -7507,12 +7543,12 @@
       "hook": "What if a beaver bit you? It sounds cute, until you see the teeth.",
       "published_at": "2026-12-16T12:50:08Z",
       "privacy": "public",
-      "views": 16,
+      "views": 17,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/taagmnr9q9U",
-      "avg_view_seconds": 14.0,
-      "avg_view_percent": 42.2,
+      "avg_view_seconds": 16.0,
+      "avg_view_percent": 46.8,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -7540,7 +7576,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/T06vga85EFU",
       "avg_view_seconds": 19.0,
-      "avg_view_percent": 53.2,
+      "avg_view_percent": 55.0,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -7623,8 +7659,8 @@
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/YF1xbtCyTLA",
-      "avg_view_seconds": 18.0,
-      "avg_view_percent": 54.6,
+      "avg_view_seconds": 16.0,
+      "avg_view_percent": 47.6,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -7647,12 +7683,12 @@
       "hook": "What if a slow loris bit you? That big-eyed, cuddly-looking primate is venomous.",
       "published_at": "2026-12-17T18:20:27Z",
       "privacy": "public",
-      "views": 10,
+      "views": 11,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/TmmO573QYhE",
-      "avg_view_seconds": 12.0,
-      "avg_view_percent": 33.7,
+      "avg_view_seconds": 7.0,
+      "avg_view_percent": 19.2,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -7679,8 +7715,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/vaVc2sUQ3ps",
-      "avg_view_seconds": 5.0,
-      "avg_view_percent": 15.6,
+      "avg_view_seconds": 17.0,
+      "avg_view_percent": 46.1,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -7707,8 +7743,8 @@
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/syhcedh_J2w",
-      "avg_view_seconds": 52.0,
-      "avg_view_percent": 154.2,
+      "avg_view_seconds": 43.0,
+      "avg_view_percent": 127.3,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -7731,10 +7767,14 @@
       "hook": "What if you ate a whole bag of sugar-free gummy bears? The missing sugar isn't the problem.",
       "published_at": "2026-12-18T17:30:39Z",
       "privacy": "public",
-      "views": 272,
+      "views": 333,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/saFaregNf2c"
+      "url": "https://youtube.com/shorts/saFaregNf2c",
+      "avg_view_seconds": 16.0,
+      "avg_view_percent": 46.3,
+      "shares": 0,
+      "subscribers_gained": 0
     }
   }
 }
