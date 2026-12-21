@@ -1,44 +1,45 @@
 {
-  "updated_at": "2026-12-21T09:45:45+00:00",
+  "updated_at": "2026-12-21T20:39:21+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 43,
-    "channel_views": 56248,
-    "video_count": 272
+    "channel_views": 56318,
+    "video_count": 273
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/wbGDnZinZrA"
+      "https://youtube.com/shorts/PMaMNtjpLtg",
+      "https://youtube.com/shorts/xsym0aDZj4M"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/wbGDnZinZrA"
+      "https://youtube.com/shorts/xsym0aDZj4M"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/wbGDnZinZrA"
+      "https://youtube.com/shorts/xsym0aDZj4M"
     ]
   },
   "retention": {
-    "videos_with_data": 256,
-    "avg_view_percent": 54.3,
+    "videos_with_data": 262,
+    "avg_view_percent": 54.4,
     "by_topic": {
-      "earth": 58.4,
-      "space": 56.1,
-      "society": 50.8,
-      "animals": 53.3,
+      "earth": 57.0,
+      "space": 55.8,
+      "society": 49.6,
+      "animals": 54.0,
       "body": 49.0,
-      "technology": 65.4
+      "technology": 67.0
     },
     "best": [
       {
         "title": "What If Your Heart Ran on Plutonium? In the 1970s, Thousands Did",
         "avg_view_percent": 471.5,
-        "views": 27
+        "views": 28
       },
       {
         "title": "What If You Lived Inside a Cave on the Moon?",
@@ -63,11 +64,6 @@
     ],
     "worst": [
       {
-        "title": "What If the Air Force Lost a Hydrogen Bomb? It Did in 1958. It's Still Missing",
-        "avg_view_percent": 9.3,
-        "views": 13
-      },
-      {
         "title": "What If a Particle Beam Went Through Your Head? In 1978 One Did",
         "avg_view_percent": 10.3,
         "views": 5
@@ -80,23 +76,28 @@
       {
         "title": "What If Earth Were 5% Closer to the Sun? The Oceans Would Leak Into Space",
         "avg_view_percent": 13.6,
-        "views": 5
+        "views": 6
       },
       {
         "title": "What If You Swam in a Pool on the Moon? You Could Leap Like a Dolphin",
         "avg_view_percent": 13.7,
         "views": 7
+      },
+      {
+        "title": "What If a Computer Said Five Nukes Were Coming? In 1983 One Did",
+        "avg_view_percent": 14.0,
+        "views": 8
       }
     ]
   },
   "retention_note": null,
-  "total_videos": 273,
-  "total_views": 56310,
+  "total_videos": 275,
+  "total_views": 56367,
   "by_topic": {
     "earth": {
       "videos": 25,
       "avg_views": 209,
-      "best_views": 1248
+      "best_views": 1251
     },
     "space": {
       "videos": 57,
@@ -104,18 +105,18 @@
       "best_views": 1282
     },
     "society": {
-      "videos": 21,
-      "avg_views": 108,
+      "videos": 22,
+      "avg_views": 103,
       "best_views": 1016
     },
     "animals": {
-      "videos": 69,
-      "avg_views": 395,
+      "videos": 70,
+      "avg_views": 389,
       "best_views": 1504
     },
     "body": {
       "videos": 70,
-      "avg_views": 165,
+      "avg_views": 166,
       "best_views": 986
     },
     "technology": {
@@ -126,15 +127,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 273,
-      "avg_views": 206,
+      "videos": 275,
+      "avg_views": 205,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 272,
-      "avg_views": 203
+      "videos": 274,
+      "avg_views": 202
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -163,13 +164,13 @@
     {
       "title": "What If a Lion Charged You?",
       "topic": "animals",
-      "views": 1262,
+      "views": 1264,
       "hook": "What if a lion charged you? Running is the one thing you can't do."
     },
     {
       "title": "What If the Siberian Traps Erupted Again?",
       "topic": "earth",
-      "views": 1248,
+      "views": 1251,
       "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano."
     },
     {
@@ -1007,7 +1008,7 @@
       "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano.",
       "published_at": "2026-10-30T02:40:39Z",
       "privacy": "public",
-      "views": 1248,
+      "views": 1251,
       "likes": 18,
       "comments": 1,
       "url": "https://youtube.com/shorts/ZUqekDSPv74",
@@ -1371,7 +1372,7 @@
       "hook": "What if an asteroid hit the Moon in 2032? The Moon would be fine. Your satellites wouldn't.",
       "published_at": "2026-11-04T14:10:11Z",
       "privacy": "public",
-      "views": 82,
+      "views": 83,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/uEVMR_vc2XI",
@@ -2047,8 +2048,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/oaUxMKQkhek",
-      "avg_view_seconds": 0.0,
-      "avg_view_percent": 0.0,
+      "avg_view_seconds": 19.0,
+      "avg_view_percent": 43.7,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -2103,8 +2104,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/blSrN6ftjpw",
-      "avg_view_seconds": 4.0,
-      "avg_view_percent": 9.3,
+      "avg_view_seconds": 25.0,
+      "avg_view_percent": 55.6,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -2130,7 +2131,11 @@
       "views": 11,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/9fxvvW2MUi8"
+      "url": "https://youtube.com/shorts/9fxvvW2MUi8",
+      "avg_view_seconds": 16.0,
+      "avg_view_percent": 39.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "PINYuVLM0BQ": {
       "upload_status": "processed",
@@ -2154,7 +2159,11 @@
       "views": 19,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/PINYuVLM0BQ"
+      "url": "https://youtube.com/shorts/PINYuVLM0BQ",
+      "avg_view_seconds": 30.0,
+      "avg_view_percent": 69.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "h8DGqyZZFTU": {
       "upload_status": "processed",
@@ -2206,7 +2215,11 @@
       "views": 17,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/4dqzGFL8Vkc"
+      "url": "https://youtube.com/shorts/4dqzGFL8Vkc",
+      "avg_view_seconds": 6.0,
+      "avg_view_percent": 14.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "W4GbYWh6rmE": {
       "upload_status": "processed",
@@ -2255,10 +2268,14 @@
       "hook": "What if ten days vanished from the calendar? In 1582 they did, overnight.",
       "published_at": "2026-12-19T18:10:38Z",
       "privacy": "public",
-      "views": 49,
+      "views": 50,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/YhfNvF6Emno"
+      "url": "https://youtube.com/shorts/YhfNvF6Emno",
+      "avg_view_seconds": 16.0,
+      "avg_view_percent": 43.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "ueBtcnj-Buc": {
       "upload_status": "processed",
@@ -2338,7 +2355,11 @@
       "views": 9,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/32wTm8y0QW8"
+      "url": "https://youtube.com/shorts/32wTm8y0QW8",
+      "avg_view_seconds": 0.0,
+      "avg_view_percent": 0.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "W4W11A9P1d4": {
       "upload_status": "processed",
@@ -2390,7 +2411,11 @@
       "views": 36,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/Un9NM7z3v2o"
+      "url": "https://youtube.com/shorts/Un9NM7z3v2o",
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 34.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "hv6S-MG-epc": {
       "upload_status": "processed",
@@ -2575,7 +2600,7 @@
       "hook": "What if nobody on Earth had another baby? Civilization would collapse long before the last human.",
       "published_at": "2026-12-20T16:50:07Z",
       "privacy": "public",
-      "views": 21,
+      "views": 25,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/tpzcoJYxjxk"
@@ -2623,7 +2648,7 @@
       "hook": "What if one tick bite made you allergic to meat for years? In America, one already does.",
       "published_at": "2026-12-20T19:20:01Z",
       "privacy": "public",
-      "views": 32,
+      "views": 36,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/ItecI_fm8po"
@@ -2765,14 +2790,14 @@
       "url": "https://youtube.com/shorts/p6RTyL1kMPw"
     },
     "wbGDnZinZrA": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT42S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -2781,11 +2806,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if you ate only meat for a year? Two men did. Lean meat nearly broke them.",
-      "published_at": "2026-12-21T09:45:39Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-21T10:10:08Z",
+      "privacy": "public",
+      "views": 31,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/wbGDnZinZrA"
     },
     "BN6tRrVJNQs": {
@@ -2843,6 +2868,30 @@
       "avg_view_percent": 55.0,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "PMaMNtjpLtg": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT45S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If You Set Camels Loose in a Desert? Australia Did, and Got a Million of Them",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if you set camels loose in a desert? Australia did. Now it shoots them from helicopters.",
+      "published_at": "2026-12-21T20:34:24Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/PMaMNtjpLtg"
     },
     "li-SDvymGZQ": {
       "upload_status": "processed",
@@ -2983,6 +3032,30 @@
       "avg_view_percent": 51.8,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "xsym0aDZj4M": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Town Had a Population of One? She Pays Taxes to Herself",
+      "topic": "society",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a whole town had one resident? She is the mayor, and she taxes herself.",
+      "published_at": "2026-12-21T20:39:15Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/xsym0aDZj4M"
     },
     "6sP4tb9hKiw": {
       "upload_status": "processed",
@@ -3255,7 +3328,7 @@
       "hook": "What if your capsule started spinning once a second and wouldn't stop? Neil Armstrong found out.",
       "published_at": "2026-11-11T13:30:19Z",
       "privacy": "public",
-      "views": 19,
+      "views": 20,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/SW-RQyYNOO0",
@@ -4767,7 +4840,7 @@
       "hook": "What if the device keeping your heart beating ran on plutonium? For thousands of people, it did.",
       "published_at": "2026-11-23T23:50:38Z",
       "privacy": "public",
-      "views": 27,
+      "views": 28,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/OpmJ3yfz1lc",
@@ -4879,7 +4952,7 @@
       "hook": "What if Earth sat five percent closer to the Sun? You wouldn't boil. Something slower would happen.",
       "published_at": "2026-11-24T22:00:38Z",
       "privacy": "public",
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/TF7RF4CnmiY",
@@ -6031,8 +6104,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/0ojpghLzrjM",
-      "avg_view_seconds": 9.0,
-      "avg_view_percent": 25.3,
+      "avg_view_seconds": 17.0,
+      "avg_view_percent": 48.1,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -6816,7 +6889,7 @@
       "comments": 2,
       "url": "https://youtube.com/shorts/yffbdE3cIAI",
       "avg_view_seconds": 15.0,
-      "avg_view_percent": 42.4,
+      "avg_view_percent": 42.9,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -6844,7 +6917,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/xP6d-tTWGAo",
       "avg_view_seconds": 24.0,
-      "avg_view_percent": 74.0,
+      "avg_view_percent": 75.1,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -6867,8 +6940,8 @@
       "hook": "What if a lion charged you? Running is the one thing you can't do.",
       "published_at": "2026-12-12T17:50:23Z",
       "privacy": "public",
-      "views": 1262,
-      "likes": 16,
+      "views": 1264,
+      "likes": 17,
       "comments": 1,
       "url": "https://youtube.com/shorts/xUzciPYtkQs",
       "avg_view_seconds": 22.0,
@@ -6951,7 +7024,7 @@
       "hook": "What if a power line fell next to you? Don't run. Running could kill you.",
       "published_at": "2026-12-13T05:50:17Z",
       "privacy": "public",
-      "views": 354,
+      "views": 355,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/E2KOOjeDVf8",
@@ -7035,7 +7108,7 @@
       "hook": "What if a horse kicked you? Even a gentle one can do it.",
       "published_at": "2026-12-14T03:10:12Z",
       "privacy": "public",
-      "views": 908,
+      "views": 909,
       "likes": 18,
       "comments": 1,
       "url": "https://youtube.com/shorts/qgH1eJPu6IY",
@@ -7063,12 +7136,12 @@
       "hook": "What if a Gila monster bit you? The hard part is getting it to let go.",
       "published_at": "2026-12-14T05:00:12Z",
       "privacy": "public",
-      "views": 175,
+      "views": 178,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/dhZoXlgWikU",
-      "avg_view_seconds": 11.0,
-      "avg_view_percent": 33.6,
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 32.1,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -7292,7 +7365,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/0jM7I05bJWE",
       "avg_view_seconds": 11.0,
-      "avg_view_percent": 33.3,
+      "avg_view_percent": 32.7,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -7319,8 +7392,8 @@
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Ph5tFLtnSTo",
-      "avg_view_seconds": 17.0,
-      "avg_view_percent": 49.7,
+      "avg_view_seconds": 16.0,
+      "avg_view_percent": 45.8,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -7460,7 +7533,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/2iCWI8FFHBw",
       "avg_view_seconds": 20.0,
-      "avg_view_percent": 64.9,
+      "avg_view_percent": 63.1,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -7511,12 +7584,12 @@
       "hook": "What if a giant panda attacked you? The cuddly look is very misleading.",
       "published_at": "2026-12-16T09:30:38Z",
       "privacy": "public",
-      "views": 289,
+      "views": 290,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/4PjAiJa3I_g",
       "avg_view_seconds": 39.0,
-      "avg_view_percent": 127.1,
+      "avg_view_percent": 126.4,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -7571,8 +7644,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/taagmnr9q9U",
-      "avg_view_seconds": 16.0,
-      "avg_view_percent": 46.8,
+      "avg_view_seconds": 17.0,
+      "avg_view_percent": 50.7,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -7595,7 +7668,7 @@
       "hook": "What if a bull charged you? Taking off your red shirt won't help.",
       "published_at": "2026-12-16T15:00:35Z",
       "privacy": "public",
-      "views": 138,
+      "views": 139,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/T06vga85EFU",
@@ -7651,7 +7724,7 @@
       "hook": "What if a muskox charged you? Forget the bear rules. Rangers say run.",
       "published_at": "2026-12-17T09:20:11Z",
       "privacy": "public",
-      "views": 21,
+      "views": 22,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Htacv1nLOTQ",
@@ -7683,8 +7756,8 @@
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/YF1xbtCyTLA",
-      "avg_view_seconds": 16.0,
-      "avg_view_percent": 47.6,
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 45.6,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -7711,8 +7784,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/TmmO573QYhE",
-      "avg_view_seconds": 7.0,
-      "avg_view_percent": 19.2,
+      "avg_view_seconds": 17.0,
+      "avg_view_percent": 47.0,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -7767,8 +7840,8 @@
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/syhcedh_J2w",
-      "avg_view_seconds": 43.0,
-      "avg_view_percent": 127.3,
+      "avg_view_seconds": 34.0,
+      "avg_view_percent": 100.8,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -7795,8 +7868,8 @@
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/saFaregNf2c",
-      "avg_view_seconds": 16.0,
-      "avg_view_percent": 46.3,
+      "avg_view_seconds": 28.0,
+      "avg_view_percent": 80.1,
       "shares": 0,
       "subscribers_gained": 0
     }
