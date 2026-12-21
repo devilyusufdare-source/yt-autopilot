@@ -1,27 +1,26 @@
 {
-  "updated_at": "2026-12-21T20:39:21+00:00",
+  "updated_at": "2026-12-21T21:46:57+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 43,
     "channel_views": 56318,
-    "video_count": 273
+    "video_count": 275
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/PMaMNtjpLtg",
-      "https://youtube.com/shorts/xsym0aDZj4M"
+      "https://youtube.com/shorts/rj4TIVsMZxA"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/xsym0aDZj4M"
+      "https://youtube.com/shorts/rj4TIVsMZxA"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/xsym0aDZj4M"
+      "https://youtube.com/shorts/rj4TIVsMZxA"
     ]
   },
   "retention": {
@@ -91,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 275,
-  "total_views": 56367,
+  "total_videos": 276,
+  "total_views": 56372,
   "by_topic": {
     "earth": {
       "videos": 25,
@@ -106,7 +105,7 @@
     },
     "society": {
       "videos": 22,
-      "avg_views": 103,
+      "avg_views": 104,
       "best_views": 1016
     },
     "animals": {
@@ -120,22 +119,22 @@
       "best_views": 986
     },
     "technology": {
-      "videos": 31,
-      "avg_views": 89,
+      "videos": 32,
+      "avg_views": 86,
       "best_views": 1052
     }
   },
   "by_style": {
     "classic": {
-      "videos": 275,
-      "avg_views": 205,
+      "videos": 276,
+      "avg_views": 204,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 274,
-      "avg_views": 202
+      "videos": 275,
+      "avg_views": 201
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -2886,11 +2885,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if you set camels loose in a desert? Australia did. Now it shoots them from helicopters.",
-      "published_at": "2026-12-21T20:34:24Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-21T21:00:33Z",
+      "privacy": "public",
+      "views": 3,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/PMaMNtjpLtg"
     },
     "li-SDvymGZQ": {
@@ -3034,14 +3033,14 @@
       "subscribers_gained": 0
     },
     "xsym0aDZj4M": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT48S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -3050,11 +3049,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if a whole town had one resident? She is the mayor, and she taxes herself.",
-      "published_at": "2026-12-21T20:39:15Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-21T21:20:33Z",
+      "privacy": "public",
+      "views": 2,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/xsym0aDZj4M"
     },
     "6sP4tb9hKiw": {
@@ -3196,6 +3195,30 @@
       "avg_view_percent": 30.1,
       "shares": 0,
       "subscribers_gained": 1
+    },
+    "rj4TIVsMZxA": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If You Plugged a Giant Battery Into the Power Grid? Australia Did, on a 100-Day Bet",
+      "topic": "technology",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if you plugged one giant battery into a whole state's power grid? Australia did, on a bet.",
+      "published_at": "2026-12-21T21:46:52Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/rj4TIVsMZxA"
     },
     "rZvHcmJwADY": {
       "upload_status": "processed",
