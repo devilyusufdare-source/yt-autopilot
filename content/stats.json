@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T03:57:06+00:00",
+  "updated_at": "2026-12-22T04:08:52+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
@@ -13,15 +13,11 @@
       "https://youtube.com/shorts/d4oKaYyomto"
     ],
     "made_for_kids": [],
-    "not_processed": [
-      "https://youtube.com/shorts/d4oKaYyomto"
-    ],
+    "not_processed": [],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": [
-      "https://youtube.com/shorts/d4oKaYyomto"
-    ]
+    "sd_only": []
   },
   "retention": {
     "videos_with_data": 768,
@@ -93,7 +89,7 @@
   },
   "retention_note": null,
   "total_videos": 828,
-  "total_views": 225326,
+  "total_views": 225300,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -108,7 +104,7 @@
     "animals": {
       "videos": 659,
       "avg_views": 295,
-      "best_views": 1746
+      "best_views": 1747
     },
     "human body": {
       "videos": 19,
@@ -183,7 +179,7 @@
     {
       "title": "Musk Oxen Have a Wall Wolves Can't Break. Grizzlies Learned How",
       "topic": "animals",
-      "views": 1746,
+      "views": 1747,
       "hook": "Wolves can't break this wall of horns. Grizzly bears figured it out."
     },
     {
@@ -2193,7 +2189,7 @@
       "hook": "The five oldest people ever verified, ranked. Not one of them is a man.",
       "published_at": "2026-12-21T22:30:07Z",
       "privacy": "public",
-      "views": 7,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/_WHk_Jv3ZVE"
@@ -3151,14 +3147,14 @@
       "subscribers_gained": 0
     },
     "d4oKaYyomto": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT47S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -15309,7 +15305,7 @@
       "hook": "Twenty days after a mine exploded, 13 men walked out.",
       "published_at": "2026-12-22T02:40:09Z",
       "privacy": "public",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/UbtXHxzX52A"
@@ -19113,7 +19109,7 @@
       "hook": "This worm has no eyes and no wings, yet it catches flying insects.",
       "published_at": "2026-12-15T14:10:23Z",
       "privacy": "public",
-      "views": 36,
+      "views": 37,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/6g8FijzM_Zs",
@@ -19589,7 +19585,7 @@
       "hook": "Wolves can't break this wall of horns. Grizzly bears figured it out.",
       "published_at": "2026-12-17T00:00:37Z",
       "privacy": "public",
-      "views": 1746,
+      "views": 1747,
       "likes": 18,
       "comments": 1,
       "url": "https://youtube.com/shorts/-kD87RNkhLc",
@@ -20289,7 +20285,7 @@
       "hook": "Hippos are supposed to eat only grass. Some have been caught eating meat.",
       "published_at": "2026-12-19T00:00:33Z",
       "privacy": "public",
-      "views": 1225,
+      "views": 1224,
       "likes": 13,
       "comments": 1,
       "url": "https://youtube.com/shorts/hJAUuD-BXo8",
@@ -21381,7 +21377,7 @@
       "hook": "This hunter weighs less than a candy bar.",
       "published_at": "2026-12-20T07:00:18Z",
       "privacy": "public",
-      "views": 42,
+      "views": 43,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/WABuF8oEIng",
@@ -21433,7 +21429,7 @@
       "hook": "A two-metre lizard lets termites babysit its eggs.",
       "published_at": "2026-12-20T17:00:35Z",
       "privacy": "public",
-      "views": 113,
+      "views": 105,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/7nL_aTWrk-Q"
@@ -21457,7 +21453,7 @@
       "hook": "The world's biggest heron is a great fisher. Keeping the fish is the hard part.",
       "published_at": "2026-12-20T18:00:01Z",
       "privacy": "public",
-      "views": 474,
+      "views": 469,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/7B5mvA2ZKvQ"
@@ -21561,7 +21557,7 @@
       "hook": "This owl goes to sleep with its dinner still in its claws.",
       "published_at": "2026-12-20T19:30:08Z",
       "privacy": "public",
-      "views": 87,
+      "views": 92,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/IYAxykyM9BM"
@@ -21633,7 +21629,7 @@
       "hook": "This antelope's escape plan is to disappear underwater.",
       "published_at": "2026-12-20T21:20:10Z",
       "privacy": "public",
-      "views": 26,
+      "views": 22,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/8mo34LdzRJg"
@@ -21761,7 +21757,7 @@
       "hook": "When a squirrel knows it's being watched, it starts lying.",
       "published_at": "2026-12-21T00:00:18Z",
       "privacy": "public",
-      "views": 623,
+      "views": 624,
       "likes": 8,
       "comments": 1,
       "url": "https://youtube.com/shorts/nCLRquZqCd4"
@@ -21813,7 +21809,7 @@
       "hook": "Scientists have studied this fish for decades. Nobody had ever filmed it eating.",
       "published_at": "2026-12-21T02:30:01Z",
       "privacy": "public",
-      "views": 103,
+      "views": 101,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Fw_xNdI7jbw"
@@ -21893,7 +21889,7 @@
       "hook": "A parasite hangs off this shark's eyeball. It still sees.",
       "published_at": "2026-12-21T02:50:05Z",
       "privacy": "public",
-      "views": 388,
+      "views": 386,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/jBzMUiVUKus"
@@ -21917,7 +21913,7 @@
       "hook": "This fish has two weeks to grow up. Then its world disappears.",
       "published_at": "2026-12-21T07:50:24Z",
       "privacy": "public",
-      "views": 117,
+      "views": 116,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/OTXi2MLpAyA"
@@ -22073,7 +22069,7 @@
       "hook": "A newborn okapi has one rule for its first weeks of life: don't poop.",
       "published_at": "2026-12-21T20:40:10Z",
       "privacy": "public",
-      "views": 424,
+      "views": 394,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/-6aIvYCkiVk"
@@ -22125,7 +22121,7 @@
       "hook": "A dead fish lies on an African lake floor. Small fish swim over to pick at it.",
       "published_at": "2026-12-21T22:10:00Z",
       "privacy": "public",
-      "views": 69,
+      "views": 45,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/3oGF7HYWtUg"
@@ -22197,7 +22193,7 @@
       "hook": "One zoo animal was moved from zoo to zoo for years. It refused to breed every time.",
       "published_at": "2026-12-21T23:20:02Z",
       "privacy": "public",
-      "views": 4,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/VwJXY77Q_ic"
@@ -22249,7 +22245,7 @@
       "hook": "A Tasmanian devil can give birth to 40 babies at once. Most of them are already doomed.",
       "published_at": "2026-12-22T00:20:21Z",
       "privacy": "public",
-      "views": 17,
+      "views": 18,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/bDKsFq9ZiPE"
@@ -22301,7 +22297,7 @@
       "hook": "Yellowjacket nests are supposed to die every winter. Some don't, and they grow to fill a car.",
       "published_at": "2026-12-22T00:50:24Z",
       "privacy": "public",
-      "views": 208,
+      "views": 236,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/TdvdJ5boIHA"
@@ -22353,8 +22349,8 @@
       "hook": "Toad skin is poison. Otters on one Welsh river worked out how to take it off.",
       "published_at": "2026-12-22T01:10:24Z",
       "privacy": "public",
-      "views": 24,
-      "likes": 2,
+      "views": 32,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/B-TQh5D47gU"
     },
@@ -22405,7 +22401,7 @@
       "hook": "Grab this mouse and its skin tears off in your hand. That's the plan.",
       "published_at": "2026-12-22T01:40:38Z",
       "privacy": "public",
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/5XGl4V6DwG8"
@@ -22429,7 +22425,7 @@
       "hook": "Mexican jumping beans really jump. But the bean isn't doing it.",
       "published_at": "2026-12-22T02:15:16Z",
       "privacy": "public",
-      "views": 22,
+      "views": 27,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/uaKJR1soyFw"
@@ -22453,7 +22449,7 @@
       "hook": "In one rainforest, pumas live on food from the treetops. Nobody knows how they get it.",
       "published_at": "2026-12-22T03:00:39Z",
       "privacy": "public",
-      "views": 3,
+      "views": 6,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/k7H0AwuWeWc"
