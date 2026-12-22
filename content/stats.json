@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T20:21:11+00:00",
+  "updated_at": "2026-12-22T20:26:39+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
@@ -10,17 +10,18 @@
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/rMiqjQvTgms"
+      "https://youtube.com/shorts/rMiqjQvTgms",
+      "https://youtube.com/shorts/fR-AzowZ_gE"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/rMiqjQvTgms"
+      "https://youtube.com/shorts/fR-AzowZ_gE"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/rMiqjQvTgms"
+      "https://youtube.com/shorts/fR-AzowZ_gE"
     ]
   },
   "retention": {
@@ -92,8 +93,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 831,
-  "total_views": 227834,
+  "total_videos": 832,
+  "total_views": 227886,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -106,9 +107,9 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 662,
+      "videos": 663,
       "avg_views": 297,
-      "best_views": 1753
+      "best_views": 1755
     },
     "human body": {
       "videos": 19,
@@ -143,7 +144,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 815,
+      "videos": 816,
       "avg_views": 271,
       "over_1500": 4
     },
@@ -155,7 +156,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 745,
+      "videos": 746,
       "avg_views": 254
     },
     "en-US-BrianNeural": {
@@ -183,7 +184,7 @@
     {
       "title": "Musk Oxen Have a Wall Wolves Can't Break. Grizzlies Learned How",
       "topic": "animals",
-      "views": 1753,
+      "views": 1755,
       "hook": "Wolves can't break this wall of horns. Grizzly bears figured it out."
     },
     {
@@ -15289,7 +15290,7 @@
       "hook": "A rock fell through a roof. It's older than Earth.",
       "published_at": "2026-12-21T21:50:10Z",
       "privacy": "public",
-      "views": 118,
+      "views": 120,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/XyJH7tJlluk"
@@ -15313,7 +15314,7 @@
       "hook": "Twenty days after a mine exploded, 13 men walked out.",
       "published_at": "2026-12-22T02:40:09Z",
       "privacy": "public",
-      "views": 55,
+      "views": 48,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/UbtXHxzX52A"
@@ -19593,7 +19594,7 @@
       "hook": "Wolves can't break this wall of horns. Grizzly bears figured it out.",
       "published_at": "2026-12-17T00:00:37Z",
       "privacy": "public",
-      "views": 1753,
+      "views": 1755,
       "likes": 19,
       "comments": 1,
       "url": "https://youtube.com/shorts/-kD87RNkhLc",
@@ -20293,7 +20294,7 @@
       "hook": "Hippos are supposed to eat only grass. Some have been caught eating meat.",
       "published_at": "2026-12-19T00:00:33Z",
       "privacy": "public",
-      "views": 1233,
+      "views": 1238,
       "likes": 13,
       "comments": 1,
       "url": "https://youtube.com/shorts/hJAUuD-BXo8",
@@ -22229,7 +22230,7 @@
       "hook": "Cut off this worm's head and it grows a new one. That isn't even the strange part.",
       "published_at": "2026-12-22T00:00:12Z",
       "privacy": "public",
-      "views": 420,
+      "views": 424,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/JB9iX500qVI"
@@ -22533,7 +22534,7 @@
       "hook": "Scientists expected the fastest lizards to survive. The opposite happened.",
       "published_at": "2026-12-22T08:10:13Z",
       "privacy": "public",
-      "views": 170,
+      "views": 216,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/zTgVHnT2nHQ"
@@ -22591,14 +22592,14 @@
       "url": "https://youtube.com/shorts/EhDPxiYe7Cw"
     },
     "rMiqjQvTgms": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT32S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -22613,6 +22614,30 @@
       "likes": 0,
       "comments": 0,
       "url": "https://youtube.com/shorts/rMiqjQvTgms"
+    },
+    "fR-AzowZ_gE": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "A Great White Vanished From Africa. Months Later She Swam Back",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "A great white shark vanished from South Africa. Then her tag popped up in Australia.",
+      "published_at": "2026-12-22T20:26:25Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/fR-AzowZ_gE"
     },
     "-pixgKaECGE": {
       "upload_status": "processed",
