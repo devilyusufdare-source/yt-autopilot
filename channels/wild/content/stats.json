@@ -1,21 +1,27 @@
 {
-  "updated_at": "2026-12-22T04:08:59+00:00",
+  "updated_at": "2026-12-22T09:38:48+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 43,
-    "channel_views": 56318,
+    "channel_views": 56383,
     "video_count": 277
   },
   "diagnosis": {
-    "not_public": [],
+    "not_public": [
+      "https://youtube.com/shorts/6SK7VetNLRo"
+    ],
     "made_for_kids": [],
-    "not_processed": [],
+    "not_processed": [
+      "https://youtube.com/shorts/6SK7VetNLRo"
+    ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": []
+    "sd_only": [
+      "https://youtube.com/shorts/6SK7VetNLRo"
+    ]
   },
   "retention": {
     "videos_with_data": 262,
@@ -84,12 +90,12 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 277,
-  "total_views": 56433,
+  "total_videos": 278,
+  "total_views": 56453,
   "by_topic": {
     "earth": {
-      "videos": 25,
-      "avg_views": 209,
+      "videos": 26,
+      "avg_views": 201,
       "best_views": 1251
     },
     "space": {
@@ -120,15 +126,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 277,
-      "avg_views": 204,
+      "videos": 278,
+      "avg_views": 203,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 276,
-      "avg_views": 201
+      "videos": 277,
+      "avg_views": 200
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -2457,7 +2463,7 @@
       "hook": "What if five cats were let loose on an island? It took 42 years to undo.",
       "published_at": "2026-12-20T09:20:35Z",
       "privacy": "public",
-      "views": 237,
+      "views": 238,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/F78eXDq8uhU"
@@ -2593,7 +2599,7 @@
       "hook": "What if nobody on Earth had another baby? Civilization would collapse long before the last human.",
       "published_at": "2026-12-20T16:50:07Z",
       "privacy": "public",
-      "views": 27,
+      "views": 30,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/tpzcoJYxjxk"
@@ -2641,7 +2647,7 @@
       "hook": "What if one tick bite made you allergic to meat for years? In America, one already does.",
       "published_at": "2026-12-20T19:20:01Z",
       "privacy": "public",
-      "views": 39,
+      "views": 45,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/ItecI_fm8po"
@@ -2801,8 +2807,8 @@
       "hook": "What if you ate only meat for a year? Two men did. Lean meat nearly broke them.",
       "published_at": "2026-12-21T10:10:08Z",
       "privacy": "public",
-      "views": 44,
-      "likes": 0,
+      "views": 47,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/wbGDnZinZrA"
     },
@@ -2881,7 +2887,7 @@
       "hook": "What if you set camels loose in a desert? Australia did. Now it shoots them from helicopters.",
       "published_at": "2026-12-21T21:00:33Z",
       "privacy": "public",
-      "views": 16,
+      "views": 17,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/PMaMNtjpLtg"
@@ -3209,7 +3215,7 @@
       "hook": "What if you plugged one giant battery into a whole state's power grid? Australia did, on a bet.",
       "published_at": "2026-12-21T22:10:13Z",
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/rj4TIVsMZxA"
@@ -3237,6 +3243,30 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/vDgDlFN-ofM"
+    },
+    "6SK7VetNLRo": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a City Sank Half a Metre Every Year? Mexico City Is, and It Can't Stop",
+      "topic": "earth",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a city of 21 million sank half a metre a year? One is. It can't stop.",
+      "published_at": "2026-12-22T09:38:42Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/6SK7VetNLRo"
     },
     "rZvHcmJwADY": {
       "upload_status": "processed",
@@ -6141,7 +6171,7 @@
       "hook": "What if a platypus stung you? It looks harmless, and morphine barely touched the pain.",
       "published_at": "2026-12-03T15:00:03Z",
       "privacy": "public",
-      "views": 12,
+      "views": 13,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/0ojpghLzrjM",
@@ -7177,7 +7207,7 @@
       "hook": "What if a Gila monster bit you? The hard part is getting it to let go.",
       "published_at": "2026-12-14T05:00:12Z",
       "privacy": "public",
-      "views": 180,
+      "views": 181,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/dhZoXlgWikU",
@@ -7625,7 +7655,7 @@
       "hook": "What if a giant panda attacked you? The cuddly look is very misleading.",
       "published_at": "2026-12-16T09:30:38Z",
       "privacy": "public",
-      "views": 291,
+      "views": 292,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/4PjAiJa3I_g",
@@ -7765,7 +7795,7 @@
       "hook": "What if a muskox charged you? Forget the bear rules. Rangers say run.",
       "published_at": "2026-12-17T09:20:11Z",
       "privacy": "public",
-      "views": 22,
+      "views": 23,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Htacv1nLOTQ",
@@ -7905,7 +7935,7 @@
       "hook": "What if you ate a whole bag of sugar-free gummy bears? The missing sugar isn't the problem.",
       "published_at": "2026-12-18T17:30:39Z",
       "privacy": "public",
-      "views": 334,
+      "views": 335,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/saFaregNf2c",
