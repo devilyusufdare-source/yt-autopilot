@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-22T09:38:48+00:00",
+  "updated_at": "2026-12-22T18:25:56+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 43,
     "channel_views": 56383,
-    "video_count": 277
+    "video_count": 278
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/6SK7VetNLRo"
+      "https://youtube.com/shorts/nSI4lAwO8To"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/6SK7VetNLRo"
+      "https://youtube.com/shorts/nSI4lAwO8To"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/6SK7VetNLRo"
+      "https://youtube.com/shorts/nSI4lAwO8To"
     ]
   },
   "retention": {
@@ -90,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 278,
-  "total_views": 56453,
+  "total_videos": 279,
+  "total_views": 56484,
   "by_topic": {
     "earth": {
       "videos": 26,
@@ -104,8 +104,8 @@
       "best_views": 1282
     },
     "society": {
-      "videos": 22,
-      "avg_views": 104,
+      "videos": 23,
+      "avg_views": 99,
       "best_views": 1016
     },
     "animals": {
@@ -126,15 +126,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 278,
-      "avg_views": 203,
+      "videos": 279,
+      "avg_views": 202,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 277,
-      "avg_views": 200
+      "videos": 278,
+      "avg_views": 199
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -2043,7 +2043,7 @@
       "hook": "What if your gut brewed its own alcohol? For a few people, it does. Ask the police.",
       "published_at": "2026-12-18T18:40:29Z",
       "privacy": "public",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/oaUxMKQkhek",
@@ -2599,7 +2599,7 @@
       "hook": "What if nobody on Earth had another baby? Civilization would collapse long before the last human.",
       "published_at": "2026-12-20T16:50:07Z",
       "privacy": "public",
-      "views": 30,
+      "views": 32,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/tpzcoJYxjxk"
@@ -2647,7 +2647,7 @@
       "hook": "What if one tick bite made you allergic to meat for years? In America, one already does.",
       "published_at": "2026-12-20T19:20:01Z",
       "privacy": "public",
-      "views": 45,
+      "views": 48,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/ItecI_fm8po"
@@ -2783,7 +2783,7 @@
       "hook": "What if an earthquake built the tallest dam on Earth? It did. Nobody can take it down.",
       "published_at": "2026-12-20T22:50:10Z",
       "privacy": "public",
-      "views": 23,
+      "views": 24,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/p6RTyL1kMPw"
@@ -2807,7 +2807,7 @@
       "hook": "What if you ate only meat for a year? Two men did. Lean meat nearly broke them.",
       "published_at": "2026-12-21T10:10:08Z",
       "privacy": "public",
-      "views": 47,
+      "views": 60,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/wbGDnZinZrA"
@@ -2887,7 +2887,7 @@
       "hook": "What if you set camels loose in a desert? Australia did. Now it shoots them from helicopters.",
       "published_at": "2026-12-21T21:00:33Z",
       "privacy": "public",
-      "views": 17,
+      "views": 20,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/PMaMNtjpLtg"
@@ -3051,7 +3051,7 @@
       "hook": "What if a whole town had one resident? She is the mayor, and she taxes herself.",
       "published_at": "2026-12-21T21:20:33Z",
       "privacy": "public",
-      "views": 3,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/xsym0aDZj4M"
@@ -3215,7 +3215,7 @@
       "hook": "What if you plugged one giant battery into a whole state's power grid? Australia did, on a bet.",
       "published_at": "2026-12-21T22:10:13Z",
       "privacy": "public",
-      "views": 1,
+      "views": 5,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/rj4TIVsMZxA"
@@ -3245,14 +3245,14 @@
       "url": "https://youtube.com/shorts/vDgDlFN-ofM"
     },
     "6SK7VetNLRo": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT45S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -3261,11 +3261,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if a city of 21 million sank half a metre a year? One is. It can't stop.",
-      "published_at": "2026-12-22T09:38:42Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-22T10:00:26Z",
+      "privacy": "public",
+      "views": 2,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/6SK7VetNLRo"
     },
     "rZvHcmJwADY": {
@@ -3295,6 +3295,30 @@
       "avg_view_percent": 71.5,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "nSI4lAwO8To": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Country Allowed Only One Child? China Did for 35 Years",
+      "topic": "society",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a country allowed every family one child? China did. The bill came due decades later.",
+      "published_at": "2026-12-22T18:25:46Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/nSI4lAwO8To"
     },
     "VPNJB_3l0us": {
       "upload_status": "processed",
@@ -4883,7 +4907,7 @@
       "hook": "What if you lost a tooth and simply grew another? A trial in Japan is testing that.",
       "published_at": "2026-11-23T23:30:38Z",
       "privacy": "public",
-      "views": 98,
+      "views": 99,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/uA4BiNGtBCI",
@@ -6703,7 +6727,7 @@
       "hook": "What if a vampire bat bit you in your sleep? You might not even feel it.",
       "published_at": "2026-12-09T12:20:03Z",
       "privacy": "public",
-      "views": 435,
+      "views": 436,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/s5n3ftqj9Tc",
@@ -7235,7 +7259,7 @@
       "hook": "What if a cat bit your hand? The tiny hole is the dangerous part.",
       "published_at": "2026-12-10T15:20:19Z",
       "privacy": "public",
-      "views": 523,
+      "views": 524,
       "likes": 12,
       "comments": 1,
       "url": "https://youtube.com/shorts/g0P-857nIGo",
@@ -7739,7 +7763,7 @@
       "hook": "What if a bull charged you? Taking off your red shirt won't help.",
       "published_at": "2026-12-16T15:00:35Z",
       "privacy": "public",
-      "views": 139,
+      "views": 141,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/T06vga85EFU",
@@ -7795,7 +7819,7 @@
       "hook": "What if a muskox charged you? Forget the bear rules. Rangers say run.",
       "published_at": "2026-12-17T09:20:11Z",
       "privacy": "public",
-      "views": 23,
+      "views": 22,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Htacv1nLOTQ",
