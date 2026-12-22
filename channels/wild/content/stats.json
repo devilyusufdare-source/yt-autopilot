@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-22T18:25:56+00:00",
+  "updated_at": "2026-12-22T19:59:57+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 43,
-    "channel_views": 56383,
-    "video_count": 278
+    "channel_views": 56471,
+    "video_count": 279
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/nSI4lAwO8To"
+      "https://youtube.com/shorts/NWpOESM08uY"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/nSI4lAwO8To"
+      "https://youtube.com/shorts/NWpOESM08uY"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/nSI4lAwO8To"
+      "https://youtube.com/shorts/NWpOESM08uY"
     ]
   },
   "retention": {
@@ -90,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 279,
-  "total_views": 56484,
+  "total_videos": 280,
+  "total_views": 56489,
   "by_topic": {
     "earth": {
       "videos": 26,
@@ -109,8 +109,8 @@
       "best_views": 1016
     },
     "animals": {
-      "videos": 70,
-      "avg_views": 390,
+      "videos": 71,
+      "avg_views": 385,
       "best_views": 1504
     },
     "body": {
@@ -126,14 +126,14 @@
   },
   "by_style": {
     "classic": {
-      "videos": 279,
+      "videos": 280,
       "avg_views": 202,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 278,
+      "videos": 279,
       "avg_views": 199
     },
     "en-US-EricNeural": {
@@ -2887,7 +2887,7 @@
       "hook": "What if you set camels loose in a desert? Australia did. Now it shoots them from helicopters.",
       "published_at": "2026-12-21T21:00:33Z",
       "privacy": "public",
-      "views": 20,
+      "views": 21,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/PMaMNtjpLtg"
@@ -3297,14 +3297,14 @@
       "subscribers_gained": 0
     },
     "nSI4lAwO8To": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT49S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -3313,11 +3313,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if a country allowed every family one child? China did. The bill came due decades later.",
-      "published_at": "2026-12-22T18:25:46Z",
-      "privacy": "private",
+      "published_at": "2026-12-22T18:50:30Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/nSI4lAwO8To"
     },
     "VPNJB_3l0us": {
@@ -3347,6 +3347,30 @@
       "avg_view_percent": 61.0,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "NWpOESM08uY": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Whole Province Had No Rats? Alberta Has Kept Them Out Since 1950",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if you could keep an entire province rat-free? Alberta has, for 75 years, with a patrol.",
+      "published_at": "2026-12-22T19:59:51Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/NWpOESM08uY"
     },
     "e089IAPM_eM": {
       "upload_status": "processed",
@@ -6755,7 +6779,7 @@
       "hook": "What if a blue-ringed octopus bit you? You probably wouldn't even feel it.",
       "published_at": "2026-12-09T16:30:20Z",
       "privacy": "public",
-      "views": 92,
+      "views": 93,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/dodzWlk_ZjQ",
@@ -7567,7 +7591,7 @@
       "hook": "What if an elk charged you? In spring, the one to fear has no antlers.",
       "published_at": "2026-12-15T09:50:13Z",
       "privacy": "public",
-      "views": 106,
+      "views": 107,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/-xw8FRfBq_8",
@@ -7623,7 +7647,7 @@
       "hook": "What if a swan attacked you? Everyone says it could break your arm. Here's the truth.",
       "published_at": "2026-12-15T12:10:16Z",
       "privacy": "public",
-      "views": 28,
+      "views": 29,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/2iCWI8FFHBw",
@@ -7679,7 +7703,7 @@
       "hook": "What if a giant panda attacked you? The cuddly look is very misleading.",
       "published_at": "2026-12-16T09:30:38Z",
       "privacy": "public",
-      "views": 292,
+      "views": 293,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/4PjAiJa3I_g",
