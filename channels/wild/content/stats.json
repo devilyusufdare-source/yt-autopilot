@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:41:35+00:00",
+  "updated_at": "2026-12-23T20:22:02+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
@@ -10,34 +10,35 @@
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/mcXQxon8LQ8"
+      "https://youtube.com/shorts/mcXQxon8LQ8",
+      "https://youtube.com/shorts/OYJ5qgT4fxE"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/mcXQxon8LQ8"
+      "https://youtube.com/shorts/OYJ5qgT4fxE"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/mcXQxon8LQ8"
+      "https://youtube.com/shorts/OYJ5qgT4fxE"
     ]
   },
   "retention": {
-    "videos_with_data": 267,
-    "avg_view_percent": 53.9,
+    "videos_with_data": 270,
+    "avg_view_percent": 54.1,
     "by_topic": {
-      "earth": 56.2,
-      "space": 55.9,
-      "society": 47.1,
-      "animals": 53.9,
-      "body": 48.8,
-      "technology": 64.9
+      "earth": 55.9,
+      "space": 55.6,
+      "society": 46.4,
+      "animals": 54.6,
+      "body": 49.9,
+      "technology": 63.8
     },
     "best": [
       {
         "title": "What If Your Heart Ran on Plutonium? In the 1970s, Thousands Did",
-        "avg_view_percent": 471.5,
+        "avg_view_percent": 440.4,
         "views": 28
       },
       {
@@ -63,24 +64,24 @@
     ],
     "worst": [
       {
+        "title": "What If Earth Were 5% Closer to the Sun? The Oceans Would Leak Into Space",
+        "avg_view_percent": 9.1,
+        "views": 6
+      },
+      {
         "title": "What If a Particle Beam Went Through Your Head? In 1978 One Did",
         "avg_view_percent": 10.3,
         "views": 5
       },
       {
         "title": "What If Nobody Had Another Baby? Civilization Fails Before the Last Human",
-        "avg_view_percent": 10.7,
+        "avg_view_percent": 10.6,
         "views": 37
       },
       {
         "title": "What If One Spade Could Switch Off a Country's Internet? In 2011 It Did",
         "avg_view_percent": 11.8,
         "views": 2
-      },
-      {
-        "title": "What If Earth Were 5% Closer to the Sun? The Oceans Would Leak Into Space",
-        "avg_view_percent": 13.6,
-        "views": 6
       },
       {
         "title": "What If You Swam in a Pool on the Moon? You Could Leap Like a Dolphin",
@@ -90,8 +91,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 285,
-  "total_views": 56605,
+  "total_videos": 286,
+  "total_views": 56611,
   "by_topic": {
     "earth": {
       "videos": 27,
@@ -119,22 +120,22 @@
       "best_views": 986
     },
     "technology": {
-      "videos": 33,
-      "avg_views": 84,
+      "videos": 34,
+      "avg_views": 82,
       "best_views": 1052
     }
   },
   "by_style": {
     "classic": {
-      "videos": 285,
-      "avg_views": 199,
+      "videos": 286,
+      "avg_views": 198,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 284,
-      "avg_views": 196
+      "videos": 285,
+      "avg_views": 195
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -1963,8 +1964,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/-3tQvHXHWnc",
-      "avg_view_seconds": 26.0,
-      "avg_view_percent": 59.6,
+      "avg_view_seconds": 25.0,
+      "avg_view_percent": 55.7,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -2267,7 +2268,7 @@
       "hook": "What if ten days vanished from the calendar? In 1582 they did, overnight.",
       "published_at": "2026-12-19T18:10:38Z",
       "privacy": "public",
-      "views": 50,
+      "views": 51,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/YhfNvF6Emno",
@@ -2608,7 +2609,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/tpzcoJYxjxk",
       "avg_view_seconds": 4.0,
-      "avg_view_percent": 10.7,
+      "avg_view_percent": 10.6,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -2663,8 +2664,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/ItecI_fm8po",
-      "avg_view_seconds": 27.0,
-      "avg_view_percent": 57.1,
+      "avg_view_seconds": 30.0,
+      "avg_view_percent": 62.6,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -2803,8 +2804,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/p6RTyL1kMPw",
-      "avg_view_seconds": 20.0,
-      "avg_view_percent": 45.9,
+      "avg_view_seconds": 18.0,
+      "avg_view_percent": 42.0,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -2827,10 +2828,14 @@
       "hook": "What if you ate only meat for a year? Two men did. Lean meat nearly broke them.",
       "published_at": "2026-12-21T10:10:08Z",
       "privacy": "public",
-      "views": 94,
+      "views": 95,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/wbGDnZinZrA"
+      "url": "https://youtube.com/shorts/wbGDnZinZrA",
+      "avg_view_seconds": 53.0,
+      "avg_view_percent": 126.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "BN6tRrVJNQs": {
       "upload_status": "processed",
@@ -2910,7 +2915,11 @@
       "views": 24,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/PMaMNtjpLtg"
+      "url": "https://youtube.com/shorts/PMaMNtjpLtg",
+      "avg_view_seconds": 47.0,
+      "avg_view_percent": 106.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "li-SDvymGZQ": {
       "upload_status": "processed",
@@ -3074,7 +3083,11 @@
       "views": 1,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/xsym0aDZj4M"
+      "url": "https://youtube.com/shorts/xsym0aDZj4M",
+      "avg_view_seconds": 0.0,
+      "avg_view_percent": 0.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "6sP4tb9hKiw": {
       "upload_status": "processed",
@@ -3235,10 +3248,14 @@
       "hook": "What if you plugged one giant battery into a whole state's power grid? Australia did, on a bet.",
       "published_at": "2026-12-21T22:10:13Z",
       "privacy": "public",
-      "views": 14,
+      "views": 15,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/rj4TIVsMZxA"
+      "url": "https://youtube.com/shorts/rj4TIVsMZxA",
+      "avg_view_seconds": 0.0,
+      "avg_view_percent": 0.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "vDgDlFN-ofM": {
       "upload_status": "processed",
@@ -3262,7 +3279,11 @@
       "views": 10,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/vDgDlFN-ofM"
+      "url": "https://youtube.com/shorts/vDgDlFN-ofM",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 39.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "6SK7VetNLRo": {
       "upload_status": "processed",
@@ -3435,7 +3456,7 @@
       "hook": "What if house mice grew big enough to attack an albatross? On one island, they did.",
       "published_at": "2026-12-23T00:20:31Z",
       "privacy": "public",
-      "views": 9,
+      "views": 10,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/xbQVuVe_sS4"
@@ -3517,14 +3538,14 @@
       "url": "https://youtube.com/shorts/rRSPSjDMwnU"
     },
     "mcXQxon8LQ8": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT50S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -3539,6 +3560,30 @@
       "likes": 0,
       "comments": 0,
       "url": "https://youtube.com/shorts/mcXQxon8LQ8"
+    },
+    "OYJ5qgT4fxE": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Machine Beat the World Chess Champion? In 1997 It Took 19 Moves",
+      "topic": "technology",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a machine beat the best chess player alive? In 1997 the final game took 19 moves.",
+      "published_at": "2026-12-23T20:21:57Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/OYJ5qgT4fxE"
     },
     "ShUXEqiH32o": {
       "upload_status": "processed",
@@ -4235,8 +4280,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/M4M2mpzTtAI",
-      "avg_view_seconds": 14.0,
-      "avg_view_percent": 33.8,
+      "avg_view_seconds": 8.0,
+      "avg_view_percent": 19.6,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -5103,8 +5148,8 @@
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/OpmJ3yfz1lc",
-      "avg_view_seconds": 254.0,
-      "avg_view_percent": 471.5,
+      "avg_view_seconds": 237.0,
+      "avg_view_percent": 440.4,
       "shares": 1,
       "subscribers_gained": 0
     },
@@ -5215,8 +5260,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/TF7RF4CnmiY",
-      "avg_view_seconds": 6.0,
-      "avg_view_percent": 13.6,
+      "avg_view_seconds": 4.0,
+      "avg_view_percent": 9.1,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -6359,12 +6404,12 @@
       "hook": "What if a platypus stung you? It looks harmless, and morphine barely touched the pain.",
       "published_at": "2026-12-03T15:00:03Z",
       "privacy": "public",
-      "views": 13,
+      "views": 14,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/0ojpghLzrjM",
-      "avg_view_seconds": 17.0,
-      "avg_view_percent": 48.1,
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 40.8,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -6896,7 +6941,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/s5n3ftqj9Tc",
       "avg_view_seconds": 9.0,
-      "avg_view_percent": 33.0,
+      "avg_view_percent": 33.3,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -7176,7 +7221,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/xP6d-tTWGAo",
       "avg_view_seconds": 24.0,
-      "avg_view_percent": 74.7,
+      "avg_view_percent": 74.5,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -7288,7 +7333,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/E2KOOjeDVf8",
       "avg_view_seconds": 18.0,
-      "avg_view_percent": 62.5,
+      "avg_view_percent": 62.3,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -7400,7 +7445,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/dhZoXlgWikU",
       "avg_view_seconds": 10.0,
-      "avg_view_percent": 31.6,
+      "avg_view_percent": 31.3,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -7848,7 +7893,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/4PjAiJa3I_g",
       "avg_view_seconds": 38.0,
-      "avg_view_percent": 125.2,
+      "avg_view_percent": 124.7,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -7931,8 +7976,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/T06vga85EFU",
-      "avg_view_seconds": 19.0,
-      "avg_view_percent": 52.8,
+      "avg_view_seconds": 18.0,
+      "avg_view_percent": 51.3,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -8123,7 +8168,7 @@
       "hook": "What if you ate a whole bag of sugar-free gummy bears? The missing sugar isn't the problem.",
       "published_at": "2026-12-18T17:30:39Z",
       "privacy": "public",
-      "views": 340,
+      "views": 341,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/saFaregNf2c",
