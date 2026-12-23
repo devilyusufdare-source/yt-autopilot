@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-23T00:29:33+00:00",
+  "updated_at": "2026-12-23T03:23:00+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 142,
     "channel_views": 226724,
-    "video_count": 840
+    "video_count": 842
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/kf_Wo_E8sGw",
-      "https://youtube.com/shorts/E0xqmQcyWsQ"
+      "https://youtube.com/shorts/2zvpVKyY-lQ",
+      "https://youtube.com/shorts/oQi52fFsiZA"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/kf_Wo_E8sGw"
+      "https://youtube.com/shorts/oQi52fFsiZA"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/kf_Wo_E8sGw"
+      "https://youtube.com/shorts/oQi52fFsiZA"
     ]
   },
   "retention": {
@@ -93,8 +93,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 839,
-  "total_views": 228207,
+  "total_videos": 841,
+  "total_views": 228535,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -107,13 +107,13 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 668,
-      "avg_views": 295,
-      "best_views": 1756
+      "videos": 670,
+      "avg_views": 294,
+      "best_views": 1758
     },
     "human body": {
       "videos": 19,
-      "avg_views": 273,
+      "avg_views": 274,
       "best_views": 1384
     },
     "history": {
@@ -133,8 +133,8 @@
     },
     "internet": {
       "videos": 1,
-      "avg_views": 46,
-      "best_views": 46
+      "avg_views": 53,
+      "best_views": 53
     },
     "games": {
       "videos": 1,
@@ -144,7 +144,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 823,
+      "videos": 825,
       "avg_views": 269,
       "over_1500": 4
     },
@@ -156,7 +156,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 753,
+      "videos": 755,
       "avg_views": 252
     },
     "en-US-BrianNeural": {
@@ -184,7 +184,7 @@
     {
       "title": "Musk Oxen Have a Wall Wolves Can't Break. Grizzlies Learned How",
       "topic": "animals",
-      "views": 1756,
+      "views": 1758,
       "hook": "Wolves can't break this wall of horns. Grizzly bears figured it out."
     },
     {
@@ -2194,7 +2194,7 @@
       "hook": "The five oldest people ever verified, ranked. Not one of them is a man.",
       "published_at": "2026-12-21T22:30:07Z",
       "privacy": "public",
-      "views": 30,
+      "views": 40,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/_WHk_Jv3ZVE"
@@ -3170,7 +3170,7 @@
       "hook": "The five most watched YouTube videos ever, ranked. Despacito isn't number one. It isn't even number two.",
       "published_at": "2026-12-22T04:20:01Z",
       "privacy": "public",
-      "views": 46,
+      "views": 53,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/d4oKaYyomto"
@@ -3764,14 +3764,14 @@
       "subscribers_gained": 0
     },
     "kf_Wo_E8sGw": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT47S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -3780,11 +3780,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "The five hottest temperatures humans ever made, ranked. Number three already beats the inside of a star.",
-      "published_at": "2026-12-23T00:29:21Z",
-      "privacy": "private",
+      "published_at": "2026-12-23T01:00:24Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/kf_Wo_E8sGw"
     },
     "5pKsRTupbRY": {
@@ -4114,7 +4114,7 @@
       "hook": "This tiny bird teaches her chicks a password before they hatch.",
       "published_at": "2026-11-14T00:20:26Z",
       "privacy": "public",
-      "views": 1137,
+      "views": 1138,
       "likes": 16,
       "comments": 1,
       "url": "https://youtube.com/shorts/LUOO26aXB0Q",
@@ -4282,7 +4282,7 @@
       "hook": "This squirrel walks up to rattlesnakes and makes its tail hot. On purpose.",
       "published_at": "2026-11-14T08:40:13Z",
       "privacy": "public",
-      "views": 228,
+      "views": 229,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/sYU_YCfGfIQ",
@@ -11310,7 +11310,7 @@
       "hook": "Chimpanzees nearly emptied a forest of monkeys. It took teamwork.",
       "published_at": "2026-11-21T00:20:14Z",
       "privacy": "public",
-      "views": 964,
+      "views": 965,
       "likes": 12,
       "comments": 1,
       "url": "https://youtube.com/shorts/T16pVAdMJmQ",
@@ -15338,7 +15338,7 @@
       "hook": "Twenty days after a mine exploded, 13 men walked out.",
       "published_at": "2026-12-22T02:40:09Z",
       "privacy": "public",
-      "views": 67,
+      "views": 76,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/UbtXHxzX52A"
@@ -15558,7 +15558,7 @@
       "hook": "This liquid freezes when you touch it, and the ice is hot.",
       "published_at": "2026-12-23T00:20:39Z",
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/pFsnTamMhiw"
@@ -19642,7 +19642,7 @@
       "hook": "Wolves can't break this wall of horns. Grizzly bears figured it out.",
       "published_at": "2026-12-17T00:00:37Z",
       "privacy": "public",
-      "views": 1756,
+      "views": 1758,
       "likes": 19,
       "comments": 1,
       "url": "https://youtube.com/shorts/-kD87RNkhLc",
@@ -19894,7 +19894,7 @@
       "hook": "This animal has no eyes. It can still see where to hide.",
       "published_at": "2026-12-17T02:15:21Z",
       "privacy": "public",
-      "views": 16,
+      "views": 17,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/SLvna1aZlR8",
@@ -20706,8 +20706,8 @@
       "hook": "A parrot once looked in a mirror and asked a question.",
       "published_at": "2026-11-02T21:20:22Z",
       "privacy": "public",
-      "views": 15,
-      "likes": 0,
+      "views": 18,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/y5-MSH3z9d0",
       "avg_view_seconds": 20.0,
@@ -21350,7 +21350,7 @@
       "hook": "Every autumn, a 30-metre gap in the mountains turns into an insect highway.",
       "published_at": "2026-12-20T02:15:29Z",
       "privacy": "public",
-      "views": 515,
+      "views": 513,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/veXvBdR4W3U",
@@ -21490,7 +21490,7 @@
       "hook": "A two-metre lizard lets termites babysit its eggs.",
       "published_at": "2026-12-20T17:00:35Z",
       "privacy": "public",
-      "views": 143,
+      "views": 145,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/7nL_aTWrk-Q",
@@ -21686,7 +21686,7 @@
       "hook": "This eagle chooses its victim long before the victim can see it.",
       "published_at": "2026-12-20T21:00:05Z",
       "privacy": "public",
-      "views": 26,
+      "views": 27,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/IHEe9aXx6us",
@@ -21994,7 +21994,7 @@
       "hook": "A parasite hangs off this shark's eyeball. It still sees.",
       "published_at": "2026-12-21T02:50:05Z",
       "privacy": "public",
-      "views": 437,
+      "views": 462,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/jBzMUiVUKus",
@@ -22022,7 +22022,7 @@
       "hook": "This fish has two weeks to grow up. Then its world disappears.",
       "published_at": "2026-12-21T07:50:24Z",
       "privacy": "public",
-      "views": 140,
+      "views": 141,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/OTXi2MLpAyA"
@@ -22126,7 +22126,7 @@
       "hook": "This melon hides its fruit underground. Only one animal on Earth can plant it.",
       "published_at": "2026-12-21T21:00:37Z",
       "privacy": "public",
-      "views": 498,
+      "views": 499,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/PnG9_b_85Yk"
@@ -22178,7 +22178,7 @@
       "hook": "A newborn okapi has one rule for its first weeks of life: don't poop.",
       "published_at": "2026-12-21T20:40:10Z",
       "privacy": "public",
-      "views": 491,
+      "views": 492,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/-6aIvYCkiVk"
@@ -22230,7 +22230,7 @@
       "hook": "A dead fish lies on an African lake floor. Small fish swim over to pick at it.",
       "published_at": "2026-12-21T22:10:00Z",
       "privacy": "public",
-      "views": 194,
+      "views": 203,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/3oGF7HYWtUg"
@@ -22278,7 +22278,7 @@
       "hook": "Cut off this worm's head and it grows a new one. That isn't even the strange part.",
       "published_at": "2026-12-22T00:00:12Z",
       "privacy": "public",
-      "views": 465,
+      "views": 546,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/JB9iX500qVI"
@@ -22354,7 +22354,7 @@
       "hook": "A Tasmanian devil can give birth to 40 babies at once. Most of them are already doomed.",
       "published_at": "2026-12-22T00:20:21Z",
       "privacy": "public",
-      "views": 175,
+      "views": 181,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/bDKsFq9ZiPE"
@@ -22458,7 +22458,7 @@
       "hook": "Toad skin is poison. Otters on one Welsh river worked out how to take it off.",
       "published_at": "2026-12-22T01:10:24Z",
       "privacy": "public",
-      "views": 218,
+      "views": 272,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/B-TQh5D47gU"
@@ -22510,7 +22510,7 @@
       "hook": "Grab this mouse and its skin tears off in your hand. That's the plan.",
       "published_at": "2026-12-22T01:40:38Z",
       "privacy": "public",
-      "views": 92,
+      "views": 96,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/5XGl4V6DwG8"
@@ -22558,7 +22558,7 @@
       "hook": "In one rainforest, pumas live on food from the treetops. Nobody knows how they get it.",
       "published_at": "2026-12-22T03:00:39Z",
       "privacy": "public",
-      "views": 254,
+      "views": 278,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/k7H0AwuWeWc"
@@ -22582,8 +22582,8 @@
       "hook": "Scientists expected the fastest lizards to survive. The opposite happened.",
       "published_at": "2026-12-22T08:10:13Z",
       "privacy": "public",
-      "views": 260,
-      "likes": 4,
+      "views": 284,
+      "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/zTgVHnT2nHQ"
     },
@@ -22782,7 +22782,7 @@
       "hook": "Dogs trained to sniff out snakes walked right past this one.",
       "published_at": "2026-12-23T00:00:22Z",
       "privacy": "public",
-      "views": 4,
+      "views": 52,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/7V32wKIECJw"
@@ -22828,12 +22828,60 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Ducklings vanish from some lakes without a splash. The hunter is a fish.",
-      "published_at": "2026-12-22T23:53:46Z",
+      "published_at": "2026-12-23T00:40:24Z",
+      "privacy": "public",
+      "views": 14,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/E0xqmQcyWsQ"
+    },
+    "2zvpVKyY-lQ": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT34S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "This Bird Hunts Like It's Drunk, and Makes Its Own Shade to Spot Fish",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This bird looks drunk when it hunts. It's actually running a trap.",
+      "published_at": "2026-12-23T03:20:40Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/E0xqmQcyWsQ"
+      "url": "https://youtube.com/shorts/2zvpVKyY-lQ"
+    },
+    "oQi52fFsiZA": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "This Lemur Leaps 30 Feet Between Trees, Then Dances Across the Ground",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This lemur can fly 30 feet between trees. On the ground, it can barely walk.",
+      "published_at": "2026-12-23T03:22:47Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/oQi52fFsiZA"
     },
     "hX3mTCmgExM": {
       "upload_status": "processed",
@@ -23470,7 +23518,7 @@
       "hook": "Grab this gecko, and you're left holding its skin.",
       "published_at": "2026-12-18T19:00:38Z",
       "privacy": "public",
-      "views": 549,
+      "views": 548,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/VkzIE1WMO-E",
