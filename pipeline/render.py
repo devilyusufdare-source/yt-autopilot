@@ -131,8 +131,12 @@ def render_final(visual: Path, voice: Path, ass: Path, music: Path | None, cfg: 
            "-c:v", "libx264", "-preset", str(cfg.get("video.preset", "medium")), "-crf", str(cfg.get("video.crf", 20)), "-pix_fmt", "yuv420p",
            "-r", str(fps), "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart",
            "-t", f"{total:.3f}", str(out)]
+    problem = None
     try:
         _ffmpeg(cmd)
+        problem = audio_problem(out, voice, total)
+        if problem:
+            raise FFmpegError(0, cmd, None, "nan (audio check: " + problem + ")")
     except FFmpegError as e:
         if "nan" not in (e.stderr or "").lower():
             raise
@@ -140,12 +144,51 @@ def render_final(visual: Path, voice: Path, ass: Path, music: Path | None, cfg: 
         # NaN/+-Inf", exit 234): What If lost two slots to it. Same loudness target, reached with one fixed gain and a
         # peak limiter instead.
         gain = lufs - measure_lufs(voice)
-        print(f"[render] loudnorm produced invalid samples; using a fixed gain of {gain:+.1f} dB instead")
+        print(f"[render] loudnorm produced invalid samples or the audio check failed ({problem or 'nan'}); using a fixed gain of {gain:+.1f} dB instead")
         safe = f"[1:a]volume={gain:.2f}dB,alimiter=limit={10 ** (-1.5 / 20):.4f}:level=false,aresample=48000[va]"
         fc = cmd.index("-filter_complex") + 1
         cmd[fc] = cmd[fc].replace(voice_filter, safe)
         _ffmpeg(cmd)
     return out
+
+
+def audio_problem(final: Path, voice: Path, total: float) -> str | None:
+    """Compare the finished video's sound with the voice track; describe a dropout or a cut-off ending, else None.
+
+    24 Dec: viewers heard the audio cut out in some videos. The voice is mixed with quiet music, so the final track
+    should never fall far below the voice's own level while it speaks, and it must last as long as the voice.
+    Never raises: if the check itself cannot run, the video is accepted as before.
+    """
+    try:
+        import tempfile
+        with tempfile.TemporaryDirectory() as td:
+            chk = Path(td) / "final.wav"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(final), "-vn", "-ac", "1", "-ar", str(SAMPLE_RATE),
+                            "-c:a", "pcm_s16le", str(chk)], check=True, capture_output=True)
+            a, ra = read_wav(chk)
+        v, rv = read_wav(voice)
+        win = int(0.1 * SAMPLE_RATE)
+        n = min(len(a), len(v)) // win
+        if n < 10:
+            return None
+        def db(x):
+            x = x[: n * win].astype(np.float64).reshape(n, win)
+            return 20 * np.log10(np.sqrt((x ** 2).mean(axis=1)) / 32768.0 + 1e-9)
+        da, dv = db(a), db(v)
+        speech = dv > -38
+        if speech.sum() < 10:
+            return None
+        diff = da[speech] - dv[speech]
+        offset = float(np.median(diff))
+        dropped = int((diff < offset - 12).sum())
+        if dropped >= 3:
+            return f"{dropped} dropouts of 0.1 s"
+        last_voice = (np.nonzero(np.abs(v) > 600)[0][-1] + 1) / SAMPLE_RATE if np.any(np.abs(v) > 600) else 0.0
+        if len(a) / SAMPLE_RATE < min(last_voice, total) - 0.15:
+            return f"audio ends at {len(a) / SAMPLE_RATE:.2f}s but the voice runs to {last_voice:.2f}s"
+    except Exception as exc:   # noqa: BLE001
+        print(f"[render] audio check skipped: {exc}")
+    return None
 
 
 def measure_lufs(path: Path) -> float:
