@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:21:14+00:00",
+  "updated_at": "2026-12-23T19:58:55+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
@@ -10,18 +10,19 @@
   },
   "diagnosis": {
     "not_public": [
+      "https://youtube.com/shorts/zDmkCDo6lQw",
       "https://youtube.com/shorts/B__9BjUal5o",
       "https://youtube.com/shorts/w4c__7VX-1E"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/w4c__7VX-1E"
+      "https://youtube.com/shorts/zDmkCDo6lQw"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/w4c__7VX-1E"
+      "https://youtube.com/shorts/zDmkCDo6lQw"
     ]
   },
   "retention": {
@@ -93,8 +94,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 847,
-  "total_views": 230355,
+  "total_videos": 848,
+  "total_views": 230529,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -103,12 +104,12 @@
     },
     "science": {
       "videos": 45,
-      "avg_views": 184,
+      "avg_views": 185,
       "best_views": 1648
     },
     "animals": {
       "videos": 676,
-      "avg_views": 294,
+      "avg_views": 295,
       "best_views": 1761
     },
     "human body": {
@@ -117,8 +118,8 @@
       "best_views": 1384
     },
     "history": {
-      "videos": 32,
-      "avg_views": 89,
+      "videos": 33,
+      "avg_views": 87,
       "best_views": 1116
     },
     "space": {
@@ -133,8 +134,8 @@
     },
     "internet": {
       "videos": 1,
-      "avg_views": 58,
-      "best_views": 58
+      "avg_views": 59,
+      "best_views": 59
     },
     "games": {
       "videos": 1,
@@ -144,7 +145,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 831,
+      "videos": 832,
       "avg_views": 269,
       "over_1500": 4
     },
@@ -156,7 +157,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 761,
+      "videos": 762,
       "avg_views": 252
     },
     "en-US-BrianNeural": {
@@ -3170,7 +3171,7 @@
       "hook": "The five most watched YouTube videos ever, ranked. Despacito isn't number one. It isn't even number two.",
       "published_at": "2026-12-22T04:20:01Z",
       "privacy": "public",
-      "views": 58,
+      "views": 59,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/d4oKaYyomto"
@@ -3782,7 +3783,7 @@
       "hook": "The five hottest temperatures humans ever made, ranked. Number three already beats the inside of a star.",
       "published_at": "2026-12-23T01:00:24Z",
       "privacy": "public",
-      "views": 24,
+      "views": 34,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/kf_Wo_E8sGw"
@@ -14558,7 +14559,7 @@
       "hook": "A glass thread as thin as a hair outran Japan's internet.",
       "published_at": "2026-12-20T02:40:25Z",
       "privacy": "public",
-      "views": 72,
+      "views": 73,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Unqy7tSGANw",
@@ -15558,7 +15559,7 @@
       "hook": "This liquid freezes when you touch it, and the ice is hot.",
       "published_at": "2026-12-23T00:20:39Z",
       "privacy": "public",
-      "views": 18,
+      "views": 22,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/pFsnTamMhiw"
@@ -16990,6 +16991,30 @@
       "avg_view_percent": 37.4,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "zDmkCDo6lQw": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Factory Workers Went Home Glowing in the Dark. Their Paint Was Radium",
+      "topic": "history",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "In the 1920s, young factory workers walked home glowing in the dark.",
+      "published_at": "2026-12-23T19:58:44Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/zDmkCDo6lQw"
     },
     "CSItqxYC0Os": {
       "upload_status": "processed",
@@ -19782,7 +19807,7 @@
       "hook": "Chimps can't bite through a tortoise shell. Some eat tortoises anyway.",
       "published_at": "2026-12-17T01:00:25Z",
       "privacy": "public",
-      "views": 520,
+      "views": 522,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/TYY8R4_EIgY",
@@ -20314,7 +20339,7 @@
       "hook": "Box turtles eat mushrooms that would poison you. Nothing happens to them.",
       "published_at": "2026-12-18T19:20:22Z",
       "privacy": "public",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 2,
       "url": "https://youtube.com/shorts/QT7tOLeoAbs",
@@ -22126,7 +22151,7 @@
       "hook": "This melon hides its fruit underground. Only one animal on Earth can plant it.",
       "published_at": "2026-12-21T21:00:37Z",
       "privacy": "public",
-      "views": 602,
+      "views": 616,
       "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/PnG9_b_85Yk"
@@ -22230,7 +22255,7 @@
       "hook": "A dead fish lies on an African lake floor. Small fish swim over to pick at it.",
       "published_at": "2026-12-21T22:10:00Z",
       "privacy": "public",
-      "views": 300,
+      "views": 344,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/3oGF7HYWtUg"
@@ -22354,7 +22379,7 @@
       "hook": "A Tasmanian devil can give birth to 40 babies at once. Most of them are already doomed.",
       "published_at": "2026-12-22T00:20:21Z",
       "privacy": "public",
-      "views": 271,
+      "views": 298,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/bDKsFq9ZiPE"
@@ -22558,7 +22583,7 @@
       "hook": "In one rainforest, pumas live on food from the treetops. Nobody knows how they get it.",
       "published_at": "2026-12-22T03:00:39Z",
       "privacy": "public",
-      "views": 345,
+      "views": 349,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/k7H0AwuWeWc"
@@ -22830,7 +22855,7 @@
       "hook": "Ducklings vanish from some lakes without a splash. The hunter is a fish.",
       "published_at": "2026-12-23T00:40:24Z",
       "privacy": "public",
-      "views": 148,
+      "views": 166,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/E0xqmQcyWsQ"
@@ -22854,8 +22879,8 @@
       "hook": "This bird looks drunk when it hunts. It's actually running a trap.",
       "published_at": "2026-12-23T03:50:39Z",
       "privacy": "public",
-      "views": 234,
-      "likes": 1,
+      "views": 228,
+      "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/2zvpVKyY-lQ"
     },
@@ -22878,7 +22903,7 @@
       "hook": "This lemur can fly 30 feet between trees. On the ground, it can barely walk.",
       "published_at": "2026-12-23T04:10:20Z",
       "privacy": "public",
-      "views": 59,
+      "views": 62,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/oQi52fFsiZA"
@@ -22954,7 +22979,7 @@
       "hook": "You will never see this animal in a zoo. Every attempt to keep one has failed.",
       "published_at": "2026-12-23T08:10:30Z",
       "privacy": "public",
-      "views": 114,
+      "views": 102,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/D-VYXSdEI9s"
@@ -23006,7 +23031,7 @@
       "hook": "This bat hunts where no bat should, and it barely drinks fresh water.",
       "published_at": "2026-12-23T19:00:05Z",
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/0urllgIgQ3I"
@@ -23030,7 +23055,7 @@
       "hook": "This hawk reaches prey hiding where other hawks can't get in.",
       "published_at": "2026-12-23T18:20:03Z",
       "privacy": "public",
-      "views": 14,
+      "views": 76,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/D94fa71mV1I"
@@ -23088,14 +23113,14 @@
       "subscribers_gained": 0
     },
     "w4c__7VX-1E": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT29S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
