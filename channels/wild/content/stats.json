@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:18:29+00:00",
+  "updated_at": "2026-12-23T19:41:35+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
@@ -9,13 +9,19 @@
     "video_count": 284
   },
   "diagnosis": {
-    "not_public": [],
+    "not_public": [
+      "https://youtube.com/shorts/mcXQxon8LQ8"
+    ],
     "made_for_kids": [],
-    "not_processed": [],
+    "not_processed": [
+      "https://youtube.com/shorts/mcXQxon8LQ8"
+    ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": []
+    "sd_only": [
+      "https://youtube.com/shorts/mcXQxon8LQ8"
+    ]
   },
   "retention": {
     "videos_with_data": 267,
@@ -84,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 284,
-  "total_views": 56604,
+  "total_videos": 285,
+  "total_views": 56605,
   "by_topic": {
     "earth": {
       "videos": 27,
@@ -98,8 +104,8 @@
       "best_views": 1282
     },
     "society": {
-      "videos": 23,
-      "avg_views": 100,
+      "videos": 24,
+      "avg_views": 95,
       "best_views": 1016
     },
     "animals": {
@@ -120,14 +126,14 @@
   },
   "by_style": {
     "classic": {
-      "videos": 284,
+      "videos": 285,
       "avg_views": 199,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 283,
+      "videos": 284,
       "avg_views": 196
     },
     "en-US-EricNeural": {
@@ -3505,10 +3511,34 @@
       "hook": "What if you had no clock, no sun, no phone for 40 days? Your days would stretch.",
       "published_at": "2026-12-23T18:50:12Z",
       "privacy": "public",
+      "views": 3,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/rRSPSjDMwnU"
+    },
+    "mcXQxon8LQ8": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Country Switched Road Sides Overnight? Sweden Did in 1967",
+      "topic": "society",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if every car in a country swapped sides of the road at the same minute? Sweden did.",
+      "published_at": "2026-12-23T19:41:31Z",
+      "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/rRSPSjDMwnU"
+      "url": "https://youtube.com/shorts/mcXQxon8LQ8"
     },
     "ShUXEqiH32o": {
       "upload_status": "processed",
@@ -6329,7 +6359,7 @@
       "hook": "What if a platypus stung you? It looks harmless, and morphine barely touched the pain.",
       "published_at": "2026-12-03T15:00:03Z",
       "privacy": "public",
-      "views": 14,
+      "views": 13,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/0ojpghLzrjM",
@@ -8093,7 +8123,7 @@
       "hook": "What if you ate a whole bag of sugar-free gummy bears? The missing sugar isn't the problem.",
       "published_at": "2026-12-18T17:30:39Z",
       "privacy": "public",
-      "views": 341,
+      "views": 340,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/saFaregNf2c",
