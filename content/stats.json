@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-24T17:46:46+00:00",
+  "updated_at": "2026-12-24T19:19:45+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 144,
     "channel_views": 233065,
-    "video_count": 861
+    "video_count": 863
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/eHpSkLrrDA8",
-      "https://youtube.com/shorts/HUsQeSXtZcE"
+      "https://youtube.com/shorts/TcohXsuC4iA",
+      "https://youtube.com/shorts/IgD-vqiJr48"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/HUsQeSXtZcE"
+      "https://youtube.com/shorts/IgD-vqiJr48"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/HUsQeSXtZcE"
+      "https://youtube.com/shorts/IgD-vqiJr48"
     ]
   },
   "retention": {
@@ -94,8 +94,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 860,
-  "total_views": 234274,
+  "total_videos": 862,
+  "total_views": 234405,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -103,13 +103,13 @@
       "best_views": 364
     },
     "science": {
-      "videos": 46,
-      "avg_views": 181,
+      "videos": 47,
+      "avg_views": 177,
       "best_views": 1648
     },
     "animals": {
-      "videos": 686,
-      "avg_views": 296,
+      "videos": 687,
+      "avg_views": 295,
       "best_views": 1763
     },
     "human body": {
@@ -134,8 +134,8 @@
     },
     "internet": {
       "videos": 1,
-      "avg_views": 62,
-      "best_views": 62
+      "avg_views": 63,
+      "best_views": 63
     },
     "games": {
       "videos": 1,
@@ -145,8 +145,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 844,
-      "avg_views": 270,
+      "videos": 846,
+      "avg_views": 269,
       "over_1500": 4
     },
     "punch": {
@@ -157,7 +157,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 774,
+      "videos": 776,
       "avg_views": 253
     },
     "en-US-BrianNeural": {
@@ -3175,7 +3175,7 @@
       "hook": "The five most watched YouTube videos ever, ranked. Despacito isn't number one. It isn't even number two.",
       "published_at": "2026-12-22T04:20:01Z",
       "privacy": "public",
-      "views": 62,
+      "views": 63,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/d4oKaYyomto",
@@ -4744,6 +4744,30 @@
       "shares": 0,
       "subscribers_gained": 0
     },
+    "TcohXsuC4iA": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT51S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "The 5 Biggest Trees on Earth, Ranked (#1's Trunk Weighs 1,400 Tons)",
+      "topic": "science",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "The five biggest trees on Earth by volume. All five are the same species, in the same state.",
+      "published_at": "2026-12-24T19:17:16Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/TcohXsuC4iA"
+    },
     "FVTCw9Lx6wM": {
       "upload_status": "processed",
       "rejection_reason": null,
@@ -5099,7 +5123,7 @@
       "hook": "Divers here take off their watches first.",
       "published_at": "2026-11-15T03:30:02Z",
       "privacy": "public",
-      "views": 85,
+      "views": 86,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/xK7E3M26JZg",
@@ -9523,7 +9547,7 @@
       "hook": "For this cricket, singing is suicide. The killer's a fly.",
       "published_at": "2026-11-22T21:30:38Z",
       "privacy": "public",
-      "views": 170,
+      "views": 171,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/1ZdY68_jeKU",
@@ -14087,7 +14111,7 @@
       "hook": "Spiders that hide in the dark start walking toward the light.",
       "published_at": "2026-12-02T13:50:14Z",
       "privacy": "public",
-      "views": 924,
+      "views": 925,
       "likes": 8,
       "comments": 1,
       "url": "https://youtube.com/shorts/GJeubPUOYVQ",
@@ -15791,7 +15815,7 @@
       "hook": "A spider waits on the water. It isn't hunting flies.",
       "published_at": "2026-12-06T00:50:08Z",
       "privacy": "public",
-      "views": 329,
+      "views": 331,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/tn6xJwwLRDY",
@@ -17493,11 +17517,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "A planet with no star just started eating like one.",
-      "published_at": "2026-12-24T17:43:11Z",
-      "privacy": "private",
+      "published_at": "2026-12-24T19:00:01Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/eHpSkLrrDA8"
     },
     "RzL3iaVRiV4": {
@@ -19815,7 +19839,7 @@
       "hook": "A fly you could barely see beats a falcon at its own game.",
       "published_at": "2026-12-16T23:20:24Z",
       "privacy": "public",
-      "views": 8,
+      "views": 9,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/8-qwIObCCaE",
@@ -21579,7 +21603,7 @@
       "hook": "A two-metre lizard lets termites babysit its eggs.",
       "published_at": "2026-12-20T17:00:35Z",
       "privacy": "public",
-      "views": 152,
+      "views": 153,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/7nL_aTWrk-Q",
@@ -21635,7 +21659,7 @@
       "hook": "Almost every pit viper in the Americas gives birth to live babies. The biggest one doesn't.",
       "published_at": "2026-12-20T19:00:37Z",
       "privacy": "public",
-      "views": 934,
+      "views": 935,
       "likes": 14,
       "comments": 1,
       "url": "https://youtube.com/shorts/HBZ_m_c-84A",
@@ -22111,7 +22135,7 @@
       "hook": "This fish has two weeks to grow up. Then its world disappears.",
       "published_at": "2026-12-21T07:50:24Z",
       "privacy": "public",
-      "views": 149,
+      "views": 150,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/OTXi2MLpAyA",
@@ -22279,7 +22303,7 @@
       "hook": "A newborn okapi has one rule for its first weeks of life: don't poop.",
       "published_at": "2026-12-21T20:40:10Z",
       "privacy": "public",
-      "views": 588,
+      "views": 592,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/-6aIvYCkiVk",
@@ -23251,7 +23275,7 @@
       "hook": "Seals belong in the sea. This one lives in a lake over a thousand miles from it.",
       "published_at": "2026-12-23T20:30:12Z",
       "privacy": "public",
-      "views": 9,
+      "views": 13,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/w4c__7VX-1E"
@@ -23303,7 +23327,7 @@
       "hook": "The fastest climber in Glacier National Park doesn't wear boots.",
       "published_at": "2026-12-23T21:20:28Z",
       "privacy": "public",
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/dCna2iW_Y2M"
@@ -23355,7 +23379,7 @@
       "hook": "This turtle spends 95 percent of its life not moving. That's how it hunts.",
       "published_at": "2026-12-24T00:00:13Z",
       "privacy": "public",
-      "views": 479,
+      "views": 482,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/JQ3EBp2IDlE"
@@ -23567,7 +23591,7 @@
       "hook": "Scientists tested what Scottish foxes eat. The number two item was a shock.",
       "published_at": "2026-12-24T01:20:32Z",
       "privacy": "public",
-      "views": 158,
+      "views": 218,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/EUuj1Vq3OYQ"
@@ -23619,7 +23643,7 @@
       "hook": "Three crows in Germany learned to count. Out loud.",
       "published_at": "2026-12-24T01:50:12Z",
       "privacy": "public",
-      "views": 292,
+      "views": 324,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/XGy7gsKJkGE"
@@ -23753,14 +23777,14 @@
       "subscribers_gained": 0
     },
     "HUsQeSXtZcE": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT35S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -23769,11 +23793,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "This jaguar left his territory one day and never came back.",
-      "published_at": "2026-12-24T17:46:31Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
+      "published_at": "2026-12-24T18:10:13Z",
+      "privacy": "public",
+      "views": 14,
+      "likes": 1,
+      "comments": 1,
       "url": "https://youtube.com/shorts/HUsQeSXtZcE"
     },
     "BIVobf36Lus": {
@@ -23831,6 +23855,30 @@
       "avg_view_percent": 38.5,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "IgD-vqiJr48": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "This Hawaiian Caterpillar Ambushes Flies With Six Hooked Claws",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This caterpillar wants a fly to land on it.",
+      "published_at": "2026-12-24T19:19:34Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/IgD-vqiJr48"
     },
     "F1rX9Tsuj1o": {
       "upload_status": "processed",
@@ -24187,7 +24235,7 @@
       "hook": "Some moose turn ghost-white by spring. Snow has nothing to do with it.",
       "published_at": "2026-12-19T20:00:33Z",
       "privacy": "public",
-      "views": 35,
+      "views": 38,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/GN78NP9OK0A",
