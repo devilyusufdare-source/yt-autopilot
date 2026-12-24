@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-24T18:00:11+00:00",
+  "updated_at": "2026-12-24T19:37:05+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 43,
     "channel_views": 56647,
-    "video_count": 288
+    "video_count": 289
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/Vy5z43A9Vxk"
+      "https://youtube.com/shorts/dDYzbxNy2J4"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/Vy5z43A9Vxk"
+      "https://youtube.com/shorts/dDYzbxNy2J4"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/Vy5z43A9Vxk"
+      "https://youtube.com/shorts/dDYzbxNy2J4"
     ]
   },
   "retention": {
@@ -90,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 289,
-  "total_views": 56661,
+  "total_videos": 290,
+  "total_views": 56662,
   "by_topic": {
     "earth": {
       "videos": 28,
@@ -109,8 +109,8 @@
       "best_views": 1016
     },
     "animals": {
-      "videos": 72,
-      "avg_views": 380,
+      "videos": 73,
+      "avg_views": 375,
       "best_views": 1505
     },
     "body": {
@@ -126,15 +126,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 289,
-      "avg_views": 196,
+      "videos": 290,
+      "avg_views": 195,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 288,
-      "avg_views": 193
+      "videos": 289,
+      "avg_views": 192
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -3689,14 +3689,14 @@
       "url": "https://youtube.com/shorts/-hCveekMjRg"
     },
     "Vy5z43A9Vxk": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT46S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -3705,11 +3705,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if a government switched off the whole internet? Egypt did it in 2011.",
-      "published_at": "2026-12-24T18:00:03Z",
-      "privacy": "private",
+      "published_at": "2026-12-24T18:30:03Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/Vy5z43A9Vxk"
     },
     "yjXviWLc2f8": {
@@ -3795,6 +3795,30 @@
       "avg_view_percent": 34.3,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "dDYzbxNy2J4": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If You Blew Up a Dead Whale With Dynamite? Oregon Tried in 1970",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if you removed a dead whale with half a ton of dynamite? Oregon tried.",
+      "published_at": "2026-12-24T19:37:00Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/dDYzbxNy2J4"
     },
     "e6vKmTa6B1U": {
       "upload_status": "processed",
@@ -8015,7 +8039,7 @@
       "hook": "What if a beaver bit you? It sounds cute, until you see the teeth.",
       "published_at": "2026-12-16T12:50:08Z",
       "privacy": "public",
-      "views": 22,
+      "views": 23,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/taagmnr9q9U",
