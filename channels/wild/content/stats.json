@@ -1,21 +1,27 @@
 {
-  "updated_at": "2026-12-24T10:10:10+00:00",
+  "updated_at": "2026-12-24T18:00:11+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 43,
-    "channel_views": 56624,
+    "channel_views": 56647,
     "video_count": 288
   },
   "diagnosis": {
-    "not_public": [],
+    "not_public": [
+      "https://youtube.com/shorts/Vy5z43A9Vxk"
+    ],
     "made_for_kids": [],
-    "not_processed": [],
+    "not_processed": [
+      "https://youtube.com/shorts/Vy5z43A9Vxk"
+    ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": []
+    "sd_only": [
+      "https://youtube.com/shorts/Vy5z43A9Vxk"
+    ]
   },
   "retention": {
     "videos_with_data": 270,
@@ -84,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 288,
-  "total_views": 56642,
+  "total_videos": 289,
+  "total_views": 56661,
   "by_topic": {
     "earth": {
       "videos": 28,
@@ -98,8 +104,8 @@
       "best_views": 1282
     },
     "society": {
-      "videos": 24,
-      "avg_views": 96,
+      "videos": 25,
+      "avg_views": 92,
       "best_views": 1016
     },
     "animals": {
@@ -120,15 +126,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 288,
-      "avg_views": 197,
+      "videos": 289,
+      "avg_views": 196,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 287,
-      "avg_views": 194
+      "videos": 288,
+      "avg_views": 193
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -1365,7 +1371,7 @@
       "hook": "What if an asteroid hit the Moon in 2032? The Moon would be fine. Your satellites wouldn't.",
       "published_at": "2026-11-04T14:10:11Z",
       "privacy": "public",
-      "views": 83,
+      "views": 84,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/uEVMR_vc2XI",
@@ -1645,7 +1651,7 @@
       "hook": "What if one snake species took over a whole island? Guam found out, and the forest went silent.",
       "published_at": "2026-11-06T03:10:25Z",
       "privacy": "public",
-      "views": 42,
+      "views": 43,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/k18Z1hNkZYU",
@@ -1813,7 +1819,7 @@
       "hook": "What if goats ate a whole island? In the Galapagos they nearly did. The fix was traitor goats.",
       "published_at": "2026-12-06T02:15:12Z",
       "privacy": "public",
-      "views": 104,
+      "views": 106,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/0VevH_1ufGk",
@@ -3269,7 +3275,7 @@
       "hook": "What if the Moon had an atmosphere? It once did, for 70 million years.",
       "published_at": "2026-12-21T22:40:21Z",
       "privacy": "public",
-      "views": 10,
+      "views": 11,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/vDgDlFN-ofM",
@@ -3525,7 +3531,7 @@
       "hook": "What if you had no clock, no sun, no phone for 40 days? Your days would stretch.",
       "published_at": "2026-12-23T18:50:12Z",
       "privacy": "public",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/rRSPSjDMwnU"
@@ -3677,10 +3683,34 @@
       "hook": "What if normal body temperature wasn't 37 degrees any more? Yours probably isn't.",
       "published_at": "2026-12-24T10:00:31Z",
       "privacy": "public",
+      "views": 2,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/-hCveekMjRg"
+    },
+    "Vy5z43A9Vxk": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Country Switched Off Its Internet? Egypt Did, for 5 Days",
+      "topic": "society",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a government switched off the whole internet? Egypt did it in 2011.",
+      "published_at": "2026-12-24T18:00:03Z",
+      "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/-hCveekMjRg"
+      "url": "https://youtube.com/shorts/Vy5z43A9Vxk"
     },
     "yjXviWLc2f8": {
       "upload_status": "processed",
@@ -3757,7 +3787,7 @@
       "hook": "What if the cockpit window blew out at 17,000 feet? In 1990 the captain went with it.",
       "published_at": "2026-11-12T02:15:35Z",
       "privacy": "public",
-      "views": 8,
+      "views": 9,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/RylZwIA6oUA",
@@ -4205,7 +4235,7 @@
       "hook": "What if your submarine sank to the seabed with you inside? In 1973, two men found out.",
       "published_at": "2026-11-20T02:15:08Z",
       "privacy": "public",
-      "views": 36,
+      "views": 37,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/hbCw9GKD7Zg",
@@ -6445,7 +6475,7 @@
       "hook": "What if a platypus stung you? It looks harmless, and morphine barely touched the pain.",
       "published_at": "2026-12-03T15:00:03Z",
       "privacy": "public",
-      "views": 15,
+      "views": 16,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/0ojpghLzrjM",
@@ -6501,7 +6531,7 @@
       "hook": "What if everyone peed in the pool? That chlorine smell you know is the clue.",
       "published_at": "2026-12-03T16:30:11Z",
       "privacy": "public",
-      "views": 48,
+      "views": 47,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/H1RXlqdjLnE",
@@ -6977,7 +7007,7 @@
       "hook": "What if a vampire bat bit you in your sleep? You might not even feel it.",
       "published_at": "2026-12-09T12:20:03Z",
       "privacy": "public",
-      "views": 436,
+      "views": 438,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/s5n3ftqj9Tc",
@@ -7397,7 +7427,7 @@
       "hook": "What if a funnel-web spider bit you? Your dog might shrug it off. You can't.",
       "published_at": "2026-12-13T15:00:13Z",
       "privacy": "public",
-      "views": 40,
+      "views": 42,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/YZa2RY2v5AU",
@@ -7901,7 +7931,7 @@
       "hook": "What if a bull shark swam up your river? It's done it 2,000 miles inland.",
       "published_at": "2026-12-15T15:10:20Z",
       "privacy": "public",
-      "views": 144,
+      "views": 145,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Zp4z4UKctF0",
@@ -7985,7 +8015,7 @@
       "hook": "What if a beaver bit you? It sounds cute, until you see the teeth.",
       "published_at": "2026-12-16T12:50:08Z",
       "privacy": "public",
-      "views": 20,
+      "views": 22,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/taagmnr9q9U",
@@ -8125,7 +8155,7 @@
       "hook": "What if a slow loris bit you? That big-eyed, cuddly-looking primate is venomous.",
       "published_at": "2026-12-17T18:20:27Z",
       "privacy": "public",
-      "views": 12,
+      "views": 13,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/TmmO573QYhE",
@@ -8209,7 +8239,7 @@
       "hook": "What if you ate a whole bag of sugar-free gummy bears? The missing sugar isn't the problem.",
       "published_at": "2026-12-18T17:30:39Z",
       "privacy": "public",
-      "views": 343,
+      "views": 344,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/saFaregNf2c",
