@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-23T23:47:14+00:00",
+  "updated_at": "2026-12-24T09:29:40+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 43,
-    "channel_views": 56585,
-    "video_count": 286
+    "channel_views": 56624,
+    "video_count": 287
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/CqRjFuhph28"
+      "https://youtube.com/shorts/-hCveekMjRg"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/CqRjFuhph28"
+      "https://youtube.com/shorts/-hCveekMjRg"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/CqRjFuhph28"
+      "https://youtube.com/shorts/-hCveekMjRg"
     ]
   },
   "retention": {
@@ -90,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 287,
-  "total_views": 56622,
+  "total_videos": 288,
+  "total_views": 56643,
   "by_topic": {
     "earth": {
       "videos": 28,
@@ -105,7 +105,7 @@
     },
     "society": {
       "videos": 24,
-      "avg_views": 95,
+      "avg_views": 96,
       "best_views": 1016
     },
     "animals": {
@@ -114,8 +114,8 @@
       "best_views": 1505
     },
     "body": {
-      "videos": 71,
-      "avg_views": 165,
+      "videos": 72,
+      "avg_views": 162,
       "best_views": 986
     },
     "technology": {
@@ -126,14 +126,14 @@
   },
   "by_style": {
     "classic": {
-      "videos": 287,
+      "videos": 288,
       "avg_views": 197,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 286,
+      "videos": 287,
       "avg_views": 194
     },
     "en-US-EricNeural": {
@@ -2463,7 +2463,7 @@
       "hook": "What if five cats were let loose on an island? It took 42 years to undo.",
       "published_at": "2026-12-20T09:20:35Z",
       "privacy": "public",
-      "views": 239,
+      "views": 241,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/F78eXDq8uhU",
@@ -3431,7 +3431,7 @@
       "hook": "What if you hung a 660-ton steel ball inside a skyscraper? One tower did, to survive typhoons.",
       "published_at": "2026-12-22T21:20:00Z",
       "privacy": "public",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/zTxCyEDn1GM"
@@ -3555,7 +3555,7 @@
       "hook": "What if every car in a country swapped sides of the road at the same minute? Sweden did.",
       "published_at": "2026-12-23T21:00:31Z",
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/mcXQxon8LQ8"
@@ -3641,6 +3641,30 @@
       "subscribers_gained": 0
     },
     "CqRjFuhph28": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT46S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Mountain Fell Into a Reservoir? In 1963 the Dam Held, the Wave Didn't",
+      "topic": "earth",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a mountainside slid into a full reservoir? In 1963, the dam survived. The wave didn't care.",
+      "published_at": "2026-12-24T00:10:35Z",
+      "privacy": "public",
+      "views": 4,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/CqRjFuhph28"
+    },
+    "-hCveekMjRg": {
       "upload_status": "uploaded",
       "rejection_reason": null,
       "made_for_kids": false,
@@ -3652,17 +3676,17 @@
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
-      "title": "What If a Mountain Fell Into a Reservoir? In 1963 the Dam Held, the Wave Didn't",
-      "topic": "earth",
+      "title": "What If 98.6 Stopped Being Normal? Human Bodies Have Been Cooling for 150 Years",
+      "topic": "body",
       "style": "classic",
       "voice": "en-US-AndrewNeural",
-      "hook": "What if a mountainside slid into a full reservoir? In 1963, the dam survived. The wave didn't care.",
-      "published_at": "2026-12-23T23:47:06Z",
+      "hook": "What if normal body temperature wasn't 37 degrees any more? Yours probably isn't.",
+      "published_at": "2026-12-24T09:29:34Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/CqRjFuhph28"
+      "url": "https://youtube.com/shorts/-hCveekMjRg"
     },
     "yjXviWLc2f8": {
       "upload_status": "processed",
@@ -5447,7 +5471,7 @@
       "hook": "What if you never stopped growing? Your own size would turn against you.",
       "published_at": "2026-11-25T23:10:38Z",
       "privacy": "public",
-      "views": 118,
+      "views": 119,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/eZLgnXtnC-M",
@@ -6427,7 +6451,7 @@
       "hook": "What if a platypus stung you? It looks harmless, and morphine barely touched the pain.",
       "published_at": "2026-12-03T15:00:03Z",
       "privacy": "public",
-      "views": 14,
+      "views": 15,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/0ojpghLzrjM",
@@ -6483,7 +6507,7 @@
       "hook": "What if everyone peed in the pool? That chlorine smell you know is the clue.",
       "published_at": "2026-12-03T16:30:11Z",
       "privacy": "public",
-      "views": 47,
+      "views": 48,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/H1RXlqdjLnE",
@@ -7379,7 +7403,7 @@
       "hook": "What if a funnel-web spider bit you? Your dog might shrug it off. You can't.",
       "published_at": "2026-12-13T15:00:13Z",
       "privacy": "public",
-      "views": 39,
+      "views": 41,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/YZa2RY2v5AU",
@@ -7743,7 +7767,7 @@
       "hook": "What if a brown recluse bit you? You probably wouldn't notice.",
       "published_at": "2026-12-11T10:10:04Z",
       "privacy": "public",
-      "views": 155,
+      "views": 157,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/BDC6odmrgTU",
@@ -7939,7 +7963,7 @@
       "hook": "What if a wild turkey attacked you? The worst thing you can do is run.",
       "published_at": "2026-12-16T12:20:12Z",
       "privacy": "public",
-      "views": 36,
+      "views": 38,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/uPVLx0IV3Ps",
@@ -7995,7 +8019,7 @@
       "hook": "What if a bull charged you? Taking off your red shirt won't help.",
       "published_at": "2026-12-16T15:00:35Z",
       "privacy": "public",
-      "views": 142,
+      "views": 143,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/T06vga85EFU",
@@ -8107,7 +8131,7 @@
       "hook": "What if a slow loris bit you? That big-eyed, cuddly-looking primate is venomous.",
       "published_at": "2026-12-17T18:20:27Z",
       "privacy": "public",
-      "views": 11,
+      "views": 12,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/TmmO573QYhE",
@@ -8191,7 +8215,7 @@
       "hook": "What if you ate a whole bag of sugar-free gummy bears? The missing sugar isn't the problem.",
       "published_at": "2026-12-18T17:30:39Z",
       "privacy": "public",
-      "views": 341,
+      "views": 343,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/saFaregNf2c",
