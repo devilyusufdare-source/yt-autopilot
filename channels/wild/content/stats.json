@@ -1,27 +1,26 @@
 {
-  "updated_at": "2026-12-24T20:20:42+00:00",
+  "updated_at": "2026-12-24T23:30:52+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 43,
     "channel_views": 56647,
-    "video_count": 289
+    "video_count": 291
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/dDYzbxNy2J4",
-      "https://youtube.com/shorts/o5dkSDinJbc"
+      "https://youtube.com/shorts/hBUxeeCFuE0"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/o5dkSDinJbc"
+      "https://youtube.com/shorts/hBUxeeCFuE0"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/o5dkSDinJbc"
+      "https://youtube.com/shorts/hBUxeeCFuE0"
     ]
   },
   "retention": {
@@ -91,12 +90,12 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 291,
-  "total_views": 56665,
+  "total_videos": 292,
+  "total_views": 56695,
   "by_topic": {
     "earth": {
-      "videos": 28,
-      "avg_views": 187,
+      "videos": 29,
+      "avg_views": 181,
       "best_views": 1258
     },
     "space": {
@@ -127,15 +126,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 291,
-      "avg_views": 195,
+      "videos": 292,
+      "avg_views": 194,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 290,
-      "avg_views": 192
+      "videos": 291,
+      "avg_views": 191
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -3552,7 +3551,7 @@
       "hook": "What if you had no clock, no sun, no phone for 40 days? Your days would stretch.",
       "published_at": "2026-12-23T18:50:12Z",
       "privacy": "public",
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/rRSPSjDMwnU"
@@ -3834,22 +3833,22 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if you removed a dead whale with half a ton of dynamite? Oregon tried.",
-      "published_at": "2026-12-24T19:37:00Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-24T21:00:15Z",
+      "privacy": "public",
+      "views": 29,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/dDYzbxNy2J4"
     },
     "o5dkSDinJbc": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT44S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -3858,12 +3857,36 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if a radio play convinced America that Martians had landed? The 1938 headlines lied.",
-      "published_at": "2026-12-24T20:20:36Z",
+      "published_at": "2026-12-24T21:30:30Z",
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/o5dkSDinJbc"
+    },
+    "hBUxeeCFuE0": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If It Rained Ice for Five Days? In 1998 Canada's Power Grid Fell Over",
+      "topic": "earth",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if freezing rain fell for five days straight? In 1998 it brought down a power grid.",
+      "published_at": "2026-12-24T23:30:47Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/o5dkSDinJbc"
+      "url": "https://youtube.com/shorts/hBUxeeCFuE0"
     },
     "e6vKmTa6B1U": {
       "upload_status": "processed",
