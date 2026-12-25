@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T22:47:03+00:00",
+  "updated_at": "2026-12-25T23:26:30+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
@@ -10,17 +10,18 @@
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/IYcOF4f_Eck"
+      "https://youtube.com/shorts/IYcOF4f_Eck",
+      "https://youtube.com/shorts/YyPiVf9dUas"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/IYcOF4f_Eck"
+      "https://youtube.com/shorts/YyPiVf9dUas"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/IYcOF4f_Eck"
+      "https://youtube.com/shorts/YyPiVf9dUas"
     ]
   },
   "retention": {
@@ -93,8 +94,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 883,
-  "total_views": 238447,
+  "total_videos": 884,
+  "total_views": 238558,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -107,8 +108,8 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 704,
-      "avg_views": 294,
+      "videos": 705,
+      "avg_views": 293,
       "best_views": 1765
     },
     "human body": {
@@ -144,7 +145,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 867,
+      "videos": 868,
       "avg_views": 267,
       "over_1500": 4
     },
@@ -156,7 +157,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 797,
+      "videos": 798,
       "avg_views": 251
     },
     "en-US-BrianNeural": {
@@ -4968,14 +4969,14 @@
       "url": "https://youtube.com/shorts/BwYaH6Do4Jo"
     },
     "IYcOF4f_Eck": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT43S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -6690,7 +6691,7 @@
       "hook": "A male bee tries to mate with this lump.",
       "published_at": "2026-11-08T16:50:16Z",
       "privacy": "public",
-      "views": 620,
+      "views": 661,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/L9krOxCwGWg",
@@ -13438,7 +13439,7 @@
       "hook": "On one Hawaiian island, a caterpillar hunts like a spider.",
       "published_at": "2026-12-01T08:10:37Z",
       "privacy": "public",
-      "views": 994,
+      "views": 995,
       "likes": 8,
       "comments": 1,
       "url": "https://youtube.com/shorts/XBi0_hqjlqA",
@@ -23366,7 +23367,7 @@
       "hook": "This hawk reaches prey hiding where other hawks can't get in.",
       "published_at": "2026-12-23T18:20:03Z",
       "privacy": "public",
-      "views": 569,
+      "views": 571,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/D94fa71mV1I",
@@ -24002,7 +24003,7 @@
       "hook": "This jaguar left his territory one day and never came back.",
       "published_at": "2026-12-24T18:10:13Z",
       "privacy": "public",
-      "views": 871,
+      "views": 872,
       "likes": 11,
       "comments": 1,
       "url": "https://youtube.com/shorts/HUsQeSXtZcE"
@@ -24186,7 +24187,7 @@
       "hook": "Some lizards have no males at all. They still court.",
       "published_at": "2026-12-24T21:30:01Z",
       "privacy": "public",
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/CLQQH3Oeehk"
@@ -24310,7 +24311,7 @@
       "hook": "This eagle often kills prey it can't possibly fly away with.",
       "published_at": "2026-12-25T00:30:06Z",
       "privacy": "public",
-      "views": 63,
+      "views": 76,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/qdA5wY1NgT4"
@@ -24486,8 +24487,8 @@
       "hook": "Far out on the open ocean, an insect is walking on the waves.",
       "published_at": "2026-12-25T19:00:05Z",
       "privacy": "public",
-      "views": 3,
-      "likes": 0,
+      "views": 37,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/gl1btHbx658"
     },
@@ -24562,8 +24563,8 @@
       "hook": "When a bird pecks this caterpillar, the bird is the one that runs.",
       "published_at": "2026-12-25T19:30:10Z",
       "privacy": "public",
-      "views": 103,
-      "likes": 1,
+      "views": 121,
+      "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/Blpwq06MjnE"
     },
@@ -24718,6 +24719,30 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/IdeWUe-3lHU"
+    },
+    "YyPiVf9dUas": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "This Lizard's Best Weapon Against Hawks Is a Bluff the Size of a Dinner Plate",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This lizard fights off hawks with nothing but a bluff.",
+      "published_at": "2026-12-25T23:26:20Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/YyPiVf9dUas"
     },
     "NCJ6BBGyVSE": {
       "upload_status": "processed",
