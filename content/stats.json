@@ -1,28 +1,26 @@
 {
-  "updated_at": "2026-12-25T20:57:41+00:00",
+  "updated_at": "2026-12-25T21:59:08+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 147,
     "channel_views": 237041,
-    "video_count": 881
+    "video_count": 884
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/wWnx88nFQVM",
-      "https://youtube.com/shorts/wmexnH_4s0U",
-      "https://youtube.com/shorts/YP4I39DY2Y0"
+      "https://youtube.com/shorts/IdeWUe-3lHU"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/wWnx88nFQVM"
+      "https://youtube.com/shorts/IdeWUe-3lHU"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/wWnx88nFQVM"
+      "https://youtube.com/shorts/IdeWUe-3lHU"
     ]
   },
   "retention": {
@@ -95,8 +93,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 881,
-  "total_views": 238229,
+  "total_videos": 882,
+  "total_views": 238282,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -109,7 +107,7 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 703,
+      "videos": 704,
       "avg_views": 294,
       "best_views": 1765
     },
@@ -135,8 +133,8 @@
     },
     "internet": {
       "videos": 1,
-      "avg_views": 67,
-      "best_views": 67
+      "avg_views": 73,
+      "best_views": 73
     },
     "games": {
       "videos": 1,
@@ -146,8 +144,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 865,
-      "avg_views": 268,
+      "videos": 866,
+      "avg_views": 267,
       "over_1500": 4
     },
     "punch": {
@@ -158,7 +156,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 795,
+      "videos": 796,
       "avg_views": 251
     },
     "en-US-BrianNeural": {
@@ -3176,7 +3174,7 @@
       "hook": "The five most watched YouTube videos ever, ranked. Despacito isn't number one. It isn't even number two.",
       "published_at": "2026-12-22T04:20:01Z",
       "privacy": "public",
-      "views": 67,
+      "views": 73,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/d4oKaYyomto",
@@ -4772,7 +4770,7 @@
       "hook": "The five biggest trees on Earth by volume. All five are the same species, in the same state.",
       "published_at": "2026-12-24T20:00:29Z",
       "privacy": "public",
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/TcohXsuC4iA"
@@ -4964,7 +4962,7 @@
       "hook": "The five oldest experiments still running. The famous pitch drop doesn't even make the list.",
       "published_at": "2026-12-25T04:00:06Z",
       "privacy": "public",
-      "views": 18,
+      "views": 19,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/BwYaH6Do4Jo"
@@ -6668,7 +6666,7 @@
       "hook": "A male bee tries to mate with this lump.",
       "published_at": "2026-11-08T16:50:16Z",
       "privacy": "public",
-      "views": 651,
+      "views": 620,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/L9krOxCwGWg",
@@ -12072,7 +12070,7 @@
       "hook": "Cane toads are covered in poison. This rat eats their hearts.",
       "published_at": "2026-11-22T03:40:18Z",
       "privacy": "public",
-      "views": 56,
+      "views": 57,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/COLUcCiSS2c",
@@ -13416,7 +13414,7 @@
       "hook": "On one Hawaiian island, a caterpillar hunts like a spider.",
       "published_at": "2026-12-01T08:10:37Z",
       "privacy": "public",
-      "views": 994,
+      "views": 995,
       "likes": 8,
       "comments": 1,
       "url": "https://youtube.com/shorts/XBi0_hqjlqA",
@@ -17612,7 +17610,7 @@
       "hook": "Only one person on Earth can give this woman blood.",
       "published_at": "2026-12-25T01:20:17Z",
       "privacy": "public",
-      "views": 63,
+      "views": 58,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/UZvEj8U9DqY"
@@ -18262,14 +18260,14 @@
       "subscribers_gained": 0
     },
     "wWnx88nFQVM": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT25S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -18278,11 +18276,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Snow isn't white. Every flake is made of clear ice.",
-      "published_at": "2026-12-25T20:57:29Z",
-      "privacy": "private",
+      "published_at": "2026-12-25T21:50:29Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/wWnx88nFQVM"
     },
     "dXprcguqTJA": {
@@ -22868,7 +22866,7 @@
       "hook": "A record burp hit 112 decibels. It doesn't even make the top four.",
       "published_at": "2026-12-17T17:40:26Z",
       "privacy": "public",
-      "views": 140,
+      "views": 141,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/HpfpNpMTk-E",
@@ -23316,7 +23314,7 @@
       "hook": "This bat hunts where no bat should, and it barely drinks fresh water.",
       "published_at": "2026-12-23T19:00:05Z",
       "privacy": "public",
-      "views": 67,
+      "views": 66,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/0urllgIgQ3I",
@@ -23344,7 +23342,7 @@
       "hook": "This hawk reaches prey hiding where other hawks can't get in.",
       "published_at": "2026-12-23T18:20:03Z",
       "privacy": "public",
-      "views": 571,
+      "views": 569,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/D94fa71mV1I",
@@ -23764,7 +23762,7 @@
       "hook": "Scientists tested what Scottish foxes eat. The number two item was a shock.",
       "published_at": "2026-12-24T01:20:32Z",
       "privacy": "public",
-      "views": 413,
+      "views": 417,
       "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/EUuj1Vq3OYQ",
@@ -23848,7 +23846,7 @@
       "hook": "Male koalas bellow at about the pitch of an elephant.",
       "published_at": "2026-12-24T03:40:11Z",
       "privacy": "public",
-      "views": 39,
+      "views": 40,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/_4W0NAXEvrk",
@@ -23980,7 +23978,7 @@
       "hook": "This jaguar left his territory one day and never came back.",
       "published_at": "2026-12-24T18:10:13Z",
       "privacy": "public",
-      "views": 871,
+      "views": 872,
       "likes": 11,
       "comments": 1,
       "url": "https://youtube.com/shorts/HUsQeSXtZcE"
@@ -24188,7 +24186,7 @@
       "hook": "This toad's whole world was the mist of one waterfall.",
       "published_at": "2026-12-24T22:00:08Z",
       "privacy": "public",
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/3Xt3ITonSPc"
@@ -24288,7 +24286,7 @@
       "hook": "This eagle often kills prey it can't possibly fly away with.",
       "published_at": "2026-12-25T00:30:06Z",
       "privacy": "public",
-      "views": 63,
+      "views": 65,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/qdA5wY1NgT4"
@@ -24336,7 +24334,7 @@
       "hook": "Three miles down, scientists found spiders with glowing blue legs.",
       "published_at": "2026-12-25T03:30:19Z",
       "privacy": "public",
-      "views": 85,
+      "views": 86,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/GDCfiZwRVaY"
@@ -24360,7 +24358,7 @@
       "hook": "Lions hunt this antelope. Some of those lions don't survive it.",
       "published_at": "2026-12-25T08:10:29Z",
       "privacy": "public",
-      "views": 153,
+      "views": 164,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/PUYe5OXDVSc"
@@ -24440,8 +24438,8 @@
       "hook": "This caterpillar has never eaten a single leaf.",
       "published_at": "2026-12-25T08:40:36Z",
       "privacy": "public",
-      "views": 266,
-      "likes": 3,
+      "views": 286,
+      "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/M41sdmCmqdA"
     },
@@ -24464,7 +24462,7 @@
       "hook": "Far out on the open ocean, an insect is walking on the waves.",
       "published_at": "2026-12-25T19:00:05Z",
       "privacy": "public",
-      "views": 3,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/gl1btHbx658"
@@ -24540,8 +24538,8 @@
       "hook": "When a bird pecks this caterpillar, the bird is the one that runs.",
       "published_at": "2026-12-25T19:30:10Z",
       "privacy": "public",
-      "views": 37,
-      "likes": 0,
+      "views": 79,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Blpwq06MjnE"
     },
@@ -24618,11 +24616,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "These goats fall over when they're scared. They never actually faint.",
-      "published_at": "2026-12-25T19:48:58Z",
-      "privacy": "private",
+      "published_at": "2026-12-25T21:00:38Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/wmexnH_4s0U"
     },
     "UuuPzc5Q3i4": {
@@ -24666,12 +24664,36 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Two miles under the Pacific, a sponge is hunting.",
-      "published_at": "2026-12-25T20:56:07Z",
+      "published_at": "2026-12-25T21:20:02Z",
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/YP4I39DY2Y0"
+    },
+    "IdeWUe-3lHU": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Female Blue Sharks Grow Skin Three Times Thicker. The Reason Is the Males",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Female blue sharks wear armour. It isn't for predators.",
+      "published_at": "2026-12-25T21:58:56Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/YP4I39DY2Y0"
+      "url": "https://youtube.com/shorts/IdeWUe-3lHU"
     },
     "NCJ6BBGyVSE": {
       "upload_status": "processed",
