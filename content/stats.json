@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-25T21:59:08+00:00",
+  "updated_at": "2026-12-25T22:47:03+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 147,
     "channel_views": 237041,
-    "video_count": 884
+    "video_count": 885
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/IdeWUe-3lHU"
+      "https://youtube.com/shorts/IYcOF4f_Eck"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/IdeWUe-3lHU"
+      "https://youtube.com/shorts/IYcOF4f_Eck"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/IdeWUe-3lHU"
+      "https://youtube.com/shorts/IYcOF4f_Eck"
     ]
   },
   "retention": {
@@ -93,8 +93,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 882,
-  "total_views": 238282,
+  "total_videos": 883,
+  "total_views": 238447,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -132,8 +132,8 @@
       "best_views": 331
     },
     "internet": {
-      "videos": 1,
-      "avg_views": 73,
+      "videos": 2,
+      "avg_views": 36,
       "best_views": 73
     },
     "games": {
@@ -144,7 +144,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 866,
+      "videos": 867,
       "avg_views": 267,
       "over_1500": 4
     },
@@ -156,7 +156,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 796,
+      "videos": 797,
       "avg_views": 251
     },
     "en-US-BrianNeural": {
@@ -4962,10 +4962,34 @@
       "hook": "The five oldest experiments still running. The famous pitch drop doesn't even make the list.",
       "published_at": "2026-12-25T04:00:06Z",
       "privacy": "public",
-      "views": 19,
+      "views": 22,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/BwYaH6Do4Jo"
+    },
+    "IYcOF4f_Eck": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "The 5 Most Visited Websites, Ranked (#1 Gets 87 Billion Visits a Month)",
+      "topic": "internet",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "The five most visited websites on Earth. Number five only launched at the end of 2022.",
+      "published_at": "2026-12-25T22:46:52Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/IYcOF4f_Eck"
     },
     "0vvzQ8VmQ1Y": {
       "upload_status": "processed",
@@ -13414,7 +13438,7 @@
       "hook": "On one Hawaiian island, a caterpillar hunts like a spider.",
       "published_at": "2026-12-01T08:10:37Z",
       "privacy": "public",
-      "views": 995,
+      "views": 994,
       "likes": 8,
       "comments": 1,
       "url": "https://youtube.com/shorts/XBi0_hqjlqA",
@@ -17610,7 +17634,7 @@
       "hook": "Only one person on Earth can give this woman blood.",
       "published_at": "2026-12-25T01:20:17Z",
       "privacy": "public",
-      "views": 58,
+      "views": 66,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/UZvEj8U9DqY"
@@ -21047,7 +21071,7 @@
       "published_at": "2026-12-11T07:00:34Z",
       "privacy": "public",
       "views": 339,
-      "likes": 1,
+      "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/1hYfECwwbuQ",
       "avg_view_seconds": 12.0,
@@ -21690,7 +21714,7 @@
       "hook": "A two-metre lizard lets termites babysit its eggs.",
       "published_at": "2026-12-20T17:00:35Z",
       "privacy": "public",
-      "views": 160,
+      "views": 162,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/7nL_aTWrk-Q",
@@ -22194,7 +22218,7 @@
       "hook": "A parasite hangs off this shark's eyeball. It still sees.",
       "published_at": "2026-12-21T02:50:05Z",
       "privacy": "public",
-      "views": 469,
+      "views": 468,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/jBzMUiVUKus",
@@ -22838,7 +22862,7 @@
       "hook": "Scientists expected the fastest lizards to survive. The opposite happened.",
       "published_at": "2026-12-22T08:10:13Z",
       "privacy": "public",
-      "views": 541,
+      "views": 539,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/zTgVHnT2nHQ",
@@ -23314,7 +23338,7 @@
       "hook": "This bat hunts where no bat should, and it barely drinks fresh water.",
       "published_at": "2026-12-23T19:00:05Z",
       "privacy": "public",
-      "views": 66,
+      "views": 68,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/0urllgIgQ3I",
@@ -23566,7 +23590,7 @@
       "hook": "Scientists checked over 5,000 bullfrog stomachs. Almost nothing was off the menu.",
       "published_at": "2026-12-24T00:30:04Z",
       "privacy": "public",
-      "views": 169,
+      "views": 170,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/AJ6j1zb6chE",
@@ -23762,7 +23786,7 @@
       "hook": "Scientists tested what Scottish foxes eat. The number two item was a shock.",
       "published_at": "2026-12-24T01:20:32Z",
       "privacy": "public",
-      "views": 417,
+      "views": 437,
       "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/EUuj1Vq3OYQ",
@@ -23898,7 +23922,7 @@
       "hook": "This fish has teeth on its forehead. They're not for eating.",
       "published_at": "2026-12-24T08:20:05Z",
       "privacy": "public",
-      "views": 509,
+      "views": 512,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/sJJ6l3nd1Zs"
@@ -23978,7 +24002,7 @@
       "hook": "This jaguar left his territory one day and never came back.",
       "published_at": "2026-12-24T18:10:13Z",
       "privacy": "public",
-      "views": 872,
+      "views": 871,
       "likes": 11,
       "comments": 1,
       "url": "https://youtube.com/shorts/HUsQeSXtZcE"
@@ -24286,7 +24310,7 @@
       "hook": "This eagle often kills prey it can't possibly fly away with.",
       "published_at": "2026-12-25T00:30:06Z",
       "privacy": "public",
-      "views": 65,
+      "views": 63,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/qdA5wY1NgT4"
@@ -24334,7 +24358,7 @@
       "hook": "Three miles down, scientists found spiders with glowing blue legs.",
       "published_at": "2026-12-25T03:30:19Z",
       "privacy": "public",
-      "views": 86,
+      "views": 87,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/GDCfiZwRVaY"
@@ -24358,7 +24382,7 @@
       "hook": "Lions hunt this antelope. Some of those lions don't survive it.",
       "published_at": "2026-12-25T08:10:29Z",
       "privacy": "public",
-      "views": 164,
+      "views": 236,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/PUYe5OXDVSc"
@@ -24438,7 +24462,7 @@
       "hook": "This caterpillar has never eaten a single leaf.",
       "published_at": "2026-12-25T08:40:36Z",
       "privacy": "public",
-      "views": 286,
+      "views": 320,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/M41sdmCmqdA"
@@ -24462,7 +24486,7 @@
       "hook": "Far out on the open ocean, an insect is walking on the waves.",
       "published_at": "2026-12-25T19:00:05Z",
       "privacy": "public",
-      "views": 1,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/gl1btHbx658"
@@ -24538,7 +24562,7 @@
       "hook": "When a bird pecks this caterpillar, the bird is the one that runs.",
       "published_at": "2026-12-25T19:30:10Z",
       "privacy": "public",
-      "views": 79,
+      "views": 103,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Blpwq06MjnE"
@@ -24672,14 +24696,14 @@
       "url": "https://youtube.com/shorts/YP4I39DY2Y0"
     },
     "IdeWUe-3lHU": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT29S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -24688,11 +24712,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Female blue sharks wear armour. It isn't for predators.",
-      "published_at": "2026-12-25T21:58:56Z",
-      "privacy": "private",
+      "published_at": "2026-12-25T22:30:01Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/IdeWUe-3lHU"
     },
     "NCJ6BBGyVSE": {
