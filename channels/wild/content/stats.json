@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-25T20:15:31+00:00",
+  "updated_at": "2026-12-25T23:31:38+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 44,
     "channel_views": 56761,
-    "video_count": 295
+    "video_count": 296
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/j-5aCeNxFcE"
+      "https://youtube.com/shorts/xrZCB1Sh9z8"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/j-5aCeNxFcE"
+      "https://youtube.com/shorts/xrZCB1Sh9z8"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/j-5aCeNxFcE"
+      "https://youtube.com/shorts/xrZCB1Sh9z8"
     ]
   },
   "retention": {
@@ -90,12 +90,12 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 296,
-  "total_views": 57893,
+  "total_videos": 297,
+  "total_views": 57915,
   "by_topic": {
     "earth": {
-      "videos": 29,
-      "avg_views": 182,
+      "videos": 30,
+      "avg_views": 176,
       "best_views": 1261
     },
     "space": {
@@ -116,7 +116,7 @@
     "body": {
       "videos": 74,
       "avg_views": 173,
-      "best_views": 1074
+      "best_views": 1078
     },
     "technology": {
       "videos": 35,
@@ -126,15 +126,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 296,
-      "avg_views": 196,
+      "videos": 297,
+      "avg_views": 195,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 295,
-      "avg_views": 193
+      "videos": 296,
+      "avg_views": 192
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -199,7 +199,7 @@
     {
       "title": "What If Police Forgot You in a Cell? In 1979 a Man Lasted 18 Days",
       "topic": "body",
-      "views": 1074,
+      "views": 1078,
       "hook": "What if the police locked you up and forgot? In 1979 a man lasted 18 days without water."
     }
   ],
@@ -2659,7 +2659,7 @@
       "hook": "What if one tick bite made you allergic to meat for years? In America, one already does.",
       "published_at": "2026-12-20T19:20:01Z",
       "privacy": "public",
-      "views": 51,
+      "views": 52,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/ItecI_fm8po",
@@ -2883,7 +2883,7 @@
       "hook": "What if part of a plane's wall blew off mid-flight? In 2024 it did. Two seats saved everyone.",
       "published_at": "2026-11-04T17:20:26Z",
       "privacy": "public",
-      "views": 161,
+      "views": 162,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/61k2NffqMAU",
@@ -3747,7 +3747,7 @@
       "hook": "What if a government switched off the whole internet? Egypt did it in 2011.",
       "published_at": "2026-12-24T18:30:03Z",
       "privacy": "public",
-      "views": 17,
+      "views": 20,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Vy5z43A9Vxk"
@@ -3879,7 +3879,7 @@
       "hook": "What if a radio play convinced America that Martians had landed? The 1938 headlines lied.",
       "published_at": "2026-12-24T21:30:30Z",
       "privacy": "public",
-      "views": 10,
+      "views": 13,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/o5dkSDinJbc"
@@ -3927,7 +3927,7 @@
       "hook": "What if the police locked you up and forgot? In 1979 a man lasted 18 days without water.",
       "published_at": "2026-12-25T10:00:07Z",
       "privacy": "public",
-      "views": 1074,
+      "views": 1078,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/p0HyxwOlIFA"
@@ -3951,8 +3951,8 @@
       "hook": "What if your town banned Wi-Fi and cell phones? One in America does, on purpose.",
       "published_at": "2026-12-25T18:30:31Z",
       "privacy": "public",
-      "views": 0,
-      "likes": 0,
+      "views": 3,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/UhB-9QvGxLc"
     },
@@ -3975,7 +3975,7 @@
       "hook": "What if fewer than 50 people on Earth shared your blood type? Doctors call it golden.",
       "published_at": "2026-12-25T19:50:23Z",
       "privacy": "public",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/fR8ABIKunw4"
@@ -4037,14 +4037,14 @@
       "subscribers_gained": 0
     },
     "j-5aCeNxFcE": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT46S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -4053,12 +4053,36 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if an airport was sinking into the sea? Japan's is, 38 feet so far.",
-      "published_at": "2026-12-25T20:15:25Z",
+      "published_at": "2026-12-25T21:00:35Z",
+      "privacy": "public",
+      "views": 2,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/j-5aCeNxFcE"
+    },
+    "xrZCB1Sh9z8": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If the Sahara Turned Green? It Was, Until About 5,000 Years Ago",
+      "topic": "earth",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if the Sahara turned green? It already was, and it's due to happen again.",
+      "published_at": "2026-12-25T23:31:33Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/j-5aCeNxFcE"
+      "url": "https://youtube.com/shorts/xrZCB1Sh9z8"
     },
     "LUDRGIKuf40": {
       "upload_status": "processed",
@@ -5675,7 +5699,7 @@
       "hook": "What if you never cleaned your belly button? You'd be growing a tiny rainforest.",
       "published_at": "2026-11-25T21:10:16Z",
       "privacy": "public",
-      "views": 986,
+      "views": 987,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/xMq0LUr2j1E",
@@ -5703,7 +5727,7 @@
       "hook": "What if you never stopped growing? Your own size would turn against you.",
       "published_at": "2026-11-25T23:10:38Z",
       "privacy": "public",
-      "views": 119,
+      "views": 120,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/eZLgnXtnC-M",
@@ -6795,7 +6819,7 @@
       "hook": "What if you ate a death cap mushroom? The scariest part is how good you'd feel.",
       "published_at": "2026-12-05T21:00:31Z",
       "privacy": "public",
-      "views": 231,
+      "views": 233,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/nzwX6f0htMw",
