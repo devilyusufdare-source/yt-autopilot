@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-24T23:30:52+00:00",
+  "updated_at": "2026-12-25T09:34:59+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 43,
-    "channel_views": 56647,
-    "video_count": 291
+    "channel_views": 56671,
+    "video_count": 292
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/hBUxeeCFuE0"
+      "https://youtube.com/shorts/p0HyxwOlIFA"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/hBUxeeCFuE0"
+      "https://youtube.com/shorts/p0HyxwOlIFA"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/hBUxeeCFuE0"
+      "https://youtube.com/shorts/p0HyxwOlIFA"
     ]
   },
   "retention": {
@@ -90,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 292,
-  "total_views": 56695,
+  "total_videos": 293,
+  "total_views": 56721,
   "by_topic": {
     "earth": {
       "videos": 29,
@@ -110,12 +110,12 @@
     },
     "animals": {
       "videos": 73,
-      "avg_views": 375,
+      "avg_views": 376,
       "best_views": 1505
     },
     "body": {
-      "videos": 72,
-      "avg_views": 162,
+      "videos": 73,
+      "avg_views": 160,
       "best_views": 986
     },
     "technology": {
@@ -126,14 +126,14 @@
   },
   "by_style": {
     "classic": {
-      "videos": 292,
+      "videos": 293,
       "avg_views": 194,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 291,
+      "videos": 292,
       "avg_views": 191
     },
     "en-US-EricNeural": {
@@ -1371,7 +1371,7 @@
       "hook": "What if an asteroid hit the Moon in 2032? The Moon would be fine. Your satellites wouldn't.",
       "published_at": "2026-11-04T14:10:11Z",
       "privacy": "public",
-      "views": 84,
+      "views": 85,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/uEVMR_vc2XI",
@@ -3727,7 +3727,7 @@
       "hook": "What if a government switched off the whole internet? Egypt did it in 2011.",
       "published_at": "2026-12-24T18:30:03Z",
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Vy5z43A9Vxk"
@@ -3835,7 +3835,7 @@
       "hook": "What if you removed a dead whale with half a ton of dynamite? Oregon tried.",
       "published_at": "2026-12-24T21:00:15Z",
       "privacy": "public",
-      "views": 29,
+      "views": 35,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/dDYzbxNy2J4"
@@ -3859,20 +3859,20 @@
       "hook": "What if a radio play convinced America that Martians had landed? The 1938 headlines lied.",
       "published_at": "2026-12-24T21:30:30Z",
       "privacy": "public",
-      "views": 0,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/o5dkSDinJbc"
     },
     "hBUxeeCFuE0": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT47S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -3881,12 +3881,36 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if freezing rain fell for five days straight? In 1998 it brought down a power grid.",
-      "published_at": "2026-12-24T23:30:47Z",
+      "published_at": "2026-12-25T00:00:32Z",
+      "privacy": "public",
+      "views": 3,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/hBUxeeCFuE0"
+    },
+    "p0HyxwOlIFA": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If Police Forgot You in a Cell? In 1979 a Man Lasted 18 Days",
+      "topic": "body",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if the police locked you up and forgot? In 1979 a man lasted 18 days without water.",
+      "published_at": "2026-12-25T09:34:55Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/hBUxeeCFuE0"
+      "url": "https://youtube.com/shorts/p0HyxwOlIFA"
     },
     "e6vKmTa6B1U": {
       "upload_status": "processed",
@@ -5756,7 +5780,7 @@
       "published_at": "2026-11-26T23:50:09Z",
       "privacy": "public",
       "views": 670,
-      "likes": 16,
+      "likes": 15,
       "comments": 1,
       "url": "https://youtube.com/shorts/QYdHwik4kG0",
       "avg_view_seconds": 16.0,
@@ -7211,7 +7235,7 @@
       "hook": "What if a great white shark bit you? It might not even want you.",
       "published_at": "2026-12-08T23:10:29Z",
       "privacy": "public",
-      "views": 807,
+      "views": 808,
       "likes": 8,
       "comments": 1,
       "url": "https://youtube.com/shorts/JQsV6ol2g_Q",
@@ -7351,7 +7375,7 @@
       "hook": "What if a wild boar charged you? Every year it kills more people than sharks do.",
       "published_at": "2026-12-12T10:40:17Z",
       "privacy": "public",
-      "views": 290,
+      "views": 291,
       "likes": 3,
       "comments": 2,
       "url": "https://youtube.com/shorts/yffbdE3cIAI",
@@ -7771,7 +7795,7 @@
       "hook": "What if a giant centipede bit you? Technically, it wouldn't use its mouth.",
       "published_at": "2026-12-14T09:10:12Z",
       "privacy": "public",
-      "views": 678,
+      "views": 679,
       "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/Xs9GwChTmf4",
@@ -7883,7 +7907,7 @@
       "hook": "What if a brown recluse bit you? You probably wouldn't notice.",
       "published_at": "2026-12-11T10:10:04Z",
       "privacy": "public",
-      "views": 157,
+      "views": 158,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/BDC6odmrgTU",
@@ -8051,7 +8075,7 @@
       "hook": "What if a giant panda attacked you? The cuddly look is very misleading.",
       "published_at": "2026-12-16T09:30:38Z",
       "privacy": "public",
-      "views": 296,
+      "views": 297,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/4PjAiJa3I_g",
@@ -8107,7 +8131,7 @@
       "hook": "What if a beaver bit you? It sounds cute, until you see the teeth.",
       "published_at": "2026-12-16T12:50:08Z",
       "privacy": "public",
-      "views": 23,
+      "views": 24,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/taagmnr9q9U",
@@ -8135,7 +8159,7 @@
       "hook": "What if a bull charged you? Taking off your red shirt won't help.",
       "published_at": "2026-12-16T15:00:35Z",
       "privacy": "public",
-      "views": 144,
+      "views": 147,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/T06vga85EFU",
@@ -8219,7 +8243,7 @@
       "hook": "What if a giraffe kicked you? The same kick can kill a lion.",
       "published_at": "2026-12-17T17:50:18Z",
       "privacy": "public",
-      "views": 109,
+      "views": 110,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/YF1xbtCyTLA",
@@ -8331,7 +8355,7 @@
       "hook": "What if you ate a whole bag of sugar-free gummy bears? The missing sugar isn't the problem.",
       "published_at": "2026-12-18T17:30:39Z",
       "privacy": "public",
-      "views": 344,
+      "views": 345,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/saFaregNf2c",
