@@ -1,38 +1,38 @@
 {
-  "updated_at": "2026-12-25T19:26:04+00:00",
+  "updated_at": "2026-12-25T20:15:31+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 44,
     "channel_views": 56761,
-    "video_count": 294
+    "video_count": 295
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/fR8ABIKunw4"
+      "https://youtube.com/shorts/j-5aCeNxFcE"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/fR8ABIKunw4"
+      "https://youtube.com/shorts/j-5aCeNxFcE"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/fR8ABIKunw4"
+      "https://youtube.com/shorts/j-5aCeNxFcE"
     ]
   },
   "retention": {
-    "videos_with_data": 271,
-    "avg_view_percent": 53.7,
+    "videos_with_data": 275,
+    "avg_view_percent": 53.3,
     "by_topic": {
-      "earth": 57.0,
+      "earth": 57.2,
       "space": 55.6,
-      "society": 46.4,
-      "animals": 53.7,
-      "body": 49.1,
-      "technology": 63.8
+      "society": 46.5,
+      "animals": 53.0,
+      "body": 48.4,
+      "technology": 62.5
     },
     "best": [
       {
@@ -47,7 +47,7 @@
       },
       {
         "title": "What If Every Dog on Earth Vanished?",
-        "avg_view_percent": 179.4,
+        "avg_view_percent": 174.1,
         "views": 48
       },
       {
@@ -68,14 +68,14 @@
         "views": 6
       },
       {
+        "title": "What If a Whole Province Had No Rats? Alberta Has Kept Them Out Since 1950",
+        "avg_view_percent": 10.2,
+        "views": 1
+      },
+      {
         "title": "What If a Particle Beam Went Through Your Head? In 1978 One Did",
         "avg_view_percent": 10.3,
         "views": 5
-      },
-      {
-        "title": "What If Nobody Had Another Baby? Civilization Fails Before the Last Human",
-        "avg_view_percent": 10.6,
-        "views": 37
       },
       {
         "title": "What If One Spade Could Switch Off a Country's Internet? In 2011 It Did",
@@ -83,15 +83,15 @@
         "views": 2
       },
       {
-        "title": "What If You Swam in a Pool on the Moon? You Could Leap Like a Dolphin",
-        "avg_view_percent": 13.7,
-        "views": 7
+        "title": "What If Nobody Had Another Baby? Civilization Fails Before the Last Human",
+        "avg_view_percent": 12.3,
+        "views": 37
       }
     ]
   },
   "retention_note": null,
-  "total_videos": 295,
-  "total_views": 57882,
+  "total_videos": 296,
+  "total_views": 57893,
   "by_topic": {
     "earth": {
       "videos": 29,
@@ -116,24 +116,24 @@
     "body": {
       "videos": 74,
       "avg_views": 173,
-      "best_views": 1073
+      "best_views": 1074
     },
     "technology": {
-      "videos": 34,
-      "avg_views": 82,
+      "videos": 35,
+      "avg_views": 80,
       "best_views": 1052
     }
   },
   "by_style": {
     "classic": {
-      "videos": 295,
+      "videos": 296,
       "avg_views": 196,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 294,
+      "videos": 295,
       "avg_views": 193
     },
     "en-US-EricNeural": {
@@ -199,7 +199,7 @@
     {
       "title": "What If Police Forgot You in a Cell? In 1979 a Man Lasted 18 Days",
       "topic": "body",
-      "views": 1073,
+      "views": 1074,
       "hook": "What if the police locked you up and forgot? In 1979 a man lasted 18 days without water."
     }
   ],
@@ -1012,7 +1012,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/ZUqekDSPv74",
       "avg_view_seconds": 29.0,
-      "avg_view_percent": 78.9,
+      "avg_view_percent": 79.0,
       "shares": 0,
       "subscribers_gained": 2
     },
@@ -2188,7 +2188,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/h8DGqyZZFTU",
       "avg_view_seconds": 25.0,
-      "avg_view_percent": 56.0,
+      "avg_view_percent": 55.4,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -2607,8 +2607,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/tpzcoJYxjxk",
-      "avg_view_seconds": 4.0,
-      "avg_view_percent": 10.6,
+      "avg_view_seconds": 5.0,
+      "avg_view_percent": 12.3,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -2831,8 +2831,8 @@
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/wbGDnZinZrA",
-      "avg_view_seconds": 29.0,
-      "avg_view_percent": 69.6,
+      "avg_view_seconds": 26.0,
+      "avg_view_percent": 63.0,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -3419,8 +3419,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/NWpOESM08uY",
-      "avg_view_seconds": 0.0,
-      "avg_view_percent": 0.0,
+      "avg_view_seconds": 4.0,
+      "avg_view_percent": 10.2,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -3447,8 +3447,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/zTxCyEDn1GM",
-      "avg_view_seconds": 0.0,
-      "avg_view_percent": 0.0,
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 23.1,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -3475,8 +3475,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/xbQVuVe_sS4",
-      "avg_view_seconds": 9.0,
-      "avg_view_percent": 21.1,
+      "avg_view_seconds": 18.0,
+      "avg_view_percent": 40.0,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -3530,7 +3530,11 @@
       "views": 1,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/IxGus8Wt2UY"
+      "url": "https://youtube.com/shorts/IxGus8Wt2UY",
+      "avg_view_seconds": 0.0,
+      "avg_view_percent": 0.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "rRSPSjDMwnU": {
       "upload_status": "processed",
@@ -3551,10 +3555,14 @@
       "hook": "What if you had no clock, no sun, no phone for 40 days? Your days would stretch.",
       "published_at": "2026-12-23T18:50:12Z",
       "privacy": "public",
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/rRSPSjDMwnU"
+      "url": "https://youtube.com/shorts/rRSPSjDMwnU",
+      "avg_view_seconds": 5.0,
+      "avg_view_percent": 14.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "mcXQxon8LQ8": {
       "upload_status": "processed",
@@ -3578,7 +3586,11 @@
       "views": 1,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/mcXQxon8LQ8"
+      "url": "https://youtube.com/shorts/mcXQxon8LQ8",
+      "avg_view_seconds": 0.0,
+      "avg_view_percent": 0.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "OYJ5qgT4fxE": {
       "upload_status": "processed",
@@ -3602,7 +3614,11 @@
       "views": 0,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/OYJ5qgT4fxE"
+      "url": "https://youtube.com/shorts/OYJ5qgT4fxE",
+      "avg_view_seconds": 0.0,
+      "avg_view_percent": 0.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "ShUXEqiH32o": {
       "upload_status": "processed",
@@ -3682,7 +3698,11 @@
       "views": 4,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/CqRjFuhph28"
+      "url": "https://youtube.com/shorts/CqRjFuhph28",
+      "avg_view_seconds": 29.0,
+      "avg_view_percent": 63.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "-hCveekMjRg": {
       "upload_status": "processed",
@@ -3703,7 +3723,7 @@
       "hook": "What if normal body temperature wasn't 37 degrees any more? Yours probably isn't.",
       "published_at": "2026-12-24T10:00:31Z",
       "privacy": "public",
-      "views": 18,
+      "views": 19,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/-hCveekMjRg"
@@ -3727,7 +3747,7 @@
       "hook": "What if a government switched off the whole internet? Egypt did it in 2011.",
       "published_at": "2026-12-24T18:30:03Z",
       "privacy": "public",
-      "views": 15,
+      "views": 17,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Vy5z43A9Vxk"
@@ -3907,7 +3927,7 @@
       "hook": "What if the police locked you up and forgot? In 1979 a man lasted 18 days without water.",
       "published_at": "2026-12-25T10:00:07Z",
       "privacy": "public",
-      "views": 1073,
+      "views": 1074,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/p0HyxwOlIFA"
@@ -3937,14 +3957,14 @@
       "url": "https://youtube.com/shorts/UhB-9QvGxLc"
     },
     "fR8ABIKunw4": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT39S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -3953,11 +3973,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if fewer than 50 people on Earth shared your blood type? Doctors call it golden.",
-      "published_at": "2026-12-25T19:25:58Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-25T19:50:23Z",
+      "privacy": "public",
+      "views": 1,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/fR8ABIKunw4"
     },
     "e6vKmTa6B1U": {
@@ -4015,6 +4035,30 @@
       "avg_view_percent": 53.7,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "j-5aCeNxFcE": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If an Airport Sank Into the Sea? Japan's Is, 38 Feet So Far",
+      "topic": "technology",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if an airport was sinking into the sea? Japan's is, 38 feet so far.",
+      "published_at": "2026-12-25T20:15:25Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/j-5aCeNxFcE"
     },
     "LUDRGIKuf40": {
       "upload_status": "processed",
@@ -5183,7 +5227,7 @@
       "hook": "What if a disease could be wiped out with no vaccine and no drug? One nearly was.",
       "published_at": "2026-11-23T08:40:05Z",
       "privacy": "public",
-      "views": 42,
+      "views": 43,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/0ENjWrNbpz4",
@@ -5859,8 +5903,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Iq7-jW3DjlY",
-      "avg_view_seconds": 66.0,
-      "avg_view_percent": 179.4,
+      "avg_view_seconds": 64.0,
+      "avg_view_percent": 174.1,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -6643,8 +6687,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/0ojpghLzrjM",
-      "avg_view_seconds": 14.0,
-      "avg_view_percent": 40.8,
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 30.3,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -7595,8 +7639,8 @@
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/YZa2RY2v5AU",
-      "avg_view_seconds": 17.0,
-      "avg_view_percent": 48.7,
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 42.6,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -7959,8 +8003,8 @@
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/BDC6odmrgTU",
-      "avg_view_seconds": 21.0,
-      "avg_view_percent": 62.3,
+      "avg_view_seconds": 22.0,
+      "avg_view_percent": 62.9,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -8127,8 +8171,8 @@
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/4PjAiJa3I_g",
-      "avg_view_seconds": 38.0,
-      "avg_view_percent": 123.8,
+      "avg_view_seconds": 37.0,
+      "avg_view_percent": 122.6,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -8155,8 +8199,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/uPVLx0IV3Ps",
-      "avg_view_seconds": 21.0,
-      "avg_view_percent": 62.0,
+      "avg_view_seconds": 22.0,
+      "avg_view_percent": 63.8,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -8211,8 +8255,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/T06vga85EFU",
-      "avg_view_seconds": 18.0,
-      "avg_view_percent": 51.3,
+      "avg_view_seconds": 17.0,
+      "avg_view_percent": 49.6,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -8323,8 +8367,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/TmmO573QYhE",
-      "avg_view_seconds": 17.0,
-      "avg_view_percent": 47.0,
+      "avg_view_seconds": 16.0,
+      "avg_view_percent": 44.9,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -8351,8 +8395,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/vaVc2sUQ3ps",
-      "avg_view_seconds": 17.0,
-      "avg_view_percent": 46.1,
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 41.8,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -8403,12 +8447,12 @@
       "hook": "What if you ate a whole bag of sugar-free gummy bears? The missing sugar isn't the problem.",
       "published_at": "2026-12-18T17:30:39Z",
       "privacy": "public",
-      "views": 346,
+      "views": 350,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/saFaregNf2c",
       "avg_view_seconds": 25.0,
-      "avg_view_percent": 69.7,
+      "avg_view_percent": 69.5,
       "shares": 0,
       "subscribers_gained": 0
     }
