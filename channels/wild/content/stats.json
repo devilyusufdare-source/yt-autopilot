@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-25T18:00:32+00:00",
+  "updated_at": "2026-12-25T19:26:04+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 44,
     "channel_views": 56761,
-    "video_count": 293
+    "video_count": 294
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/UhB-9QvGxLc"
+      "https://youtube.com/shorts/fR8ABIKunw4"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/UhB-9QvGxLc"
+      "https://youtube.com/shorts/fR8ABIKunw4"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/UhB-9QvGxLc"
+      "https://youtube.com/shorts/fR8ABIKunw4"
     ]
   },
   "retention": {
@@ -90,13 +90,13 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 294,
-  "total_views": 57872,
+  "total_videos": 295,
+  "total_views": 57882,
   "by_topic": {
     "earth": {
       "videos": 29,
       "avg_views": 182,
-      "best_views": 1260
+      "best_views": 1261
     },
     "space": {
       "videos": 58,
@@ -114,8 +114,8 @@
       "best_views": 1505
     },
     "body": {
-      "videos": 73,
-      "avg_views": 175,
+      "videos": 74,
+      "avg_views": 173,
       "best_views": 1073
     },
     "technology": {
@@ -126,15 +126,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 294,
-      "avg_views": 197,
+      "videos": 295,
+      "avg_views": 196,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 293,
-      "avg_views": 194
+      "videos": 294,
+      "avg_views": 193
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -169,7 +169,7 @@
     {
       "title": "What If the Siberian Traps Erupted Again?",
       "topic": "earth",
-      "views": 1260,
+      "views": 1261,
       "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano."
     },
     {
@@ -1007,7 +1007,7 @@
       "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano.",
       "published_at": "2026-10-30T02:40:39Z",
       "privacy": "public",
-      "views": 1260,
+      "views": 1261,
       "likes": 18,
       "comments": 1,
       "url": "https://youtube.com/shorts/ZUqekDSPv74",
@@ -2183,7 +2183,7 @@
       "hook": "What if a loaded freight train ran away with nobody aboard? In 2001, one did. Carrying poison.",
       "published_at": "2026-11-06T21:20:30Z",
       "privacy": "public",
-      "views": 230,
+      "views": 231,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/h8DGqyZZFTU",
@@ -2743,7 +2743,7 @@
       "hook": "What if killer bees escaped a lab? In 1957, 26 colonies did. They never stopped.",
       "published_at": "2026-11-08T14:50:08Z",
       "privacy": "public",
-      "views": 248,
+      "views": 249,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/6HSGoaRjPLU",
@@ -3703,7 +3703,7 @@
       "hook": "What if normal body temperature wasn't 37 degrees any more? Yours probably isn't.",
       "published_at": "2026-12-24T10:00:31Z",
       "privacy": "public",
-      "views": 15,
+      "views": 18,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/-hCveekMjRg"
@@ -3727,7 +3727,7 @@
       "hook": "What if a government switched off the whole internet? Egypt did it in 2011.",
       "published_at": "2026-12-24T18:30:03Z",
       "privacy": "public",
-      "views": 13,
+      "views": 15,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Vy5z43A9Vxk"
@@ -3859,7 +3859,7 @@
       "hook": "What if a radio play convinced America that Martians had landed? The 1938 headlines lied.",
       "published_at": "2026-12-24T21:30:30Z",
       "privacy": "public",
-      "views": 11,
+      "views": 10,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/o5dkSDinJbc"
@@ -3883,7 +3883,7 @@
       "hook": "What if freezing rain fell for five days straight? In 1998 it brought down a power grid.",
       "published_at": "2026-12-25T00:00:32Z",
       "privacy": "public",
-      "views": 22,
+      "views": 25,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/hBUxeeCFuE0"
@@ -3913,14 +3913,14 @@
       "url": "https://youtube.com/shorts/p0HyxwOlIFA"
     },
     "UhB-9QvGxLc": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT46S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -3929,12 +3929,36 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if your town banned Wi-Fi and cell phones? One in America does, on purpose.",
-      "published_at": "2026-12-25T18:00:26Z",
+      "published_at": "2026-12-25T18:30:31Z",
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/UhB-9QvGxLc"
+    },
+    "fR8ABIKunw4": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If Fewer Than 50 People on Earth Shared Your Blood Type?",
+      "topic": "body",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if fewer than 50 people on Earth shared your blood type? Doctors call it golden.",
+      "published_at": "2026-12-25T19:25:58Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/UhB-9QvGxLc"
+      "url": "https://youtube.com/shorts/fR8ABIKunw4"
     },
     "e6vKmTa6B1U": {
       "upload_status": "processed",
