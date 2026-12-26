@@ -1,28 +1,27 @@
 {
-  "updated_at": "2026-12-26T20:55:05+00:00",
+  "updated_at": "2026-12-26T21:44:27+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 149,
     "channel_views": 239819,
-    "video_count": 896
+    "video_count": 899
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/OVHMx52Oqk0",
-      "https://youtube.com/shorts/Pe5GtHqVbAI",
-      "https://youtube.com/shorts/ZX7b7aKei_M"
+      "https://youtube.com/shorts/T6ydjrskq4E",
+      "https://youtube.com/shorts/I3G_tYPgUUQ"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/ZX7b7aKei_M"
+      "https://youtube.com/shorts/I3G_tYPgUUQ"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/ZX7b7aKei_M"
+      "https://youtube.com/shorts/I3G_tYPgUUQ"
     ]
   },
   "retention": {
@@ -95,8 +94,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 896,
-  "total_views": 241031,
+  "total_videos": 898,
+  "total_views": 241065,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -109,8 +108,8 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 715,
-      "avg_views": 293,
+      "videos": 717,
+      "avg_views": 292,
       "best_views": 1765
     },
     "human body": {
@@ -146,7 +145,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 880,
+      "videos": 882,
       "avg_views": 266,
       "over_1500": 4
     },
@@ -158,7 +157,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 810,
+      "videos": 812,
       "avg_views": 250
     },
     "en-US-BrianNeural": {
@@ -5242,11 +5241,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "The five oldest spacecraft still working. Number one launched in 1977, and it still answers.",
-      "published_at": "2026-12-26T19:46:58Z",
-      "privacy": "private",
+      "published_at": "2026-12-26T21:00:36Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/OVHMx52Oqk0"
     },
     "3IPJWe-ZH7s": {
@@ -8152,7 +8151,7 @@
       "hook": "A caterpillar fires its own poop five feet through the air. It has a good reason.",
       "published_at": "2026-11-19T00:00:22Z",
       "privacy": "public",
-      "views": 994,
+      "views": 993,
       "likes": 8,
       "comments": 1,
       "url": "https://youtube.com/shorts/qvqXjZ5X8GI",
@@ -12184,7 +12183,7 @@
       "hook": "This spider's best escape is to stop running and turn into a wheel.",
       "published_at": "2026-11-29T04:30:09Z",
       "privacy": "public",
-      "views": 1027,
+      "views": 1028,
       "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/LWoLu-iwcPw",
@@ -22956,7 +22955,7 @@
       "hook": "A record burp hit 112 decibels. It doesn't even make the top four.",
       "published_at": "2026-12-17T17:40:26Z",
       "privacy": "public",
-      "views": 145,
+      "views": 146,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/HpfpNpMTk-E",
@@ -24497,7 +24496,7 @@
       "published_at": "2026-12-25T08:10:29Z",
       "privacy": "public",
       "views": 573,
-      "likes": 3,
+      "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/PUYe5OXDVSc"
     },
@@ -24756,7 +24755,7 @@
       "hook": "These goats fall over when they're scared. They never actually faint.",
       "published_at": "2026-12-25T21:00:38Z",
       "privacy": "public",
-      "views": 10,
+      "views": 12,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/wmexnH_4s0U"
@@ -24984,7 +24983,7 @@
       "hook": "This animal was discovered in 1992. No scientist has ever seen one in the wild.",
       "published_at": "2026-12-26T03:30:25Z",
       "privacy": "public",
-      "views": 131,
+      "views": 147,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/KiQbhSqzXrE"
@@ -25032,8 +25031,8 @@
       "hook": "For three weeks, these birds almost stop sleeping. On purpose.",
       "published_at": "2026-12-26T07:50:13Z",
       "privacy": "public",
-      "views": 203,
-      "likes": 1,
+      "views": 218,
+      "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/TrwWDg81G-E"
     },
@@ -25057,7 +25056,7 @@
       "published_at": "2026-12-26T08:20:01Z",
       "privacy": "public",
       "views": 14,
-      "likes": 0,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/oe3LZqgyKGA"
     },
@@ -25206,22 +25205,22 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "This turtle's mouth and throat are lined with spikes.",
-      "published_at": "2026-12-26T20:52:04Z",
-      "privacy": "private",
+      "published_at": "2026-12-26T21:20:34Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/Pe5GtHqVbAI"
     },
     "ZX7b7aKei_M": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT27S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -25230,12 +25229,60 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Near cities, this sea snake loses its stripes.",
-      "published_at": "2026-12-26T20:54:53Z",
-      "privacy": "private",
+      "published_at": "2026-12-26T21:40:04Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
       "comments": 0,
       "url": "https://youtube.com/shorts/ZX7b7aKei_M"
+    },
+    "T6ydjrskq4E": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT25S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "This Shark Spins Out of the Sea, Up to 20 Feet in the Air",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This shark launches itself out of the sea, spinning.",
+      "published_at": "2026-12-26T21:42:06Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/T6ydjrskq4E"
+    },
+    "I3G_tYPgUUQ": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "This Bug Taps Spiders on the Back Before It Kills Them",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This bug taps a spider gently before killing it.",
+      "published_at": "2026-12-26T21:44:16Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/I3G_tYPgUUQ"
     }
   }
 }
