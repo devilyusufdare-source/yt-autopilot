@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-27T18:35:19+00:00",
+  "updated_at": "2026-12-27T19:16:40+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 44,
     "channel_views": 58119,
-    "video_count": 304
+    "video_count": 305
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/ZLFddLoqhu4"
+      "https://youtube.com/shorts/xJ-vMdeA0x8"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/ZLFddLoqhu4"
+      "https://youtube.com/shorts/xJ-vMdeA0x8"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/ZLFddLoqhu4"
+      "https://youtube.com/shorts/xJ-vMdeA0x8"
     ]
   },
   "retention": {
@@ -90,7 +90,7 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 305,
+  "total_videos": 306,
   "total_views": 58167,
   "by_topic": {
     "earth": {
@@ -119,22 +119,22 @@
       "best_views": 1086
     },
     "technology": {
-      "videos": 36,
-      "avg_views": 79,
+      "videos": 37,
+      "avg_views": 76,
       "best_views": 1052
     }
   },
   "by_style": {
     "classic": {
-      "videos": 305,
-      "avg_views": 191,
+      "videos": 306,
+      "avg_views": 190,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 304,
-      "avg_views": 188
+      "videos": 305,
+      "avg_views": 187
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -4437,7 +4437,7 @@
       "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 1,
+      "comments": 0,
       "url": "https://youtube.com/shorts/JXUzBbb3LIY"
     },
     "6MwRUYxhTM8": {
@@ -4469,14 +4469,14 @@
       "subscribers_gained": 0
     },
     "ZLFddLoqhu4": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT44S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -4485,12 +4485,36 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if every bank in your country shut for six months? In 1970, Ireland's did.",
-      "published_at": "2026-12-27T18:35:13Z",
+      "published_at": "2026-12-27T19:00:15Z",
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/ZLFddLoqhu4"
+    },
+    "xJ-vMdeA0x8": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If We Put 480 Million Needles in Orbit? In 1963 America Did",
+      "topic": "technology",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if we wrapped Earth in a ring of copper needles? In 1963, America did.",
+      "published_at": "2026-12-27T19:16:34Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/ZLFddLoqhu4"
+      "url": "https://youtube.com/shorts/xJ-vMdeA0x8"
     },
     "asNdmpC5F_U": {
       "upload_status": "processed",
