@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-27T18:19:39+00:00",
+  "updated_at": "2026-12-27T18:53:15+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 149,
     "channel_views": 241943,
-    "video_count": 908
+    "video_count": 909
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/YsPcCOMndoA",
       "https://youtube.com/shorts/nfV_6FRX80A",
-      "https://youtube.com/shorts/Xyp5Cg_No8A"
+      "https://youtube.com/shorts/Xyp5Cg_No8A",
+      "https://youtube.com/shorts/-W2j_S-XyH0"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/Xyp5Cg_No8A"
+      "https://youtube.com/shorts/-W2j_S-XyH0"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/Xyp5Cg_No8A"
+      "https://youtube.com/shorts/-W2j_S-XyH0"
     ]
   },
   "retention": {
@@ -95,8 +95,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 908,
-  "total_views": 243500,
+  "total_videos": 909,
+  "total_views": 243509,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -109,8 +109,8 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 725,
-      "avg_views": 292,
+      "videos": 726,
+      "avg_views": 291,
       "best_views": 1766
     },
     "human body": {
@@ -146,7 +146,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 892,
+      "videos": 893,
       "avg_views": 265,
       "over_1500": 4
     },
@@ -158,8 +158,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 822,
-      "avg_views": 250
+      "videos": 823,
+      "avg_views": 249
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -2052,7 +2052,7 @@
       "hook": "This snake dies every time you scare it. Then it gets up.",
       "published_at": "2026-12-27T08:20:10Z",
       "privacy": "public",
-      "views": 277,
+      "views": 303,
       "likes": 9,
       "comments": 1,
       "url": "https://youtube.com/shorts/B1l2xfI7LFQ"
@@ -2158,11 +2158,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "This crab's legs reach twelve feet. Its body is pizza-sized.",
-      "published_at": "2026-12-27T17:30:33Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-27T18:30:32Z",
+      "privacy": "public",
+      "views": 3,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/YsPcCOMndoA"
     },
     "84sWYFT2Ivg": {
@@ -2890,14 +2890,14 @@
       "subscribers_gained": 0
     },
     "Xyp5Cg_No8A": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT29S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -3668,6 +3668,30 @@
       "avg_view_percent": 71.9,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "-W2j_S-XyH0": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "A Turtle Can Go Five Months Without a Breath Under the Ice",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This turtle can go five months without taking a breath.",
+      "published_at": "2026-12-27T18:53:02Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/-W2j_S-XyH0"
     },
     "Wd54rwPedR4": {
       "upload_status": "processed",
@@ -6868,7 +6892,7 @@
       "hook": "A male bee tries to mate with this lump.",
       "published_at": "2026-11-08T16:50:16Z",
       "privacy": "public",
-      "views": 775,
+      "views": 776,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/L9krOxCwGWg",
@@ -24020,7 +24044,7 @@
       "hook": "Scientists tested what Scottish foxes eat. The number two item was a shock.",
       "published_at": "2026-12-24T01:20:32Z",
       "privacy": "public",
-      "views": 471,
+      "views": 469,
       "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/EUuj1Vq3OYQ",
@@ -24664,7 +24688,7 @@
       "hook": "Lions hunt this antelope. Some of those lions don't survive it.",
       "published_at": "2026-12-25T08:10:29Z",
       "privacy": "public",
-      "views": 679,
+      "views": 677,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/PUYe5OXDVSc"
@@ -24744,7 +24768,7 @@
       "hook": "This caterpillar has never eaten a single leaf.",
       "published_at": "2026-12-25T08:40:36Z",
       "privacy": "public",
-      "views": 504,
+      "views": 500,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/M41sdmCmqdA"
@@ -24768,7 +24792,7 @@
       "hook": "Far out on the open ocean, an insect is walking on the waves.",
       "published_at": "2026-12-25T19:00:05Z",
       "privacy": "public",
-      "views": 163,
+      "views": 161,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/gl1btHbx658"
@@ -24844,7 +24868,7 @@
       "hook": "When a bird pecks this caterpillar, the bird is the one that runs.",
       "published_at": "2026-12-25T19:30:10Z",
       "privacy": "public",
-      "views": 453,
+      "views": 456,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/Blpwq06MjnE"
@@ -24996,7 +25020,7 @@
       "hook": "Female blue sharks wear armour. It isn't for predators.",
       "published_at": "2026-12-25T22:30:01Z",
       "privacy": "public",
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/IdeWUe-3lHU"
@@ -25152,7 +25176,7 @@
       "hook": "This animal was discovered in 1992. No scientist has ever seen one in the wild.",
       "published_at": "2026-12-26T03:30:25Z",
       "privacy": "public",
-      "views": 173,
+      "views": 169,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/KiQbhSqzXrE"
@@ -25200,7 +25224,7 @@
       "hook": "For three weeks, these birds almost stop sleeping. On purpose.",
       "published_at": "2026-12-26T07:50:13Z",
       "privacy": "public",
-      "views": 358,
+      "views": 354,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/TrwWDg81G-E"
@@ -25248,7 +25272,7 @@
       "hook": "These parents throw out their own eggs, and keep a stranger's.",
       "published_at": "2026-12-26T18:00:22Z",
       "privacy": "public",
-      "views": 164,
+      "views": 156,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/59k_mXR0Fr8"
@@ -25376,7 +25400,7 @@
       "hook": "This turtle's mouth and throat are lined with spikes.",
       "published_at": "2026-12-26T21:20:34Z",
       "privacy": "public",
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Pe5GtHqVbAI"
