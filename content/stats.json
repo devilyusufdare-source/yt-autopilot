@@ -1,27 +1,28 @@
 {
-  "updated_at": "2026-12-27T17:30:49+00:00",
+  "updated_at": "2026-12-27T18:19:39+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 149,
     "channel_views": 241943,
-    "video_count": 907
+    "video_count": 908
   },
   "diagnosis": {
     "not_public": [
       "https://youtube.com/shorts/YsPcCOMndoA",
-      "https://youtube.com/shorts/9Aa7VSww9uQ"
+      "https://youtube.com/shorts/nfV_6FRX80A",
+      "https://youtube.com/shorts/Xyp5Cg_No8A"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/YsPcCOMndoA"
+      "https://youtube.com/shorts/Xyp5Cg_No8A"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/YsPcCOMndoA"
+      "https://youtube.com/shorts/Xyp5Cg_No8A"
     ]
   },
   "retention": {
@@ -94,8 +95,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 906,
-  "total_views": 243341,
+  "total_videos": 908,
+  "total_views": 243500,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -108,7 +109,7 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 723,
+      "videos": 725,
       "avg_views": 292,
       "best_views": 1766
     },
@@ -124,7 +125,7 @@
     },
     "space": {
       "videos": 53,
-      "avg_views": 221,
+      "avg_views": 222,
       "best_views": 1513
     },
     "technology": {
@@ -134,8 +135,8 @@
     },
     "internet": {
       "videos": 2,
-      "avg_views": 50,
-      "best_views": 76
+      "avg_views": 51,
+      "best_views": 77
     },
     "games": {
       "videos": 1,
@@ -145,8 +146,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 890,
-      "avg_views": 266,
+      "videos": 892,
+      "avg_views": 265,
       "over_1500": 4
     },
     "punch": {
@@ -157,7 +158,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 820,
+      "videos": 822,
       "avg_views": 250
     },
     "en-US-BrianNeural": {
@@ -2051,7 +2052,7 @@
       "hook": "This snake dies every time you scare it. Then it gets up.",
       "published_at": "2026-12-27T08:20:10Z",
       "privacy": "public",
-      "views": 279,
+      "views": 277,
       "likes": 9,
       "comments": 1,
       "url": "https://youtube.com/shorts/B1l2xfI7LFQ"
@@ -2141,14 +2142,14 @@
       "subscribers_gained": 0
     },
     "YsPcCOMndoA": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT38S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -2528,6 +2529,30 @@
       "shares": 0,
       "subscribers_gained": 0
     },
+    "nfV_6FRX80A": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT36S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "This Shrimp Walks Into a Moray Eel's Mouth and Walks Out Again",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This shrimp climbs into a predator's mouth. And climbs back out.",
+      "published_at": "2026-12-27T18:17:11Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/nfV_6FRX80A"
+    },
     "uGfj97UnMNs": {
       "upload_status": "processed",
       "rejection_reason": null,
@@ -2863,6 +2888,30 @@
       "avg_view_percent": 35.7,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "Xyp5Cg_No8A": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "This Fish Shoots Flies Out of the Air From 6 Feet Away",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This fish hits a fly six feet above the water. Without jumping.",
+      "published_at": "2026-12-27T18:19:25Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/Xyp5Cg_No8A"
     },
     "SLTRR1243fU": {
       "upload_status": "processed",
@@ -3247,7 +3296,7 @@
       "hook": "The five most watched YouTube videos ever, ranked. Despacito isn't number one. It isn't even number two.",
       "published_at": "2026-12-22T04:20:01Z",
       "privacy": "public",
-      "views": 76,
+      "views": 77,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/d4oKaYyomto",
@@ -5673,11 +5722,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "The five fastest aircraft ever flown with a pilot. Number one is twice as fast as number two.",
-      "published_at": "2026-12-27T17:24:41Z",
-      "privacy": "private",
+      "published_at": "2026-12-27T18:00:18Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/9Aa7VSww9uQ"
     },
     "_tgT8z8IjDw": {
@@ -14379,7 +14428,7 @@
       "hook": "Two hurricanes accidentally ran a perfect experiment on these lizards.",
       "published_at": "2026-11-26T00:20:35Z",
       "privacy": "public",
-      "views": 166,
+      "views": 168,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/NyxwrkQfC8E",
@@ -18799,7 +18848,7 @@
       "hook": "The coldest place we know of is colder than empty space itself.",
       "published_at": "2026-12-26T19:00:24Z",
       "privacy": "public",
-      "views": 131,
+      "views": 138,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Zis4NMDuRqI"
@@ -23775,7 +23824,7 @@
       "hook": "Scientists checked over 5,000 bullfrog stomachs. Almost nothing was off the menu.",
       "published_at": "2026-12-24T00:30:04Z",
       "privacy": "public",
-      "views": 178,
+      "views": 179,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/AJ6j1zb6chE",
@@ -23887,7 +23936,7 @@
       "hook": "A deer sniffed this little bird on her nest. She went for its face.",
       "published_at": "2026-12-24T00:50:28Z",
       "privacy": "public",
-      "views": 957,
+      "views": 958,
       "likes": 18,
       "comments": 1,
       "url": "https://youtube.com/shorts/tvQFYpuukpA",
@@ -24475,7 +24524,7 @@
       "hook": "Most reptiles never meet their partner twice. This lizard stays for decades.",
       "published_at": "2026-12-25T00:00:36Z",
       "privacy": "public",
-      "views": 608,
+      "views": 609,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/6in7q1oeoes",
@@ -24615,7 +24664,7 @@
       "hook": "Lions hunt this antelope. Some of those lions don't survive it.",
       "published_at": "2026-12-25T08:10:29Z",
       "privacy": "public",
-      "views": 678,
+      "views": 679,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/PUYe5OXDVSc"
@@ -24695,7 +24744,7 @@
       "hook": "This caterpillar has never eaten a single leaf.",
       "published_at": "2026-12-25T08:40:36Z",
       "privacy": "public",
-      "views": 500,
+      "views": 504,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/M41sdmCmqdA"
@@ -24719,7 +24768,7 @@
       "hook": "Far out on the open ocean, an insect is walking on the waves.",
       "published_at": "2026-12-25T19:00:05Z",
       "privacy": "public",
-      "views": 146,
+      "views": 163,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/gl1btHbx658"
@@ -24795,7 +24844,7 @@
       "hook": "When a bird pecks this caterpillar, the bird is the one that runs.",
       "published_at": "2026-12-25T19:30:10Z",
       "privacy": "public",
-      "views": 438,
+      "views": 453,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/Blpwq06MjnE"
@@ -24923,7 +24972,7 @@
       "hook": "Two miles under the Pacific, a sponge is hunting.",
       "published_at": "2026-12-25T21:20:02Z",
       "privacy": "public",
-      "views": 7,
+      "views": 8,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/YP4I39DY2Y0"
@@ -24947,7 +24996,7 @@
       "hook": "Female blue sharks wear armour. It isn't for predators.",
       "published_at": "2026-12-25T22:30:01Z",
       "privacy": "public",
-      "views": 6,
+      "views": 5,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/IdeWUe-3lHU"
@@ -25103,7 +25152,7 @@
       "hook": "This animal was discovered in 1992. No scientist has ever seen one in the wild.",
       "published_at": "2026-12-26T03:30:25Z",
       "privacy": "public",
-      "views": 167,
+      "views": 173,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/KiQbhSqzXrE"
@@ -25127,7 +25176,7 @@
       "hook": "Every animal on Earth breathes oxygen. This one gave it up.",
       "published_at": "2026-12-26T03:50:17Z",
       "privacy": "public",
-      "views": 123,
+      "views": 124,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/i0p0Zc5MBBU"
@@ -25151,7 +25200,7 @@
       "hook": "For three weeks, these birds almost stop sleeping. On purpose.",
       "published_at": "2026-12-26T07:50:13Z",
       "privacy": "public",
-      "views": 324,
+      "views": 358,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/TrwWDg81G-E"
@@ -25199,7 +25248,7 @@
       "hook": "These parents throw out their own eggs, and keep a stranger's.",
       "published_at": "2026-12-26T18:00:22Z",
       "privacy": "public",
-      "views": 123,
+      "views": 164,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/59k_mXR0Fr8"
@@ -25223,7 +25272,7 @@
       "hook": "This owl weighs less than a golf ball. It hunts scorpions.",
       "published_at": "2026-12-26T17:20:02Z",
       "privacy": "public",
-      "views": 32,
+      "views": 31,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/dzjgp1XiB5A"
@@ -25327,7 +25376,7 @@
       "hook": "This turtle's mouth and throat are lined with spikes.",
       "published_at": "2026-12-26T21:20:34Z",
       "privacy": "public",
-      "views": 6,
+      "views": 5,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Pe5GtHqVbAI"
@@ -25351,7 +25400,7 @@
       "hook": "Near cities, this sea snake loses its stripes.",
       "published_at": "2026-12-26T21:40:04Z",
       "privacy": "public",
-      "views": 22,
+      "views": 21,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/ZX7b7aKei_M"
@@ -25423,7 +25472,7 @@
       "hook": "A shark longer than you is lying right under the sand.",
       "published_at": "2026-12-27T00:00:12Z",
       "privacy": "public",
-      "views": 416,
+      "views": 437,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/vow-Q08FvqU"
@@ -25447,7 +25496,7 @@
       "hook": "Once a year, a million fish get loud enough to damage a dolphin's hearing.",
       "published_at": "2026-12-27T00:30:25Z",
       "privacy": "public",
-      "views": 12,
+      "views": 13,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/ufAfRMZHoKY"
@@ -25471,7 +25520,7 @@
       "hook": "This lizard has two arms and no back legs at all.",
       "published_at": "2026-12-27T00:50:32Z",
       "privacy": "public",
-      "views": 472,
+      "views": 482,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/bgd59u0aA00"
