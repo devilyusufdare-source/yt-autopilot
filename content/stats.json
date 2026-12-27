@@ -1,40 +1,50 @@
 {
-  "updated_at": "2026-12-27T21:31:52+00:00",
+  "updated_at": "2026-12-27T22:13:39+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 149,
     "channel_views": 241943,
-    "video_count": 914
+    "video_count": 915
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/USj_RzNLRas",
-      "https://youtube.com/shorts/wVzynimn01g"
+      "https://youtube.com/shorts/wVzynimn01g",
+      "https://youtube.com/shorts/DAZ1yWDC-TE",
+      "https://youtube.com/shorts/BYLFDJAu8pw"
     ],
     "made_for_kids": [],
-    "not_processed": [],
+    "not_processed": [
+      "https://youtube.com/shorts/DAZ1yWDC-TE"
+    ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": []
+    "sd_only": [
+      "https://youtube.com/shorts/DAZ1yWDC-TE"
+    ]
   },
   "retention": {
-    "videos_with_data": 476,
-    "avg_view_percent": 56.0,
+    "videos_with_data": 860,
+    "avg_view_percent": 55.8,
     "by_topic": {
       "psychology": 65.7,
-      "science": 55.5,
-      "animals": 53.9,
-      "human body": 70.7,
-      "history": 53.6,
-      "space": 63.8,
-      "technology": 75.0,
+      "science": 54.1,
+      "animals": 54.9,
+      "human body": 67.2,
+      "history": 51.5,
+      "space": 61.5,
+      "technology": 72.8,
       "internet": 55.2,
       "games": 23.8
     },
     "best": [
+      {
+        "title": "In Russia, Tigers Hunt Bears. The Biggest Bears Follow the Tigers",
+        "avg_view_percent": 1432.0,
+        "views": 13
+      },
       {
         "title": "A Vulture Hit a Passenger Jet at 37,000 Feet (Highest Bird Ever)",
         "avg_view_percent": 598.8,
@@ -51,17 +61,27 @@
         "views": 304
       },
       {
-        "title": "A Parasite Lives Inside a Wasp's Belly. Its Mate Has 5 Hours to Find It",
-        "avg_view_percent": 212.4,
-        "views": 309
-      },
-      {
-        "title": "The Titanic Was Found During a Secret Navy Hunt for Lost Nuclear Subs",
-        "avg_view_percent": 194.0,
-        "views": 17
+        "title": "To Rob a Crocodile's Nest, This Lizard Brings a Partner",
+        "avg_view_percent": 275.2,
+        "views": 506
       }
     ],
     "worst": [
+      {
+        "title": "Marmots With Fewer Friends Live About 2 Years Longer",
+        "avg_view_percent": 1.3,
+        "views": 5
+      },
+      {
+        "title": "Young Seals Wait Off One Island. In One Year They Killed 8 in 10 Baby Gannets",
+        "avg_view_percent": 3.7,
+        "views": 1
+      },
+      {
+        "title": "This Snake Tears Apart Crabs 5 Times Too Big to Swallow",
+        "avg_view_percent": 3.7,
+        "views": 2
+      },
       {
         "title": "The 5 Tallest Ancient Wonders, Ranked (Only #1 Still Stands)",
         "avg_view_percent": 4.6,
@@ -71,27 +91,12 @@
         "title": "In 1932, Australia Went to War Against Emus. The Emus Won",
         "avg_view_percent": 10.6,
         "views": 2
-      },
-      {
-        "title": "An Insect Declared Extinct Was Found Alive on One Bush, 80 Years Later",
-        "avg_view_percent": 11.3,
-        "views": 18
-      },
-      {
-        "title": "A Fungus Kills Flies at Sunset, Then Uses Their Bodies as Bait",
-        "avg_view_percent": 14.3,
-        "views": 2
-      },
-      {
-        "title": "This Turtle Gets Most of Its Oxygen Through Its Rear End",
-        "avg_view_percent": 14.8,
-        "views": 4
       }
     ]
   },
-  "retention_note": "analytics query failed: INTERNAL: Internal error encountered. (backendError)",
-  "total_videos": 913,
-  "total_views": 243695,
+  "retention_note": null,
+  "total_videos": 915,
+  "total_views": 243715,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -104,7 +109,7 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 730,
+      "videos": 731,
       "avg_views": 290,
       "best_views": 1766
     },
@@ -114,8 +119,8 @@
       "best_views": 1384
     },
     "history": {
-      "videos": 33,
-      "avg_views": 87,
+      "videos": 34,
+      "avg_views": 85,
       "best_views": 1116
     },
     "space": {
@@ -141,7 +146,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 897,
+      "videos": 899,
       "avg_views": 264,
       "over_1500": 4
     },
@@ -153,7 +158,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 827,
+      "videos": 829,
       "avg_views": 248
     },
     "en-US-BrianNeural": {
@@ -2543,7 +2548,7 @@
       "hook": "This shrimp climbs into a predator's mouth. And climbs back out.",
       "published_at": "2026-12-27T19:00:14Z",
       "privacy": "public",
-      "views": 1,
+      "views": 0,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/nfV_6FRX80A"
@@ -2903,7 +2908,7 @@
       "hook": "This fish hits a fly six feet above the water. Without jumping.",
       "published_at": "2026-12-27T19:30:08Z",
       "privacy": "public",
-      "views": 15,
+      "views": 16,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Xyp5Cg_No8A"
@@ -3791,7 +3796,7 @@
       "hook": "The worst father in the animal kingdom is also one of the best.",
       "published_at": "2026-12-27T21:00:19Z",
       "privacy": "public",
-      "views": 1,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/475K3-rsUBU"
@@ -3921,11 +3926,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "This animal's face tells you exactly who's in charge.",
-      "published_at": "2026-12-27T21:28:16Z",
-      "privacy": "private",
+      "published_at": "2026-12-27T21:50:34Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/USj_RzNLRas"
     },
     "rTs49HonaXo": {
@@ -4175,6 +4180,30 @@
       "avg_view_percent": 10.6,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "DAZ1yWDC-TE": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "A Fish Lives Inside a Sea Cucumber's Rear End and Eats Its Organs",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This fish lives inside another animal. It goes in backwards.",
+      "published_at": "2026-12-27T22:13:27Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/DAZ1yWDC-TE"
     },
     "WDdIFBd2zAk": {
       "upload_status": "processed",
@@ -5843,7 +5872,7 @@
       "hook": "The five fastest aircraft ever flown with a pilot. Number one is twice as fast as number two.",
       "published_at": "2026-12-27T18:00:18Z",
       "privacy": "public",
-      "views": 36,
+      "views": 45,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/9Aa7VSww9uQ"
@@ -6987,7 +7016,7 @@
       "hook": "A male bee tries to mate with this lump.",
       "published_at": "2026-11-08T16:50:16Z",
       "privacy": "public",
-      "views": 779,
+      "views": 778,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/L9krOxCwGWg",
@@ -14214,7 +14243,11 @@
       "views": 419,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/K3Zno95QGTk"
+      "url": "https://youtube.com/shorts/K3Zno95QGTk",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 37.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "EwlfYEnJaiU": {
       "upload_status": "processed",
@@ -14238,7 +14271,11 @@
       "views": 127,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/EwlfYEnJaiU"
+      "url": "https://youtube.com/shorts/EwlfYEnJaiU",
+      "avg_view_seconds": 26.0,
+      "avg_view_percent": 85.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "vyqmj2Kxye0": {
       "upload_status": "processed",
@@ -14262,7 +14299,11 @@
       "views": 240,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/vyqmj2Kxye0"
+      "url": "https://youtube.com/shorts/vyqmj2Kxye0",
+      "avg_view_seconds": 8.0,
+      "avg_view_percent": 33.3,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "F_yxY-ylII8": {
       "upload_status": "processed",
@@ -14286,7 +14327,11 @@
       "views": 191,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/F_yxY-ylII8"
+      "url": "https://youtube.com/shorts/F_yxY-ylII8",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 43.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "ImDa8hIXciU": {
       "upload_status": "processed",
@@ -14310,7 +14355,11 @@
       "views": 25,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/ImDa8hIXciU"
+      "url": "https://youtube.com/shorts/ImDa8hIXciU",
+      "avg_view_seconds": 19.0,
+      "avg_view_percent": 59.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "MB2BicyS1rs": {
       "upload_status": "processed",
@@ -14334,7 +14383,11 @@
       "views": 69,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/MB2BicyS1rs"
+      "url": "https://youtube.com/shorts/MB2BicyS1rs",
+      "avg_view_seconds": 6.0,
+      "avg_view_percent": 28.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "QLxpX0TgwzU": {
       "upload_status": "processed",
@@ -14358,7 +14411,11 @@
       "views": 97,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/QLxpX0TgwzU"
+      "url": "https://youtube.com/shorts/QLxpX0TgwzU",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 38.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "Lcguh13-9Xk": {
       "upload_status": "processed",
@@ -14382,7 +14439,11 @@
       "views": 4,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/Lcguh13-9Xk"
+      "url": "https://youtube.com/shorts/Lcguh13-9Xk",
+      "avg_view_seconds": 19.0,
+      "avg_view_percent": 72.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "LUMGoOZeYH0": {
       "upload_status": "processed",
@@ -14406,7 +14467,11 @@
       "views": 968,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/LUMGoOZeYH0"
+      "url": "https://youtube.com/shorts/LUMGoOZeYH0",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 46.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "GJeubPUOYVQ": {
       "upload_status": "processed",
@@ -14430,7 +14495,11 @@
       "views": 925,
       "likes": 8,
       "comments": 1,
-      "url": "https://youtube.com/shorts/GJeubPUOYVQ"
+      "url": "https://youtube.com/shorts/GJeubPUOYVQ",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 45.4,
+      "shares": 0,
+      "subscribers_gained": 2
     },
     "3ivnFsjvEB0": {
       "upload_status": "processed",
@@ -14454,7 +14523,11 @@
       "views": 607,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/3ivnFsjvEB0"
+      "url": "https://youtube.com/shorts/3ivnFsjvEB0",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 45.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "akaS9Q2fe00": {
       "upload_status": "processed",
@@ -14478,7 +14551,11 @@
       "views": 622,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/akaS9Q2fe00"
+      "url": "https://youtube.com/shorts/akaS9Q2fe00",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 35.9,
+      "shares": 0,
+      "subscribers_gained": 2
     },
     "NyxwrkQfC8E": {
       "upload_status": "processed",
@@ -14502,7 +14579,11 @@
       "views": 168,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/NyxwrkQfC8E"
+      "url": "https://youtube.com/shorts/NyxwrkQfC8E",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 39.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "nVBNBStywnI": {
       "upload_status": "processed",
@@ -14526,7 +14607,11 @@
       "views": 5,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/nVBNBStywnI"
+      "url": "https://youtube.com/shorts/nVBNBStywnI",
+      "avg_view_seconds": 16.0,
+      "avg_view_percent": 60.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "FHllyuPXvZ8": {
       "upload_status": "processed",
@@ -14550,7 +14635,11 @@
       "views": 6,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/FHllyuPXvZ8"
+      "url": "https://youtube.com/shorts/FHllyuPXvZ8",
+      "avg_view_seconds": 8.0,
+      "avg_view_percent": 26.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "a5rEcoC5qu0": {
       "upload_status": "processed",
@@ -14574,7 +14663,11 @@
       "views": 166,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/a5rEcoC5qu0"
+      "url": "https://youtube.com/shorts/a5rEcoC5qu0",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 39.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "yBqYkh5lYSc": {
       "upload_status": "processed",
@@ -14598,7 +14691,11 @@
       "views": 0,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/yBqYkh5lYSc"
+      "url": "https://youtube.com/shorts/yBqYkh5lYSc",
+      "avg_view_seconds": 0.0,
+      "avg_view_percent": 0.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "O2zL5iipSFs": {
       "upload_status": "processed",
@@ -14622,7 +14719,11 @@
       "views": 24,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/O2zL5iipSFs"
+      "url": "https://youtube.com/shorts/O2zL5iipSFs",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 37.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "wBZDt4Fyzbo": {
       "upload_status": "processed",
@@ -14646,7 +14747,11 @@
       "views": 9,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/wBZDt4Fyzbo"
+      "url": "https://youtube.com/shorts/wBZDt4Fyzbo",
+      "avg_view_seconds": 35.0,
+      "avg_view_percent": 116.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "GqQW8QuVFOk": {
       "upload_status": "processed",
@@ -14670,7 +14775,11 @@
       "views": 7,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/GqQW8QuVFOk"
+      "url": "https://youtube.com/shorts/GqQW8QuVFOk",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 48.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "U7uT6bTCo2Y": {
       "upload_status": "processed",
@@ -14694,7 +14803,11 @@
       "views": 970,
       "likes": 5,
       "comments": 1,
-      "url": "https://youtube.com/shorts/U7uT6bTCo2Y"
+      "url": "https://youtube.com/shorts/U7uT6bTCo2Y",
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 34.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "t_6y3isI7fk": {
       "upload_status": "processed",
@@ -14718,7 +14831,11 @@
       "views": 29,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/t_6y3isI7fk"
+      "url": "https://youtube.com/shorts/t_6y3isI7fk",
+      "avg_view_seconds": 19.0,
+      "avg_view_percent": 70.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "9v25MDXm9NY": {
       "upload_status": "processed",
@@ -14742,7 +14859,11 @@
       "views": 45,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/9v25MDXm9NY"
+      "url": "https://youtube.com/shorts/9v25MDXm9NY",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 51.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "pC9hsHVWFZc": {
       "upload_status": "processed",
@@ -14766,7 +14887,11 @@
       "views": 505,
       "likes": 6,
       "comments": 1,
-      "url": "https://youtube.com/shorts/pC9hsHVWFZc"
+      "url": "https://youtube.com/shorts/pC9hsHVWFZc",
+      "avg_view_seconds": 19.0,
+      "avg_view_percent": 60.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "gij3sfD6xXw": {
       "upload_status": "processed",
@@ -14790,7 +14915,11 @@
       "views": 47,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/gij3sfD6xXw"
+      "url": "https://youtube.com/shorts/gij3sfD6xXw",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 37.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "IKkIiHPikXg": {
       "upload_status": "processed",
@@ -14814,7 +14943,11 @@
       "views": 890,
       "likes": 10,
       "comments": 1,
-      "url": "https://youtube.com/shorts/IKkIiHPikXg"
+      "url": "https://youtube.com/shorts/IKkIiHPikXg",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 41.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "y14_5AhQ5Ks": {
       "upload_status": "processed",
@@ -14838,7 +14971,11 @@
       "views": 463,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/y14_5AhQ5Ks"
+      "url": "https://youtube.com/shorts/y14_5AhQ5Ks",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 46.8,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "Unqy7tSGANw": {
       "upload_status": "processed",
@@ -14862,7 +14999,11 @@
       "views": 75,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/Unqy7tSGANw"
+      "url": "https://youtube.com/shorts/Unqy7tSGANw",
+      "avg_view_seconds": 33.0,
+      "avg_view_percent": 106.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "dIxNYPu8QNw": {
       "upload_status": "processed",
@@ -14886,7 +15027,11 @@
       "views": 5,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/dIxNYPu8QNw"
+      "url": "https://youtube.com/shorts/dIxNYPu8QNw",
+      "avg_view_seconds": 33.0,
+      "avg_view_percent": 79.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "dOS0nNNRzck": {
       "upload_status": "processed",
@@ -14910,7 +15055,11 @@
       "views": 87,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/dOS0nNNRzck"
+      "url": "https://youtube.com/shorts/dOS0nNNRzck",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 41.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "anjtwli9-Gg": {
       "upload_status": "processed",
@@ -14934,7 +15083,11 @@
       "views": 16,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/anjtwli9-Gg"
+      "url": "https://youtube.com/shorts/anjtwli9-Gg",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 23.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "uXXLUZsGuvM": {
       "upload_status": "processed",
@@ -14958,7 +15111,11 @@
       "views": 41,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/uXXLUZsGuvM"
+      "url": "https://youtube.com/shorts/uXXLUZsGuvM",
+      "avg_view_seconds": 34.0,
+      "avg_view_percent": 106.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "8acgBb45frc": {
       "upload_status": "processed",
@@ -14982,7 +15139,11 @@
       "views": 9,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/8acgBb45frc"
+      "url": "https://youtube.com/shorts/8acgBb45frc",
+      "avg_view_seconds": 16.0,
+      "avg_view_percent": 55.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "sSBPt5yFR_c": {
       "upload_status": "processed",
@@ -15006,7 +15167,11 @@
       "views": 22,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/sSBPt5yFR_c"
+      "url": "https://youtube.com/shorts/sSBPt5yFR_c",
+      "avg_view_seconds": 20.0,
+      "avg_view_percent": 64.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "-fWN5Y7mrIg": {
       "upload_status": "processed",
@@ -15030,7 +15195,11 @@
       "views": 58,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/-fWN5Y7mrIg"
+      "url": "https://youtube.com/shorts/-fWN5Y7mrIg",
+      "avg_view_seconds": 19.0,
+      "avg_view_percent": 66.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "5tjQVAzQNJo": {
       "upload_status": "processed",
@@ -15054,7 +15223,11 @@
       "views": 5,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/5tjQVAzQNJo"
+      "url": "https://youtube.com/shorts/5tjQVAzQNJo",
+      "avg_view_seconds": 16.0,
+      "avg_view_percent": 54.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "sEWyRLG7ufk": {
       "upload_status": "processed",
@@ -15078,7 +15251,11 @@
       "views": 10,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/sEWyRLG7ufk"
+      "url": "https://youtube.com/shorts/sEWyRLG7ufk",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 47.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "rO5OfPiGK_4": {
       "upload_status": "processed",
@@ -15102,7 +15279,11 @@
       "views": 11,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/rO5OfPiGK_4"
+      "url": "https://youtube.com/shorts/rO5OfPiGK_4",
+      "avg_view_seconds": 24.0,
+      "avg_view_percent": 81.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "Z8me2QNyWHE": {
       "upload_status": "processed",
@@ -15126,7 +15307,11 @@
       "views": 18,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/Z8me2QNyWHE"
+      "url": "https://youtube.com/shorts/Z8me2QNyWHE",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 54.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "-y2hevRqwfo": {
       "upload_status": "processed",
@@ -15150,7 +15335,11 @@
       "views": 0,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/-y2hevRqwfo"
+      "url": "https://youtube.com/shorts/-y2hevRqwfo",
+      "avg_view_seconds": 0.0,
+      "avg_view_percent": 0.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "KIMdvM7R0DI": {
       "upload_status": "processed",
@@ -15174,7 +15363,11 @@
       "views": 5,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/KIMdvM7R0DI"
+      "url": "https://youtube.com/shorts/KIMdvM7R0DI",
+      "avg_view_seconds": 18.0,
+      "avg_view_percent": 52.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "VUwiKtsgwQM": {
       "upload_status": "processed",
@@ -15198,7 +15391,11 @@
       "views": 310,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/VUwiKtsgwQM"
+      "url": "https://youtube.com/shorts/VUwiKtsgwQM",
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 36.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "X0nAilZAqek": {
       "upload_status": "processed",
@@ -15222,7 +15419,11 @@
       "views": 10,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/X0nAilZAqek"
+      "url": "https://youtube.com/shorts/X0nAilZAqek",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 43.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "3V9l3dqbMG4": {
       "upload_status": "processed",
@@ -15246,7 +15447,11 @@
       "views": 312,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/3V9l3dqbMG4"
+      "url": "https://youtube.com/shorts/3V9l3dqbMG4",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 39.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "EW_CJCY07xc": {
       "upload_status": "processed",
@@ -15270,7 +15475,11 @@
       "views": 9,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/EW_CJCY07xc"
+      "url": "https://youtube.com/shorts/EW_CJCY07xc",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 52.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "HD2YPg2RcVY": {
       "upload_status": "processed",
@@ -15294,7 +15503,11 @@
       "views": 322,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/HD2YPg2RcVY"
+      "url": "https://youtube.com/shorts/HD2YPg2RcVY",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 46.0,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "_n1OaOURUPU": {
       "upload_status": "processed",
@@ -15318,7 +15531,11 @@
       "views": 537,
       "likes": 8,
       "comments": 1,
-      "url": "https://youtube.com/shorts/_n1OaOURUPU"
+      "url": "https://youtube.com/shorts/_n1OaOURUPU",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 44.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "PAuHiRuFCdc": {
       "upload_status": "processed",
@@ -15342,7 +15559,11 @@
       "views": 32,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/PAuHiRuFCdc"
+      "url": "https://youtube.com/shorts/PAuHiRuFCdc",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 40.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "6-BT93c7WpU": {
       "upload_status": "processed",
@@ -15366,7 +15587,11 @@
       "views": 303,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/6-BT93c7WpU"
+      "url": "https://youtube.com/shorts/6-BT93c7WpU",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 56.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "u64JlLlKttw": {
       "upload_status": "processed",
@@ -15390,7 +15615,11 @@
       "views": 848,
       "likes": 18,
       "comments": 1,
-      "url": "https://youtube.com/shorts/u64JlLlKttw"
+      "url": "https://youtube.com/shorts/u64JlLlKttw",
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 33.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "-0FIGaAgCXg": {
       "upload_status": "processed",
@@ -15414,7 +15643,11 @@
       "views": 234,
       "likes": 3,
       "comments": 2,
-      "url": "https://youtube.com/shorts/-0FIGaAgCXg"
+      "url": "https://youtube.com/shorts/-0FIGaAgCXg",
+      "avg_view_seconds": 18.0,
+      "avg_view_percent": 56.6,
+      "shares": 1,
+      "subscribers_gained": 0
     },
     "Nk3pj_sw7bU": {
       "upload_status": "processed",
@@ -15438,7 +15671,11 @@
       "views": 956,
       "likes": 10,
       "comments": 1,
-      "url": "https://youtube.com/shorts/Nk3pj_sw7bU"
+      "url": "https://youtube.com/shorts/Nk3pj_sw7bU",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 47.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "Ldp3dKznWiE": {
       "upload_status": "processed",
@@ -15462,7 +15699,11 @@
       "views": 316,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/Ldp3dKznWiE"
+      "url": "https://youtube.com/shorts/Ldp3dKznWiE",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 37.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "7E64Z48yaAs": {
       "upload_status": "processed",
@@ -15486,7 +15727,11 @@
       "views": 3,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/7E64Z48yaAs"
+      "url": "https://youtube.com/shorts/7E64Z48yaAs",
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 28.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "XyJH7tJlluk": {
       "upload_status": "processed",
@@ -15510,7 +15755,11 @@
       "views": 130,
       "likes": 4,
       "comments": 1,
-      "url": "https://youtube.com/shorts/XyJH7tJlluk"
+      "url": "https://youtube.com/shorts/XyJH7tJlluk",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 55.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "UbtXHxzX52A": {
       "upload_status": "processed",
@@ -15534,7 +15783,11 @@
       "views": 89,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/UbtXHxzX52A"
+      "url": "https://youtube.com/shorts/UbtXHxzX52A",
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 46.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "hPWR7Qr9zz4": {
       "upload_status": "processed",
@@ -15558,7 +15811,11 @@
       "views": 294,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/hPWR7Qr9zz4"
+      "url": "https://youtube.com/shorts/hPWR7Qr9zz4",
+      "avg_view_seconds": 21.0,
+      "avg_view_percent": 63.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "d8xSQStdV2A": {
       "upload_status": "processed",
@@ -15582,7 +15839,11 @@
       "views": 254,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/d8xSQStdV2A"
+      "url": "https://youtube.com/shorts/d8xSQStdV2A",
+      "avg_view_seconds": 16.0,
+      "avg_view_percent": 59.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "P69GkZ-tuFk": {
       "upload_status": "processed",
@@ -15606,7 +15867,11 @@
       "views": 239,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/P69GkZ-tuFk"
+      "url": "https://youtube.com/shorts/P69GkZ-tuFk",
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 34.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "PppcntxnRSk": {
       "upload_status": "processed",
@@ -15630,7 +15895,11 @@
       "views": 181,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/PppcntxnRSk"
+      "url": "https://youtube.com/shorts/PppcntxnRSk",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 36.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "Y6sGcLt5JUI": {
       "upload_status": "processed",
@@ -15654,7 +15923,11 @@
       "views": 477,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/Y6sGcLt5JUI"
+      "url": "https://youtube.com/shorts/Y6sGcLt5JUI",
+      "avg_view_seconds": 26.0,
+      "avg_view_percent": 131.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "mgxevWGmVro": {
       "upload_status": "processed",
@@ -15678,7 +15951,11 @@
       "views": 4,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/mgxevWGmVro"
+      "url": "https://youtube.com/shorts/mgxevWGmVro",
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 43.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "TjxKsQKmMj4": {
       "upload_status": "processed",
@@ -15702,7 +15979,11 @@
       "views": 102,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/TjxKsQKmMj4"
+      "url": "https://youtube.com/shorts/TjxKsQKmMj4",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 45.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "pFsnTamMhiw": {
       "upload_status": "processed",
@@ -15726,7 +16007,11 @@
       "views": 36,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/pFsnTamMhiw"
+      "url": "https://youtube.com/shorts/pFsnTamMhiw",
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 32.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "HiMcSNNVBsw": {
       "upload_status": "processed",
@@ -15750,7 +16035,11 @@
       "views": 241,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/HiMcSNNVBsw"
+      "url": "https://youtube.com/shorts/HiMcSNNVBsw",
+      "avg_view_seconds": 8.0,
+      "avg_view_percent": 29.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "F12_ad4YfpE": {
       "upload_status": "processed",
@@ -15774,7 +16063,11 @@
       "views": 10,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/F12_ad4YfpE"
+      "url": "https://youtube.com/shorts/F12_ad4YfpE",
+      "avg_view_seconds": 3.0,
+      "avg_view_percent": 13.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "hkXXBpq6cxw": {
       "upload_status": "processed",
@@ -15798,7 +16091,11 @@
       "views": 2,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/hkXXBpq6cxw"
+      "url": "https://youtube.com/shorts/hkXXBpq6cxw",
+      "avg_view_seconds": 6.0,
+      "avg_view_percent": 23.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "kSrIjnopHTY": {
       "upload_status": "processed",
@@ -15822,7 +16119,11 @@
       "views": 130,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/kSrIjnopHTY"
+      "url": "https://youtube.com/shorts/kSrIjnopHTY",
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 64.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "aXBXlTcf_ys": {
       "upload_status": "processed",
@@ -15846,7 +16147,11 @@
       "views": 156,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/aXBXlTcf_ys"
+      "url": "https://youtube.com/shorts/aXBXlTcf_ys",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 61.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "1nHv1YANF0M": {
       "upload_status": "processed",
@@ -15870,7 +16175,11 @@
       "views": 10,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/1nHv1YANF0M"
+      "url": "https://youtube.com/shorts/1nHv1YANF0M",
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 30.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "tn6xJwwLRDY": {
       "upload_status": "processed",
@@ -15894,7 +16203,11 @@
       "views": 332,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/tn6xJwwLRDY"
+      "url": "https://youtube.com/shorts/tn6xJwwLRDY",
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 52.6,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "VY98speDz40": {
       "upload_status": "processed",
@@ -15918,7 +16231,11 @@
       "views": 1,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/VY98speDz40"
+      "url": "https://youtube.com/shorts/VY98speDz40",
+      "avg_view_seconds": 5.0,
+      "avg_view_percent": 23.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "MP2ixJnu30U": {
       "upload_status": "processed",
@@ -15942,7 +16259,11 @@
       "views": 287,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/MP2ixJnu30U"
+      "url": "https://youtube.com/shorts/MP2ixJnu30U",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 53.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "u064Qhkt4BU": {
       "upload_status": "processed",
@@ -15966,7 +16287,11 @@
       "views": 132,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/u064Qhkt4BU"
+      "url": "https://youtube.com/shorts/u064Qhkt4BU",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 59.6,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "3IMQEB2rmEY": {
       "upload_status": "processed",
@@ -15990,7 +16315,11 @@
       "views": 37,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/3IMQEB2rmEY"
+      "url": "https://youtube.com/shorts/3IMQEB2rmEY",
+      "avg_view_seconds": 17.0,
+      "avg_view_percent": 71.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "5y1u_IU3E44": {
       "upload_status": "processed",
@@ -16014,7 +16343,11 @@
       "views": 11,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/5y1u_IU3E44"
+      "url": "https://youtube.com/shorts/5y1u_IU3E44",
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 38.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "v3AaudOTiMA": {
       "upload_status": "processed",
@@ -16038,7 +16371,11 @@
       "views": 340,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/v3AaudOTiMA"
+      "url": "https://youtube.com/shorts/v3AaudOTiMA",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 39.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "0ytB67yQjfQ": {
       "upload_status": "processed",
@@ -16062,7 +16399,11 @@
       "views": 292,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/0ytB67yQjfQ"
+      "url": "https://youtube.com/shorts/0ytB67yQjfQ",
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 57.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "cMUFqnTNB-o": {
       "upload_status": "processed",
@@ -16086,7 +16427,11 @@
       "views": 264,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/cMUFqnTNB-o"
+      "url": "https://youtube.com/shorts/cMUFqnTNB-o",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 46.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "c1_iRJblyEI": {
       "upload_status": "processed",
@@ -16110,7 +16455,11 @@
       "views": 63,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/c1_iRJblyEI"
+      "url": "https://youtube.com/shorts/c1_iRJblyEI",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 48.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "17dTBYLsArE": {
       "upload_status": "processed",
@@ -16134,7 +16483,11 @@
       "views": 45,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/17dTBYLsArE"
+      "url": "https://youtube.com/shorts/17dTBYLsArE",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 43.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "4iOxz1B-g5c": {
       "upload_status": "processed",
@@ -16158,7 +16511,11 @@
       "views": 18,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/4iOxz1B-g5c"
+      "url": "https://youtube.com/shorts/4iOxz1B-g5c",
+      "avg_view_seconds": 16.0,
+      "avg_view_percent": 59.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "4aq6-aXFTNo": {
       "upload_status": "processed",
@@ -16182,7 +16539,11 @@
       "views": 269,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/4aq6-aXFTNo"
+      "url": "https://youtube.com/shorts/4aq6-aXFTNo",
+      "avg_view_seconds": 64.0,
+      "avg_view_percent": 208.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "riyvrg2c_vY": {
       "upload_status": "processed",
@@ -16206,7 +16567,11 @@
       "views": 272,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/riyvrg2c_vY"
+      "url": "https://youtube.com/shorts/riyvrg2c_vY",
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 30.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "Hs38proZTyc": {
       "upload_status": "processed",
@@ -16230,7 +16595,11 @@
       "views": 87,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/Hs38proZTyc"
+      "url": "https://youtube.com/shorts/Hs38proZTyc",
+      "avg_view_seconds": 20.0,
+      "avg_view_percent": 74.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "J10Y0wcyqMs": {
       "upload_status": "processed",
@@ -16254,7 +16623,11 @@
       "views": 5,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/J10Y0wcyqMs"
+      "url": "https://youtube.com/shorts/J10Y0wcyqMs",
+      "avg_view_seconds": 0.0,
+      "avg_view_percent": 0.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "qRaw9tphoKk": {
       "upload_status": "processed",
@@ -16278,7 +16651,11 @@
       "views": 41,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/qRaw9tphoKk"
+      "url": "https://youtube.com/shorts/qRaw9tphoKk",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 54.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "mp96ntvspD0": {
       "upload_status": "processed",
@@ -16302,7 +16679,11 @@
       "views": 227,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/mp96ntvspD0"
+      "url": "https://youtube.com/shorts/mp96ntvspD0",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 39.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "J2DT1Lxaq1M": {
       "upload_status": "processed",
@@ -16326,7 +16707,11 @@
       "views": 338,
       "likes": 5,
       "comments": 1,
-      "url": "https://youtube.com/shorts/J2DT1Lxaq1M"
+      "url": "https://youtube.com/shorts/J2DT1Lxaq1M",
+      "avg_view_seconds": 18.0,
+      "avg_view_percent": 64.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "kAw_4Wj6Asc": {
       "upload_status": "processed",
@@ -16350,7 +16735,11 @@
       "views": 344,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/kAw_4Wj6Asc"
+      "url": "https://youtube.com/shorts/kAw_4Wj6Asc",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 50.7,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "fW-QbpsW-xw": {
       "upload_status": "processed",
@@ -16374,7 +16763,11 @@
       "views": 319,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/fW-QbpsW-xw"
+      "url": "https://youtube.com/shorts/fW-QbpsW-xw",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 44.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "C3SZcCFa7Vw": {
       "upload_status": "processed",
@@ -16398,7 +16791,11 @@
       "views": 18,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/C3SZcCFa7Vw"
+      "url": "https://youtube.com/shorts/C3SZcCFa7Vw",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 42.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "beSLMngzs_4": {
       "upload_status": "processed",
@@ -16422,7 +16819,11 @@
       "views": 7,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/beSLMngzs_4"
+      "url": "https://youtube.com/shorts/beSLMngzs_4",
+      "avg_view_seconds": 16.0,
+      "avg_view_percent": 55.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "GHvAByu3rmM": {
       "upload_status": "processed",
@@ -16446,7 +16847,11 @@
       "views": 6,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/GHvAByu3rmM"
+      "url": "https://youtube.com/shorts/GHvAByu3rmM",
+      "avg_view_seconds": 3.0,
+      "avg_view_percent": 13.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "rf0TPyQvKzA": {
       "upload_status": "processed",
@@ -16470,7 +16875,11 @@
       "views": 71,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/rf0TPyQvKzA"
+      "url": "https://youtube.com/shorts/rf0TPyQvKzA",
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 61.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "MGlI_SDQhjM": {
       "upload_status": "processed",
@@ -16494,7 +16903,11 @@
       "views": 313,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/MGlI_SDQhjM"
+      "url": "https://youtube.com/shorts/MGlI_SDQhjM",
+      "avg_view_seconds": 19.0,
+      "avg_view_percent": 60.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "7KBQo0bmMYY": {
       "upload_status": "processed",
@@ -16518,7 +16931,11 @@
       "views": 204,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/7KBQo0bmMYY"
+      "url": "https://youtube.com/shorts/7KBQo0bmMYY",
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 38.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "hjWl_G1JQtA": {
       "upload_status": "processed",
@@ -16542,7 +16959,11 @@
       "views": 285,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/hjWl_G1JQtA"
+      "url": "https://youtube.com/shorts/hjWl_G1JQtA",
+      "avg_view_seconds": 18.0,
+      "avg_view_percent": 48.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "3kga4jRSvrw": {
       "upload_status": "processed",
@@ -16566,7 +16987,11 @@
       "views": 161,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/3kga4jRSvrw"
+      "url": "https://youtube.com/shorts/3kga4jRSvrw",
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 33.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "3O3nnP0XJl4": {
       "upload_status": "processed",
@@ -16590,7 +17015,11 @@
       "views": 217,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/3O3nnP0XJl4"
+      "url": "https://youtube.com/shorts/3O3nnP0XJl4",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 56.7,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "k-4t-9VRt5Q": {
       "upload_status": "processed",
@@ -16614,7 +17043,11 @@
       "views": 1240,
       "likes": 12,
       "comments": 1,
-      "url": "https://youtube.com/shorts/k-4t-9VRt5Q"
+      "url": "https://youtube.com/shorts/k-4t-9VRt5Q",
+      "avg_view_seconds": 21.0,
+      "avg_view_percent": 73.7,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "UYo-aCcD5oA": {
       "upload_status": "processed",
@@ -16638,7 +17071,11 @@
       "views": 674,
       "likes": 18,
       "comments": 1,
-      "url": "https://youtube.com/shorts/UYo-aCcD5oA"
+      "url": "https://youtube.com/shorts/UYo-aCcD5oA",
+      "avg_view_seconds": 18.0,
+      "avg_view_percent": 66.8,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "EtNTo93h72s": {
       "upload_status": "processed",
@@ -16662,7 +17099,11 @@
       "views": 320,
       "likes": 5,
       "comments": 1,
-      "url": "https://youtube.com/shorts/EtNTo93h72s"
+      "url": "https://youtube.com/shorts/EtNTo93h72s",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 50.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "aZRlbn7PyeQ": {
       "upload_status": "processed",
@@ -16686,7 +17127,11 @@
       "views": 220,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/aZRlbn7PyeQ"
+      "url": "https://youtube.com/shorts/aZRlbn7PyeQ",
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 28.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "nU5Xo3gU-Hk": {
       "upload_status": "processed",
@@ -16710,7 +17155,11 @@
       "views": 309,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/nU5Xo3gU-Hk"
+      "url": "https://youtube.com/shorts/nU5Xo3gU-Hk",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 44.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "kwt1QX_FbM4": {
       "upload_status": "processed",
@@ -16734,7 +17183,11 @@
       "views": 291,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/kwt1QX_FbM4"
+      "url": "https://youtube.com/shorts/kwt1QX_FbM4",
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 33.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "Bk5aUYJHBrQ": {
       "upload_status": "processed",
@@ -16758,7 +17211,11 @@
       "views": 219,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/Bk5aUYJHBrQ"
+      "url": "https://youtube.com/shorts/Bk5aUYJHBrQ",
+      "avg_view_seconds": 21.0,
+      "avg_view_percent": 66.8,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "ScEXTbGGT2I": {
       "upload_status": "processed",
@@ -16782,7 +17239,11 @@
       "views": 3,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/ScEXTbGGT2I"
+      "url": "https://youtube.com/shorts/ScEXTbGGT2I",
+      "avg_view_seconds": 18.0,
+      "avg_view_percent": 57.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "mOMQdcXTTjs": {
       "upload_status": "processed",
@@ -16806,7 +17267,11 @@
       "views": 7,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/mOMQdcXTTjs"
+      "url": "https://youtube.com/shorts/mOMQdcXTTjs",
+      "avg_view_seconds": 8.0,
+      "avg_view_percent": 23.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "3XrnZX5Qj3M": {
       "upload_status": "processed",
@@ -16830,7 +17295,11 @@
       "views": 4,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/3XrnZX5Qj3M"
+      "url": "https://youtube.com/shorts/3XrnZX5Qj3M",
+      "avg_view_seconds": 19.0,
+      "avg_view_percent": 68.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "_Ai-ao8hvrg": {
       "upload_status": "processed",
@@ -16854,7 +17323,11 @@
       "views": 5,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/_Ai-ao8hvrg"
+      "url": "https://youtube.com/shorts/_Ai-ao8hvrg",
+      "avg_view_seconds": 42.0,
+      "avg_view_percent": 131.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "oASO2P9B0Uo": {
       "upload_status": "processed",
@@ -16878,7 +17351,11 @@
       "views": 2,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/oASO2P9B0Uo"
+      "url": "https://youtube.com/shorts/oASO2P9B0Uo",
+      "avg_view_seconds": 30.0,
+      "avg_view_percent": 100.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "3yW5MEql_-M": {
       "upload_status": "processed",
@@ -16902,7 +17379,11 @@
       "views": 10,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/3yW5MEql_-M"
+      "url": "https://youtube.com/shorts/3yW5MEql_-M",
+      "avg_view_seconds": 24.0,
+      "avg_view_percent": 86.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "gKAad0J_iOY": {
       "upload_status": "processed",
@@ -16926,7 +17407,11 @@
       "views": 268,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/gKAad0J_iOY"
+      "url": "https://youtube.com/shorts/gKAad0J_iOY",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 49.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "7QF14vTBANU": {
       "upload_status": "processed",
@@ -16950,7 +17435,11 @@
       "views": 273,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/7QF14vTBANU"
+      "url": "https://youtube.com/shorts/7QF14vTBANU",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 37.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "zDmkCDo6lQw": {
       "upload_status": "processed",
@@ -16974,7 +17463,11 @@
       "views": 7,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/zDmkCDo6lQw"
+      "url": "https://youtube.com/shorts/zDmkCDo6lQw",
+      "avg_view_seconds": 5.0,
+      "avg_view_percent": 17.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "CSItqxYC0Os": {
       "upload_status": "processed",
@@ -16998,7 +17491,11 @@
       "views": 896,
       "likes": 4,
       "comments": 1,
-      "url": "https://youtube.com/shorts/CSItqxYC0Os"
+      "url": "https://youtube.com/shorts/CSItqxYC0Os",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 46.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "TJ2eihe5-7Y": {
       "upload_status": "processed",
@@ -17022,7 +17519,11 @@
       "views": 4,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/TJ2eihe5-7Y"
+      "url": "https://youtube.com/shorts/TJ2eihe5-7Y",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 39.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "Kn--DVv4ukc": {
       "upload_status": "processed",
@@ -17046,7 +17547,11 @@
       "views": 189,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/Kn--DVv4ukc"
+      "url": "https://youtube.com/shorts/Kn--DVv4ukc",
+      "avg_view_seconds": 23.0,
+      "avg_view_percent": 82.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "XC8MVhu0MIc": {
       "upload_status": "processed",
@@ -17070,7 +17575,11 @@
       "views": 310,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/XC8MVhu0MIc"
+      "url": "https://youtube.com/shorts/XC8MVhu0MIc",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 36.1,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "dGZxx4NwstA": {
       "upload_status": "processed",
@@ -17094,7 +17603,11 @@
       "views": 193,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/dGZxx4NwstA"
+      "url": "https://youtube.com/shorts/dGZxx4NwstA",
+      "avg_view_seconds": 40.0,
+      "avg_view_percent": 151.2,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "53cj4FqQvKQ": {
       "upload_status": "processed",
@@ -17118,7 +17631,11 @@
       "views": 12,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/53cj4FqQvKQ"
+      "url": "https://youtube.com/shorts/53cj4FqQvKQ",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 40.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "wDZpZrcLjQw": {
       "upload_status": "processed",
@@ -17142,7 +17659,11 @@
       "views": 5,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/wDZpZrcLjQw"
+      "url": "https://youtube.com/shorts/wDZpZrcLjQw",
+      "avg_view_seconds": 8.0,
+      "avg_view_percent": 28.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "VAHBFzaup4g": {
       "upload_status": "processed",
@@ -17166,7 +17687,11 @@
       "views": 25,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/VAHBFzaup4g"
+      "url": "https://youtube.com/shorts/VAHBFzaup4g",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 26.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "z8j0IdTYSz0": {
       "upload_status": "processed",
@@ -17190,7 +17715,11 @@
       "views": 13,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/z8j0IdTYSz0"
+      "url": "https://youtube.com/shorts/z8j0IdTYSz0",
+      "avg_view_seconds": 20.0,
+      "avg_view_percent": 83.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "J7sdE1VM6X0": {
       "upload_status": "processed",
@@ -17214,7 +17743,11 @@
       "views": 10,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/J7sdE1VM6X0"
+      "url": "https://youtube.com/shorts/J7sdE1VM6X0",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 45.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "nJPNEKD7ztE": {
       "upload_status": "processed",
@@ -17238,7 +17771,11 @@
       "views": 940,
       "likes": 8,
       "comments": 1,
-      "url": "https://youtube.com/shorts/nJPNEKD7ztE"
+      "url": "https://youtube.com/shorts/nJPNEKD7ztE",
+      "avg_view_seconds": 17.0,
+      "avg_view_percent": 68.1,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "bHcIchCdtcs": {
       "upload_status": "processed",
@@ -17262,7 +17799,11 @@
       "views": 13,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/bHcIchCdtcs"
+      "url": "https://youtube.com/shorts/bHcIchCdtcs",
+      "avg_view_seconds": 45.0,
+      "avg_view_percent": 142.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "OmcEi3oZKz8": {
       "upload_status": "processed",
@@ -17286,7 +17827,11 @@
       "views": 8,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/OmcEi3oZKz8"
+      "url": "https://youtube.com/shorts/OmcEi3oZKz8",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 56.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "VTw9ctTNLLw": {
       "upload_status": "processed",
@@ -17310,7 +17855,11 @@
       "views": 30,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/VTw9ctTNLLw"
+      "url": "https://youtube.com/shorts/VTw9ctTNLLw",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 34.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "VuyOz5b3Dk8": {
       "upload_status": "processed",
@@ -17334,7 +17883,11 @@
       "views": 25,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/VuyOz5b3Dk8"
+      "url": "https://youtube.com/shorts/VuyOz5b3Dk8",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 33.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "eHpSkLrrDA8": {
       "upload_status": "processed",
@@ -17358,7 +17911,11 @@
       "views": 53,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/eHpSkLrrDA8"
+      "url": "https://youtube.com/shorts/eHpSkLrrDA8",
+      "avg_view_seconds": 30.0,
+      "avg_view_percent": 98.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "RzL3iaVRiV4": {
       "upload_status": "processed",
@@ -17382,7 +17939,11 @@
       "views": 786,
       "likes": 9,
       "comments": 1,
-      "url": "https://youtube.com/shorts/RzL3iaVRiV4"
+      "url": "https://youtube.com/shorts/RzL3iaVRiV4",
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 45.3,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "UZvEj8U9DqY": {
       "upload_status": "processed",
@@ -17406,7 +17967,11 @@
       "views": 94,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/UZvEj8U9DqY"
+      "url": "https://youtube.com/shorts/UZvEj8U9DqY",
+      "avg_view_seconds": 17.0,
+      "avg_view_percent": 58.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "SvTsF6_b4Xg": {
       "upload_status": "processed",
@@ -17430,7 +17995,11 @@
       "views": 92,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/SvTsF6_b4Xg"
+      "url": "https://youtube.com/shorts/SvTsF6_b4Xg",
+      "avg_view_seconds": 7.0,
+      "avg_view_percent": 19.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "CaBlEoOvifo": {
       "upload_status": "processed",
@@ -17454,7 +18023,11 @@
       "views": 310,
       "likes": 5,
       "comments": 1,
-      "url": "https://youtube.com/shorts/CaBlEoOvifo"
+      "url": "https://youtube.com/shorts/CaBlEoOvifo",
+      "avg_view_seconds": 17.0,
+      "avg_view_percent": 59.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "aN2pcfNjOkY": {
       "upload_status": "processed",
@@ -17478,7 +18051,11 @@
       "views": 637,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/aN2pcfNjOkY"
+      "url": "https://youtube.com/shorts/aN2pcfNjOkY",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 36.4,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "T_55cJYrb3g": {
       "upload_status": "processed",
@@ -17502,7 +18079,11 @@
       "views": 320,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/T_55cJYrb3g"
+      "url": "https://youtube.com/shorts/T_55cJYrb3g",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 41.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "Zl1SdlXN0H0": {
       "upload_status": "processed",
@@ -17526,7 +18107,11 @@
       "views": 21,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/Zl1SdlXN0H0"
+      "url": "https://youtube.com/shorts/Zl1SdlXN0H0",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 48.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "LZjojK6A3A4": {
       "upload_status": "processed",
@@ -17550,7 +18135,11 @@
       "views": 7,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/LZjojK6A3A4"
+      "url": "https://youtube.com/shorts/LZjojK6A3A4",
+      "avg_view_seconds": 26.0,
+      "avg_view_percent": 67.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "IkOGeEPPrw0": {
       "upload_status": "processed",
@@ -17574,7 +18163,11 @@
       "views": 202,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/IkOGeEPPrw0"
+      "url": "https://youtube.com/shorts/IkOGeEPPrw0",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 34.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "3JMGu8xct2Y": {
       "upload_status": "processed",
@@ -17598,7 +18191,11 @@
       "views": 465,
       "likes": 7,
       "comments": 1,
-      "url": "https://youtube.com/shorts/3JMGu8xct2Y"
+      "url": "https://youtube.com/shorts/3JMGu8xct2Y",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 43.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "lRQHlGkhBCM": {
       "upload_status": "processed",
@@ -17622,7 +18219,11 @@
       "views": 161,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/lRQHlGkhBCM"
+      "url": "https://youtube.com/shorts/lRQHlGkhBCM",
+      "avg_view_seconds": 16.0,
+      "avg_view_percent": 51.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "K1_M_EEdNRE": {
       "upload_status": "processed",
@@ -17646,7 +18247,11 @@
       "views": 299,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/K1_M_EEdNRE"
+      "url": "https://youtube.com/shorts/K1_M_EEdNRE",
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 44.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "PXVQE8MFDkM": {
       "upload_status": "processed",
@@ -17670,7 +18275,11 @@
       "views": 58,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/PXVQE8MFDkM"
+      "url": "https://youtube.com/shorts/PXVQE8MFDkM",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 46.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "vtmtYZ9LdoY": {
       "upload_status": "processed",
@@ -17694,7 +18303,11 @@
       "views": 377,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/vtmtYZ9LdoY"
+      "url": "https://youtube.com/shorts/vtmtYZ9LdoY",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 51.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "GFYM4h7mwkc": {
       "upload_status": "processed",
@@ -17718,7 +18331,11 @@
       "views": 357,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/GFYM4h7mwkc"
+      "url": "https://youtube.com/shorts/GFYM4h7mwkc",
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 53.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "G4FNo7Erlus": {
       "upload_status": "processed",
@@ -17742,7 +18359,11 @@
       "views": 305,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/G4FNo7Erlus"
+      "url": "https://youtube.com/shorts/G4FNo7Erlus",
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 31.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "_WGgiL9O45k": {
       "upload_status": "processed",
@@ -17766,7 +18387,11 @@
       "views": 49,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/_WGgiL9O45k"
+      "url": "https://youtube.com/shorts/_WGgiL9O45k",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 35.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "6hAdSjVm3Xk": {
       "upload_status": "processed",
@@ -17790,7 +18415,11 @@
       "views": 12,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/6hAdSjVm3Xk"
+      "url": "https://youtube.com/shorts/6hAdSjVm3Xk",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 51.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "-R8EwEsb9-s": {
       "upload_status": "processed",
@@ -17814,7 +18443,11 @@
       "views": 90,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/-R8EwEsb9-s"
+      "url": "https://youtube.com/shorts/-R8EwEsb9-s",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 47.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "tHfzT2P1DIA": {
       "upload_status": "processed",
@@ -17838,7 +18471,11 @@
       "views": 23,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/tHfzT2P1DIA"
+      "url": "https://youtube.com/shorts/tHfzT2P1DIA",
+      "avg_view_seconds": 21.0,
+      "avg_view_percent": 72.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "LWF-Yny7sXY": {
       "upload_status": "processed",
@@ -17862,7 +18499,11 @@
       "views": 319,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/LWF-Yny7sXY"
+      "url": "https://youtube.com/shorts/LWF-Yny7sXY",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 58.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "_53QIS8NovU": {
       "upload_status": "processed",
@@ -17886,7 +18527,11 @@
       "views": 264,
       "likes": 5,
       "comments": 1,
-      "url": "https://youtube.com/shorts/_53QIS8NovU"
+      "url": "https://youtube.com/shorts/_53QIS8NovU",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 44.2,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "gcrISfBNStE": {
       "upload_status": "processed",
@@ -17910,7 +18555,11 @@
       "views": 313,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/gcrISfBNStE"
+      "url": "https://youtube.com/shorts/gcrISfBNStE",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 49.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "x9pCkBDxsLE": {
       "upload_status": "processed",
@@ -17934,7 +18583,11 @@
       "views": 965,
       "likes": 8,
       "comments": 1,
-      "url": "https://youtube.com/shorts/x9pCkBDxsLE"
+      "url": "https://youtube.com/shorts/x9pCkBDxsLE",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 43.2,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "U9WHN5tJCbY": {
       "upload_status": "processed",
@@ -17958,7 +18611,11 @@
       "views": 204,
       "likes": 4,
       "comments": 1,
-      "url": "https://youtube.com/shorts/U9WHN5tJCbY"
+      "url": "https://youtube.com/shorts/U9WHN5tJCbY",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 33.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "wWnx88nFQVM": {
       "upload_status": "processed",
@@ -17982,7 +18639,11 @@
       "views": 5,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/wWnx88nFQVM"
+      "url": "https://youtube.com/shorts/wWnx88nFQVM",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 40.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "dXprcguqTJA": {
       "upload_status": "processed",
@@ -18006,7 +18667,11 @@
       "views": 68,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/dXprcguqTJA"
+      "url": "https://youtube.com/shorts/dXprcguqTJA",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 39.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "Jd63wftbsb8": {
       "upload_status": "processed",
@@ -18030,7 +18695,11 @@
       "views": 375,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/Jd63wftbsb8"
+      "url": "https://youtube.com/shorts/Jd63wftbsb8",
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 37.6,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "R7bK0f2rw_w": {
       "upload_status": "processed",
@@ -18054,7 +18723,11 @@
       "views": 380,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/R7bK0f2rw_w"
+      "url": "https://youtube.com/shorts/R7bK0f2rw_w",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 47.3,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "5hzE5T5d1Z0": {
       "upload_status": "processed",
@@ -18078,7 +18751,11 @@
       "views": 115,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/5hzE5T5d1Z0"
+      "url": "https://youtube.com/shorts/5hzE5T5d1Z0",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 35.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "nhFhije9nYk": {
       "upload_status": "processed",
@@ -18102,7 +18779,11 @@
       "views": 274,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/nhFhije9nYk"
+      "url": "https://youtube.com/shorts/nhFhije9nYk",
+      "avg_view_seconds": 19.0,
+      "avg_view_percent": 73.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "JcWvfX5Gc3A": {
       "upload_status": "processed",
@@ -18126,7 +18807,11 @@
       "views": 257,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/JcWvfX5Gc3A"
+      "url": "https://youtube.com/shorts/JcWvfX5Gc3A",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 38.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "kzc2A7xKLAg": {
       "upload_status": "processed",
@@ -18150,7 +18835,11 @@
       "views": 304,
       "likes": 3,
       "comments": 2,
-      "url": "https://youtube.com/shorts/kzc2A7xKLAg"
+      "url": "https://youtube.com/shorts/kzc2A7xKLAg",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 35.6,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "0J5CZmf-v9M": {
       "upload_status": "processed",
@@ -18174,7 +18863,11 @@
       "views": 15,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/0J5CZmf-v9M"
+      "url": "https://youtube.com/shorts/0J5CZmf-v9M",
+      "avg_view_seconds": 17.0,
+      "avg_view_percent": 55.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "nUqBVOHGP2c": {
       "upload_status": "processed",
@@ -18198,7 +18891,11 @@
       "views": 83,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/nUqBVOHGP2c"
+      "url": "https://youtube.com/shorts/nUqBVOHGP2c",
+      "avg_view_seconds": 21.0,
+      "avg_view_percent": 54.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "MIOKb6qt3T0": {
       "upload_status": "processed",
@@ -18222,7 +18919,11 @@
       "views": 266,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/MIOKb6qt3T0"
+      "url": "https://youtube.com/shorts/MIOKb6qt3T0",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 47.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "tChtPIOY39A": {
       "upload_status": "processed",
@@ -18246,7 +18947,11 @@
       "views": 343,
       "likes": 5,
       "comments": 1,
-      "url": "https://youtube.com/shorts/tChtPIOY39A"
+      "url": "https://youtube.com/shorts/tChtPIOY39A",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 43.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "8oWchA8MTjU": {
       "upload_status": "processed",
@@ -18270,7 +18975,11 @@
       "views": 208,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/8oWchA8MTjU"
+      "url": "https://youtube.com/shorts/8oWchA8MTjU",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 43.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "Zis4NMDuRqI": {
       "upload_status": "processed",
@@ -18318,7 +19027,11 @@
       "views": 303,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/hXcEbwj1MW8"
+      "url": "https://youtube.com/shorts/hXcEbwj1MW8",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 45.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "1f6qtQvWL6U": {
       "upload_status": "processed",
@@ -18342,7 +19055,11 @@
       "views": 266,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/1f6qtQvWL6U"
+      "url": "https://youtube.com/shorts/1f6qtQvWL6U",
+      "avg_view_seconds": 8.0,
+      "avg_view_percent": 29.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "nSoZ0iq1pOI": {
       "upload_status": "processed",
@@ -18366,7 +19083,11 @@
       "views": 27,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/nSoZ0iq1pOI"
+      "url": "https://youtube.com/shorts/nSoZ0iq1pOI",
+      "avg_view_seconds": 7.0,
+      "avg_view_percent": 23.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "ts_gbeNPJ7M": {
       "upload_status": "processed",
@@ -18390,7 +19111,11 @@
       "views": 314,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/ts_gbeNPJ7M"
+      "url": "https://youtube.com/shorts/ts_gbeNPJ7M",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 41.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "kwF7dLzpFZQ": {
       "upload_status": "processed",
@@ -18414,7 +19139,11 @@
       "views": 325,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/kwF7dLzpFZQ"
+      "url": "https://youtube.com/shorts/kwF7dLzpFZQ",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 45.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "zA0v9pAc9d8": {
       "upload_status": "processed",
@@ -18438,7 +19167,11 @@
       "views": 278,
       "likes": 4,
       "comments": 1,
-      "url": "https://youtube.com/shorts/zA0v9pAc9d8"
+      "url": "https://youtube.com/shorts/zA0v9pAc9d8",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 40.5,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "yG0G66LdnXU": {
       "upload_status": "processed",
@@ -18462,7 +19195,11 @@
       "views": 854,
       "likes": 9,
       "comments": 1,
-      "url": "https://youtube.com/shorts/yG0G66LdnXU"
+      "url": "https://youtube.com/shorts/yG0G66LdnXU",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 34.9,
+      "shares": 0,
+      "subscribers_gained": 2
     },
     "QPOmtdvSIgc": {
       "upload_status": "processed",
@@ -18486,7 +19223,11 @@
       "views": 5,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/QPOmtdvSIgc"
+      "url": "https://youtube.com/shorts/QPOmtdvSIgc",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 35.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "MW0loEuWxf4": {
       "upload_status": "processed",
@@ -18510,7 +19251,11 @@
       "views": 44,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/MW0loEuWxf4"
+      "url": "https://youtube.com/shorts/MW0loEuWxf4",
+      "avg_view_seconds": 7.0,
+      "avg_view_percent": 24.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "E8qA0FYDxVY": {
       "upload_status": "processed",
@@ -18534,7 +19279,11 @@
       "views": 21,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/E8qA0FYDxVY"
+      "url": "https://youtube.com/shorts/E8qA0FYDxVY",
+      "avg_view_seconds": 17.0,
+      "avg_view_percent": 63.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "7h7sGZ9-rm8": {
       "upload_status": "processed",
@@ -18558,7 +19307,11 @@
       "views": 9,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/7h7sGZ9-rm8"
+      "url": "https://youtube.com/shorts/7h7sGZ9-rm8",
+      "avg_view_seconds": 0.0,
+      "avg_view_percent": 0.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "_QNk_RCr5GI": {
       "upload_status": "processed",
@@ -18582,7 +19335,11 @@
       "views": 217,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/_QNk_RCr5GI"
+      "url": "https://youtube.com/shorts/_QNk_RCr5GI",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 39.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "UXcOCvbzdF8": {
       "upload_status": "processed",
@@ -18606,7 +19363,11 @@
       "views": 4,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/UXcOCvbzdF8"
+      "url": "https://youtube.com/shorts/UXcOCvbzdF8",
+      "avg_view_seconds": 0.0,
+      "avg_view_percent": 0.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "hfpQO_0TTGc": {
       "upload_status": "processed",
@@ -18630,7 +19391,11 @@
       "views": 4,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/hfpQO_0TTGc"
+      "url": "https://youtube.com/shorts/hfpQO_0TTGc",
+      "avg_view_seconds": 40.0,
+      "avg_view_percent": 156.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "TYPbLk5IAIE": {
       "upload_status": "processed",
@@ -18654,7 +19419,11 @@
       "views": 19,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/TYPbLk5IAIE"
+      "url": "https://youtube.com/shorts/TYPbLk5IAIE",
+      "avg_view_seconds": 19.0,
+      "avg_view_percent": 68.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "kUMrYpNU5GQ": {
       "upload_status": "processed",
@@ -18678,7 +19447,11 @@
       "views": 5,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/kUMrYpNU5GQ"
+      "url": "https://youtube.com/shorts/kUMrYpNU5GQ",
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 43.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "_WMKU7SUm8k": {
       "upload_status": "processed",
@@ -18726,7 +19499,11 @@
       "views": 188,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/pClwLy8dT80"
+      "url": "https://youtube.com/shorts/pClwLy8dT80",
+      "avg_view_seconds": 8.0,
+      "avg_view_percent": 35.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "w85RZwds4x4": {
       "upload_status": "processed",
@@ -18750,7 +19527,11 @@
       "views": 37,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/w85RZwds4x4"
+      "url": "https://youtube.com/shorts/w85RZwds4x4",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 34.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "27ni1HYmDKc": {
       "upload_status": "processed",
@@ -18774,7 +19555,11 @@
       "views": 1,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/27ni1HYmDKc"
+      "url": "https://youtube.com/shorts/27ni1HYmDKc",
+      "avg_view_seconds": 0.0,
+      "avg_view_percent": 0.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "xzbLFhUldpc": {
       "upload_status": "processed",
@@ -18798,7 +19583,11 @@
       "views": 191,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/xzbLFhUldpc"
+      "url": "https://youtube.com/shorts/xzbLFhUldpc",
+      "avg_view_seconds": 18.0,
+      "avg_view_percent": 66.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "KxxH1rU7beo": {
       "upload_status": "processed",
@@ -18822,7 +19611,11 @@
       "views": 298,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/KxxH1rU7beo"
+      "url": "https://youtube.com/shorts/KxxH1rU7beo",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 49.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "AvXnCf0A5ak": {
       "upload_status": "processed",
@@ -18846,7 +19639,11 @@
       "views": 198,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/AvXnCf0A5ak"
+      "url": "https://youtube.com/shorts/AvXnCf0A5ak",
+      "avg_view_seconds": 8.0,
+      "avg_view_percent": 35.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "hAIPJb6R0O4": {
       "upload_status": "processed",
@@ -18870,7 +19667,11 @@
       "views": 216,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/hAIPJb6R0O4"
+      "url": "https://youtube.com/shorts/hAIPJb6R0O4",
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 37.4,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "bpYYuvZozYo": {
       "upload_status": "processed",
@@ -18894,7 +19695,11 @@
       "views": 357,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/bpYYuvZozYo"
+      "url": "https://youtube.com/shorts/bpYYuvZozYo",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 42.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "yErqYXfCIOI": {
       "upload_status": "processed",
@@ -18918,7 +19723,11 @@
       "views": 105,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/yErqYXfCIOI"
+      "url": "https://youtube.com/shorts/yErqYXfCIOI",
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 43.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "f8nYYRdfoyE": {
       "upload_status": "processed",
@@ -18942,7 +19751,11 @@
       "views": 36,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/f8nYYRdfoyE"
+      "url": "https://youtube.com/shorts/f8nYYRdfoyE",
+      "avg_view_seconds": 18.0,
+      "avg_view_percent": 54.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "6g8FijzM_Zs": {
       "upload_status": "processed",
@@ -18966,7 +19779,11 @@
       "views": 39,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/6g8FijzM_Zs"
+      "url": "https://youtube.com/shorts/6g8FijzM_Zs",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 40.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "JgCOcZ-b3IY": {
       "upload_status": "processed",
@@ -18990,7 +19807,11 @@
       "views": 26,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/JgCOcZ-b3IY"
+      "url": "https://youtube.com/shorts/JgCOcZ-b3IY",
+      "avg_view_seconds": 19.0,
+      "avg_view_percent": 66.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "_2WVrybNDUg": {
       "upload_status": "processed",
@@ -19014,7 +19835,11 @@
       "views": 14,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/_2WVrybNDUg"
+      "url": "https://youtube.com/shorts/_2WVrybNDUg",
+      "avg_view_seconds": 16.0,
+      "avg_view_percent": 56.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "k94hwjnxiYo": {
       "upload_status": "processed",
@@ -19038,7 +19863,11 @@
       "views": 6,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/k94hwjnxiYo"
+      "url": "https://youtube.com/shorts/k94hwjnxiYo",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 45.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "8oPON8E6LtM": {
       "upload_status": "processed",
@@ -19062,7 +19891,11 @@
       "views": 78,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/8oPON8E6LtM"
+      "url": "https://youtube.com/shorts/8oPON8E6LtM",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 48.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "lcilP6jC87M": {
       "upload_status": "processed",
@@ -19086,7 +19919,11 @@
       "views": 30,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/lcilP6jC87M"
+      "url": "https://youtube.com/shorts/lcilP6jC87M",
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 44.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "U_a9eoiMwRY": {
       "upload_status": "processed",
@@ -19110,7 +19947,11 @@
       "views": 304,
       "likes": 5,
       "comments": 1,
-      "url": "https://youtube.com/shorts/U_a9eoiMwRY"
+      "url": "https://youtube.com/shorts/U_a9eoiMwRY",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 44.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "gfqH9wiEUfg": {
       "upload_status": "processed",
@@ -19134,7 +19975,11 @@
       "views": 26,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/gfqH9wiEUfg"
+      "url": "https://youtube.com/shorts/gfqH9wiEUfg",
+      "avg_view_seconds": 24.0,
+      "avg_view_percent": 83.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "srFr044vUxU": {
       "upload_status": "processed",
@@ -19158,7 +20003,11 @@
       "views": 275,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/srFr044vUxU"
+      "url": "https://youtube.com/shorts/srFr044vUxU",
+      "avg_view_seconds": 19.0,
+      "avg_view_percent": 46.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "TxValGbuqZU": {
       "upload_status": "processed",
@@ -19182,7 +20031,35 @@
       "views": 13,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/TxValGbuqZU"
+      "url": "https://youtube.com/shorts/TxValGbuqZU",
+      "avg_view_seconds": 0.0,
+      "avg_view_percent": 0.0,
+      "shares": 0,
+      "subscribers_gained": 0
+    },
+    "BYLFDJAu8pw": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT37S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "A Lock From a 1583 Shipwreck Stayed Shut 443 Years. The Code Was 4 Letters",
+      "topic": "history",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "A lock stayed shut for 443 years. The code was four letters.",
+      "published_at": "2026-12-27T22:08:36Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/BYLFDJAu8pw"
     },
     "Z_LE_g9BmuM": {
       "upload_status": "processed",
@@ -19206,7 +20083,11 @@
       "views": 1,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/Z_LE_g9BmuM"
+      "url": "https://youtube.com/shorts/Z_LE_g9BmuM",
+      "avg_view_seconds": 1.0,
+      "avg_view_percent": 3.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "ivdWdvD036E": {
       "upload_status": "processed",
@@ -19230,7 +20111,11 @@
       "views": 259,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/ivdWdvD036E"
+      "url": "https://youtube.com/shorts/ivdWdvD036E",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 32.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "sKl3_NuuKME": {
       "upload_status": "processed",
@@ -19254,7 +20139,11 @@
       "views": 11,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/sKl3_NuuKME"
+      "url": "https://youtube.com/shorts/sKl3_NuuKME",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 37.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "QhkgpD6Z7-I": {
       "upload_status": "processed",
@@ -19278,7 +20167,11 @@
       "views": 65,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/QhkgpD6Z7-I"
+      "url": "https://youtube.com/shorts/QhkgpD6Z7-I",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 45.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "es4AIGKX7pA": {
       "upload_status": "processed",
@@ -19302,7 +20195,11 @@
       "views": 3,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/es4AIGKX7pA"
+      "url": "https://youtube.com/shorts/es4AIGKX7pA",
+      "avg_view_seconds": 0.0,
+      "avg_view_percent": 0.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "VYuESDAqeD8": {
       "upload_status": "processed",
@@ -19326,7 +20223,11 @@
       "views": 333,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/VYuESDAqeD8"
+      "url": "https://youtube.com/shorts/VYuESDAqeD8",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 36.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "qVrAOL9LfYU": {
       "upload_status": "processed",
@@ -19350,7 +20251,11 @@
       "views": 193,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/qVrAOL9LfYU"
+      "url": "https://youtube.com/shorts/qVrAOL9LfYU",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 43.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "-kD87RNkhLc": {
       "upload_status": "processed",
@@ -19374,7 +20279,11 @@
       "views": 1766,
       "likes": 19,
       "comments": 1,
-      "url": "https://youtube.com/shorts/-kD87RNkhLc"
+      "url": "https://youtube.com/shorts/-kD87RNkhLc",
+      "avg_view_seconds": 20.0,
+      "avg_view_percent": 67.2,
+      "shares": 1,
+      "subscribers_gained": 0
     },
     "FUZqc29jSsw": {
       "upload_status": "processed",
@@ -19398,7 +20307,11 @@
       "views": 327,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/FUZqc29jSsw"
+      "url": "https://youtube.com/shorts/FUZqc29jSsw",
+      "avg_view_seconds": 21.0,
+      "avg_view_percent": 70.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "TBeY5Pgwnes": {
       "upload_status": "processed",
@@ -19422,7 +20335,11 @@
       "views": 263,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/TBeY5Pgwnes"
+      "url": "https://youtube.com/shorts/TBeY5Pgwnes",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 35.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "8-qwIObCCaE": {
       "upload_status": "processed",
@@ -19446,7 +20363,11 @@
       "views": 9,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/8-qwIObCCaE"
+      "url": "https://youtube.com/shorts/8-qwIObCCaE",
+      "avg_view_seconds": 7.0,
+      "avg_view_percent": 24.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "AHyZkUzhaDk": {
       "upload_status": "processed",
@@ -19470,7 +20391,11 @@
       "views": 528,
       "likes": 4,
       "comments": 1,
-      "url": "https://youtube.com/shorts/AHyZkUzhaDk"
+      "url": "https://youtube.com/shorts/AHyZkUzhaDk",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 38.8,
+      "shares": 0,
+      "subscribers_gained": 2
     },
     "TYY8R4_EIgY": {
       "upload_status": "processed",
@@ -19494,7 +20419,11 @@
       "views": 522,
       "likes": 5,
       "comments": 1,
-      "url": "https://youtube.com/shorts/TYY8R4_EIgY"
+      "url": "https://youtube.com/shorts/TYY8R4_EIgY",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 43.7,
+      "shares": 1,
+      "subscribers_gained": 1
     },
     "lXGoDLAW9Cc": {
       "upload_status": "processed",
@@ -19518,7 +20447,11 @@
       "views": 586,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/lXGoDLAW9Cc"
+      "url": "https://youtube.com/shorts/lXGoDLAW9Cc",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 40.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "DN6jpzoIDp8": {
       "upload_status": "processed",
@@ -19542,7 +20475,11 @@
       "views": 36,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/DN6jpzoIDp8"
+      "url": "https://youtube.com/shorts/DN6jpzoIDp8",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 38.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "E7R9OiRvj3s": {
       "upload_status": "processed",
@@ -19566,7 +20503,11 @@
       "views": 13,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/E7R9OiRvj3s"
+      "url": "https://youtube.com/shorts/E7R9OiRvj3s",
+      "avg_view_seconds": 17.0,
+      "avg_view_percent": 57.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "SLvna1aZlR8": {
       "upload_status": "processed",
@@ -19590,7 +20531,11 @@
       "views": 17,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/SLvna1aZlR8"
+      "url": "https://youtube.com/shorts/SLvna1aZlR8",
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 32.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "g4EJlGNq8zU": {
       "upload_status": "processed",
@@ -19614,7 +20559,11 @@
       "views": 298,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/g4EJlGNq8zU"
+      "url": "https://youtube.com/shorts/g4EJlGNq8zU",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 29.9,
+      "shares": 1,
+      "subscribers_gained": 0
     },
     "KPtkq-scbFc": {
       "upload_status": "processed",
@@ -19638,7 +20587,11 @@
       "views": 488,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/KPtkq-scbFc"
+      "url": "https://youtube.com/shorts/KPtkq-scbFc",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 35.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "Hc2n9TEThUc": {
       "upload_status": "processed",
@@ -19662,7 +20615,11 @@
       "views": 48,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/Hc2n9TEThUc"
+      "url": "https://youtube.com/shorts/Hc2n9TEThUc",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 44.6,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "NAclJpbhQhs": {
       "upload_status": "processed",
@@ -19686,7 +20643,11 @@
       "views": 205,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/NAclJpbhQhs"
+      "url": "https://youtube.com/shorts/NAclJpbhQhs",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 43.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "Mgxbx--9t80": {
       "upload_status": "processed",
@@ -19710,7 +20671,11 @@
       "views": 7,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/Mgxbx--9t80"
+      "url": "https://youtube.com/shorts/Mgxbx--9t80",
+      "avg_view_seconds": 21.0,
+      "avg_view_percent": 70.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "kEmVmxJA4Wk": {
       "upload_status": "processed",
@@ -19734,7 +20699,11 @@
       "views": 186,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/kEmVmxJA4Wk"
+      "url": "https://youtube.com/shorts/kEmVmxJA4Wk",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 37.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "EwPit__RJQc": {
       "upload_status": "processed",
@@ -19758,7 +20727,11 @@
       "views": 238,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/EwPit__RJQc"
+      "url": "https://youtube.com/shorts/EwPit__RJQc",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 53.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "4VhoMlsP6og": {
       "upload_status": "processed",
@@ -19782,7 +20755,11 @@
       "views": 210,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/4VhoMlsP6og"
+      "url": "https://youtube.com/shorts/4VhoMlsP6og",
+      "avg_view_seconds": 7.0,
+      "avg_view_percent": 27.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "fotT5sUbIiI": {
       "upload_status": "processed",
@@ -19806,7 +20783,11 @@
       "views": 86,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/fotT5sUbIiI"
+      "url": "https://youtube.com/shorts/fotT5sUbIiI",
+      "avg_view_seconds": 7.0,
+      "avg_view_percent": 28.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "o8YzQgHgKK8": {
       "upload_status": "processed",
@@ -19830,7 +20811,11 @@
       "views": 303,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/o8YzQgHgKK8"
+      "url": "https://youtube.com/shorts/o8YzQgHgKK8",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 42.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "Ypq1L22A5EY": {
       "upload_status": "processed",
@@ -19854,7 +20839,11 @@
       "views": 303,
       "likes": 4,
       "comments": 1,
-      "url": "https://youtube.com/shorts/Ypq1L22A5EY"
+      "url": "https://youtube.com/shorts/Ypq1L22A5EY",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 56.1,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "MDCTDNwpTOs": {
       "upload_status": "processed",
@@ -19878,7 +20867,11 @@
       "views": 24,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/MDCTDNwpTOs"
+      "url": "https://youtube.com/shorts/MDCTDNwpTOs",
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 52.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "UgKvnYNGgyA": {
       "upload_status": "processed",
@@ -19902,7 +20895,11 @@
       "views": 591,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/UgKvnYNGgyA"
+      "url": "https://youtube.com/shorts/UgKvnYNGgyA",
+      "avg_view_seconds": 32.0,
+      "avg_view_percent": 113.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "UuMbbqpomzE": {
       "upload_status": "processed",
@@ -19926,7 +20923,11 @@
       "views": 224,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/UuMbbqpomzE"
+      "url": "https://youtube.com/shorts/UuMbbqpomzE",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 41.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "QT7tOLeoAbs": {
       "upload_status": "processed",
@@ -19950,7 +20951,11 @@
       "views": 4,
       "likes": 0,
       "comments": 2,
-      "url": "https://youtube.com/shorts/QT7tOLeoAbs"
+      "url": "https://youtube.com/shorts/QT7tOLeoAbs",
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 36.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "hJAUuD-BXo8": {
       "upload_status": "processed",
@@ -19974,7 +20979,11 @@
       "views": 1239,
       "likes": 13,
       "comments": 1,
-      "url": "https://youtube.com/shorts/hJAUuD-BXo8"
+      "url": "https://youtube.com/shorts/hJAUuD-BXo8",
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 48.2,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "ox3LNewQMRQ": {
       "upload_status": "processed",
@@ -19998,7 +21007,11 @@
       "views": 577,
       "likes": 5,
       "comments": 1,
-      "url": "https://youtube.com/shorts/ox3LNewQMRQ"
+      "url": "https://youtube.com/shorts/ox3LNewQMRQ",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 41.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "eyPf2-ql19Y": {
       "upload_status": "processed",
@@ -20022,7 +21035,11 @@
       "views": 486,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/eyPf2-ql19Y"
+      "url": "https://youtube.com/shorts/eyPf2-ql19Y",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 42.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "LcDvMLBtL0Q": {
       "upload_status": "processed",
@@ -20046,7 +21063,11 @@
       "views": 704,
       "likes": 6,
       "comments": 1,
-      "url": "https://youtube.com/shorts/LcDvMLBtL0Q"
+      "url": "https://youtube.com/shorts/LcDvMLBtL0Q",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 52.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "FoAFvjYvSNY": {
       "upload_status": "processed",
@@ -20070,7 +21091,11 @@
       "views": 20,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/FoAFvjYvSNY"
+      "url": "https://youtube.com/shorts/FoAFvjYvSNY",
+      "avg_view_seconds": 8.0,
+      "avg_view_percent": 31.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "BgZ8gJqwhAo": {
       "upload_status": "processed",
@@ -20094,7 +21119,11 @@
       "views": 12,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/BgZ8gJqwhAo"
+      "url": "https://youtube.com/shorts/BgZ8gJqwhAo",
+      "avg_view_seconds": 25.0,
+      "avg_view_percent": 57.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "jUJ-XOVaNSw": {
       "upload_status": "processed",
@@ -20118,7 +21147,11 @@
       "views": 230,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/jUJ-XOVaNSw"
+      "url": "https://youtube.com/shorts/jUJ-XOVaNSw",
+      "avg_view_seconds": 8.0,
+      "avg_view_percent": 30.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "jr5vkTmpU-w": {
       "upload_status": "processed",
@@ -20142,7 +21175,11 @@
       "views": 297,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/jr5vkTmpU-w"
+      "url": "https://youtube.com/shorts/jr5vkTmpU-w",
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 31.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "Ew47bIvYItc": {
       "upload_status": "processed",
@@ -20166,7 +21203,11 @@
       "views": 260,
       "likes": 4,
       "comments": 1,
-      "url": "https://youtube.com/shorts/Ew47bIvYItc"
+      "url": "https://youtube.com/shorts/Ew47bIvYItc",
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 51.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "8Po-YzRpsG4": {
       "upload_status": "processed",
@@ -20190,7 +21231,11 @@
       "views": 277,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/8Po-YzRpsG4"
+      "url": "https://youtube.com/shorts/8Po-YzRpsG4",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 36.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "B3wJYfjv-V4": {
       "upload_status": "processed",
@@ -20214,7 +21259,11 @@
       "views": 325,
       "likes": 7,
       "comments": 2,
-      "url": "https://youtube.com/shorts/B3wJYfjv-V4"
+      "url": "https://youtube.com/shorts/B3wJYfjv-V4",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 50.4,
+      "shares": 0,
+      "subscribers_gained": 2
     },
     "Q56QBJve4Yo": {
       "upload_status": "processed",
@@ -20238,7 +21287,11 @@
       "views": 541,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/Q56QBJve4Yo"
+      "url": "https://youtube.com/shorts/Q56QBJve4Yo",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 48.4,
+      "shares": 1,
+      "subscribers_gained": 0
     },
     "y7l2MLCNOHc": {
       "upload_status": "processed",
@@ -20262,7 +21315,11 @@
       "views": 263,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/y7l2MLCNOHc"
+      "url": "https://youtube.com/shorts/y7l2MLCNOHc",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 36.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "y5-MSH3z9d0": {
       "upload_status": "processed",
@@ -20286,7 +21343,11 @@
       "views": 18,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/y5-MSH3z9d0"
+      "url": "https://youtube.com/shorts/y5-MSH3z9d0",
+      "avg_view_seconds": 19.0,
+      "avg_view_percent": 51.0,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "N2XSWSP3M1M": {
       "upload_status": "processed",
@@ -20310,7 +21371,11 @@
       "views": 57,
       "likes": 1,
       "comments": 2,
-      "url": "https://youtube.com/shorts/N2XSWSP3M1M"
+      "url": "https://youtube.com/shorts/N2XSWSP3M1M",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 58.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "W0F4vBDfmo0": {
       "upload_status": "processed",
@@ -20334,7 +21399,11 @@
       "views": 12,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/W0F4vBDfmo0"
+      "url": "https://youtube.com/shorts/W0F4vBDfmo0",
+      "avg_view_seconds": 19.0,
+      "avg_view_percent": 65.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "SmbTyt2X9Do": {
       "upload_status": "processed",
@@ -20358,7 +21427,11 @@
       "views": 32,
       "likes": 1,
       "comments": 2,
-      "url": "https://youtube.com/shorts/SmbTyt2X9Do"
+      "url": "https://youtube.com/shorts/SmbTyt2X9Do",
+      "avg_view_seconds": 18.0,
+      "avg_view_percent": 66.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "-4sCL-nt2-o": {
       "upload_status": "processed",
@@ -20382,7 +21455,11 @@
       "views": 1,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/-4sCL-nt2-o"
+      "url": "https://youtube.com/shorts/-4sCL-nt2-o",
+      "avg_view_seconds": 0.0,
+      "avg_view_percent": 0.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "1hYfECwwbuQ": {
       "upload_status": "processed",
@@ -20406,7 +21483,11 @@
       "views": 341,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/1hYfECwwbuQ"
+      "url": "https://youtube.com/shorts/1hYfECwwbuQ",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 42.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "tVUmnQz3pvg": {
       "upload_status": "processed",
@@ -20430,7 +21511,11 @@
       "views": 27,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/tVUmnQz3pvg"
+      "url": "https://youtube.com/shorts/tVUmnQz3pvg",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 38.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "iuuDMoqK6MA": {
       "upload_status": "processed",
@@ -20454,7 +21539,11 @@
       "views": 5,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/iuuDMoqK6MA"
+      "url": "https://youtube.com/shorts/iuuDMoqK6MA",
+      "avg_view_seconds": 0.0,
+      "avg_view_percent": 1.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "A-kkRz6bWSY": {
       "upload_status": "processed",
@@ -20478,7 +21567,11 @@
       "views": 327,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/A-kkRz6bWSY"
+      "url": "https://youtube.com/shorts/A-kkRz6bWSY",
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 48.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "gJKjSU6qDlk": {
       "upload_status": "processed",
@@ -20502,7 +21595,11 @@
       "views": 6,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/gJKjSU6qDlk"
+      "url": "https://youtube.com/shorts/gJKjSU6qDlk",
+      "avg_view_seconds": 23.0,
+      "avg_view_percent": 79.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "7FZga5pb08w": {
       "upload_status": "processed",
@@ -20526,7 +21623,11 @@
       "views": 232,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/7FZga5pb08w"
+      "url": "https://youtube.com/shorts/7FZga5pb08w",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 44.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "UinczK6H16Y": {
       "upload_status": "processed",
@@ -20550,7 +21651,11 @@
       "views": 199,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/UinczK6H16Y"
+      "url": "https://youtube.com/shorts/UinczK6H16Y",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 37.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "91RksZPLfHU": {
       "upload_status": "processed",
@@ -20574,7 +21679,11 @@
       "views": 63,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/91RksZPLfHU"
+      "url": "https://youtube.com/shorts/91RksZPLfHU",
+      "avg_view_seconds": 17.0,
+      "avg_view_percent": 42.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "TLT9ERJWEDs": {
       "upload_status": "processed",
@@ -20598,7 +21707,11 @@
       "views": 955,
       "likes": 5,
       "comments": 1,
-      "url": "https://youtube.com/shorts/TLT9ERJWEDs"
+      "url": "https://youtube.com/shorts/TLT9ERJWEDs",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 42.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "SRbUElT2kzk": {
       "upload_status": "processed",
@@ -20622,7 +21735,11 @@
       "views": 246,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/SRbUElT2kzk"
+      "url": "https://youtube.com/shorts/SRbUElT2kzk",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 45.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "ItDYOzYGd7o": {
       "upload_status": "processed",
@@ -20646,7 +21763,11 @@
       "views": 600,
       "likes": 4,
       "comments": 1,
-      "url": "https://youtube.com/shorts/ItDYOzYGd7o"
+      "url": "https://youtube.com/shorts/ItDYOzYGd7o",
+      "avg_view_seconds": 23.0,
+      "avg_view_percent": 78.2,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "9tygHAH1eug": {
       "upload_status": "processed",
@@ -20670,7 +21791,11 @@
       "views": 336,
       "likes": 4,
       "comments": 1,
-      "url": "https://youtube.com/shorts/9tygHAH1eug"
+      "url": "https://youtube.com/shorts/9tygHAH1eug",
+      "avg_view_seconds": 22.0,
+      "avg_view_percent": 68.9,
+      "shares": 1,
+      "subscribers_gained": 0
     },
     "y57Uqs7oBG4": {
       "upload_status": "processed",
@@ -20694,7 +21819,11 @@
       "views": 268,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/y57Uqs7oBG4"
+      "url": "https://youtube.com/shorts/y57Uqs7oBG4",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 42.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "lIcwWv1B6IM": {
       "upload_status": "processed",
@@ -20718,7 +21847,11 @@
       "views": 13,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/lIcwWv1B6IM"
+      "url": "https://youtube.com/shorts/lIcwWv1B6IM",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 50.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "vFq842-WCqM": {
       "upload_status": "processed",
@@ -20742,7 +21875,11 @@
       "views": 20,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/vFq842-WCqM"
+      "url": "https://youtube.com/shorts/vFq842-WCqM",
+      "avg_view_seconds": 19.0,
+      "avg_view_percent": 64.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "m_lbMl_9quE": {
       "upload_status": "processed",
@@ -20766,7 +21903,11 @@
       "views": 7,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/m_lbMl_9quE"
+      "url": "https://youtube.com/shorts/m_lbMl_9quE",
+      "avg_view_seconds": 17.0,
+      "avg_view_percent": 56.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "MoVL5W7L0Ks": {
       "upload_status": "processed",
@@ -20790,7 +21931,11 @@
       "views": 405,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/MoVL5W7L0Ks"
+      "url": "https://youtube.com/shorts/MoVL5W7L0Ks",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 42.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "O9rPqE8uuFA": {
       "upload_status": "processed",
@@ -20814,7 +21959,11 @@
       "views": 239,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/O9rPqE8uuFA"
+      "url": "https://youtube.com/shorts/O9rPqE8uuFA",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 44.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "veXvBdR4W3U": {
       "upload_status": "processed",
@@ -20838,7 +21987,11 @@
       "views": 515,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/veXvBdR4W3U"
+      "url": "https://youtube.com/shorts/veXvBdR4W3U",
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 33.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "iKaK_O4yGuE": {
       "upload_status": "processed",
@@ -20862,7 +22015,11 @@
       "views": 9,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/iKaK_O4yGuE"
+      "url": "https://youtube.com/shorts/iKaK_O4yGuE",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 37.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "ehBBA55VHdM": {
       "upload_status": "processed",
@@ -20886,7 +22043,11 @@
       "views": 8,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/ehBBA55VHdM"
+      "url": "https://youtube.com/shorts/ehBBA55VHdM",
+      "avg_view_seconds": 5.0,
+      "avg_view_percent": 19.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "WABuF8oEIng": {
       "upload_status": "processed",
@@ -20910,7 +22071,11 @@
       "views": 43,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/WABuF8oEIng"
+      "url": "https://youtube.com/shorts/WABuF8oEIng",
+      "avg_view_seconds": 7.0,
+      "avg_view_percent": 29.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "-9HWrhv7P3Y": {
       "upload_status": "processed",
@@ -20934,7 +22099,11 @@
       "views": 542,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/-9HWrhv7P3Y"
+      "url": "https://youtube.com/shorts/-9HWrhv7P3Y",
+      "avg_view_seconds": 16.0,
+      "avg_view_percent": 62.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "7nL_aTWrk-Q": {
       "upload_status": "processed",
@@ -20958,7 +22127,11 @@
       "views": 164,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/7nL_aTWrk-Q"
+      "url": "https://youtube.com/shorts/7nL_aTWrk-Q",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 54.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "7B5mvA2ZKvQ": {
       "upload_status": "processed",
@@ -20982,7 +22155,11 @@
       "views": 536,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/7B5mvA2ZKvQ"
+      "url": "https://youtube.com/shorts/7B5mvA2ZKvQ",
+      "avg_view_seconds": 19.0,
+      "avg_view_percent": 73.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "HBZ_m_c-84A": {
       "upload_status": "processed",
@@ -21006,7 +22183,11 @@
       "views": 935,
       "likes": 14,
       "comments": 1,
-      "url": "https://youtube.com/shorts/HBZ_m_c-84A"
+      "url": "https://youtube.com/shorts/HBZ_m_c-84A",
+      "avg_view_seconds": 17.0,
+      "avg_view_percent": 55.2,
+      "shares": 0,
+      "subscribers_gained": 2
     },
     "4ZW61uvusbM": {
       "upload_status": "processed",
@@ -21030,7 +22211,11 @@
       "views": 295,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/4ZW61uvusbM"
+      "url": "https://youtube.com/shorts/4ZW61uvusbM",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 43.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "_xYvZdXU9QQ": {
       "upload_status": "processed",
@@ -21054,7 +22239,11 @@
       "views": 254,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/_xYvZdXU9QQ"
+      "url": "https://youtube.com/shorts/_xYvZdXU9QQ",
+      "avg_view_seconds": 21.0,
+      "avg_view_percent": 54.9,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "IYAxykyM9BM": {
       "upload_status": "processed",
@@ -21078,7 +22267,11 @@
       "views": 119,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/IYAxykyM9BM"
+      "url": "https://youtube.com/shorts/IYAxykyM9BM",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 49.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "XmnsljM1rjA": {
       "upload_status": "processed",
@@ -21102,7 +22295,11 @@
       "views": 13,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/XmnsljM1rjA"
+      "url": "https://youtube.com/shorts/XmnsljM1rjA",
+      "avg_view_seconds": 7.0,
+      "avg_view_percent": 25.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "IHEe9aXx6us": {
       "upload_status": "processed",
@@ -21126,7 +22323,11 @@
       "views": 34,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/IHEe9aXx6us"
+      "url": "https://youtube.com/shorts/IHEe9aXx6us",
+      "avg_view_seconds": 23.0,
+      "avg_view_percent": 78.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "8mo34LdzRJg": {
       "upload_status": "processed",
@@ -21150,7 +22351,11 @@
       "views": 32,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/8mo34LdzRJg"
+      "url": "https://youtube.com/shorts/8mo34LdzRJg",
+      "avg_view_seconds": 7.0,
+      "avg_view_percent": 26.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "EpPW6mb1lk0": {
       "upload_status": "processed",
@@ -21174,7 +22379,11 @@
       "views": 4,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/EpPW6mb1lk0"
+      "url": "https://youtube.com/shorts/EpPW6mb1lk0",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 41.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "B2XGFBAenvk": {
       "upload_status": "processed",
@@ -21198,7 +22407,11 @@
       "views": 254,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/B2XGFBAenvk"
+      "url": "https://youtube.com/shorts/B2XGFBAenvk",
+      "avg_view_seconds": 24.0,
+      "avg_view_percent": 71.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "pdEmingXbNY": {
       "upload_status": "processed",
@@ -21222,7 +22435,11 @@
       "views": 9,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/pdEmingXbNY"
+      "url": "https://youtube.com/shorts/pdEmingXbNY",
+      "avg_view_seconds": 17.0,
+      "avg_view_percent": 66.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "yDSQjOeL-YA": {
       "upload_status": "processed",
@@ -21246,7 +22463,11 @@
       "views": 357,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/yDSQjOeL-YA"
+      "url": "https://youtube.com/shorts/yDSQjOeL-YA",
+      "avg_view_seconds": 66.0,
+      "avg_view_percent": 200.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "nCLRquZqCd4": {
       "upload_status": "processed",
@@ -21270,7 +22491,11 @@
       "views": 629,
       "likes": 8,
       "comments": 1,
-      "url": "https://youtube.com/shorts/nCLRquZqCd4"
+      "url": "https://youtube.com/shorts/nCLRquZqCd4",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 53.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "EN7BMhHA1co": {
       "upload_status": "processed",
@@ -21294,7 +22519,11 @@
       "views": 25,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/EN7BMhHA1co"
+      "url": "https://youtube.com/shorts/EN7BMhHA1co",
+      "avg_view_seconds": 27.0,
+      "avg_view_percent": 89.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "Fw_xNdI7jbw": {
       "upload_status": "processed",
@@ -21318,7 +22547,11 @@
       "views": 110,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/Fw_xNdI7jbw"
+      "url": "https://youtube.com/shorts/Fw_xNdI7jbw",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 36.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "IExrlwsSzrI": {
       "upload_status": "processed",
@@ -21342,7 +22575,11 @@
       "views": 44,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/IExrlwsSzrI"
+      "url": "https://youtube.com/shorts/IExrlwsSzrI",
+      "avg_view_seconds": 19.0,
+      "avg_view_percent": 66.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "B9niRCdmwsQ": {
       "upload_status": "processed",
@@ -21366,7 +22603,11 @@
       "views": 362,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/B9niRCdmwsQ"
+      "url": "https://youtube.com/shorts/B9niRCdmwsQ",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 37.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "jBzMUiVUKus": {
       "upload_status": "processed",
@@ -21390,7 +22631,11 @@
       "views": 468,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/jBzMUiVUKus"
+      "url": "https://youtube.com/shorts/jBzMUiVUKus",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 36.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "OTXi2MLpAyA": {
       "upload_status": "processed",
@@ -21414,7 +22659,11 @@
       "views": 150,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/OTXi2MLpAyA"
+      "url": "https://youtube.com/shorts/OTXi2MLpAyA",
+      "avg_view_seconds": 8.0,
+      "avg_view_percent": 28.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "ojnE7YjZagk": {
       "upload_status": "processed",
@@ -21438,7 +22687,11 @@
       "views": 302,
       "likes": 4,
       "comments": 1,
-      "url": "https://youtube.com/shorts/ojnE7YjZagk"
+      "url": "https://youtube.com/shorts/ojnE7YjZagk",
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 47.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "ReVvs0IJzE8": {
       "upload_status": "processed",
@@ -21462,7 +22715,11 @@
       "views": 137,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/ReVvs0IJzE8"
+      "url": "https://youtube.com/shorts/ReVvs0IJzE8",
+      "avg_view_seconds": 33.0,
+      "avg_view_percent": 93.2,
+      "shares": 0,
+      "subscribers_gained": 2
     },
     "Ur-2zwyMF6k": {
       "upload_status": "processed",
@@ -21486,7 +22743,11 @@
       "views": 227,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/Ur-2zwyMF6k"
+      "url": "https://youtube.com/shorts/Ur-2zwyMF6k",
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 30.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "PnG9_b_85Yk": {
       "upload_status": "processed",
@@ -21510,7 +22771,11 @@
       "views": 621,
       "likes": 7,
       "comments": 1,
-      "url": "https://youtube.com/shorts/PnG9_b_85Yk"
+      "url": "https://youtube.com/shorts/PnG9_b_85Yk",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 36.6,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "2a6LL8nJ7OU": {
       "upload_status": "processed",
@@ -21534,7 +22799,11 @@
       "views": 3,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/2a6LL8nJ7OU"
+      "url": "https://youtube.com/shorts/2a6LL8nJ7OU",
+      "avg_view_seconds": 19.0,
+      "avg_view_percent": 46.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "-6aIvYCkiVk": {
       "upload_status": "processed",
@@ -21558,7 +22827,11 @@
       "views": 591,
       "likes": 4,
       "comments": 1,
-      "url": "https://youtube.com/shorts/-6aIvYCkiVk"
+      "url": "https://youtube.com/shorts/-6aIvYCkiVk",
+      "avg_view_seconds": 34.0,
+      "avg_view_percent": 101.2,
+      "shares": 1,
+      "subscribers_gained": 0
     },
     "JfstJMkHiwA": {
       "upload_status": "processed",
@@ -21582,7 +22855,11 @@
       "views": 6,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/JfstJMkHiwA"
+      "url": "https://youtube.com/shorts/JfstJMkHiwA",
+      "avg_view_seconds": 19.0,
+      "avg_view_percent": 55.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "3oGF7HYWtUg": {
       "upload_status": "processed",
@@ -21606,7 +22883,11 @@
       "views": 385,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/3oGF7HYWtUg"
+      "url": "https://youtube.com/shorts/3oGF7HYWtUg",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 45.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "pyrDXiMzEvM": {
       "upload_status": "processed",
@@ -21630,7 +22911,11 @@
       "views": 4,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/pyrDXiMzEvM"
+      "url": "https://youtube.com/shorts/pyrDXiMzEvM",
+      "avg_view_seconds": 20.0,
+      "avg_view_percent": 72.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "JB9iX500qVI": {
       "upload_status": "processed",
@@ -21654,7 +22939,11 @@
       "views": 596,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/JB9iX500qVI"
+      "url": "https://youtube.com/shorts/JB9iX500qVI",
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 32.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "VwJXY77Q_ic": {
       "upload_status": "processed",
@@ -21678,7 +22967,11 @@
       "views": 20,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/VwJXY77Q_ic"
+      "url": "https://youtube.com/shorts/VwJXY77Q_ic",
+      "avg_view_seconds": 6.0,
+      "avg_view_percent": 19.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "SUtsfcR8bGA": {
       "upload_status": "processed",
@@ -21702,7 +22995,11 @@
       "views": 22,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/SUtsfcR8bGA"
+      "url": "https://youtube.com/shorts/SUtsfcR8bGA",
+      "avg_view_seconds": 20.0,
+      "avg_view_percent": 69.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "bDKsFq9ZiPE": {
       "upload_status": "processed",
@@ -21726,7 +23023,11 @@
       "views": 352,
       "likes": 5,
       "comments": 1,
-      "url": "https://youtube.com/shorts/bDKsFq9ZiPE"
+      "url": "https://youtube.com/shorts/bDKsFq9ZiPE",
+      "avg_view_seconds": 16.0,
+      "avg_view_percent": 57.6,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "1lGWQ0F4Mxo": {
       "upload_status": "processed",
@@ -21750,7 +23051,11 @@
       "views": 1047,
       "likes": 14,
       "comments": 1,
-      "url": "https://youtube.com/shorts/1lGWQ0F4Mxo"
+      "url": "https://youtube.com/shorts/1lGWQ0F4Mxo",
+      "avg_view_seconds": 19.0,
+      "avg_view_percent": 60.4,
+      "shares": 0,
+      "subscribers_gained": 2
     },
     "TdvdJ5boIHA": {
       "upload_status": "processed",
@@ -21774,7 +23079,11 @@
       "views": 594,
       "likes": 5,
       "comments": 1,
-      "url": "https://youtube.com/shorts/TdvdJ5boIHA"
+      "url": "https://youtube.com/shorts/TdvdJ5boIHA",
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 45.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "KS48QzMQ-QI": {
       "upload_status": "processed",
@@ -21798,7 +23107,11 @@
       "views": 487,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/KS48QzMQ-QI"
+      "url": "https://youtube.com/shorts/KS48QzMQ-QI",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 32.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "B-TQh5D47gU": {
       "upload_status": "processed",
@@ -21822,7 +23135,11 @@
       "views": 355,
       "likes": 6,
       "comments": 1,
-      "url": "https://youtube.com/shorts/B-TQh5D47gU"
+      "url": "https://youtube.com/shorts/B-TQh5D47gU",
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 47.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "v0JCYr9uTJ4": {
       "upload_status": "processed",
@@ -21846,7 +23163,11 @@
       "views": 323,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/v0JCYr9uTJ4"
+      "url": "https://youtube.com/shorts/v0JCYr9uTJ4",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 42.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "5XGl4V6DwG8": {
       "upload_status": "processed",
@@ -21870,7 +23191,11 @@
       "views": 110,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/5XGl4V6DwG8"
+      "url": "https://youtube.com/shorts/5XGl4V6DwG8",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 44.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "uaKJR1soyFw": {
       "upload_status": "processed",
@@ -21894,7 +23219,11 @@
       "views": 78,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/uaKJR1soyFw"
+      "url": "https://youtube.com/shorts/uaKJR1soyFw",
+      "avg_view_seconds": 17.0,
+      "avg_view_percent": 65.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "k7H0AwuWeWc": {
       "upload_status": "processed",
@@ -21918,7 +23247,11 @@
       "views": 381,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/k7H0AwuWeWc"
+      "url": "https://youtube.com/shorts/k7H0AwuWeWc",
+      "avg_view_seconds": 35.0,
+      "avg_view_percent": 100.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "zTgVHnT2nHQ": {
       "upload_status": "processed",
@@ -21942,7 +23275,11 @@
       "views": 539,
       "likes": 5,
       "comments": 1,
-      "url": "https://youtube.com/shorts/zTgVHnT2nHQ"
+      "url": "https://youtube.com/shorts/zTgVHnT2nHQ",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 41.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "HpfpNpMTk-E": {
       "upload_status": "processed",
@@ -21966,7 +23303,11 @@
       "views": 146,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/HpfpNpMTk-E"
+      "url": "https://youtube.com/shorts/HpfpNpMTk-E",
+      "avg_view_seconds": 18.0,
+      "avg_view_percent": 48.8,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "EhDPxiYe7Cw": {
       "upload_status": "processed",
@@ -21990,7 +23331,11 @@
       "views": 3,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/EhDPxiYe7Cw"
+      "url": "https://youtube.com/shorts/EhDPxiYe7Cw",
+      "avg_view_seconds": 7.0,
+      "avg_view_percent": 26.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "rMiqjQvTgms": {
       "upload_status": "processed",
@@ -22014,7 +23359,11 @@
       "views": 16,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/rMiqjQvTgms"
+      "url": "https://youtube.com/shorts/rMiqjQvTgms",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 42.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "fR-AzowZ_gE": {
       "upload_status": "processed",
@@ -22038,7 +23387,11 @@
       "views": 2,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/fR-AzowZ_gE"
+      "url": "https://youtube.com/shorts/fR-AzowZ_gE",
+      "avg_view_seconds": 4.0,
+      "avg_view_percent": 15.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "0F8p42m9c2k": {
       "upload_status": "processed",
@@ -22062,7 +23415,11 @@
       "views": 0,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/0F8p42m9c2k"
+      "url": "https://youtube.com/shorts/0F8p42m9c2k",
+      "avg_view_seconds": 0.0,
+      "avg_view_percent": 0.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "yYVNHiD3rO8": {
       "upload_status": "processed",
@@ -22086,7 +23443,11 @@
       "views": 0,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/yYVNHiD3rO8"
+      "url": "https://youtube.com/shorts/yYVNHiD3rO8",
+      "avg_view_seconds": 0.0,
+      "avg_view_percent": 0.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "-pixgKaECGE": {
       "upload_status": "processed",
@@ -22110,7 +23471,11 @@
       "views": 292,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/-pixgKaECGE"
+      "url": "https://youtube.com/shorts/-pixgKaECGE",
+      "avg_view_seconds": 18.0,
+      "avg_view_percent": 65.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "7V32wKIECJw": {
       "upload_status": "processed",
@@ -22134,7 +23499,11 @@
       "views": 40,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/7V32wKIECJw"
+      "url": "https://youtube.com/shorts/7V32wKIECJw",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 39.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "CJGgLi52-d8": {
       "upload_status": "processed",
@@ -22158,7 +23527,11 @@
       "views": 4,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/CJGgLi52-d8"
+      "url": "https://youtube.com/shorts/CJGgLi52-d8",
+      "avg_view_seconds": 31.0,
+      "avg_view_percent": 98.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "E0xqmQcyWsQ": {
       "upload_status": "processed",
@@ -22182,7 +23555,11 @@
       "views": 380,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/E0xqmQcyWsQ"
+      "url": "https://youtube.com/shorts/E0xqmQcyWsQ",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 33.6,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "2zvpVKyY-lQ": {
       "upload_status": "processed",
@@ -22206,7 +23583,11 @@
       "views": 552,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/2zvpVKyY-lQ"
+      "url": "https://youtube.com/shorts/2zvpVKyY-lQ",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 32.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "oQi52fFsiZA": {
       "upload_status": "processed",
@@ -22230,7 +23611,11 @@
       "views": 156,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/oQi52fFsiZA"
+      "url": "https://youtube.com/shorts/oQi52fFsiZA",
+      "avg_view_seconds": 21.0,
+      "avg_view_percent": 57.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "hX3mTCmgExM": {
       "upload_status": "processed",
@@ -22254,7 +23639,11 @@
       "views": 222,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/hX3mTCmgExM"
+      "url": "https://youtube.com/shorts/hX3mTCmgExM",
+      "avg_view_seconds": 28.0,
+      "avg_view_percent": 90.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "9FaQypOu-NI": {
       "upload_status": "processed",
@@ -22278,7 +23667,11 @@
       "views": 218,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/9FaQypOu-NI"
+      "url": "https://youtube.com/shorts/9FaQypOu-NI",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 42.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "D-VYXSdEI9s": {
       "upload_status": "processed",
@@ -22302,7 +23695,11 @@
       "views": 171,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/D-VYXSdEI9s"
+      "url": "https://youtube.com/shorts/D-VYXSdEI9s",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 38.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "swCos66FLBI": {
       "upload_status": "processed",
@@ -22326,7 +23723,11 @@
       "views": 2,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/swCos66FLBI"
+      "url": "https://youtube.com/shorts/swCos66FLBI",
+      "avg_view_seconds": 1.0,
+      "avg_view_percent": 3.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "0urllgIgQ3I": {
       "upload_status": "processed",
@@ -22350,7 +23751,11 @@
       "views": 69,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/0urllgIgQ3I"
+      "url": "https://youtube.com/shorts/0urllgIgQ3I",
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 56.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "D94fa71mV1I": {
       "upload_status": "processed",
@@ -22374,7 +23779,11 @@
       "views": 571,
       "likes": 4,
       "comments": 1,
-      "url": "https://youtube.com/shorts/D94fa71mV1I"
+      "url": "https://youtube.com/shorts/D94fa71mV1I",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 38.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "B__9BjUal5o": {
       "upload_status": "processed",
@@ -22398,7 +23807,11 @@
       "views": 3,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/B__9BjUal5o"
+      "url": "https://youtube.com/shorts/B__9BjUal5o",
+      "avg_view_seconds": 4.0,
+      "avg_view_percent": 13.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "Z-_zW8fEEk4": {
       "upload_status": "processed",
@@ -22422,7 +23835,11 @@
       "views": 39,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/Z-_zW8fEEk4"
+      "url": "https://youtube.com/shorts/Z-_zW8fEEk4",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 37.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "w4c__7VX-1E": {
       "upload_status": "processed",
@@ -22446,7 +23863,11 @@
       "views": 15,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/w4c__7VX-1E"
+      "url": "https://youtube.com/shorts/w4c__7VX-1E",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 54.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "tB-gBqV-cR4": {
       "upload_status": "processed",
@@ -22470,7 +23891,11 @@
       "views": 249,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/tB-gBqV-cR4"
+      "url": "https://youtube.com/shorts/tB-gBqV-cR4",
+      "avg_view_seconds": 19.0,
+      "avg_view_percent": 41.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "dCna2iW_Y2M": {
       "upload_status": "processed",
@@ -22494,7 +23919,11 @@
       "views": 3,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/dCna2iW_Y2M"
+      "url": "https://youtube.com/shorts/dCna2iW_Y2M",
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 31.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "uxT4i5zOeJ8": {
       "upload_status": "processed",
@@ -22518,7 +23947,11 @@
       "views": 668,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/uxT4i5zOeJ8"
+      "url": "https://youtube.com/shorts/uxT4i5zOeJ8",
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 27.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "JQ3EBp2IDlE": {
       "upload_status": "processed",
@@ -22542,7 +23975,11 @@
       "views": 493,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/JQ3EBp2IDlE"
+      "url": "https://youtube.com/shorts/JQ3EBp2IDlE",
+      "avg_view_seconds": 20.0,
+      "avg_view_percent": 69.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "AJ6j1zb6chE": {
       "upload_status": "processed",
@@ -22566,7 +24003,11 @@
       "views": 178,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/AJ6j1zb6chE"
+      "url": "https://youtube.com/shorts/AJ6j1zb6chE",
+      "avg_view_seconds": 16.0,
+      "avg_view_percent": 48.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "bWdpfzP-eAA": {
       "upload_status": "processed",
@@ -22590,7 +24031,11 @@
       "views": 12,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/bWdpfzP-eAA"
+      "url": "https://youtube.com/shorts/bWdpfzP-eAA",
+      "avg_view_seconds": 8.0,
+      "avg_view_percent": 22.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "jDkNx6dpqNc": {
       "upload_status": "processed",
@@ -22614,7 +24059,11 @@
       "views": 306,
       "likes": 4,
       "comments": 1,
-      "url": "https://youtube.com/shorts/jDkNx6dpqNc"
+      "url": "https://youtube.com/shorts/jDkNx6dpqNc",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 48.5,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "fAFOj4gZRkk": {
       "upload_status": "processed",
@@ -22638,7 +24087,11 @@
       "views": 110,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/fAFOj4gZRkk"
+      "url": "https://youtube.com/shorts/fAFOj4gZRkk",
+      "avg_view_seconds": 16.0,
+      "avg_view_percent": 47.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "tvQFYpuukpA": {
       "upload_status": "processed",
@@ -22659,10 +24112,14 @@
       "hook": "A deer sniffed this little bird on her nest. She went for its face.",
       "published_at": "2026-12-24T00:50:28Z",
       "privacy": "public",
-      "views": 959,
+      "views": 958,
       "likes": 18,
       "comments": 1,
-      "url": "https://youtube.com/shorts/tvQFYpuukpA"
+      "url": "https://youtube.com/shorts/tvQFYpuukpA",
+      "avg_view_seconds": 23.0,
+      "avg_view_percent": 70.7,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "QnQas2oTzTw": {
       "upload_status": "processed",
@@ -22686,7 +24143,11 @@
       "views": 211,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/QnQas2oTzTw"
+      "url": "https://youtube.com/shorts/QnQas2oTzTw",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 39.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "7SpFCqDprr4": {
       "upload_status": "processed",
@@ -22710,7 +24171,11 @@
       "views": 501,
       "likes": 7,
       "comments": 1,
-      "url": "https://youtube.com/shorts/7SpFCqDprr4"
+      "url": "https://youtube.com/shorts/7SpFCqDprr4",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 29.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "EUuj1Vq3OYQ": {
       "upload_status": "processed",
@@ -22734,7 +24199,11 @@
       "views": 473,
       "likes": 7,
       "comments": 1,
-      "url": "https://youtube.com/shorts/EUuj1Vq3OYQ"
+      "url": "https://youtube.com/shorts/EUuj1Vq3OYQ",
+      "avg_view_seconds": 16.0,
+      "avg_view_percent": 47.9,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "8Thrx1GCUv0": {
       "upload_status": "processed",
@@ -22758,7 +24227,11 @@
       "views": 13,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/8Thrx1GCUv0"
+      "url": "https://youtube.com/shorts/8Thrx1GCUv0",
+      "avg_view_seconds": 486.0,
+      "avg_view_percent": 1432.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "XGy7gsKJkGE": {
       "upload_status": "processed",
@@ -22782,7 +24255,11 @@
       "views": 497,
       "likes": 4,
       "comments": 1,
-      "url": "https://youtube.com/shorts/XGy7gsKJkGE"
+      "url": "https://youtube.com/shorts/XGy7gsKJkGE",
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 49.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "_4W0NAXEvrk": {
       "upload_status": "processed",
@@ -22806,7 +24283,11 @@
       "views": 40,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/_4W0NAXEvrk"
+      "url": "https://youtube.com/shorts/_4W0NAXEvrk",
+      "avg_view_seconds": 7.0,
+      "avg_view_percent": 23.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "XkG7K4A-LDE": {
       "upload_status": "processed",
@@ -22830,7 +24311,11 @@
       "views": 29,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/XkG7K4A-LDE"
+      "url": "https://youtube.com/shorts/XkG7K4A-LDE",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 46.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "sJJ6l3nd1Zs": {
       "upload_status": "processed",
@@ -22854,7 +24339,11 @@
       "views": 574,
       "likes": 4,
       "comments": 1,
-      "url": "https://youtube.com/shorts/sJJ6l3nd1Zs"
+      "url": "https://youtube.com/shorts/sJJ6l3nd1Zs",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 40.3,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "CTfRN_Ds1z4": {
       "upload_status": "processed",
@@ -22878,7 +24367,11 @@
       "views": 502,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/CTfRN_Ds1z4"
+      "url": "https://youtube.com/shorts/CTfRN_Ds1z4",
+      "avg_view_seconds": 17.0,
+      "avg_view_percent": 60.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "ZiY91Ukjh_A": {
       "upload_status": "processed",
@@ -22902,7 +24395,11 @@
       "views": 94,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/ZiY91Ukjh_A"
+      "url": "https://youtube.com/shorts/ZiY91Ukjh_A",
+      "avg_view_seconds": 44.0,
+      "avg_view_percent": 142.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "HUsQeSXtZcE": {
       "upload_status": "processed",
@@ -22923,10 +24420,14 @@
       "hook": "This jaguar left his territory one day and never came back.",
       "published_at": "2026-12-24T18:10:13Z",
       "privacy": "public",
-      "views": 991,
+      "views": 992,
       "likes": 12,
       "comments": 1,
-      "url": "https://youtube.com/shorts/HUsQeSXtZcE"
+      "url": "https://youtube.com/shorts/HUsQeSXtZcE",
+      "avg_view_seconds": 25.0,
+      "avg_view_percent": 73.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "BIVobf36Lus": {
       "upload_status": "processed",
@@ -22950,7 +24451,11 @@
       "views": 3,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/BIVobf36Lus"
+      "url": "https://youtube.com/shorts/BIVobf36Lus",
+      "avg_view_seconds": 45.0,
+      "avg_view_percent": 107.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "hj3vDqAb78Q": {
       "upload_status": "processed",
@@ -22974,7 +24479,11 @@
       "views": 39,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/hj3vDqAb78Q"
+      "url": "https://youtube.com/shorts/hj3vDqAb78Q",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 38.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "IgD-vqiJr48": {
       "upload_status": "processed",
@@ -22998,7 +24507,11 @@
       "views": 15,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/IgD-vqiJr48"
+      "url": "https://youtube.com/shorts/IgD-vqiJr48",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 49.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "F1rX9Tsuj1o": {
       "upload_status": "processed",
@@ -23022,7 +24535,11 @@
       "views": 5,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/F1rX9Tsuj1o"
+      "url": "https://youtube.com/shorts/F1rX9Tsuj1o",
+      "avg_view_seconds": 26.0,
+      "avg_view_percent": 92.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "WwKHbtf1dcQ": {
       "upload_status": "processed",
@@ -23046,7 +24563,11 @@
       "views": 6,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/WwKHbtf1dcQ"
+      "url": "https://youtube.com/shorts/WwKHbtf1dcQ",
+      "avg_view_seconds": 21.0,
+      "avg_view_percent": 70.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "WZrGB6vwjDE": {
       "upload_status": "processed",
@@ -23070,7 +24591,11 @@
       "views": 7,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/WZrGB6vwjDE"
+      "url": "https://youtube.com/shorts/WZrGB6vwjDE",
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 48.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "CLQQH3Oeehk": {
       "upload_status": "processed",
@@ -23094,7 +24619,11 @@
       "views": 8,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/CLQQH3Oeehk"
+      "url": "https://youtube.com/shorts/CLQQH3Oeehk",
+      "avg_view_seconds": 13.0,
+      "avg_view_percent": 46.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "3Xt3ITonSPc": {
       "upload_status": "processed",
@@ -23118,7 +24647,11 @@
       "views": 7,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/3Xt3ITonSPc"
+      "url": "https://youtube.com/shorts/3Xt3ITonSPc",
+      "avg_view_seconds": 31.0,
+      "avg_view_percent": 94.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "_DKkudhhAps": {
       "upload_status": "processed",
@@ -23142,7 +24675,11 @@
       "views": 5,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/_DKkudhhAps"
+      "url": "https://youtube.com/shorts/_DKkudhhAps",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 28.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "6in7q1oeoes": {
       "upload_status": "processed",
@@ -23166,7 +24703,11 @@
       "views": 608,
       "likes": 4,
       "comments": 1,
-      "url": "https://youtube.com/shorts/6in7q1oeoes"
+      "url": "https://youtube.com/shorts/6in7q1oeoes",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 33.3,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "R_3YLBmvQFo": {
       "upload_status": "processed",
@@ -23190,7 +24731,11 @@
       "views": 4,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/R_3YLBmvQFo"
+      "url": "https://youtube.com/shorts/R_3YLBmvQFo",
+      "avg_view_seconds": 21.0,
+      "avg_view_percent": 60.3,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "qdA5wY1NgT4": {
       "upload_status": "processed",
@@ -23214,7 +24759,11 @@
       "views": 133,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/qdA5wY1NgT4"
+      "url": "https://youtube.com/shorts/qdA5wY1NgT4",
+      "avg_view_seconds": 28.0,
+      "avg_view_percent": 88.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "RuYGsJKTUkY": {
       "upload_status": "processed",
@@ -23238,7 +24787,11 @@
       "views": 506,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/RuYGsJKTUkY"
+      "url": "https://youtube.com/shorts/RuYGsJKTUkY",
+      "avg_view_seconds": 88.0,
+      "avg_view_percent": 275.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "GDCfiZwRVaY": {
       "upload_status": "processed",
@@ -23262,7 +24815,11 @@
       "views": 101,
       "likes": 2,
       "comments": 1,
-      "url": "https://youtube.com/shorts/GDCfiZwRVaY"
+      "url": "https://youtube.com/shorts/GDCfiZwRVaY",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 45.2,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "PUYe5OXDVSc": {
       "upload_status": "processed",
@@ -23283,10 +24840,14 @@
       "hook": "Lions hunt this antelope. Some of those lions don't survive it.",
       "published_at": "2026-12-25T08:10:29Z",
       "privacy": "public",
-      "views": 679,
+      "views": 680,
       "likes": 4,
       "comments": 1,
-      "url": "https://youtube.com/shorts/PUYe5OXDVSc"
+      "url": "https://youtube.com/shorts/PUYe5OXDVSc",
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 48.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "QYxnUpt2hSs": {
       "upload_status": "processed",
@@ -23310,7 +24871,11 @@
       "views": 2,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/QYxnUpt2hSs"
+      "url": "https://youtube.com/shorts/QYxnUpt2hSs",
+      "avg_view_seconds": 0.0,
+      "avg_view_percent": 0.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "hS-d2g0J9LU": {
       "upload_status": "processed",
@@ -23334,7 +24899,11 @@
       "views": 536,
       "likes": 4,
       "comments": 1,
-      "url": "https://youtube.com/shorts/hS-d2g0J9LU"
+      "url": "https://youtube.com/shorts/hS-d2g0J9LU",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 39.0,
+      "shares": 0,
+      "subscribers_gained": 1
     },
     "M41sdmCmqdA": {
       "upload_status": "processed",
@@ -23358,7 +24927,11 @@
       "views": 504,
       "likes": 5,
       "comments": 1,
-      "url": "https://youtube.com/shorts/M41sdmCmqdA"
+      "url": "https://youtube.com/shorts/M41sdmCmqdA",
+      "avg_view_seconds": 43.0,
+      "avg_view_percent": 139.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "gl1btHbx658": {
       "upload_status": "processed",
@@ -23382,7 +24955,11 @@
       "views": 166,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/gl1btHbx658"
+      "url": "https://youtube.com/shorts/gl1btHbx658",
+      "avg_view_seconds": 16.0,
+      "avg_view_percent": 44.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "802b5eMD_FI": {
       "upload_status": "processed",
@@ -23406,7 +24983,11 @@
       "views": 155,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/802b5eMD_FI"
+      "url": "https://youtube.com/shorts/802b5eMD_FI",
+      "avg_view_seconds": 17.0,
+      "avg_view_percent": 44.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "F4EQyQah13Y": {
       "upload_status": "processed",
@@ -23430,7 +25011,11 @@
       "views": 6,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/F4EQyQah13Y"
+      "url": "https://youtube.com/shorts/F4EQyQah13Y",
+      "avg_view_seconds": 0.0,
+      "avg_view_percent": 0.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "Blpwq06MjnE": {
       "upload_status": "processed",
@@ -23451,10 +25036,14 @@
       "hook": "When a bird pecks this caterpillar, the bird is the one that runs.",
       "published_at": "2026-12-25T19:30:10Z",
       "privacy": "public",
-      "views": 453,
+      "views": 460,
       "likes": 4,
       "comments": 1,
-      "url": "https://youtube.com/shorts/Blpwq06MjnE"
+      "url": "https://youtube.com/shorts/Blpwq06MjnE",
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 44.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "cEMoh9mJaV0": {
       "upload_status": "processed",
@@ -23478,7 +25067,11 @@
       "views": 595,
       "likes": 4,
       "comments": 1,
-      "url": "https://youtube.com/shorts/cEMoh9mJaV0"
+      "url": "https://youtube.com/shorts/cEMoh9mJaV0",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 37.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "VkzIE1WMO-E": {
       "upload_status": "processed",
@@ -23502,7 +25095,11 @@
       "views": 551,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/VkzIE1WMO-E"
+      "url": "https://youtube.com/shorts/VkzIE1WMO-E",
+      "avg_view_seconds": 10.0,
+      "avg_view_percent": 32.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "wmexnH_4s0U": {
       "upload_status": "processed",
@@ -23526,7 +25123,11 @@
       "views": 19,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/wmexnH_4s0U"
+      "url": "https://youtube.com/shorts/wmexnH_4s0U",
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 44.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "UuuPzc5Q3i4": {
       "upload_status": "processed",
@@ -23550,7 +25151,11 @@
       "views": 3,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/UuuPzc5Q3i4"
+      "url": "https://youtube.com/shorts/UuuPzc5Q3i4",
+      "avg_view_seconds": 0.0,
+      "avg_view_percent": 0.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "YP4I39DY2Y0": {
       "upload_status": "processed",
@@ -23574,7 +25179,11 @@
       "views": 8,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/YP4I39DY2Y0"
+      "url": "https://youtube.com/shorts/YP4I39DY2Y0",
+      "avg_view_seconds": 0.0,
+      "avg_view_percent": 0.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "IdeWUe-3lHU": {
       "upload_status": "processed",
@@ -23598,7 +25207,11 @@
       "views": 6,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/IdeWUe-3lHU"
+      "url": "https://youtube.com/shorts/IdeWUe-3lHU",
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 50.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "YyPiVf9dUas": {
       "upload_status": "processed",
@@ -23622,7 +25235,11 @@
       "views": 617,
       "likes": 5,
       "comments": 1,
-      "url": "https://youtube.com/shorts/YyPiVf9dUas"
+      "url": "https://youtube.com/shorts/YyPiVf9dUas",
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 48.6,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "NCJ6BBGyVSE": {
       "upload_status": "processed",
@@ -23646,7 +25263,11 @@
       "views": 7,
       "likes": 0,
       "comments": 2,
-      "url": "https://youtube.com/shorts/NCJ6BBGyVSE"
+      "url": "https://youtube.com/shorts/NCJ6BBGyVSE",
+      "avg_view_seconds": 9.0,
+      "avg_view_percent": 33.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "IIgHqoVP0jc": {
       "upload_status": "processed",
@@ -23670,7 +25291,11 @@
       "views": 5,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/IIgHqoVP0jc"
+      "url": "https://youtube.com/shorts/IIgHqoVP0jc",
+      "avg_view_seconds": 40.0,
+      "avg_view_percent": 122.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "nJ9B64hZhSk": {
       "upload_status": "processed",
@@ -23694,7 +25319,11 @@
       "views": 76,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/nJ9B64hZhSk"
+      "url": "https://youtube.com/shorts/nJ9B64hZhSk",
+      "avg_view_seconds": 29.0,
+      "avg_view_percent": 92.5,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "2oIjQA3l3VQ": {
       "upload_status": "processed",
@@ -23718,7 +25347,11 @@
       "views": 55,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/2oIjQA3l3VQ"
+      "url": "https://youtube.com/shorts/2oIjQA3l3VQ",
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 46.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "KiQbhSqzXrE": {
       "upload_status": "processed",
@@ -23739,10 +25372,14 @@
       "hook": "This animal was discovered in 1992. No scientist has ever seen one in the wild.",
       "published_at": "2026-12-26T03:30:25Z",
       "privacy": "public",
-      "views": 179,
+      "views": 178,
       "likes": 3,
       "comments": 1,
-      "url": "https://youtube.com/shorts/KiQbhSqzXrE"
+      "url": "https://youtube.com/shorts/KiQbhSqzXrE",
+      "avg_view_seconds": 24.0,
+      "avg_view_percent": 78.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "i0p0Zc5MBBU": {
       "upload_status": "processed",
@@ -23766,7 +25403,11 @@
       "views": 125,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/i0p0Zc5MBBU"
+      "url": "https://youtube.com/shorts/i0p0Zc5MBBU",
+      "avg_view_seconds": 11.0,
+      "avg_view_percent": 38.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "TrwWDg81G-E": {
       "upload_status": "processed",
@@ -23787,7 +25428,7 @@
       "hook": "For three weeks, these birds almost stop sleeping. On purpose.",
       "published_at": "2026-12-26T07:50:13Z",
       "privacy": "public",
-      "views": 364,
+      "views": 365,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/TrwWDg81G-E"
@@ -23859,7 +25500,7 @@
       "hook": "This owl weighs less than a golf ball. It hunts scorpions.",
       "published_at": "2026-12-26T17:20:02Z",
       "privacy": "public",
-      "views": 35,
+      "views": 34,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/dzjgp1XiB5A"
@@ -23886,7 +25527,11 @@
       "views": 11,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/NxNNT0WB4Gs"
+      "url": "https://youtube.com/shorts/NxNNT0WB4Gs",
+      "avg_view_seconds": 16.0,
+      "avg_view_percent": 38.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "GN78NP9OK0A": {
       "upload_status": "processed",
@@ -23910,7 +25555,11 @@
       "views": 40,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/GN78NP9OK0A"
+      "url": "https://youtube.com/shorts/GN78NP9OK0A",
+      "avg_view_seconds": 24.0,
+      "avg_view_percent": 77.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "fFawdJxylaw": {
       "upload_status": "processed",
@@ -23931,7 +25580,7 @@
       "hook": "This frog's defense only starts working once a snake bites it.",
       "published_at": "2026-12-26T20:00:12Z",
       "privacy": "public",
-      "views": 12,
+      "views": 15,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/fFawdJxylaw"
