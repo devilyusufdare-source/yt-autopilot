@@ -1,21 +1,27 @@
 {
-  "updated_at": "2026-12-27T21:26:43+00:00",
+  "updated_at": "2026-12-27T23:04:56+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 44,
     "channel_views": 58119,
-    "video_count": 306
+    "video_count": 303
   },
   "diagnosis": {
-    "not_public": [],
+    "not_public": [
+      "https://youtube.com/shorts/wwnh5uB3tgE"
+    ],
     "made_for_kids": [],
-    "not_processed": [],
+    "not_processed": [
+      "https://youtube.com/shorts/wwnh5uB3tgE"
+    ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": []
+    "sd_only": [
+      "https://youtube.com/shorts/wwnh5uB3tgE"
+    ]
   },
   "retention": {
     "videos_with_data": 285,
@@ -84,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 306,
-  "total_views": 58181,
+  "total_videos": 307,
+  "total_views": 58185,
   "by_topic": {
     "earth": {
       "videos": 32,
@@ -103,8 +109,8 @@
       "best_views": 1016
     },
     "animals": {
-      "videos": 73,
-      "avg_views": 376,
+      "videos": 74,
+      "avg_views": 371,
       "best_views": 1505
     },
     "body": {
@@ -120,14 +126,14 @@
   },
   "by_style": {
     "classic": {
-      "videos": 306,
+      "videos": 307,
       "avg_views": 190,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 305,
+      "videos": 306,
       "avg_views": 187
     },
     "en-US-EricNeural": {
@@ -2177,7 +2183,7 @@
       "hook": "What if a loaded freight train ran away with nobody aboard? In 2001, one did. Carrying poison.",
       "published_at": "2026-11-06T21:20:30Z",
       "privacy": "public",
-      "views": 232,
+      "views": 234,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/h8DGqyZZFTU",
@@ -4277,7 +4283,7 @@
       "hook": "What if your blood could save two million babies? One man's did, and he hated needles.",
       "published_at": "2026-12-26T09:40:05Z",
       "privacy": "public",
-      "views": 37,
+      "views": 38,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/yvHFVinRpc4"
@@ -4525,10 +4531,34 @@
       "hook": "What if we wrapped Earth in a ring of copper needles? In 1963, America did.",
       "published_at": "2026-12-27T19:40:27Z",
       "privacy": "public",
+      "views": 1,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/xJ-vMdeA0x8"
+    },
+    "wwnh5uB3tgE": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Horse Could Do Maths? In 1904, 13 Experts Said One Could",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a horse could do arithmetic? In 1904, a panel of experts said one could.",
+      "published_at": "2026-12-27T23:04:50Z",
+      "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/xJ-vMdeA0x8"
+      "url": "https://youtube.com/shorts/wwnh5uB3tgE"
     },
     "asNdmpC5F_U": {
       "upload_status": "processed",
