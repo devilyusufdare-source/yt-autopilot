@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-27T20:07:32+00:00",
+  "updated_at": "2026-12-27T21:31:16+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 149,
     "channel_views": 241943,
-    "video_count": 912
+    "video_count": 914
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/475K3-rsUBU",
-      "https://youtube.com/shorts/AFd7wUbq_Wg"
+      "https://youtube.com/shorts/USj_RzNLRas",
+      "https://youtube.com/shorts/wVzynimn01g"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/AFd7wUbq_Wg"
+      "https://youtube.com/shorts/wVzynimn01g"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/AFd7wUbq_Wg"
+      "https://youtube.com/shorts/wVzynimn01g"
     ]
   },
   "retention": {
@@ -62,7 +62,7 @@
       {
         "title": "To Rob a Crocodile's Nest, This Lizard Brings a Partner",
         "avg_view_percent": 275.2,
-        "views": 507
+        "views": 506
       }
     ],
     "worst": [
@@ -94,8 +94,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 911,
-  "total_views": 243519,
+  "total_videos": 913,
+  "total_views": 243693,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -108,8 +108,8 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 728,
-      "avg_views": 291,
+      "videos": 730,
+      "avg_views": 290,
       "best_views": 1766
     },
     "human body": {
@@ -129,7 +129,7 @@
     },
     "technology": {
       "videos": 18,
-      "avg_views": 143,
+      "avg_views": 145,
       "best_views": 331
     },
     "internet": {
@@ -145,7 +145,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 895,
+      "videos": 897,
       "avg_views": 264,
       "over_1500": 4
     },
@@ -157,8 +157,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 825,
-      "avg_views": 249
+      "videos": 827,
+      "avg_views": 248
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -1971,7 +1971,7 @@
       "hook": "A fifteen-pound monkey you can hear three miles away.",
       "published_at": "2026-12-27T03:00:25Z",
       "privacy": "public",
-      "views": 64,
+      "views": 79,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/ZlQspnQHVpw"
@@ -2051,7 +2051,7 @@
       "hook": "This snake dies every time you scare it. Then it gets up.",
       "published_at": "2026-12-27T08:20:10Z",
       "privacy": "public",
-      "views": 303,
+      "views": 320,
       "likes": 9,
       "comments": 1,
       "url": "https://youtube.com/shorts/B1l2xfI7LFQ"
@@ -2159,9 +2159,9 @@
       "hook": "This crab's legs reach twelve feet. Its body is pizza-sized.",
       "published_at": "2026-12-27T18:30:32Z",
       "privacy": "public",
-      "views": 0,
+      "views": 3,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/YsPcCOMndoA"
     },
     "84sWYFT2Ivg": {
@@ -2907,7 +2907,7 @@
       "hook": "This fish hits a fly six feet above the water. Without jumping.",
       "published_at": "2026-12-27T19:30:08Z",
       "privacy": "public",
-      "views": 2,
+      "views": 15,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Xyp5Cg_No8A"
@@ -3687,9 +3687,9 @@
       "hook": "This turtle can go five months without taking a breath.",
       "published_at": "2026-12-27T20:00:21Z",
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/-W2j_S-XyH0"
     },
     "Wd54rwPedR4": {
@@ -3793,11 +3793,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "The worst father in the animal kingdom is also one of the best.",
-      "published_at": "2026-12-27T20:02:24Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-27T21:00:19Z",
+      "privacy": "public",
+      "views": 1,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/475K3-rsUBU"
     },
     "jNVKvOMi3ko": {
@@ -3885,14 +3885,14 @@
       "subscribers_gained": 0
     },
     "AFd7wUbq_Wg": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT35S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -3901,12 +3901,36 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "A hedgehog licks a poisonous toad. Then it starts foaming.",
-      "published_at": "2026-12-27T20:07:18Z",
+      "published_at": "2026-12-27T20:30:13Z",
+      "privacy": "public",
+      "views": 1,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/AFd7wUbq_Wg"
+    },
+    "USj_RzNLRas": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT40S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "The Most Colorful Mammal on Earth Wears Its Rank on Its Face",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This animal's face tells you exactly who's in charge.",
+      "published_at": "2026-12-27T21:28:16Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/AFd7wUbq_Wg"
+      "url": "https://youtube.com/shorts/USj_RzNLRas"
     },
     "rTs49HonaXo": {
       "upload_status": "processed",
@@ -3935,6 +3959,30 @@
       "avg_view_percent": 104.1,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "wVzynimn01g": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "This Deer Is the Size of a Cat, and It Escapes Predators by Hiding Underwater",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "A deer the size of a cat. When it's hunted, it vanishes underwater.",
+      "published_at": "2026-12-27T21:31:03Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/wVzynimn01g"
     },
     "Yz3YXH2zvyc": {
       "upload_status": "processed",
@@ -4963,7 +5011,7 @@
       "hook": "The five biggest trees on Earth by volume. All five are the same species, in the same state.",
       "published_at": "2026-12-24T20:00:29Z",
       "privacy": "public",
-      "views": 7,
+      "views": 8,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/TcohXsuC4iA",
@@ -5439,7 +5487,7 @@
       "hook": "The five oldest spacecraft still working. Number one launched in 1977, and it still answers.",
       "published_at": "2026-12-26T21:00:36Z",
       "privacy": "public",
-      "views": 3,
+      "views": 5,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/OVHMx52Oqk0"
@@ -5799,7 +5847,7 @@
       "hook": "The five fastest aircraft ever flown with a pilot. Number one is twice as fast as number two.",
       "published_at": "2026-12-27T18:00:18Z",
       "privacy": "public",
-      "views": 3,
+      "views": 35,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/9Aa7VSww9uQ"
@@ -6943,7 +6991,7 @@
       "hook": "A male bee tries to mate with this lump.",
       "published_at": "2026-11-08T16:50:16Z",
       "privacy": "public",
-      "views": 776,
+      "views": 778,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/L9krOxCwGWg",
@@ -21999,7 +22047,7 @@
       "hook": "Most seagulls steal your chips. This one swallows rabbits.",
       "published_at": "2026-12-20T16:30:31Z",
       "privacy": "public",
-      "views": 541,
+      "views": 542,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/-9HWrhv7P3Y",
@@ -23903,7 +23951,7 @@
       "hook": "Scientists checked over 5,000 bullfrog stomachs. Almost nothing was off the menu.",
       "published_at": "2026-12-24T00:30:04Z",
       "privacy": "public",
-      "views": 179,
+      "views": 178,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/AJ6j1zb6chE",
@@ -24155,7 +24203,7 @@
       "hook": "Three crows in Germany learned to count. Out loud.",
       "published_at": "2026-12-24T01:50:12Z",
       "privacy": "public",
-      "views": 499,
+      "views": 497,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/XGy7gsKJkGE",
@@ -24687,7 +24735,7 @@
       "hook": "To rob a crocodile, this lizard brings a partner.",
       "published_at": "2026-12-25T01:00:02Z",
       "privacy": "public",
-      "views": 507,
+      "views": 506,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/RuYGsJKTUkY",
@@ -24743,7 +24791,7 @@
       "hook": "Lions hunt this antelope. Some of those lions don't survive it.",
       "published_at": "2026-12-25T08:10:29Z",
       "privacy": "public",
-      "views": 679,
+      "views": 680,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/PUYe5OXDVSc",
@@ -24855,7 +24903,7 @@
       "hook": "Far out on the open ocean, an insect is walking on the waves.",
       "published_at": "2026-12-25T19:00:05Z",
       "privacy": "public",
-      "views": 163,
+      "views": 164,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/gl1btHbx658",
@@ -24939,7 +24987,7 @@
       "hook": "When a bird pecks this caterpillar, the bird is the one that runs.",
       "published_at": "2026-12-25T19:30:10Z",
       "privacy": "public",
-      "views": 453,
+      "views": 457,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/Blpwq06MjnE",
@@ -25023,7 +25071,7 @@
       "hook": "These goats fall over when they're scared. They never actually faint.",
       "published_at": "2026-12-25T21:00:38Z",
       "privacy": "public",
-      "views": 19,
+      "views": 20,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/wmexnH_4s0U",
@@ -25275,7 +25323,7 @@
       "hook": "This animal was discovered in 1992. No scientist has ever seen one in the wild.",
       "published_at": "2026-12-26T03:30:25Z",
       "privacy": "public",
-      "views": 177,
+      "views": 178,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/KiQbhSqzXrE",
@@ -25303,7 +25351,7 @@
       "hook": "Every animal on Earth breathes oxygen. This one gave it up.",
       "published_at": "2026-12-26T03:50:17Z",
       "privacy": "public",
-      "views": 124,
+      "views": 125,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/i0p0Zc5MBBU",
@@ -25331,7 +25379,7 @@
       "hook": "For three weeks, these birds almost stop sleeping. On purpose.",
       "published_at": "2026-12-26T07:50:13Z",
       "privacy": "public",
-      "views": 362,
+      "views": 358,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/TrwWDg81G-E"
@@ -25379,7 +25427,7 @@
       "hook": "These parents throw out their own eggs, and keep a stranger's.",
       "published_at": "2026-12-26T18:00:22Z",
       "privacy": "public",
-      "views": 164,
+      "views": 184,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/59k_mXR0Fr8"
@@ -25483,7 +25531,7 @@
       "hook": "This frog's defense only starts working once a snake bites it.",
       "published_at": "2026-12-26T20:00:12Z",
       "privacy": "public",
-      "views": 12,
+      "views": 15,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/fFawdJxylaw"
@@ -25531,7 +25579,7 @@
       "hook": "Near cities, this sea snake loses its stripes.",
       "published_at": "2026-12-26T21:40:04Z",
       "privacy": "public",
-      "views": 23,
+      "views": 25,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/ZX7b7aKei_M"
@@ -25603,7 +25651,7 @@
       "hook": "A shark longer than you is lying right under the sand.",
       "published_at": "2026-12-27T00:00:12Z",
       "privacy": "public",
-      "views": 402,
+      "views": 461,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/vow-Q08FvqU"
