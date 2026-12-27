@@ -1,28 +1,26 @@
 {
-  "updated_at": "2026-12-26T23:42:29+00:00",
+  "updated_at": "2026-12-27T02:35:09+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 149,
-    "channel_views": 239819,
-    "video_count": 901
+    "channel_views": 241432,
+    "video_count": 904
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/vow-Q08FvqU",
-      "https://youtube.com/shorts/ufAfRMZHoKY",
-      "https://youtube.com/shorts/bgd59u0aA00"
+      "https://youtube.com/shorts/ZlQspnQHVpw"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/bgd59u0aA00"
+      "https://youtube.com/shorts/ZlQspnQHVpw"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/bgd59u0aA00"
+      "https://youtube.com/shorts/ZlQspnQHVpw"
     ]
   },
   "retention": {
@@ -95,8 +93,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 901,
-  "total_views": 241204,
+  "total_videos": 902,
+  "total_views": 241557,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -109,13 +107,13 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 720,
+      "videos": 721,
       "avg_views": 291,
-      "best_views": 1765
+      "best_views": 1766
     },
     "human body": {
       "videos": 20,
-      "avg_views": 265,
+      "avg_views": 266,
       "best_views": 1384
     },
     "history": {
@@ -146,7 +144,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 885,
+      "videos": 886,
       "avg_views": 265,
       "over_1500": 4
     },
@@ -158,7 +156,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 815,
+      "videos": 816,
       "avg_views": 249
     },
     "en-US-BrianNeural": {
@@ -186,7 +184,7 @@
     {
       "title": "Musk Oxen Have a Wall Wolves Can't Break. Grizzlies Learned How",
       "topic": "animals",
-      "views": 1765,
+      "views": 1766,
       "hook": "Wolves can't break this wall of horns. Grizzly bears figured it out."
     },
     {
@@ -1952,6 +1950,30 @@
       "avg_view_percent": 56.6,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "ZlQspnQHVpw": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "A 15-Pound Monkey Can Be Heard 3 Miles Away. It Pays a Price",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "A fifteen-pound monkey you can hear three miles away.",
+      "published_at": "2026-12-27T02:34:56Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/ZlQspnQHVpw"
     },
     "J7yZVtMxDvE": {
       "upload_status": "processed",
@@ -4968,7 +4990,7 @@
       "hook": "The five oldest experiments still running. The famous pitch drop doesn't even make the list.",
       "published_at": "2026-12-25T04:00:06Z",
       "privacy": "public",
-      "views": 37,
+      "views": 38,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/BwYaH6Do4Jo",
@@ -6724,7 +6746,7 @@
       "hook": "A male bee tries to mate with this lump.",
       "published_at": "2026-11-08T16:50:16Z",
       "privacy": "public",
-      "views": 762,
+      "views": 763,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/L9krOxCwGWg",
@@ -8264,7 +8286,7 @@
       "hook": "A python swallowed an alligator. Then it burst.",
       "published_at": "2026-10-28T18:00:24Z",
       "privacy": "public",
-      "views": 487,
+      "views": 488,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/q18WSuE5NJ0",
@@ -12184,7 +12206,7 @@
       "hook": "This spider's best escape is to stop running and turn into a wheel.",
       "published_at": "2026-11-29T04:30:09Z",
       "privacy": "public",
-      "views": 1027,
+      "views": 1028,
       "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/LWoLu-iwcPw",
@@ -13948,7 +13970,7 @@
       "hook": "A three-legged lion did something no lion had been filmed doing.",
       "published_at": "2026-11-25T03:30:04Z",
       "privacy": "public",
-      "views": 417,
+      "views": 419,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/K3Zno95QGTk",
@@ -14060,7 +14082,7 @@
       "hook": "City birds treat women differently from men. Nobody knows why.",
       "published_at": "2026-11-25T03:50:15Z",
       "privacy": "public",
-      "views": 24,
+      "views": 25,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/ImDa8hIXciU",
@@ -14172,7 +14194,7 @@
       "hook": "A fly can kill a toad without ever biting it.",
       "published_at": "2026-12-02T13:00:13Z",
       "privacy": "public",
-      "views": 965,
+      "views": 967,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/LUMGoOZeYH0",
@@ -14592,7 +14614,7 @@
       "hook": "Seals can feel something your body is completely blind to.",
       "published_at": "2026-11-26T02:50:05Z",
       "privacy": "public",
-      "views": 504,
+      "views": 505,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/pC9hsHVWFZc",
@@ -15097,7 +15119,7 @@
       "published_at": "2026-12-04T22:30:34Z",
       "privacy": "public",
       "views": 310,
-      "likes": 3,
+      "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/VUwiKtsgwQM",
       "avg_view_seconds": 9.0,
@@ -15909,7 +15931,7 @@
       "published_at": "2026-12-06T00:50:08Z",
       "privacy": "public",
       "views": 332,
-      "likes": 1,
+      "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/tn6xJwwLRDY",
       "avg_view_seconds": 14.0,
@@ -17672,7 +17694,7 @@
       "hook": "Only one person on Earth can give this woman blood.",
       "published_at": "2026-12-25T01:20:17Z",
       "privacy": "public",
-      "views": 87,
+      "views": 90,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/UZvEj8U9DqY",
@@ -19932,7 +19954,7 @@
       "hook": "Wolves can't break this wall of horns. Grizzly bears figured it out.",
       "published_at": "2026-12-17T00:00:37Z",
       "privacy": "public",
-      "views": 1765,
+      "views": 1766,
       "likes": 19,
       "comments": 1,
       "url": "https://youtube.com/shorts/-kD87RNkhLc",
@@ -20044,7 +20066,7 @@
       "hook": "The world's biggest ant never hunts, never fights, and can't see.",
       "published_at": "2026-12-17T00:30:08Z",
       "privacy": "public",
-      "views": 527,
+      "views": 528,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/AHyZkUzhaDk",
@@ -21024,7 +21046,7 @@
       "hook": "A hidden camera in South Africa caught a rhino with a passenger.",
       "published_at": "2026-12-19T18:00:33Z",
       "privacy": "public",
-      "views": 55,
+      "views": 56,
       "likes": 1,
       "comments": 2,
       "url": "https://youtube.com/shorts/N2XSWSP3M1M",
@@ -22341,7 +22363,7 @@
       "published_at": "2026-12-13T05:20:13Z",
       "privacy": "public",
       "views": 302,
-      "likes": 5,
+      "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/ojnE7YjZagk",
       "avg_view_seconds": 14.0,
@@ -23264,7 +23286,7 @@
       "hook": "This lemur can fly 30 feet between trees. On the ground, it can barely walk.",
       "published_at": "2026-12-23T04:10:20Z",
       "privacy": "public",
-      "views": 154,
+      "views": 155,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/oQi52fFsiZA",
@@ -24076,7 +24098,7 @@
       "hook": "This jaguar left his territory one day and never came back.",
       "published_at": "2026-12-24T18:10:13Z",
       "privacy": "public",
-      "views": 984,
+      "views": 986,
       "likes": 12,
       "comments": 1,
       "url": "https://youtube.com/shorts/HUsQeSXtZcE",
@@ -24496,7 +24518,7 @@
       "hook": "Lions hunt this antelope. Some of those lions don't survive it.",
       "published_at": "2026-12-25T08:10:29Z",
       "privacy": "public",
-      "views": 573,
+      "views": 606,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/PUYe5OXDVSc"
@@ -24576,7 +24598,7 @@
       "hook": "This caterpillar has never eaten a single leaf.",
       "published_at": "2026-12-25T08:40:36Z",
       "privacy": "public",
-      "views": 495,
+      "views": 496,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/M41sdmCmqdA"
@@ -24600,7 +24622,7 @@
       "hook": "Far out on the open ocean, an insect is walking on the waves.",
       "published_at": "2026-12-25T19:00:05Z",
       "privacy": "public",
-      "views": 129,
+      "views": 134,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/gl1btHbx658"
@@ -24652,7 +24674,7 @@
       "hook": "The best time capsule in the American desert is a rat's nest, glued together with pee.",
       "published_at": "2026-12-25T20:00:02Z",
       "privacy": "public",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/F4EQyQah13Y"
@@ -24676,7 +24698,7 @@
       "hook": "When a bird pecks this caterpillar, the bird is the one that runs.",
       "published_at": "2026-12-25T19:30:10Z",
       "privacy": "public",
-      "views": 383,
+      "views": 390,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/Blpwq06MjnE"
@@ -24756,7 +24778,7 @@
       "hook": "These goats fall over when they're scared. They never actually faint.",
       "published_at": "2026-12-25T21:00:38Z",
       "privacy": "public",
-      "views": 12,
+      "views": 13,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/wmexnH_4s0U"
@@ -24852,8 +24874,8 @@
       "hook": "This lizard fights off hawks with nothing but a bluff.",
       "published_at": "2026-12-26T00:30:34Z",
       "privacy": "public",
-      "views": 515,
-      "likes": 4,
+      "views": 517,
+      "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/YyPiVf9dUas"
     },
@@ -24984,7 +25006,7 @@
       "hook": "This animal was discovered in 1992. No scientist has ever seen one in the wild.",
       "published_at": "2026-12-26T03:30:25Z",
       "privacy": "public",
-      "views": 148,
+      "views": 149,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/KiQbhSqzXrE"
@@ -25008,7 +25030,7 @@
       "hook": "Every animal on Earth breathes oxygen. This one gave it up.",
       "published_at": "2026-12-26T03:50:17Z",
       "privacy": "public",
-      "views": 90,
+      "views": 98,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/i0p0Zc5MBBU"
@@ -25032,7 +25054,7 @@
       "hook": "For three weeks, these birds almost stop sleeping. On purpose.",
       "published_at": "2026-12-26T07:50:13Z",
       "privacy": "public",
-      "views": 220,
+      "views": 248,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/TrwWDg81G-E"
@@ -25080,8 +25102,8 @@
       "hook": "These parents throw out their own eggs, and keep a stranger's.",
       "published_at": "2026-12-26T18:00:22Z",
       "privacy": "public",
-      "views": 43,
-      "likes": 0,
+      "views": 63,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/59k_mXR0Fr8"
     },
@@ -25104,7 +25126,7 @@
       "hook": "This owl weighs less than a golf ball. It hunts scorpions.",
       "published_at": "2026-12-26T17:20:02Z",
       "privacy": "public",
-      "views": 4,
+      "views": 9,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/dzjgp1XiB5A"
@@ -25232,7 +25254,7 @@
       "hook": "Near cities, this sea snake loses its stripes.",
       "published_at": "2026-12-26T21:40:04Z",
       "privacy": "public",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/ZX7b7aKei_M"
@@ -25280,7 +25302,7 @@
       "hook": "This bug taps a spider gently before killing it.",
       "published_at": "2026-12-26T22:30:18Z",
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/I3G_tYPgUUQ"
@@ -25302,11 +25324,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "A shark longer than you is lying right under the sand.",
-      "published_at": "2026-12-26T22:46:49Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
+      "published_at": "2026-12-27T00:00:12Z",
+      "privacy": "public",
+      "views": 95,
+      "likes": 1,
+      "comments": 1,
       "url": "https://youtube.com/shorts/vow-Q08FvqU"
     },
     "ufAfRMZHoKY": {
@@ -25326,22 +25348,22 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Once a year, a million fish get loud enough to damage a dolphin's hearing.",
-      "published_at": "2026-12-26T23:40:20Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-27T00:30:25Z",
+      "privacy": "public",
+      "views": 1,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/ufAfRMZHoKY"
     },
     "bgd59u0aA00": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT28S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -25350,11 +25372,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "This lizard has two arms and no back legs at all.",
-      "published_at": "2026-12-26T23:42:18Z",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
+      "published_at": "2026-12-27T00:50:32Z",
+      "privacy": "public",
+      "views": 124,
+      "likes": 3,
+      "comments": 1,
       "url": "https://youtube.com/shorts/bgd59u0aA00"
     }
   }
