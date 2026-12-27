@@ -1,28 +1,27 @@
 {
-  "updated_at": "2026-12-27T22:13:39+00:00",
+  "updated_at": "2026-12-27T22:55:00+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 149,
     "channel_views": 241943,
-    "video_count": 915
+    "video_count": 917
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/wVzynimn01g",
       "https://youtube.com/shorts/DAZ1yWDC-TE",
-      "https://youtube.com/shorts/BYLFDJAu8pw"
+      "https://youtube.com/shorts/w3BLQ2Mhc4g"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/DAZ1yWDC-TE"
+      "https://youtube.com/shorts/w3BLQ2Mhc4g"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/DAZ1yWDC-TE"
+      "https://youtube.com/shorts/w3BLQ2Mhc4g"
     ]
   },
   "retention": {
@@ -95,8 +94,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 915,
-  "total_views": 243715,
+  "total_videos": 916,
+  "total_views": 243823,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -109,8 +108,8 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 731,
-      "avg_views": 290,
+      "videos": 732,
+      "avg_views": 289,
       "best_views": 1766
     },
     "human body": {
@@ -146,8 +145,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 899,
-      "avg_views": 264,
+      "videos": 900,
+      "avg_views": 263,
       "over_1500": 4
     },
     "punch": {
@@ -158,7 +157,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 829,
+      "videos": 830,
       "avg_views": 248
     },
     "en-US-BrianNeural": {
@@ -2160,7 +2159,7 @@
       "hook": "This crab's legs reach twelve feet. Its body is pizza-sized.",
       "published_at": "2026-12-27T18:30:32Z",
       "privacy": "public",
-      "views": 3,
+      "views": 34,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/YsPcCOMndoA"
@@ -2548,7 +2547,7 @@
       "hook": "This shrimp climbs into a predator's mouth. And climbs back out.",
       "published_at": "2026-12-27T19:00:14Z",
       "privacy": "public",
-      "views": 0,
+      "views": 69,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/nfV_6FRX80A"
@@ -3240,7 +3239,7 @@
       "hook": "The five heaviest aircraft ever to fly, ranked. The heaviest one no longer exists.",
       "published_at": "2026-11-08T15:40:11Z",
       "privacy": "public",
-      "views": 286,
+      "views": 287,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/CnHe38sG9RE",
@@ -3796,7 +3795,7 @@
       "hook": "The worst father in the animal kingdom is also one of the best.",
       "published_at": "2026-12-27T21:00:19Z",
       "privacy": "public",
-      "views": 3,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/475K3-rsUBU"
@@ -3978,11 +3977,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "A deer the size of a cat. When it's hunted, it vanishes underwater.",
-      "published_at": "2026-12-27T21:31:03Z",
-      "privacy": "private",
+      "published_at": "2026-12-27T22:20:09Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/wVzynimn01g"
     },
     "Yz3YXH2zvyc": {
@@ -4182,14 +4181,14 @@
       "subscribers_gained": 0
     },
     "DAZ1yWDC-TE": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT38S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -5876,6 +5875,30 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/9Aa7VSww9uQ"
+    },
+    "w3BLQ2Mhc4g": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "The 5 Biggest Brains on Earth, Ranked (Yours Is Only #5)",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "The five biggest brains on the planet, by weight. Yours scrapes in at number five.",
+      "published_at": "2026-12-27T22:54:46Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/w3BLQ2Mhc4g"
     },
     "_tgT8z8IjDw": {
       "upload_status": "processed",
@@ -10964,7 +10987,7 @@
       "hook": "You've lost about 100 bones since you were born. None of them fell out.",
       "published_at": "2026-12-06T00:00:07Z",
       "privacy": "public",
-      "views": 252,
+      "views": 253,
       "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/sskefItblFk",
@@ -16732,7 +16755,7 @@
       "hook": "The most feared vipers in Central and South America have their own predator. It's another snake.",
       "published_at": "2026-12-07T00:50:09Z",
       "privacy": "public",
-      "views": 344,
+      "views": 345,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/kAw_4Wj6Asc",
@@ -17208,7 +17231,7 @@
       "hook": "The gentlest ape on Earth. Five of them turned on one male.",
       "published_at": "2026-11-29T19:40:19Z",
       "privacy": "public",
-      "views": 219,
+      "views": 220,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/Bk5aUYJHBrQ",
@@ -20054,8 +20077,8 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "A lock stayed shut for 443 years. The code was four letters.",
-      "published_at": "2026-12-27T22:08:36Z",
-      "privacy": "private",
+      "published_at": "2026-12-27T22:50:10Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -24112,7 +24135,7 @@
       "hook": "A deer sniffed this little bird on her nest. She went for its face.",
       "published_at": "2026-12-24T00:50:28Z",
       "privacy": "public",
-      "views": 958,
+      "views": 961,
       "likes": 18,
       "comments": 1,
       "url": "https://youtube.com/shorts/tvQFYpuukpA",
@@ -24420,7 +24443,7 @@
       "hook": "This jaguar left his territory one day and never came back.",
       "published_at": "2026-12-24T18:10:13Z",
       "privacy": "public",
-      "views": 992,
+      "views": 994,
       "likes": 12,
       "comments": 1,
       "url": "https://youtube.com/shorts/HUsQeSXtZcE",
@@ -25120,7 +25143,7 @@
       "hook": "These goats fall over when they're scared. They never actually faint.",
       "published_at": "2026-12-25T21:00:38Z",
       "privacy": "public",
-      "views": 19,
+      "views": 20,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/wmexnH_4s0U",
@@ -25372,7 +25395,7 @@
       "hook": "This animal was discovered in 1992. No scientist has ever seen one in the wild.",
       "published_at": "2026-12-26T03:30:25Z",
       "privacy": "public",
-      "views": 178,
+      "views": 177,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/KiQbhSqzXrE",
@@ -25428,7 +25451,7 @@
       "hook": "For three weeks, these birds almost stop sleeping. On purpose.",
       "published_at": "2026-12-26T07:50:13Z",
       "privacy": "public",
-      "views": 365,
+      "views": 364,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/TrwWDg81G-E"
@@ -25452,7 +25475,7 @@
       "hook": "This tiny frog climbs trees with a baby on her back.",
       "published_at": "2026-12-26T08:20:01Z",
       "privacy": "public",
-      "views": 31,
+      "views": 32,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/oe3LZqgyKGA"
@@ -25500,7 +25523,7 @@
       "hook": "This owl weighs less than a golf ball. It hunts scorpions.",
       "published_at": "2026-12-26T17:20:02Z",
       "privacy": "public",
-      "views": 34,
+      "views": 35,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/dzjgp1XiB5A"
