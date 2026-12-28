@@ -1,21 +1,27 @@
 {
-  "updated_at": "2026-12-28T06:23:20+00:00",
+  "updated_at": "2026-12-28T10:31:19+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 44,
-    "channel_views": 58119,
+    "channel_views": 58199,
     "video_count": 307
   },
   "diagnosis": {
-    "not_public": [],
+    "not_public": [
+      "https://youtube.com/shorts/2A3YLHHjWWU"
+    ],
     "made_for_kids": [],
-    "not_processed": [],
+    "not_processed": [
+      "https://youtube.com/shorts/2A3YLHHjWWU"
+    ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": []
+    "sd_only": [
+      "https://youtube.com/shorts/2A3YLHHjWWU"
+    ]
   },
   "retention": {
     "videos_with_data": 285,
@@ -64,7 +70,7 @@
       {
         "title": "What If a Whole Province Had No Rats? Alberta Has Kept Them Out Since 1950",
         "avg_view_percent": 10.2,
-        "views": 1
+        "views": 2
       },
       {
         "title": "What If a Particle Beam Went Through Your Head? In 1978 One Did",
@@ -84,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 307,
-  "total_views": 58218,
+  "total_videos": 308,
+  "total_views": 58231,
   "by_topic": {
     "earth": {
       "videos": 32,
@@ -104,12 +110,12 @@
     },
     "animals": {
       "videos": 74,
-      "avg_views": 371,
+      "avg_views": 372,
       "best_views": 1505
     },
     "body": {
-      "videos": 76,
-      "avg_views": 170,
+      "videos": 77,
+      "avg_views": 168,
       "best_views": 1086
     },
     "technology": {
@@ -120,15 +126,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 307,
-      "avg_views": 190,
+      "videos": 308,
+      "avg_views": 189,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 306,
-      "avg_views": 187
+      "videos": 307,
+      "avg_views": 186
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -1673,7 +1679,7 @@
       "hook": "What if a country banned alcohol overnight? America did in 1920. It ended with the government poisoning drinks.",
       "published_at": "2026-12-04T22:40:14Z",
       "privacy": "public",
-      "views": 106,
+      "views": 107,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/T2X67q3FBNE",
@@ -3409,7 +3415,7 @@
       "hook": "What if you could keep an entire province rat-free? Alberta has, for 75 years, with a patrol.",
       "published_at": "2026-12-22T21:00:15Z",
       "privacy": "public",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/NWpOESM08uY",
@@ -3857,7 +3863,7 @@
       "hook": "What if you removed a dead whale with half a ton of dynamite? Oregon tried.",
       "published_at": "2026-12-24T21:00:15Z",
       "privacy": "public",
-      "views": 56,
+      "views": 60,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/dDYzbxNy2J4",
@@ -4325,7 +4331,7 @@
       "hook": "What if 700-pound rocks slid across a desert with nobody touching them? In Death Valley they do.",
       "published_at": "2026-12-26T18:40:02Z",
       "privacy": "public",
-      "views": 22,
+      "views": 23,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/kGklpmXAPkc"
@@ -4349,7 +4355,7 @@
       "hook": "What if a machine had to breathe for you, for seventy years? For one man it did.",
       "published_at": "2026-12-26T21:00:38Z",
       "privacy": "public",
-      "views": 29,
+      "views": 30,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/FqexVh8pOaQ"
@@ -4373,7 +4379,7 @@
       "hook": "What if a city paid cash for every rat tail? Hanoi did, and got more rats.",
       "published_at": "2026-12-26T23:20:00Z",
       "privacy": "public",
-      "views": 15,
+      "views": 18,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/FHTZpqEiMmY"
@@ -4721,6 +4727,30 @@
       "avg_view_percent": 34.6,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "2A3YLHHjWWU": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If Your Brain Were Cut in Two? Surgeons Did It. Few Could Tell",
+      "topic": "body",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if your brain were cut in two? Surgeons have done it. Almost nobody could tell.",
+      "published_at": "2026-12-28T10:31:14Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/2A3YLHHjWWU"
     },
     "hbCw9GKD7Zg": {
       "upload_status": "processed",
@@ -8073,7 +8103,7 @@
       "hook": "What if an ostrich attacked you? You can't outrun it, and the beak isn't the problem.",
       "published_at": "2026-12-10T17:50:35Z",
       "privacy": "public",
-      "views": 429,
+      "views": 430,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/8Os8_1KpcV8",
@@ -8465,7 +8495,7 @@
       "hook": "What if a giant panda attacked you? The cuddly look is very misleading.",
       "published_at": "2026-12-16T09:30:38Z",
       "privacy": "public",
-      "views": 299,
+      "views": 300,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/4PjAiJa3I_g",
