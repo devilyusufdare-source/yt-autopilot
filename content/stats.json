@@ -1,28 +1,26 @@
 {
-  "updated_at": "2026-12-27T23:53:35+00:00",
+  "updated_at": "2026-12-28T02:53:39+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 149,
     "channel_views": 241943,
-    "video_count": 918
+    "video_count": 921
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/na7tYsmd3YU",
-      "https://youtube.com/shorts/AM01HjsyFgM",
-      "https://youtube.com/shorts/w3BLQ2Mhc4g"
+      "https://youtube.com/shorts/ehv77_whZBY"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/AM01HjsyFgM"
+      "https://youtube.com/shorts/ehv77_whZBY"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/AM01HjsyFgM"
+      "https://youtube.com/shorts/ehv77_whZBY"
     ]
   },
   "retention": {
@@ -95,8 +93,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 918,
-  "total_views": 243862,
+  "total_videos": 919,
+  "total_views": 244104,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -109,7 +107,7 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 734,
+      "videos": 735,
       "avg_views": 289,
       "best_views": 1766
     },
@@ -130,13 +128,13 @@
     },
     "technology": {
       "videos": 18,
-      "avg_views": 145,
+      "avg_views": 147,
       "best_views": 331
     },
     "internet": {
       "videos": 2,
       "avg_views": 52,
-      "best_views": 78
+      "best_views": 79
     },
     "games": {
       "videos": 1,
@@ -146,7 +144,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 902,
+      "videos": 903,
       "avg_views": 263,
       "over_1500": 4
     },
@@ -158,7 +156,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 832,
+      "videos": 833,
       "avg_views": 247
     },
     "en-US-BrianNeural": {
@@ -2052,7 +2050,7 @@
       "hook": "This snake dies every time you scare it. Then it gets up.",
       "published_at": "2026-12-27T08:20:10Z",
       "privacy": "public",
-      "views": 323,
+      "views": 336,
       "likes": 9,
       "comments": 1,
       "url": "https://youtube.com/shorts/B1l2xfI7LFQ"
@@ -2160,7 +2158,7 @@
       "hook": "This crab's legs reach twelve feet. Its body is pizza-sized.",
       "published_at": "2026-12-27T18:30:32Z",
       "privacy": "public",
-      "views": 34,
+      "views": 47,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/YsPcCOMndoA"
@@ -2548,7 +2546,7 @@
       "hook": "This shrimp climbs into a predator's mouth. And climbs back out.",
       "published_at": "2026-12-27T19:00:14Z",
       "privacy": "public",
-      "views": 64,
+      "views": 144,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/nfV_6FRX80A"
@@ -2908,7 +2906,7 @@
       "hook": "This fish hits a fly six feet above the water. Without jumping.",
       "published_at": "2026-12-27T19:30:08Z",
       "privacy": "public",
-      "views": 16,
+      "views": 39,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Xyp5Cg_No8A"
@@ -3240,7 +3238,7 @@
       "hook": "The five heaviest aircraft ever to fly, ranked. The heaviest one no longer exists.",
       "published_at": "2026-11-08T15:40:11Z",
       "privacy": "public",
-      "views": 286,
+      "views": 287,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/CnHe38sG9RE",
@@ -3296,7 +3294,7 @@
       "hook": "The five most watched YouTube videos ever, ranked. Despacito isn't number one. It isn't even number two.",
       "published_at": "2026-12-22T04:20:01Z",
       "privacy": "public",
-      "views": 78,
+      "views": 79,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/d4oKaYyomto",
@@ -3796,7 +3794,7 @@
       "hook": "The worst father in the animal kingdom is also one of the best.",
       "published_at": "2026-12-27T21:00:19Z",
       "privacy": "public",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/475K3-rsUBU"
@@ -4250,22 +4248,22 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "This creature smells like a salad. Get closer and you'll regret it.",
-      "published_at": "2026-12-27T23:50:17Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-28T00:20:10Z",
+      "privacy": "public",
+      "views": 2,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/na7tYsmd3YU"
     },
     "AM01HjsyFgM": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT38S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -4274,11 +4272,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Before it can fly, a dragonfly spends years underwater. Breathing through its rear.",
-      "published_at": "2026-12-27T23:53:23Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-28T00:40:36Z",
+      "privacy": "public",
+      "views": 12,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/AM01HjsyFgM"
     },
     "oUmGCbVNL3k": {
@@ -4336,6 +4334,30 @@
       "avg_view_percent": 27.6,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "ehv77_whZBY": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "A Moth Drills Into Skin and Drinks Blood for 50 Minutes. Only Males Do",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Some moths drink blood. Only the males, and nobody knows why.",
+      "published_at": "2026-12-28T02:53:28Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/ehv77_whZBY"
     },
     "invXvnyg-AY": {
       "upload_status": "processed",
@@ -5920,7 +5942,7 @@
       "hook": "The five fastest aircraft ever flown with a pilot. Number one is twice as fast as number two.",
       "published_at": "2026-12-27T18:00:18Z",
       "privacy": "public",
-      "views": 43,
+      "views": 65,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/9Aa7VSww9uQ"
@@ -5942,11 +5964,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "The five biggest brains on the planet, by weight. Yours scrapes in at number five.",
-      "published_at": "2026-12-27T22:54:46Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-28T00:00:18Z",
+      "privacy": "public",
+      "views": 4,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/w3BLQ2Mhc4g"
     },
     "_tgT8z8IjDw": {
@@ -7088,7 +7110,7 @@
       "hook": "A male bee tries to mate with this lump.",
       "published_at": "2026-11-08T16:50:16Z",
       "privacy": "public",
-      "views": 783,
+      "views": 786,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/L9krOxCwGWg",
@@ -8124,7 +8146,7 @@
       "hook": "This owl brings live snakes home to its chicks. Not as food.",
       "published_at": "2026-11-18T03:30:33Z",
       "privacy": "public",
-      "views": 390,
+      "views": 391,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/ELTlAcIa1Rs",
@@ -8628,7 +8650,7 @@
       "hook": "A python swallowed an alligator. Then it burst.",
       "published_at": "2026-10-28T18:00:24Z",
       "privacy": "public",
-      "views": 489,
+      "views": 490,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/q18WSuE5NJ0",
@@ -8712,7 +8734,7 @@
       "hook": "Australia's deadliest spider hasn't killed anyone in over forty years.",
       "published_at": "2026-11-19T00:30:18Z",
       "privacy": "public",
-      "views": 670,
+      "views": 671,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/UMDanzgQzVk",
@@ -11232,7 +11254,7 @@
       "hook": "A bird smaller than your fist walks up to a raccoon and starts pulling its fur.",
       "published_at": "2026-11-25T10:20:07Z",
       "privacy": "public",
-      "views": 8,
+      "views": 9,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/NaRqPn4-tVM",
@@ -11400,7 +11422,7 @@
       "hook": "A cow in Austria uses a tool. And she knows which end to hold.",
       "published_at": "2026-11-27T00:50:12Z",
       "privacy": "public",
-      "views": 789,
+      "views": 791,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/1s6S1orvGio",
@@ -11736,7 +11758,7 @@
       "hook": "Some wolves don't chase their dinner. They wait for it.",
       "published_at": "2026-11-28T00:30:01Z",
       "privacy": "public",
-      "views": 644,
+      "views": 645,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/GxA5nIc9oX4",
@@ -14536,7 +14558,7 @@
       "hook": "A fly can kill a toad without ever biting it.",
       "published_at": "2026-12-02T13:00:13Z",
       "privacy": "public",
-      "views": 969,
+      "views": 970,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/LUMGoOZeYH0",
@@ -22168,7 +22190,7 @@
       "hook": "Most seagulls steal your chips. This one swallows rabbits.",
       "published_at": "2026-12-20T16:30:31Z",
       "privacy": "public",
-      "views": 542,
+      "views": 544,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/-9HWrhv7P3Y",
@@ -22196,7 +22218,7 @@
       "hook": "A two-metre lizard lets termites babysit its eggs.",
       "published_at": "2026-12-20T17:00:35Z",
       "privacy": "public",
-      "views": 164,
+      "views": 165,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/7nL_aTWrk-Q",
@@ -22420,7 +22442,7 @@
       "hook": "This antelope's escape plan is to disappear underwater.",
       "published_at": "2026-12-20T21:20:10Z",
       "privacy": "public",
-      "views": 32,
+      "views": 33,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/8mo34LdzRJg",
@@ -22728,7 +22750,7 @@
       "hook": "This fish has two weeks to grow up. Then its world disappears.",
       "published_at": "2026-12-21T07:50:24Z",
       "privacy": "public",
-      "views": 150,
+      "views": 153,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/OTXi2MLpAyA",
@@ -24268,7 +24290,7 @@
       "hook": "Scientists tested what Scottish foxes eat. The number two item was a shock.",
       "published_at": "2026-12-24T01:20:32Z",
       "privacy": "public",
-      "views": 473,
+      "views": 475,
       "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/EUuj1Vq3OYQ",
@@ -24324,7 +24346,7 @@
       "hook": "Three crows in Germany learned to count. Out loud.",
       "published_at": "2026-12-24T01:50:12Z",
       "privacy": "public",
-      "views": 499,
+      "views": 497,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/XGy7gsKJkGE",
@@ -24492,7 +24514,7 @@
       "hook": "This jaguar left his territory one day and never came back.",
       "published_at": "2026-12-24T18:10:13Z",
       "privacy": "public",
-      "views": 994,
+      "views": 996,
       "likes": 12,
       "comments": 1,
       "url": "https://youtube.com/shorts/HUsQeSXtZcE",
@@ -24828,7 +24850,7 @@
       "hook": "This eagle often kills prey it can't possibly fly away with.",
       "published_at": "2026-12-25T00:30:06Z",
       "privacy": "public",
-      "views": 133,
+      "views": 135,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/qdA5wY1NgT4",
@@ -24912,7 +24934,7 @@
       "hook": "Lions hunt this antelope. Some of those lions don't survive it.",
       "published_at": "2026-12-25T08:10:29Z",
       "privacy": "public",
-      "views": 680,
+      "views": 681,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/PUYe5OXDVSc",
@@ -25472,7 +25494,7 @@
       "hook": "Every animal on Earth breathes oxygen. This one gave it up.",
       "published_at": "2026-12-26T03:50:17Z",
       "privacy": "public",
-      "views": 125,
+      "views": 134,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/i0p0Zc5MBBU",
@@ -25500,7 +25522,7 @@
       "hook": "For three weeks, these birds almost stop sleeping. On purpose.",
       "published_at": "2026-12-26T07:50:13Z",
       "privacy": "public",
-      "views": 364,
+      "views": 376,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/TrwWDg81G-E"
@@ -25548,7 +25570,7 @@
       "hook": "These parents throw out their own eggs, and keep a stranger's.",
       "published_at": "2026-12-26T18:00:22Z",
       "privacy": "public",
-      "views": 203,
+      "views": 220,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/59k_mXR0Fr8"
@@ -25572,7 +25594,7 @@
       "hook": "This owl weighs less than a golf ball. It hunts scorpions.",
       "published_at": "2026-12-26T17:20:02Z",
       "privacy": "public",
-      "views": 35,
+      "views": 37,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/dzjgp1XiB5A"
@@ -25652,7 +25674,7 @@
       "hook": "This frog's defense only starts working once a snake bites it.",
       "published_at": "2026-12-26T20:00:12Z",
       "privacy": "public",
-      "views": 15,
+      "views": 17,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/fFawdJxylaw"
@@ -25796,7 +25818,7 @@
       "hook": "Once a year, a million fish get loud enough to damage a dolphin's hearing.",
       "published_at": "2026-12-27T00:30:25Z",
       "privacy": "public",
-      "views": 13,
+      "views": 14,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/ufAfRMZHoKY"
@@ -25820,7 +25842,7 @@
       "hook": "This lizard has two arms and no back legs at all.",
       "published_at": "2026-12-27T00:50:32Z",
       "privacy": "public",
-      "views": 472,
+      "views": 476,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/bgd59u0aA00"
