@@ -1,40 +1,42 @@
-run failed at 2026-11-15T10:17:30+00:00 UTC (error lines and last 25 lines, secrets removed)
+run failed at 2026-12-28T22:07:49+00:00 UTC (error lines and last 25 lines, secrets removed)
 
 earlier error lines:
-edge_tts.exceptions.NoAudioReceived: No audio was received. Please verify that your parameters are correct.
-edge_tts.exceptions.NoAudioReceived: No audio was received. Please verify that your parameters are correct.
-[tts] edge-tts scene 0 attempt 1 failed (NoAudioReceived: No audio was received. Please verify that your parameters are correct.); retrying in 5 s
-[tts] edge-tts scene 0 attempt 2 failed (NoAudioReceived: No audio was received. Please verify that your parameters are correct.); retrying in 10 s
-[tts] edge-tts scene 0 attempt 3 failed (NoAudioReceived: No audio was received. Please verify that your parameters are correct.); retrying in 20 s
-[tts] edge-tts scene 0 attempt 4 failed (NoAudioReceived: No audio was received. Please verify that your parameters are correct.); retrying in 40 s
-[tts] edge-tts scene 0 attempt 5 failed (NoAudioReceived: No audio was received. Please verify that your parameters are correct.); retrying in 60 s
-[tts] edge-tts scene 0 attempt 6 failed (NoAudioReceived: No audio was received. Please verify that your parameters are correct.); retrying in 90 s
-[tts] edge-tts scene 0 attempt 7 failed (NoAudioReceived: No audio was received. Please verify that your parameters are correct.); retrying in 120 s
 [run] render failed; trying the next idea so this run still publishes a video
+[tts] edge-tts scene 1 attempt 1 failed (ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md); retrying in 5 s
+[tts] edge-tts scene 1 attempt 2 failed (ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md); retrying in 10 s
+[tts] edge-tts scene 1 attempt 3 failed (ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md); retrying in 20 s
+[tts] edge-tts scene 2 attempt 1 failed (ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md); retrying in 5 s
+[tts] edge-tts scene 2 attempt 2 failed (ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md); retrying in 10 s
+[tts] edge-tts scene 3 attempt 1 failed (ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md); retrying in 5 s
+[tts] edge-tts scene 5 attempt 1 failed (ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md); retrying in 5 s
+[tts] edge-tts scene 5 attempt 2 failed (ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md); retrying in 10 s
+[render] loudnorm produced invalid samples or the audio check failed (64 dropouts of 0.1 s); using a fixed gain of +1.4 dB instead
+[tts] edge-tts scene 0 attempt 1 failed (ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md); retrying in 5 s
+[tts] edge-tts scene 1 attempt 1 failed (ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md); retrying in 5 s
 
 last 25 lines:
+[tts] edge-tts scene 2 attempt 1 failed (ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md); retrying in 5 s
+[tts] edge-tts scene 2 attempt 2 failed (ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md); retrying in 10 s
+[tts] edge-tts scene 2 attempt 3 failed (ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md); retrying in 20 s
+[tts] edge-tts scene 2 attempt 4 failed (ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md); retrying in 40 s
+[tts] edge-tts scene 2 attempt 5 failed (ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md); retrying in 60 s
+[tts] edge-tts scene 3 attempt 1 failed (ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md); retrying in 5 s
+[tts] edge-tts scene 3 attempt 2 failed (ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md); retrying in 10 s
+[tts] edge-tts scene 3 attempt 3 failed (ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md); retrying in 20 s
+[tts] edge-tts scene 3 attempt 4 failed (ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md); retrying in 40 s
+[tts] edge-tts scene 4 attempt 1 failed (ConnectionClosedBeforeAudio: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md); retrying in 5 s
+[run] visuals: pixabay
+[run] footage focus: ['norway']
+[visuals] first clip candidate pxb36085: motion 2.5, brightness 120
+[visuals] first clip candidate pxb181178: motion 1.0, brightness 100
+[visuals] first clip candidate pxb36084: motion 2.0, brightness 113
+[run] rendering final video
+[render] loudnorm produced invalid samples or the audio check failed (39 dropouts of 0.1 s); using a fixed gain of +1.2 dB instead
+[run] rendered 2027-04-08-what-if-your-town-got-no-sunlight-for-six-months-mirrors.mp4 (36.7s, voice=edge)
+[upload] 36%
+[upload] 73%
+[run] uploaded: https://youtube.com/shorts/GUpB2kwtb9Y  (goes public at 2026-12-28T22:50:00Z)
+[upload] thumbnail not set (403); verify your channel at youtube.com/verify to enable custom thumbnails
+[run] stats refreshed: 310 videos, 58259 views total
 
-[run] (2/2) 2027-03-23-what-if-you-could-smell-a-disease-before-doctors-found-it.json  title: What If You Could Smell a Disease Years Before Doctors Found It? One Woman Can
-[run] style: classic
-[run] voice: 7 scenes (en-US-AndrewNeural)
-[tts] edge-tts scene 0 attempt 1 failed (NoAudioReceived: No audio was received. Please verify that your parameters are correct.); retrying in 5 s
-[tts] edge-tts scene 0 attempt 2 failed (NoAudioReceived: No audio was received. Please verify that your parameters are correct.); retrying in 10 s
-[tts] edge-tts scene 0 attempt 3 failed (NoAudioReceived: No audio was received. Please verify that your parameters are correct.); retrying in 20 s
-[tts] edge-tts scene 0 attempt 4 failed (NoAudioReceived: No audio was received. Please verify that your parameters are correct.); retrying in 40 s
-[tts] edge-tts scene 0 attempt 5 failed (NoAudioReceived: No audio was received. Please verify that your parameters are correct.); retrying in 60 s
-[tts] edge-tts scene 0 attempt 6 failed (NoAudioReceived: No audio was received. Please verify that your parameters are correct.); retrying in 90 s
-[tts] edge-tts scene 0 attempt 7 failed (NoAudioReceived: No audio was received. Please verify that your parameters are correct.); retrying in 120 s
-[tts] edge-tts scene 1 attempt 1 failed (NoAudioReceived: No audio was received. Please verify that your parameters are correct.); retrying in 5 s
-[tts] edge-tts scene 1 attempt 2 failed (NoAudioReceived: No audio was received. Please verify that your parameters are correct.); retrying in 10 s
-[tts] edge-tts scene 1 attempt 3 failed (NoAudioReceived: No audio was received. Please verify that your parameters are correct.); retrying in 20 s
-[tts] edge-tts scene 1 attempt 4 failed (NoAudioReceived: No audio was received. Please verify that your parameters are correct.); retrying in 40 s
-[tts] edge-tts scene 3 attempt 1 failed (NoAudioReceived: No audio was received. Please verify that your parameters are correct.); retrying in 5 s
-[tts] edge-tts scene 3 attempt 2 failed (NoAudioReceived: No audio was received. Please verify that your parameters are correct.); retrying in 10 s
-[tts] edge-tts scene 3 attempt 3 failed (NoAudioReceived: No audio was received. Please verify that your parameters are correct.); retrying in 20 s
-[tts] edge-tts scene 3 attempt 4 failed (NoAudioReceived: No audio was received. Please verify that your parameters are correct.); retrying in 40 s
-[tts] edge-tts scene 3 attempt 5 failed (NoAudioReceived: No audio was received. Please verify that your parameters are correct.); retrying in 60 s
-[tts] edge-tts scene 3 attempt 6 failed (NoAudioReceived: No audio was received. Please verify that your parameters are correct.); retrying in 90 s
-[tts] edge-tts scene 3 attempt 7 failed (NoAudioReceived: No audio was received. Please verify that your parameters are correct.); retrying in 120 s
-[run] stats refreshed: 96 videos, 16777 views total
-
-[run] finished: 0 video(s) done, 2 failed
+[run] finished: 2 video(s) done, 1 failed

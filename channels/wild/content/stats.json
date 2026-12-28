@@ -1,38 +1,39 @@
 {
-  "updated_at": "2026-12-28T10:31:19+00:00",
+  "updated_at": "2026-12-28T22:07:47+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 44,
-    "channel_views": 58199,
-    "video_count": 307
+    "channel_views": 58235,
+    "video_count": 308
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/2A3YLHHjWWU"
+      "https://youtube.com/shorts/fPXTJS3VCLs",
+      "https://youtube.com/shorts/GUpB2kwtb9Y"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/2A3YLHHjWWU"
+      "https://youtube.com/shorts/GUpB2kwtb9Y"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/2A3YLHHjWWU"
+      "https://youtube.com/shorts/GUpB2kwtb9Y"
     ]
   },
   "retention": {
-    "videos_with_data": 285,
+    "videos_with_data": 290,
     "avg_view_percent": 53.0,
     "by_topic": {
-      "earth": 54.9,
-      "space": 55.6,
-      "society": 47.8,
+      "earth": 55.1,
+      "space": 55.8,
+      "society": 47.3,
       "animals": 52.6,
-      "body": 48.5,
-      "technology": 62.4
+      "body": 48.3,
+      "technology": 62.8
     },
     "best": [
       {
@@ -90,13 +91,13 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 308,
-  "total_views": 58231,
+  "total_videos": 310,
+  "total_views": 58259,
   "by_topic": {
     "earth": {
-      "videos": 32,
-      "avg_views": 167,
-      "best_views": 1267
+      "videos": 33,
+      "avg_views": 162,
+      "best_views": 1268
     },
     "space": {
       "videos": 59,
@@ -109,8 +110,8 @@
       "best_views": 1016
     },
     "animals": {
-      "videos": 74,
-      "avg_views": 372,
+      "videos": 75,
+      "avg_views": 367,
       "best_views": 1505
     },
     "body": {
@@ -126,15 +127,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 308,
-      "avg_views": 189,
+      "videos": 310,
+      "avg_views": 188,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 307,
-      "avg_views": 186
+      "videos": 309,
+      "avg_views": 185
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -163,7 +164,7 @@
     {
       "title": "What If the Siberian Traps Erupted Again?",
       "topic": "earth",
-      "views": 1267,
+      "views": 1268,
       "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano."
     },
     {
@@ -1007,7 +1008,7 @@
       "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano.",
       "published_at": "2026-10-30T02:40:39Z",
       "privacy": "public",
-      "views": 1267,
+      "views": 1268,
       "likes": 18,
       "comments": 1,
       "url": "https://youtube.com/shorts/ZUqekDSPv74",
@@ -1179,8 +1180,8 @@
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/V1bjB6HEpF8",
-      "avg_view_seconds": 24.0,
-      "avg_view_percent": 65.0,
+      "avg_view_seconds": 25.0,
+      "avg_view_percent": 66.2,
       "shares": 1,
       "subscribers_gained": 0
     },
@@ -1819,7 +1820,7 @@
       "hook": "What if goats ate a whole island? In the Galapagos they nearly did. The fix was traitor goats.",
       "published_at": "2026-12-06T02:15:12Z",
       "privacy": "public",
-      "views": 106,
+      "views": 107,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/0VevH_1ufGk",
@@ -1959,7 +1960,7 @@
       "hook": "What if a capital city had to be abandoned? One was in 1997. Officially, it's still the capital.",
       "published_at": "2026-12-18T09:20:13Z",
       "privacy": "public",
-      "views": 17,
+      "views": 18,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/-3tQvHXHWnc",
@@ -2603,7 +2604,7 @@
       "hook": "What if nobody on Earth had another baby? Civilization would collapse long before the last human.",
       "published_at": "2026-12-20T16:50:07Z",
       "privacy": "public",
-      "views": 37,
+      "views": 38,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/tpzcoJYxjxk",
@@ -2799,7 +2800,7 @@
       "hook": "What if an earthquake built the tallest dam on Earth? It did. Nobody can take it down.",
       "published_at": "2026-12-20T22:50:10Z",
       "privacy": "public",
-      "views": 29,
+      "views": 30,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/p6RTyL1kMPw",
@@ -2860,7 +2861,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/BN6tRrVJNQs",
       "avg_view_seconds": 24.0,
-      "avg_view_percent": 49.7,
+      "avg_view_percent": 50.4,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -2915,8 +2916,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/PMaMNtjpLtg",
-      "avg_view_seconds": 29.0,
-      "avg_view_percent": 64.9,
+      "avg_view_seconds": 30.0,
+      "avg_view_percent": 68.8,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -3643,8 +3644,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/ShUXEqiH32o",
-      "avg_view_seconds": 67.0,
-      "avg_view_percent": 121.2,
+      "avg_view_seconds": 63.0,
+      "avg_view_percent": 113.2,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -3727,8 +3728,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/-hCveekMjRg",
-      "avg_view_seconds": 22.0,
-      "avg_view_percent": 43.7,
+      "avg_view_seconds": 24.0,
+      "avg_view_percent": 48.6,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -3919,12 +3920,12 @@
       "hook": "What if freezing rain fell for five days straight? In 1998 it brought down a power grid.",
       "published_at": "2026-12-25T00:00:32Z",
       "privacy": "public",
-      "views": 37,
+      "views": 38,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/hBUxeeCFuE0",
       "avg_view_seconds": 16.0,
-      "avg_view_percent": 34.8,
+      "avg_view_percent": 35.5,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -3979,8 +3980,8 @@
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/UhB-9QvGxLc",
-      "avg_view_seconds": 28.0,
-      "avg_view_percent": 61.1,
+      "avg_view_seconds": 26.0,
+      "avg_view_percent": 58.6,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4007,8 +4008,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/fR8ABIKunw4",
-      "avg_view_seconds": 22.0,
-      "avg_view_percent": 57.2,
+      "avg_view_seconds": 21.0,
+      "avg_view_percent": 55.1,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4091,8 +4092,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/j-5aCeNxFcE",
-      "avg_view_seconds": 28.0,
-      "avg_view_percent": 61.8,
+      "avg_view_seconds": 30.0,
+      "avg_view_percent": 65.8,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4119,8 +4120,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/xrZCB1Sh9z8",
-      "avg_view_seconds": 7.0,
-      "avg_view_percent": 17.3,
+      "avg_view_seconds": 18.0,
+      "avg_view_percent": 41.5,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4283,10 +4284,14 @@
       "hook": "What if your blood could save two million babies? One man's did, and he hated needles.",
       "published_at": "2026-12-26T09:40:05Z",
       "privacy": "public",
-      "views": 44,
+      "views": 45,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/yvHFVinRpc4"
+      "url": "https://youtube.com/shorts/yvHFVinRpc4",
+      "avg_view_seconds": 16.0,
+      "avg_view_percent": 36.8,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "U9w7Vop87DE": {
       "upload_status": "processed",
@@ -4310,7 +4315,11 @@
       "views": 14,
       "likes": 1,
       "comments": 1,
-      "url": "https://youtube.com/shorts/U9w7Vop87DE"
+      "url": "https://youtube.com/shorts/U9w7Vop87DE",
+      "avg_view_seconds": 30.0,
+      "avg_view_percent": 71.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "kGklpmXAPkc": {
       "upload_status": "processed",
@@ -4331,10 +4340,14 @@
       "hook": "What if 700-pound rocks slid across a desert with nobody touching them? In Death Valley they do.",
       "published_at": "2026-12-26T18:40:02Z",
       "privacy": "public",
-      "views": 23,
+      "views": 24,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/kGklpmXAPkc"
+      "url": "https://youtube.com/shorts/kGklpmXAPkc",
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 35.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "FqexVh8pOaQ": {
       "upload_status": "processed",
@@ -4355,10 +4368,14 @@
       "hook": "What if a machine had to breathe for you, for seventy years? For one man it did.",
       "published_at": "2026-12-26T21:00:38Z",
       "privacy": "public",
-      "views": 30,
+      "views": 37,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/FqexVh8pOaQ"
+      "url": "https://youtube.com/shorts/FqexVh8pOaQ",
+      "avg_view_seconds": 14.0,
+      "avg_view_percent": 36.4,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "FHTZpqEiMmY": {
       "upload_status": "processed",
@@ -4382,7 +4399,11 @@
       "views": 18,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/FHTZpqEiMmY"
+      "url": "https://youtube.com/shorts/FHTZpqEiMmY",
+      "avg_view_seconds": 16.0,
+      "avg_view_percent": 38.9,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "d33kr5PBbnQ": {
       "upload_status": "processed",
@@ -4403,7 +4424,7 @@
       "hook": "What if a single missing symbol could destroy a spacecraft? In 1962, one did.",
       "published_at": "2026-12-27T10:00:05Z",
       "privacy": "public",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/d33kr5PBbnQ"
@@ -4555,7 +4576,7 @@
       "hook": "What if a horse could do arithmetic? In 1904, a panel of experts said one could.",
       "published_at": "2026-12-27T23:20:11Z",
       "privacy": "public",
-      "views": 7,
+      "views": 10,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/wwnh5uB3tgE"
@@ -4729,14 +4750,14 @@
       "subscribers_gained": 0
     },
     "2A3YLHHjWWU": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT39S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -4745,11 +4766,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if your brain were cut in two? Surgeons have done it. Almost nobody could tell.",
-      "published_at": "2026-12-28T10:31:14Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-28T11:00:09Z",
+      "privacy": "public",
+      "views": 2,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/2A3YLHHjWWU"
     },
     "hbCw9GKD7Zg": {
@@ -4920,6 +4941,30 @@
       "shares": 0,
       "subscribers_gained": 0
     },
+    "fPXTJS3VCLs": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT38S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Cat Co-Wrote a Physics Paper? In 1975 One Did",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a cat got published in a top physics journal? In 1975, one did.",
+      "published_at": "2026-12-28T21:58:55Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/fPXTJS3VCLs"
+    },
     "TF0v6IOVgfU": {
       "upload_status": "processed",
       "rejection_reason": null,
@@ -4947,6 +4992,30 @@
       "avg_view_percent": 52.1,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "GUpB2kwtb9Y": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If Your Town Got No Sunlight for Six Months? One Put Mirrors on a Mountain",
+      "topic": "earth",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if your town got no sunlight for six months? One waited a century for the fix.",
+      "published_at": "2026-12-28T22:07:42Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/GUpB2kwtb9Y"
     },
     "KP7S7VpFHD8": {
       "upload_status": "processed",
@@ -6708,7 +6777,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/zrKcbb0JFXM",
       "avg_view_seconds": 13.0,
-      "avg_view_percent": 41.5,
+      "avg_view_percent": 41.4,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -7067,7 +7136,7 @@
       "hook": "What if everyone peed in the pool? That chlorine smell you know is the clue.",
       "published_at": "2026-12-03T16:30:11Z",
       "privacy": "public",
-      "views": 47,
+      "views": 48,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/H1RXlqdjLnE",
@@ -7235,7 +7304,7 @@
       "hook": "What if a hippo charged at you? Running for the water would be a big mistake.",
       "published_at": "2026-12-06T21:50:36Z",
       "privacy": "public",
-      "views": 999,
+      "views": 1000,
       "likes": 15,
       "comments": 1,
       "url": "https://youtube.com/shorts/MsW1rmDH-6M",
@@ -7268,7 +7337,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/-Novs_pWlhg",
       "avg_view_seconds": 12.0,
-      "avg_view_percent": 43.4,
+      "avg_view_percent": 44.1,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -7797,7 +7866,7 @@
       "privacy": "public",
       "views": 293,
       "likes": 3,
-      "comments": 2,
+      "comments": 1,
       "url": "https://youtube.com/shorts/yffbdE3cIAI",
       "avg_view_seconds": 16.0,
       "avg_view_percent": 43.5,
@@ -8135,8 +8204,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/W1QD9xMnxm8",
-      "avg_view_seconds": 19.0,
-      "avg_view_percent": 52.5,
+      "avg_view_seconds": 25.0,
+      "avg_view_percent": 68.5,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -8327,7 +8396,7 @@
       "hook": "What if a brown recluse bit you? You probably wouldn't notice.",
       "published_at": "2026-12-11T10:10:04Z",
       "privacy": "public",
-      "views": 159,
+      "views": 160,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/BDC6odmrgTU",
@@ -8467,7 +8536,7 @@
       "hook": "What if a bull shark swam up your river? It's done it 2,000 miles inland.",
       "published_at": "2026-12-15T15:10:20Z",
       "privacy": "public",
-      "views": 145,
+      "views": 146,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/Zp4z4UKctF0",
@@ -8495,12 +8564,12 @@
       "hook": "What if a giant panda attacked you? The cuddly look is very misleading.",
       "published_at": "2026-12-16T09:30:38Z",
       "privacy": "public",
-      "views": 300,
+      "views": 303,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/4PjAiJa3I_g",
       "avg_view_seconds": 37.0,
-      "avg_view_percent": 122.6,
+      "avg_view_percent": 122.1,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -8556,7 +8625,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/taagmnr9q9U",
       "avg_view_seconds": 14.0,
-      "avg_view_percent": 42.1,
+      "avg_view_percent": 41.2,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -8723,8 +8792,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/vaVc2sUQ3ps",
-      "avg_view_seconds": 15.0,
-      "avg_view_percent": 41.8,
+      "avg_view_seconds": 17.0,
+      "avg_view_percent": 46.6,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -8780,7 +8849,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/saFaregNf2c",
       "avg_view_seconds": 24.0,
-      "avg_view_percent": 68.5,
+      "avg_view_percent": 67.8,
       "shares": 0,
       "subscribers_gained": 0
     }
