@@ -1,0 +1,74 @@
+{
+  "format": "ranking",
+  "topic": "space",
+  "id": "2030-05-13-five-brightest-things-in-our-sky-ranked",
+  "subject": "night sky",
+  "ranking_by": "peak apparent brightness as seen from Earth",
+  "title": "The 5 Brightest Things in Our Sky, Ranked (#3 Was Built by People)",
+  "scenes": [
+    {
+      "text": "Number three on this list was built by people, and it moves.",
+      "keywords": "night sky stars"
+    },
+    {
+      "text": "Number five: Jupiter. At its brightest it beats every star, and Mars can tie it.",
+      "keywords": "jupiter planet",
+      "rank": 5,
+      "label": "Jupiter · magnitude -2.9"
+    },
+    {
+      "text": "Number four: Venus, the brightest planet, around magnitude minus five at its peak.",
+      "keywords": "venus planet",
+      "rank": 4,
+      "label": "Venus · magnitude -4.8"
+    },
+    {
+      "text": "Number three: the International Space Station. At its best it outshines Venus, then crosses the sky in minutes.",
+      "keywords": "international space station",
+      "rank": 3,
+      "label": "Space station · beats Venus"
+    },
+    {
+      "text": "Number two: the full Moon, over a thousand times brighter than Venus.",
+      "keywords": "full moon",
+      "rank": 2,
+      "label": "Full Moon · magnitude -12.7"
+    },
+    {
+      "text": "Number one: the Sun. About 400,000 times brighter than the full Moon.",
+      "keywords": "sun",
+      "rank": 1,
+      "label": "Sun · magnitude -26.7"
+    }
+  ],
+  "description": "Ranked by peak apparent brightness from Earth: Jupiter (about -2.9, matched by Mars at its closest), Venus (about -4.8), the International Space Station (at its brightest outshone only by the Sun and the Moon), the full Moon (-12.7) and the Sun (-26.7), which is about 400,000 times brighter than the full Moon.\nHave you ever spotted the space station?",
+  "tags": [
+    "brightest objects",
+    "night sky",
+    "international space station",
+    "venus",
+    "jupiter",
+    "full moon",
+    "sun",
+    "astronomy",
+    "stargazing",
+    "space facts",
+    "ranking",
+    "shorts facts"
+  ],
+  "hashtags": [
+    "#shorts",
+    "#space",
+    "#astronomy",
+    "#ranking"
+  ],
+  "sources": [
+    "https://www.planetary.org/articles/how-to-spot-the-iss",
+    "https://skyandtelescope.org/stargazing-and-observing/measuring-planet-magnitudes/",
+    "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html",
+    "https://discovermagazine.com/the-sciences/bafact-math-the-sun-is-400-000-times-brighter-than-the-full-moon"
+  ],
+  "thumbnail_text": "5 BRIGHTEST THINGS IN THE SKY",
+  "priority": 6,
+  "first_comment": "Sirius, the brightest star, doesn't even make the top five. Which would you put at number one if the Sun didn't count, and what should we rank next?"
+}
