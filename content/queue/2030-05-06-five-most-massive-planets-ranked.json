@@ -1,0 +1,71 @@
+{
+  "format": "ranking",
+  "topic": "space",
+  "id": "2030-05-06-five-most-massive-planets-ranked",
+  "subject": "planets",
+  "ranking_by": "planet mass in Earth masses",
+  "title": "The 5 Heaviest Planets, Ranked (#3 Is Smaller Than #4)",
+  "scenes": [
+    {
+      "text": "Number three is smaller than number four, and it's still heavier.",
+      "keywords": "planets solar system"
+    },
+    {
+      "text": "Number five: Earth. The heaviest rocky planet, and the yardstick for the rest.",
+      "keywords": "planet earth",
+      "rank": 5,
+      "label": "Earth · 1 Earth mass"
+    },
+    {
+      "text": "Number four: Uranus. Fourteen and a half Earths, and the wider of the two ice giants.",
+      "keywords": "uranus planet",
+      "rank": 4,
+      "label": "Uranus · 14.5 Earths"
+    },
+    {
+      "text": "Number three: Neptune. A little smaller than Uranus, but 17 Earths of mass. It's denser.",
+      "keywords": "neptune planet",
+      "rank": 3,
+      "label": "Neptune · 17 Earths"
+    },
+    {
+      "text": "Number two: Saturn. 95 Earths, yet on average it's less dense than water.",
+      "keywords": "saturn planet",
+      "rank": 2,
+      "label": "Saturn · 95 Earths"
+    },
+    {
+      "text": "Number one: Jupiter. 318 Earths, more than twice every other planet combined.",
+      "keywords": "jupiter planet",
+      "rank": 1,
+      "label": "Jupiter · 318 Earths"
+    }
+  ],
+  "description": "Planets ranked by mass, using NASA's planetary fact sheet: Earth (1), Uranus (14.5), Neptune (17.1), Saturn (95.2) and Jupiter (317.8 Earth masses).\nNeptune is slightly smaller than Uranus but heavier, and Jupiter outweighs all the other planets together about two and a half times.\nWhich planet surprised you?",
+  "tags": [
+    "planets",
+    "heaviest planet",
+    "jupiter",
+    "saturn",
+    "neptune",
+    "uranus",
+    "solar system",
+    "space facts",
+    "astronomy",
+    "ranking",
+    "shorts facts"
+  ],
+  "hashtags": [
+    "#shorts",
+    "#space",
+    "#planets",
+    "#ranking"
+  ],
+  "sources": [
+    "https://nssdc.gsfc.nasa.gov/planetary/factsheet//planet_table_ratio.html",
+    "https://www.lpl.arizona.edu/solarsystem/node/9"
+  ],
+  "thumbnail_text": "5 HEAVIEST PLANETS",
+  "priority": 5,
+  "first_comment": "Venus just misses the list at about 0.8 Earths. Which would you put at number one if Jupiter didn't exist, and what should we rank next?"
+}

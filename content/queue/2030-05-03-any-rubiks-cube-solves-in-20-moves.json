@@ -1,0 +1,61 @@
+{
+  "format": "fact",
+  "topic": "science",
+  "id": "2030-05-03-any-rubiks-cube-solves-in-20-moves",
+  "subject": "Rubik's cube",
+  "title": "Every Scrambled Rubik's Cube Can Be Solved in 20 Moves or Fewer",
+  "scenes": [
+    {
+      "text": "However badly you scramble a Rubik's Cube, it's never more than 20 moves from solved.",
+      "keywords": "rubiks cube"
+    },
+    {
+      "text": "The cube has about 43 quintillion possible positions.",
+      "keywords": "rubiks cube"
+    },
+    {
+      "text": "Checking each one with a normal computer would take far too long, so mathematicians sorted them into huge groups.",
+      "keywords": "computer screen code"
+    },
+    {
+      "text": "In 2010, a team ran the search on about 35 years of spare computer time, donated by Google.",
+      "keywords": "server room"
+    },
+    {
+      "text": "Every position came back solvable in 20 moves or fewer. Cubers call it God's number.",
+      "keywords": "rubiks cube"
+    },
+    {
+      "text": "And only a tiny fraction of those 43 quintillion positions need all 20.",
+      "keywords": "rubiks cube"
+    }
+  ],
+  "description": "In July 2010, Tomas Rokicki, Herbert Kociemba, Morley Davidson and John Dethridge proved that all 43,252,003,274,489,856,000 positions of the Rubik's Cube can be solved in 20 moves or fewer (half-turn metric), using about 35 CPU-years donated by Google.\nOnly a tiny share of positions, estimated in the hundreds of millions, need exactly 20.\nWhat's your best solve time?",
+  "tags": [
+    "rubiks cube",
+    "gods number",
+    "math facts",
+    "puzzle",
+    "speedcubing",
+    "google",
+    "computer science",
+    "science facts",
+    "mind blowing facts",
+    "numbers",
+    "shorts facts"
+  ],
+  "hashtags": [
+    "#shorts",
+    "#rubikscube",
+    "#math",
+    "#science"
+  ],
+  "sources": [
+    "https://cube20.org/",
+    "https://www.npr.org/2010/08/13/129171107/20-moves-or-less-will-solve-rubiks-cube",
+    "https://www.engadget.com/2010/08/09/rubiks-cube-solved-in-twenty-moves-35-years-of-cpu-time/"
+  ],
+  "thumbnail_text": "ANY CUBE: 20 MOVES",
+  "priority": 5,
+  "first_comment": "Count quarter turns only and the number becomes 26. Can you solve a cube at all, or is it still scrambled in a drawer?"
+}
