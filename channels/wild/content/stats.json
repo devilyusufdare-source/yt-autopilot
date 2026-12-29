@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-29T20:57:05+00:00",
+  "updated_at": "2026-12-29T22:13:56+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 44,
     "channel_views": 58298,
-    "video_count": 314
+    "video_count": 315
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/2NIimd8n8GQ"
+      "https://youtube.com/shorts/QFhNxY5yMfI"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/2NIimd8n8GQ"
+      "https://youtube.com/shorts/QFhNxY5yMfI"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/2NIimd8n8GQ"
+      "https://youtube.com/shorts/QFhNxY5yMfI"
     ]
   },
   "retention": {
@@ -90,7 +90,7 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 315,
+  "total_videos": 316,
   "total_views": 58327,
   "by_topic": {
     "earth": {
@@ -119,21 +119,21 @@
       "best_views": 1085
     },
     "technology": {
-      "videos": 38,
-      "avg_views": 75,
+      "videos": 39,
+      "avg_views": 73,
       "best_views": 1052
     }
   },
   "by_style": {
     "classic": {
-      "videos": 315,
+      "videos": 316,
       "avg_views": 185,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 314,
+      "videos": 315,
       "avg_views": 182
     },
     "en-US-EricNeural": {
@@ -5245,6 +5245,30 @@
       "url": "https://youtube.com/shorts/XiwS-LsN850"
     },
     "2NIimd8n8GQ": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT39S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If You Bought Every Lottery Ticket? In 1992 a Group Tried",
+      "topic": "society",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if you bought every possible lottery ticket? In 1992, a group of investors actually tried.",
+      "published_at": "2026-12-29T21:20:31Z",
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/2NIimd8n8GQ"
+    },
+    "QFhNxY5yMfI": {
       "upload_status": "uploaded",
       "rejection_reason": null,
       "made_for_kids": null,
@@ -5256,17 +5280,17 @@
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
-      "title": "What If You Bought Every Lottery Ticket? In 1992 a Group Tried",
-      "topic": "society",
+      "title": "What If Your Mail Came by Cruise Missile? In 1959 It Did",
+      "topic": "technology",
       "style": "classic",
       "voice": "en-US-AndrewNeural",
-      "hook": "What if you bought every possible lottery ticket? In 1992, a group of investors actually tried.",
-      "published_at": "2026-12-29T20:56:58Z",
+      "hook": "What if your mail arrived by cruise missile? In 1959, three thousand letters did.",
+      "published_at": "2026-12-29T22:13:51Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/2NIimd8n8GQ"
+      "url": "https://youtube.com/shorts/QFhNxY5yMfI"
     },
     "hAffA8OTw7w": {
       "upload_status": "processed",
