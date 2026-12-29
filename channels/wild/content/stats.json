@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-29T10:06:27+00:00",
+  "updated_at": "2026-12-29T19:20:16+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 44,
-    "channel_views": 58260,
-    "video_count": 312
+    "channel_views": 58298,
+    "video_count": 313
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/OEuaRBrP7qk"
+      "https://youtube.com/shorts/XiwS-LsN850"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/OEuaRBrP7qk"
+      "https://youtube.com/shorts/XiwS-LsN850"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/OEuaRBrP7qk"
+      "https://youtube.com/shorts/XiwS-LsN850"
     ]
   },
   "retention": {
@@ -90,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 313,
-  "total_views": 58294,
+  "total_videos": 314,
+  "total_views": 58317,
   "by_topic": {
     "earth": {
       "videos": 33,
@@ -114,8 +114,8 @@
       "best_views": 1505
     },
     "body": {
-      "videos": 77,
-      "avg_views": 168,
+      "videos": 78,
+      "avg_views": 166,
       "best_views": 1085
     },
     "technology": {
@@ -126,14 +126,14 @@
   },
   "by_style": {
     "classic": {
-      "videos": 313,
+      "videos": 314,
       "avg_views": 186,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 312,
+      "videos": 313,
       "avg_views": 183
     },
     "en-US-EricNeural": {
@@ -151,7 +151,7 @@
     {
       "title": "What If Every Mosquito Went Extinct?",
       "topic": "animals",
-      "views": 1429,
+      "views": 1431,
       "hook": "What if every mosquito on Earth went extinct tomorrow? Scientists have actually studied this."
     },
     {
@@ -335,7 +335,7 @@
       "hook": "What if every mosquito on Earth went extinct tomorrow? Scientists have actually studied this.",
       "published_at": "2026-10-24T21:00:32Z",
       "privacy": "public",
-      "views": 1429,
+      "views": 1431,
       "likes": 27,
       "comments": 4,
       "url": "https://youtube.com/shorts/VEKS-N2EUvg",
@@ -1175,7 +1175,7 @@
       "hook": "What if one fish was added to Africa's biggest lake? Hundreds of species disappeared.",
       "published_at": "2026-11-02T19:30:30Z",
       "privacy": "public",
-      "views": 126,
+      "views": 128,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/V1bjB6HEpF8",
@@ -2603,7 +2603,7 @@
       "hook": "What if nobody on Earth had another baby? Civilization would collapse long before the last human.",
       "published_at": "2026-12-20T16:50:07Z",
       "privacy": "public",
-      "views": 38,
+      "views": 40,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/tpzcoJYxjxk",
@@ -4003,7 +4003,7 @@
       "hook": "What if fewer than 50 people on Earth shared your blood type? Doctors call it golden.",
       "published_at": "2026-12-25T19:50:23Z",
       "privacy": "public",
-      "views": 14,
+      "views": 17,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/fR8ABIKunw4",
@@ -4767,7 +4767,7 @@
       "hook": "What if your brain were cut in two? Surgeons have done it. Almost nobody could tell.",
       "published_at": "2026-12-28T11:00:09Z",
       "privacy": "public",
-      "views": 2,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/2A3YLHHjWWU"
@@ -4847,7 +4847,7 @@
       "hook": "What if rats could drive cars? Scientists taught them, and the strange part came afterwards.",
       "published_at": "2026-12-28T23:50:09Z",
       "privacy": "public",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Ci_nkwz9YYo"
@@ -4983,7 +4983,7 @@
       "hook": "What if a cat got published in a top physics journal? In 1975, one did.",
       "published_at": "2026-12-28T22:20:08Z",
       "privacy": "public",
-      "views": 1,
+      "views": 0,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/fPXTJS3VCLs"
@@ -5035,7 +5035,7 @@
       "hook": "What if your town got no sunlight for six months? One waited a century for the fix.",
       "published_at": "2026-12-28T22:50:00Z",
       "privacy": "public",
-      "views": 5,
+      "views": 15,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/GUpB2kwtb9Y"
@@ -5115,20 +5115,20 @@
       "hook": "What if a tower leaned a little more every year? Pisa's did, for eight centuries.",
       "published_at": "2026-12-29T00:20:38Z",
       "privacy": "public",
-      "views": 9,
+      "views": 10,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/pqXVV0OVMl0"
     },
     "OEuaRBrP7qk": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT43S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -5137,11 +5137,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if a monkey took a selfie? Then who owns the photo? Courts actually had to decide.",
-      "published_at": "2026-12-29T10:06:22Z",
-      "privacy": "private",
+      "published_at": "2026-12-29T10:30:20Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/OEuaRBrP7qk"
     },
     "GA_mNTqtArc": {
@@ -5199,6 +5199,30 @@
       "avg_view_percent": 44.3,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "XiwS-LsN850": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If Your Skin Was Blue? One Kentucky Family's Was for 150 Years",
+      "topic": "body",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if you were born with blue skin? In one Kentucky family, it happened for generations.",
+      "published_at": "2026-12-29T19:20:10Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/XiwS-LsN850"
     },
     "hAffA8OTw7w": {
       "upload_status": "processed",
@@ -7935,7 +7959,7 @@
       "hook": "What if a wild boar charged you? Every year it kills more people than sharks do.",
       "published_at": "2026-12-12T10:40:17Z",
       "privacy": "public",
-      "views": 293,
+      "views": 294,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/yffbdE3cIAI",
