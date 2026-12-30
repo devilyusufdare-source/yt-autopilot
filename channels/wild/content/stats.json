@@ -1,21 +1,27 @@
 {
-  "updated_at": "2026-12-30T02:52:58+00:00",
+  "updated_at": "2026-12-30T09:57:39+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 44,
-    "channel_views": 58298,
+    "channel_views": 58339,
     "video_count": 317
   },
   "diagnosis": {
-    "not_public": [],
+    "not_public": [
+      "https://youtube.com/shorts/tGqJaCrLImk"
+    ],
     "made_for_kids": [],
-    "not_processed": [],
+    "not_processed": [
+      "https://youtube.com/shorts/tGqJaCrLImk"
+    ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": []
+    "sd_only": [
+      "https://youtube.com/shorts/tGqJaCrLImk"
+    ]
   },
   "retention": {
     "videos_with_data": 293,
@@ -69,7 +75,7 @@
       {
         "title": "What If a Whole Province Had No Rats? Alberta Has Kept Them Out Since 1950",
         "avg_view_percent": 10.2,
-        "views": 2
+        "views": 3
       },
       {
         "title": "What If a Particle Beam Went Through Your Head? In 1978 One Did",
@@ -84,13 +90,13 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 317,
-  "total_views": 58351,
+  "total_videos": 318,
+  "total_views": 58375,
   "by_topic": {
     "earth": {
       "videos": 33,
       "avg_views": 162,
-      "best_views": 1271
+      "best_views": 1273
     },
     "space": {
       "videos": 59,
@@ -98,8 +104,8 @@
       "best_views": 1282
     },
     "society": {
-      "videos": 30,
-      "avg_views": 79,
+      "videos": 31,
+      "avg_views": 77,
       "best_views": 1017
     },
     "animals": {
@@ -120,14 +126,14 @@
   },
   "by_style": {
     "classic": {
-      "videos": 317,
+      "videos": 318,
       "avg_views": 184,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 316,
+      "videos": 317,
       "avg_views": 181
     },
     "en-US-EricNeural": {
@@ -157,7 +163,7 @@
     {
       "title": "What If the Siberian Traps Erupted Again?",
       "topic": "earth",
-      "views": 1271,
+      "views": 1273,
       "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano."
     },
     {
@@ -1001,7 +1007,7 @@
       "hook": "What if the volcano that nearly ended life on Earth erupted again? It wasn't one volcano.",
       "published_at": "2026-10-30T02:40:39Z",
       "privacy": "public",
-      "views": 1271,
+      "views": 1273,
       "likes": 18,
       "comments": 1,
       "url": "https://youtube.com/shorts/ZUqekDSPv74",
@@ -2821,7 +2827,7 @@
       "hook": "What if you ate only meat for a year? Two men did. Lean meat nearly broke them.",
       "published_at": "2026-12-21T10:10:08Z",
       "privacy": "public",
-      "views": 97,
+      "views": 98,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/wbGDnZinZrA",
@@ -2905,7 +2911,7 @@
       "hook": "What if you set camels loose in a desert? Australia did. Now it shoots them from helicopters.",
       "published_at": "2026-12-21T21:00:33Z",
       "privacy": "public",
-      "views": 29,
+      "views": 31,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/PMaMNtjpLtg",
@@ -3409,7 +3415,7 @@
       "hook": "What if you could keep an entire province rat-free? Alberta has, for 75 years, with a patrol.",
       "published_at": "2026-12-22T21:00:15Z",
       "privacy": "public",
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/NWpOESM08uY",
@@ -5153,7 +5159,7 @@
       "hook": "What if a monkey took a selfie? Then who owns the photo? Courts actually had to decide.",
       "published_at": "2026-12-29T10:30:20Z",
       "privacy": "public",
-      "views": 3,
+      "views": 5,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/OEuaRBrP7qk"
@@ -5233,7 +5239,7 @@
       "hook": "What if you were born with blue skin? In one Kentucky family, it happened for generations.",
       "published_at": "2026-12-29T19:40:36Z",
       "privacy": "public",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/XiwS-LsN850"
@@ -5257,7 +5263,7 @@
       "hook": "What if you bought every possible lottery ticket? In 1992, a group of investors actually tried.",
       "published_at": "2026-12-29T21:20:31Z",
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/2NIimd8n8GQ"
@@ -5281,7 +5287,7 @@
       "hook": "What if your mail arrived by cruise missile? In 1959, three thousand letters did.",
       "published_at": "2026-12-29T22:40:07Z",
       "privacy": "public",
-      "views": 7,
+      "views": 10,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/QFhNxY5yMfI"
@@ -5361,10 +5367,34 @@
       "hook": "What if a DNA test said you weren't your own children's mother? In 2002, it happened.",
       "published_at": "2026-12-30T01:10:36Z",
       "privacy": "public",
+      "views": 9,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/euuelfCPgU8"
+    },
+    "tGqJaCrLImk": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If Money Weighed Four Tons? On One Island It Does",
+      "topic": "society",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if your money weighed four tons? On the island of Yap, some of it does.",
+      "published_at": "2026-12-30T09:57:32Z",
+      "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/euuelfCPgU8"
+      "url": "https://youtube.com/shorts/tGqJaCrLImk"
     },
     "NNxxSa4E8DY": {
       "upload_status": "processed",
@@ -8465,7 +8495,7 @@
       "hook": "What if a giant centipede bit you? Technically, it wouldn't use its mouth.",
       "published_at": "2026-12-14T09:10:12Z",
       "privacy": "public",
-      "views": 680,
+      "views": 681,
       "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/Xs9GwChTmf4",
@@ -8745,7 +8775,7 @@
       "hook": "What if a giant panda attacked you? The cuddly look is very misleading.",
       "published_at": "2026-12-16T09:30:38Z",
       "privacy": "public",
-      "views": 308,
+      "views": 309,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/4PjAiJa3I_g",
