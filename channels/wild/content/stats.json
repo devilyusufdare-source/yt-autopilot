@@ -1,38 +1,38 @@
 {
-  "updated_at": "2026-12-30T18:50:18+00:00",
+  "updated_at": "2026-12-30T20:21:49+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 44,
     "channel_views": 58388,
-    "video_count": 318
+    "video_count": 319
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/oADF2jA54w8"
+      "https://youtube.com/shorts/cHJT_zF81KA"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/oADF2jA54w8"
+      "https://youtube.com/shorts/cHJT_zF81KA"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/oADF2jA54w8"
+      "https://youtube.com/shorts/cHJT_zF81KA"
     ]
   },
   "retention": {
-    "videos_with_data": 293,
-    "avg_view_percent": 53.0,
+    "videos_with_data": 295,
+    "avg_view_percent": 52.9,
     "by_topic": {
-      "earth": 53.6,
+      "earth": 53.4,
       "space": 55.8,
-      "society": 49.7,
-      "animals": 52.4,
-      "body": 48.0,
-      "technology": 62.8
+      "society": 49.6,
+      "animals": 51.9,
+      "body": 48.2,
+      "technology": 63.1
     },
     "best": [
       {
@@ -90,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 319,
-  "total_views": 58455,
+  "total_videos": 320,
+  "total_views": 58456,
   "by_topic": {
     "earth": {
       "videos": 33,
@@ -99,8 +99,8 @@
       "best_views": 1273
     },
     "space": {
-      "videos": 59,
-      "avg_views": 123,
+      "videos": 60,
+      "avg_views": 121,
       "best_views": 1282
     },
     "society": {
@@ -126,15 +126,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 319,
+      "videos": 320,
       "avg_views": 183,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 318,
-      "avg_views": 181
+      "videos": 319,
+      "avg_views": 180
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -1012,7 +1012,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/ZUqekDSPv74",
       "avg_view_seconds": 29.0,
-      "avg_view_percent": 78.9,
+      "avg_view_percent": 78.8,
       "shares": 0,
       "subscribers_gained": 2
     },
@@ -1824,7 +1824,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/0VevH_1ufGk",
       "avg_view_seconds": 29.0,
-      "avg_view_percent": 60.5,
+      "avg_view_percent": 60.0,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -2608,7 +2608,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/tpzcoJYxjxk",
       "avg_view_seconds": 5.0,
-      "avg_view_percent": 12.3,
+      "avg_view_percent": 11.8,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -2803,8 +2803,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/p6RTyL1kMPw",
-      "avg_view_seconds": 29.0,
-      "avg_view_percent": 66.1,
+      "avg_view_seconds": 26.0,
+      "avg_view_percent": 59.9,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4344,7 +4344,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/kGklpmXAPkc",
       "avg_view_seconds": 15.0,
-      "avg_view_percent": 37.7,
+      "avg_view_percent": 36.0,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4371,8 +4371,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/FqexVh8pOaQ",
-      "avg_view_seconds": 9.0,
-      "avg_view_percent": 23.1,
+      "avg_view_seconds": 15.0,
+      "avg_view_percent": 37.7,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4595,8 +4595,8 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/wwnh5uB3tgE",
-      "avg_view_seconds": 13.0,
-      "avg_view_percent": 31.9,
+      "avg_view_seconds": 12.0,
+      "avg_view_percent": 28.6,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -4790,7 +4790,11 @@
       "views": 4,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/2A3YLHHjWWU"
+      "url": "https://youtube.com/shorts/2A3YLHHjWWU",
+      "avg_view_seconds": 0.0,
+      "avg_view_percent": 0.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "hbCw9GKD7Zg": {
       "upload_status": "processed",
@@ -4870,7 +4874,11 @@
       "views": 6,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/Ci_nkwz9YYo"
+      "url": "https://youtube.com/shorts/Ci_nkwz9YYo",
+      "avg_view_seconds": 8.0,
+      "avg_view_percent": 20.7,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "tVcSP2FFguw": {
       "upload_status": "processed",
@@ -5006,7 +5014,11 @@
       "views": 0,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/fPXTJS3VCLs"
+      "url": "https://youtube.com/shorts/fPXTJS3VCLs",
+      "avg_view_seconds": 0.0,
+      "avg_view_percent": 0.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "TF0v6IOVgfU": {
       "upload_status": "processed",
@@ -5058,7 +5070,11 @@
       "views": 16,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/GUpB2kwtb9Y"
+      "url": "https://youtube.com/shorts/GUpB2kwtb9Y",
+      "avg_view_seconds": 0.0,
+      "avg_view_percent": 0.0,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "KP7S7VpFHD8": {
       "upload_status": "processed",
@@ -5138,7 +5154,11 @@
       "views": 10,
       "likes": 0,
       "comments": 1,
-      "url": "https://youtube.com/shorts/pqXVV0OVMl0"
+      "url": "https://youtube.com/shorts/pqXVV0OVMl0",
+      "avg_view_seconds": 27.0,
+      "avg_view_percent": 73.1,
+      "shares": 0,
+      "subscribers_gained": 0
     },
     "OEuaRBrP7qk": {
       "upload_status": "processed",
@@ -5367,7 +5387,7 @@
       "hook": "What if a DNA test said you weren't your own children's mother? In 2002, it happened.",
       "published_at": "2026-12-30T01:10:36Z",
       "privacy": "public",
-      "views": 22,
+      "views": 23,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/euuelfCPgU8"
@@ -5537,6 +5557,30 @@
       "subscribers_gained": 0
     },
     "oADF2jA54w8": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT39S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If Your Only Way to Call for Help Was a Pigeon? In 1918 It Was",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if your last hope of rescue was a pigeon? In 1918, 550 soldiers had only that.",
+      "published_at": "2026-12-30T19:10:25Z",
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/oADF2jA54w8"
+    },
+    "cHJT_zF81KA": {
       "upload_status": "uploaded",
       "rejection_reason": null,
       "made_for_kids": false,
@@ -5548,17 +5592,17 @@
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
-      "title": "What If Your Only Way to Call for Help Was a Pigeon? In 1918 It Was",
-      "topic": "animals",
+      "title": "What If a Venus Probe Never Left Earth? One Fell Back 53 Years Later",
+      "topic": "space",
       "style": "classic",
       "voice": "en-US-AndrewNeural",
-      "hook": "What if your last hope of rescue was a pigeon? In 1918, 550 soldiers had only that.",
-      "published_at": "2026-12-30T18:50:11Z",
+      "hook": "What if a spacecraft built to land on Venus got stuck circling Earth instead? One did.",
+      "published_at": "2026-12-30T20:21:43Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/oADF2jA54w8"
+      "url": "https://youtube.com/shorts/cHJT_zF81KA"
     },
     "EsApbP4yjVE": {
       "upload_status": "processed",
@@ -6256,7 +6300,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/8Xl382-MJ4E",
       "avg_view_seconds": 29.0,
-      "avg_view_percent": 89.5,
+      "avg_view_percent": 89.4,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -7012,7 +7056,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/zrKcbb0JFXM",
       "avg_view_seconds": 13.0,
-      "avg_view_percent": 41.4,
+      "avg_view_percent": 41.2,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -7376,7 +7420,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/H1RXlqdjLnE",
       "avg_view_seconds": 7.0,
-      "avg_view_percent": 22.1,
+      "avg_view_percent": 21.6,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -7544,7 +7588,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/MsW1rmDH-6M",
       "avg_view_seconds": 12.0,
-      "avg_view_percent": 44.5,
+      "avg_view_percent": 44.7,
       "shares": 0,
       "subscribers_gained": 2
     },
@@ -8328,7 +8372,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/qgH1eJPu6IY",
       "avg_view_seconds": 9.0,
-      "avg_view_percent": 29.3,
+      "avg_view_percent": 29.4,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -8776,7 +8820,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/Zp4z4UKctF0",
       "avg_view_seconds": 12.0,
-      "avg_view_percent": 37.5,
+      "avg_view_percent": 39.4,
       "shares": 0,
       "subscribers_gained": 0
     },
@@ -8803,8 +8847,8 @@
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/4PjAiJa3I_g",
-      "avg_view_seconds": 37.0,
-      "avg_view_percent": 121.9,
+      "avg_view_seconds": 36.0,
+      "avg_view_percent": 119.2,
       "shares": 0,
       "subscribers_gained": 1
     },
@@ -9084,7 +9128,7 @@
       "comments": 1,
       "url": "https://youtube.com/shorts/saFaregNf2c",
       "avg_view_seconds": 24.0,
-      "avg_view_percent": 67.7,
+      "avg_view_percent": 67.6,
       "shares": 0,
       "subscribers_gained": 0
     }
