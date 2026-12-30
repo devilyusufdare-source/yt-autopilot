@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T20:21:49+00:00",
+  "updated_at": "2026-12-30T20:57:26+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
@@ -10,17 +10,18 @@
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/cHJT_zF81KA"
+      "https://youtube.com/shorts/cHJT_zF81KA",
+      "https://youtube.com/shorts/VG2oEpRK1Rs"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/cHJT_zF81KA"
+      "https://youtube.com/shorts/VG2oEpRK1Rs"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/cHJT_zF81KA"
+      "https://youtube.com/shorts/VG2oEpRK1Rs"
     ]
   },
   "retention": {
@@ -90,8 +91,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 320,
-  "total_views": 58456,
+  "total_videos": 321,
+  "total_views": 58460,
   "by_topic": {
     "earth": {
       "videos": 33,
@@ -104,8 +105,8 @@
       "best_views": 1282
     },
     "society": {
-      "videos": 31,
-      "avg_views": 78,
+      "videos": 32,
+      "avg_views": 76,
       "best_views": 1017
     },
     "animals": {
@@ -126,15 +127,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 320,
-      "avg_views": 183,
+      "videos": 321,
+      "avg_views": 182,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 319,
-      "avg_views": 180
+      "videos": 320,
+      "avg_views": 179
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -5387,7 +5388,7 @@
       "hook": "What if a DNA test said you weren't your own children's mother? In 2002, it happened.",
       "published_at": "2026-12-30T01:10:36Z",
       "privacy": "public",
-      "views": 23,
+      "views": 26,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/euuelfCPgU8"
@@ -5581,14 +5582,14 @@
       "url": "https://youtube.com/shorts/oADF2jA54w8"
     },
     "cHJT_zF81KA": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT41S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -5631,6 +5632,30 @@
       "avg_view_percent": 57.2,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "VG2oEpRK1Rs": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If 86% of a Country's Cash Was Cancelled Overnight? India Did It",
+      "topic": "society",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if most of the cash in your wallet stopped being money tonight? In 2016, India's did.",
+      "published_at": "2026-12-30T20:57:20Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/VG2oEpRK1Rs"
     },
     "boMYdIENFW4": {
       "upload_status": "processed",
@@ -6351,7 +6376,7 @@
       "hook": "What if you never cleaned your belly button? You'd be growing a tiny rainforest.",
       "published_at": "2026-11-25T21:10:16Z",
       "privacy": "public",
-      "views": 990,
+      "views": 991,
       "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/xMq0LUr2j1E",
