@@ -1,27 +1,26 @@
 {
-  "updated_at": "2026-12-30T20:57:26+00:00",
+  "updated_at": "2026-12-31T00:30:40+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 44,
     "channel_views": 58388,
-    "video_count": 319
+    "video_count": 321
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/cHJT_zF81KA",
-      "https://youtube.com/shorts/VG2oEpRK1Rs"
+      "https://youtube.com/shorts/E04AI6XjlT8"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/VG2oEpRK1Rs"
+      "https://youtube.com/shorts/E04AI6XjlT8"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/VG2oEpRK1Rs"
+      "https://youtube.com/shorts/E04AI6XjlT8"
     ]
   },
   "retention": {
@@ -91,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 321,
-  "total_views": 58460,
+  "total_videos": 322,
+  "total_views": 58471,
   "by_topic": {
     "earth": {
       "videos": 33,
@@ -100,8 +99,8 @@
       "best_views": 1273
     },
     "space": {
-      "videos": 60,
-      "avg_views": 121,
+      "videos": 61,
+      "avg_views": 119,
       "best_views": 1282
     },
     "society": {
@@ -127,14 +126,14 @@
   },
   "by_style": {
     "classic": {
-      "videos": 321,
+      "videos": 322,
       "avg_views": 182,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 320,
+      "videos": 321,
       "avg_views": 179
     },
     "en-US-EricNeural": {
@@ -1960,7 +1959,7 @@
       "hook": "What if a capital city had to be abandoned? One was in 1997. Officially, it's still the capital.",
       "published_at": "2026-12-18T09:20:13Z",
       "privacy": "public",
-      "views": 18,
+      "views": 19,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/-3tQvHXHWnc",
@@ -3360,7 +3359,7 @@
       "hook": "What if a country allowed every family one child? China did. The bill came due decades later.",
       "published_at": "2026-12-22T18:50:30Z",
       "privacy": "public",
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/nSI4lAwO8To",
@@ -5068,7 +5067,7 @@
       "hook": "What if your town got no sunlight for six months? One waited a century for the fix.",
       "published_at": "2026-12-28T22:50:00Z",
       "privacy": "public",
-      "views": 16,
+      "views": 17,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/GUpB2kwtb9Y",
@@ -5260,7 +5259,7 @@
       "hook": "What if you were born with blue skin? In one Kentucky family, it happened for generations.",
       "published_at": "2026-12-29T19:40:36Z",
       "privacy": "public",
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/XiwS-LsN850"
@@ -5388,7 +5387,7 @@
       "hook": "What if a DNA test said you weren't your own children's mother? In 2002, it happened.",
       "published_at": "2026-12-30T01:10:36Z",
       "privacy": "public",
-      "views": 26,
+      "views": 29,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/euuelfCPgU8"
@@ -5598,11 +5597,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if a spacecraft built to land on Venus got stuck circling Earth instead? One did.",
-      "published_at": "2026-12-30T20:21:43Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2026-12-30T21:00:20Z",
+      "privacy": "public",
+      "views": 3,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/cHJT_zF81KA"
     },
     "EsApbP4yjVE": {
@@ -5634,14 +5633,14 @@
       "subscribers_gained": 0
     },
     "VG2oEpRK1Rs": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT36S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -5650,11 +5649,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if most of the cash in your wallet stopped being money tonight? In 2016, India's did.",
-      "published_at": "2026-12-30T20:57:20Z",
-      "privacy": "private",
+      "published_at": "2026-12-30T21:20:11Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/VG2oEpRK1Rs"
     },
     "boMYdIENFW4": {
@@ -5768,6 +5767,30 @@
       "avg_view_percent": 74.8,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "E04AI6XjlT8": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If an Asteroid Was Spotted Just 19 Hours Before It Hit? In 2008 One Was",
+      "topic": "space",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if we spotted an asteroid just 19 hours before it hit Earth? In 2008, we did.",
+      "published_at": "2026-12-31T00:30:35Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/E04AI6XjlT8"
     },
     "rnrf8cSlOmc": {
       "upload_status": "processed",
@@ -8196,7 +8219,7 @@
       "hook": "What if an anaconda wrapped around you? Your breathing wouldn't be what fails first.",
       "published_at": "2026-12-12T16:30:25Z",
       "privacy": "public",
-      "views": 647,
+      "views": 648,
       "likes": 11,
       "comments": 1,
       "url": "https://youtube.com/shorts/xP6d-tTWGAo",
