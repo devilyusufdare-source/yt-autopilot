@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:33:30+00:00",
+  "updated_at": "2026-12-31T09:55:15+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
@@ -9,13 +9,19 @@
     "video_count": 322
   },
   "diagnosis": {
-    "not_public": [],
+    "not_public": [
+      "https://youtube.com/shorts/8N5sJHwrvgM"
+    ],
     "made_for_kids": [],
-    "not_processed": [],
+    "not_processed": [
+      "https://youtube.com/shorts/8N5sJHwrvgM"
+    ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": []
+    "sd_only": [
+      "https://youtube.com/shorts/8N5sJHwrvgM"
+    ]
   },
   "retention": {
     "videos_with_data": 295,
@@ -84,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 322,
-  "total_views": 58489,
+  "total_videos": 323,
+  "total_views": 58499,
   "by_topic": {
     "earth": {
       "videos": 33,
@@ -98,8 +104,8 @@
       "best_views": 1282
     },
     "society": {
-      "videos": 32,
-      "avg_views": 76,
+      "videos": 33,
+      "avg_views": 74,
       "best_views": 1017
     },
     "animals": {
@@ -120,15 +126,15 @@
   },
   "by_style": {
     "classic": {
-      "videos": 322,
-      "avg_views": 182,
+      "videos": 323,
+      "avg_views": 181,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 321,
-      "avg_views": 179
+      "videos": 322,
+      "avg_views": 178
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -5253,7 +5259,7 @@
       "hook": "What if you were born with blue skin? In one Kentucky family, it happened for generations.",
       "published_at": "2026-12-29T19:40:36Z",
       "privacy": "public",
-      "views": 7,
+      "views": 8,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/XiwS-LsN850"
@@ -5381,7 +5387,7 @@
       "hook": "What if a DNA test said you weren't your own children's mother? In 2002, it happened.",
       "published_at": "2026-12-30T01:10:36Z",
       "privacy": "public",
-      "views": 31,
+      "views": 40,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/euuelfCPgU8"
@@ -5813,6 +5819,30 @@
       "avg_view_percent": 56.6,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "8N5sJHwrvgM": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Plague Broke Out Inside a Video Game? In 2005 One Did",
+      "topic": "society",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a plague broke out inside a video game? In 2005 one did. Scientists took notes.",
+      "published_at": "2026-12-31T09:55:10Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/8N5sJHwrvgM"
     },
     "XEtNh6GXHWY": {
       "upload_status": "processed",
