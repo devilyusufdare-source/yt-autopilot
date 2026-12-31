@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:33:50+00:00",
+  "updated_at": "2026-12-31T08:04:48+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
@@ -9,13 +9,20 @@
     "video_count": 969
   },
   "diagnosis": {
-    "not_public": [],
+    "not_public": [
+      "https://youtube.com/shorts/t7pvOpkCQic",
+      "https://youtube.com/shorts/FeSitEVQ3oE"
+    ],
     "made_for_kids": [],
-    "not_processed": [],
+    "not_processed": [
+      "https://youtube.com/shorts/FeSitEVQ3oE"
+    ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": []
+    "sd_only": [
+      "https://youtube.com/shorts/FeSitEVQ3oE"
+    ]
   },
   "retention": {
     "videos_with_data": 907,
@@ -87,8 +94,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 966,
-  "total_views": 251041,
+  "total_videos": 968,
+  "total_views": 251140,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -101,7 +108,7 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 774,
+      "videos": 776,
       "avg_views": 282,
       "best_views": 1766
     },
@@ -138,7 +145,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 950,
+      "videos": 952,
       "avg_views": 257,
       "over_1500": 4
     },
@@ -150,8 +157,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 880,
-      "avg_views": 242
+      "videos": 882,
+      "avg_views": 241
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -3868,7 +3875,7 @@
       "hook": "There's a rattlesnake in this burrow. Except it's a bird.",
       "published_at": "2026-11-13T08:40:37Z",
       "privacy": "public",
-      "views": 427,
+      "views": 428,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/31x-Abpt-a8",
@@ -3924,7 +3931,7 @@
       "hook": "A hedgehog licks a poisonous toad. Then it starts foaming.",
       "published_at": "2026-12-27T20:30:13Z",
       "privacy": "public",
-      "views": 3,
+      "views": 6,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/AFd7wUbq_Wg",
@@ -4820,7 +4827,7 @@
       "hook": "Soldiers in Iraq swore this thing chased them across the desert. They were half right.",
       "published_at": "2026-12-29T01:10:18Z",
       "privacy": "public",
-      "views": 46,
+      "views": 48,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/jNk3uy01zdE",
@@ -4876,7 +4883,7 @@
       "hook": "This bear is missing its two front teeth. That is not an accident.",
       "published_at": "2026-12-29T01:30:11Z",
       "privacy": "public",
-      "views": 233,
+      "views": 235,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/rl9_wwUW984",
@@ -5072,7 +5079,7 @@
       "hook": "The biggest eagle in the world eats monkeys. And it is losing a race it can't see.",
       "published_at": "2026-12-29T02:15:30Z",
       "privacy": "public",
-      "views": 35,
+      "views": 37,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/pKLHj3pGFGo",
@@ -5268,7 +5275,7 @@
       "hook": "The biggest frog on Earth was caught moving rocks. Nobody knew why until 2019.",
       "published_at": "2026-12-29T02:50:28Z",
       "privacy": "public",
-      "views": 117,
+      "views": 120,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/n4cFCz6JMe8",
@@ -5520,7 +5527,7 @@
       "hook": "Eleven males for every female. The small ones cheat.",
       "published_at": "2026-12-29T03:50:04Z",
       "privacy": "public",
-      "views": 8,
+      "views": 9,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Nv7S11opyU8",
@@ -5632,7 +5639,7 @@
       "hook": "This fish warms up its eyes before it hunts.",
       "published_at": "2026-12-31T01:00:18Z",
       "privacy": "public",
-      "views": 6,
+      "views": 9,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/zj6dVO64CCM"
@@ -5856,6 +5863,54 @@
       "avg_view_percent": 53.1,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "t7pvOpkCQic": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT37S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "The Most Common Animal With a Backbone Is a Fish You've Never Seen",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "Earth's most common vertebrate isn't a chicken or a rat.",
+      "published_at": "2026-12-31T08:02:56Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/t7pvOpkCQic"
+    },
+    "FeSitEVQ3oE": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "A Bird Builds Its Nest From Spit, and People Pay $2,000 a Kilo for It",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "A bird spits for 35 days. Then someone eats it.",
+      "published_at": "2026-12-31T08:04:33Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/FeSitEVQ3oE"
     },
     "jLxl9OEAacQ": {
       "upload_status": "processed",
@@ -7528,7 +7583,7 @@
       "hook": "A male bee tries to mate with this lump.",
       "published_at": "2026-11-08T16:50:16Z",
       "privacy": "public",
-      "views": 890,
+      "views": 892,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/L9krOxCwGWg",
@@ -7948,7 +8003,7 @@
       "hook": "The five heaviest stones ever moved by muscle alone. Number one isn't even ancient.",
       "published_at": "2026-12-29T09:00:23Z",
       "privacy": "public",
-      "views": 6,
+      "views": 7,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/D0ZwlQsD2SE"
@@ -9092,7 +9147,7 @@
       "hook": "A python swallowed an alligator. Then it burst.",
       "published_at": "2026-10-28T18:00:24Z",
       "privacy": "public",
-      "views": 497,
+      "views": 502,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/q18WSuE5NJ0",
@@ -14104,7 +14159,7 @@
       "hook": "ChatGPT's growth shocked the whole tech world. It's only number two.",
       "published_at": "2026-12-04T21:00:20Z",
       "privacy": "public",
-      "views": 207,
+      "views": 208,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/IbWU89CILzY",
@@ -18948,7 +19003,7 @@
       "hook": "Under your lawn there's a pantry full of food that is still alive.",
       "published_at": "2026-12-12T11:00:01Z",
       "privacy": "public",
-      "views": 13,
+      "views": 14,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/6hAdSjVm3Xk",
@@ -21132,7 +21187,7 @@
       "hook": "This metal melts in your hand. Airlines treat it like a threat.",
       "published_at": "2026-12-28T23:30:11Z",
       "privacy": "public",
-      "views": 16,
+      "views": 17,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/O-Yp2ggfWe8",
@@ -24144,7 +24199,7 @@
       "hook": "Dogs trained to sniff out snakes walked right past this one.",
       "published_at": "2026-12-23T00:00:22Z",
       "privacy": "public",
-      "views": 43,
+      "views": 44,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/7V32wKIECJw",
@@ -26272,7 +26327,7 @@
       "hook": "This turtle's mouth and throat are lined with spikes.",
       "published_at": "2026-12-26T21:20:34Z",
       "privacy": "public",
-      "views": 10,
+      "views": 11,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Pe5GtHqVbAI",
@@ -26524,7 +26579,7 @@
       "hook": "Cancer isn't supposed to be catching. In one lake, it jumps from catfish to catfish.",
       "published_at": "2026-12-29T00:00:35Z",
       "privacy": "public",
-      "views": 214,
+      "views": 215,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/l0ThoyG59Zs",
@@ -26552,7 +26607,7 @@
       "hook": "Spiders build webs to catch flying insects. One flying insect hunts the spiders.",
       "published_at": "2026-12-29T00:20:13Z",
       "privacy": "public",
-      "views": 103,
+      "views": 105,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/T8_Ami7qh8g",
@@ -26680,7 +26735,7 @@
       "hook": "Number three on this list was built by people, and it moves.",
       "published_at": "2026-12-30T04:00:36Z",
       "privacy": "public",
-      "views": 37,
+      "views": 40,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/y_9ujmV1LxA"
@@ -26848,7 +26903,7 @@
       "hook": "A falling cat flips over with nothing to push against.",
       "published_at": "2026-12-30T08:30:25Z",
       "privacy": "public",
-      "views": 116,
+      "views": 122,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/hev_7N15ELc"
@@ -26872,7 +26927,7 @@
       "hook": "Nuclear bomb tests revealed how old this orca really was.",
       "published_at": "2026-12-30T08:50:05Z",
       "privacy": "public",
-      "views": 11,
+      "views": 12,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/lHBM87yGpCQ"
@@ -26920,7 +26975,7 @@
       "hook": "Number one was lying just three centimetres under the dirt.",
       "published_at": "2026-12-31T00:00:03Z",
       "privacy": "public",
-      "views": 27,
+      "views": 29,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/HBTF-g7oxTs"
@@ -26968,7 +27023,7 @@
       "hook": "Half the female elephants in one African park are born without tusks.",
       "published_at": "2026-12-30T04:20:37Z",
       "privacy": "public",
-      "views": 959,
+      "views": 963,
       "likes": 15,
       "comments": 1,
       "url": "https://youtube.com/shorts/-0w5nZsHYIE"
@@ -26992,7 +27047,7 @@
       "hook": "Ten lizards were left on an island. Their bodies grew something new.",
       "published_at": "2026-12-30T21:00:12Z",
       "privacy": "public",
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/KhKmKWjJn0Y"
@@ -27016,7 +27071,7 @@
       "hook": "Baby cheetahs are born wearing a costume of a completely different animal.",
       "published_at": "2026-12-30T20:20:09Z",
       "privacy": "public",
-      "views": 3,
+      "views": 8,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/qRIfJkK1XfI"
@@ -27088,8 +27143,8 @@
       "hook": "Cameras watching songbird nests caught a killer nobody suspected. It's supposed to eat grass.",
       "published_at": "2026-12-31T00:20:16Z",
       "privacy": "public",
-      "views": 35,
-      "likes": 2,
+      "views": 32,
+      "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/uubrDQbRnb4"
     },
@@ -27112,7 +27167,7 @@
       "hook": "Scientists studied these squirrels for 12 years. Then they saw them do something new.",
       "published_at": "2026-12-31T00:40:28Z",
       "privacy": "public",
-      "views": 116,
+      "views": 135,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/jaRmMizcCd0"
@@ -27136,9 +27191,9 @@
       "hook": "Male wasps have no stinger. This one fights its way out of a frog anyway.",
       "published_at": "2026-12-31T04:10:37Z",
       "privacy": "public",
-      "views": 1,
+      "views": 8,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/0CL3RGv5K6k"
     },
     "Pyowd7hC7mM": {
@@ -27160,9 +27215,9 @@
       "hook": "Alcatraz was built so nobody could swim away. In 2026, a coyote swam in.",
       "published_at": "2026-12-31T04:30:24Z",
       "privacy": "public",
-      "views": 8,
+      "views": 29,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/Pyowd7hC7mM"
     }
   }
