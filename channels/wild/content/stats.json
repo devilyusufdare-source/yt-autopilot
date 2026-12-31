@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-31T09:55:15+00:00",
+  "updated_at": "2026-12-31T19:09:57+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 44,
-    "channel_views": 58467,
-    "video_count": 322
+    "channel_views": 58501,
+    "video_count": 323
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/8N5sJHwrvgM"
+      "https://youtube.com/shorts/-b4VqCgsvdk"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/8N5sJHwrvgM"
+      "https://youtube.com/shorts/-b4VqCgsvdk"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/8N5sJHwrvgM"
+      "https://youtube.com/shorts/-b4VqCgsvdk"
     ]
   },
   "retention": {
@@ -75,7 +75,7 @@
       {
         "title": "What If a Whole Province Had No Rats? Alberta Has Kept Them Out Since 1950",
         "avg_view_percent": 10.2,
-        "views": 3
+        "views": 4
       },
       {
         "title": "What If a Particle Beam Went Through Your Head? In 1978 One Did",
@@ -90,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 323,
-  "total_views": 58499,
+  "total_videos": 324,
+  "total_views": 58509,
   "by_topic": {
     "earth": {
       "videos": 33,
@@ -105,17 +105,17 @@
     },
     "society": {
       "videos": 33,
-      "avg_views": 74,
+      "avg_views": 73,
       "best_views": 1017
     },
     "animals": {
-      "videos": 78,
-      "avg_views": 353,
+      "videos": 79,
+      "avg_views": 349,
       "best_views": 1510
     },
     "body": {
       "videos": 79,
-      "avg_views": 164,
+      "avg_views": 165,
       "best_views": 1082
     },
     "technology": {
@@ -126,14 +126,14 @@
   },
   "by_style": {
     "classic": {
-      "videos": 323,
+      "videos": 324,
       "avg_views": 181,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 322,
+      "videos": 323,
       "avg_views": 178
     },
     "en-US-EricNeural": {
@@ -3359,7 +3359,7 @@
       "hook": "What if a country allowed every family one child? China did. The bill came due decades later.",
       "published_at": "2026-12-22T18:50:30Z",
       "privacy": "public",
-      "views": 6,
+      "views": 5,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/nSI4lAwO8To",
@@ -3415,7 +3415,7 @@
       "hook": "What if you could keep an entire province rat-free? Alberta has, for 75 years, with a patrol.",
       "published_at": "2026-12-22T21:00:15Z",
       "privacy": "public",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/NWpOESM08uY",
@@ -5387,7 +5387,7 @@
       "hook": "What if a DNA test said you weren't your own children's mother? In 2002, it happened.",
       "published_at": "2026-12-30T01:10:36Z",
       "privacy": "public",
-      "views": 40,
+      "views": 45,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/euuelfCPgU8"
@@ -5411,7 +5411,7 @@
       "hook": "What if your money weighed four tons? On the island of Yap, some of it does.",
       "published_at": "2026-12-30T10:20:12Z",
       "privacy": "public",
-      "views": 40,
+      "views": 37,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/tGqJaCrLImk"
@@ -5599,7 +5599,7 @@
       "hook": "What if a spacecraft built to land on Venus got stuck circling Earth instead? One did.",
       "published_at": "2026-12-30T21:00:20Z",
       "privacy": "public",
-      "views": 4,
+      "views": 6,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/cHJT_zF81KA"
@@ -5787,7 +5787,7 @@
       "hook": "What if we spotted an asteroid just 19 hours before it hit Earth? In 2008, we did.",
       "published_at": "2026-12-31T01:00:17Z",
       "privacy": "public",
-      "views": 6,
+      "views": 7,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/E04AI6XjlT8"
@@ -5821,14 +5821,14 @@
       "subscribers_gained": 0
     },
     "8N5sJHwrvgM": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT39S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -5837,11 +5837,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if a plague broke out inside a video game? In 2005 one did. Scientists took notes.",
-      "published_at": "2026-12-31T09:55:10Z",
-      "privacy": "private",
+      "published_at": "2026-12-31T10:20:23Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/8N5sJHwrvgM"
     },
     "XEtNh6GXHWY": {
@@ -5871,6 +5871,30 @@
       "avg_view_percent": 36.8,
       "shares": 0,
       "subscribers_gained": 1
+    },
+    "-b4VqCgsvdk": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Cartoon Made a Whole Country Want Pet Raccoons? Japan Found Out",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a cartoon made a whole country want pet raccoons? Japan found out.",
+      "published_at": "2026-12-31T19:09:51Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/-b4VqCgsvdk"
     },
     "z5Wsjl7ctCY": {
       "upload_status": "processed",
@@ -8215,7 +8239,7 @@
       "hook": "What if a wild boar charged you? Every year it kills more people than sharks do.",
       "published_at": "2026-12-12T10:40:17Z",
       "privacy": "public",
-      "views": 294,
+      "views": 296,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/yffbdE3cIAI",
@@ -8383,7 +8407,7 @@
       "hook": "What if a funnel-web spider bit you? Your dog might shrug it off. You can't.",
       "published_at": "2026-12-13T15:00:13Z",
       "privacy": "public",
-      "views": 43,
+      "views": 45,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/YZa2RY2v5AU",
@@ -8523,7 +8547,7 @@
       "hook": "What if an ostrich attacked you? You can't outrun it, and the beak isn't the problem.",
       "published_at": "2026-12-10T17:50:35Z",
       "privacy": "public",
-      "views": 430,
+      "views": 431,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/8Os8_1KpcV8",
