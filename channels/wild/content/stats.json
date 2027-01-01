@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T05:54:30+00:00",
+  "updated_at": "2027-01-01T10:18:51+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
@@ -9,13 +9,19 @@
     "video_count": 327
   },
   "diagnosis": {
-    "not_public": [],
+    "not_public": [
+      "https://youtube.com/shorts/_GSNSs_XLzM"
+    ],
     "made_for_kids": [],
-    "not_processed": [],
+    "not_processed": [
+      "https://youtube.com/shorts/_GSNSs_XLzM"
+    ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": []
+    "sd_only": [
+      "https://youtube.com/shorts/_GSNSs_XLzM"
+    ]
   },
   "retention": {
     "videos_with_data": 299,
@@ -84,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 327,
-  "total_views": 58527,
+  "total_videos": 328,
+  "total_views": 58536,
   "by_topic": {
     "earth": {
       "videos": 33,
@@ -93,13 +99,13 @@
       "best_views": 1274
     },
     "space": {
-      "videos": 61,
-      "avg_views": 120,
+      "videos": 62,
+      "avg_views": 118,
       "best_views": 1282
     },
     "society": {
       "videos": 34,
-      "avg_views": 71,
+      "avg_views": 72,
       "best_views": 1017
     },
     "animals": {
@@ -120,14 +126,14 @@
   },
   "by_style": {
     "classic": {
-      "videos": 327,
-      "avg_views": 179,
+      "videos": 328,
+      "avg_views": 178,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 326,
+      "videos": 327,
       "avg_views": 176
     },
     "en-US-EricNeural": {
@@ -169,7 +175,7 @@
     {
       "title": "What If You Raised a Chimp With Your Baby? In 1931 a Scientist Did",
       "topic": "animals",
-      "views": 1234,
+      "views": 1235,
       "hook": "What if you raised a chimp alongside your baby? In 1931 a psychologist did. It backfired."
     },
     {
@@ -5341,7 +5347,7 @@
       "hook": "What if you raised a chimp alongside your baby? In 1931 a psychologist did. It backfired.",
       "published_at": "2026-11-21T18:50:10Z",
       "privacy": "public",
-      "views": 1234,
+      "views": 1235,
       "likes": 21,
       "comments": 1,
       "url": "https://youtube.com/shorts/hAffA8OTw7w",
@@ -5853,7 +5859,7 @@
       "hook": "What if a plague broke out inside a video game? In 2005 one did. Scientists took notes.",
       "published_at": "2026-12-31T10:20:23Z",
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/8N5sJHwrvgM"
@@ -6065,7 +6071,7 @@
       "hook": "What if you could start your own country on a rusty sea fort? In 1967, a man did.",
       "published_at": "2026-12-31T21:30:33Z",
       "privacy": "public",
-      "views": 6,
+      "views": 9,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/ZsK0HaoOVUU"
@@ -6089,9 +6095,9 @@
       "hook": "What if every bee vanished tomorrow? Your bread would survive. Your coffee wouldn't.",
       "published_at": "2027-01-01T01:10:04Z",
       "privacy": "public",
-      "views": 1,
+      "views": 3,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/QDVaWrWTDDs"
     },
     "vOcdQlrviSg": {
@@ -6121,6 +6127,30 @@
       "avg_view_percent": 17.7,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "_GSNSs_XLzM": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Capsule Full of Sun Crashed in the Desert? In 2004 One Did, at 193 mph",
+      "topic": "space",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a capsule full of Sun hit the desert at 193 miles an hour? That happened.",
+      "published_at": "2027-01-01T10:18:46Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/_GSNSs_XLzM"
     },
     "Y-KIiHslHr0": {
       "upload_status": "processed",
@@ -9025,7 +9055,7 @@
       "hook": "What if a giant panda attacked you? The cuddly look is very misleading.",
       "published_at": "2026-12-16T09:30:38Z",
       "privacy": "public",
-      "views": 309,
+      "views": 310,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/4PjAiJa3I_g",
@@ -9109,7 +9139,7 @@
       "hook": "What if a bull charged you? Taking off your red shirt won't help.",
       "published_at": "2026-12-16T15:00:35Z",
       "privacy": "public",
-      "views": 150,
+      "views": 151,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/T06vga85EFU",
