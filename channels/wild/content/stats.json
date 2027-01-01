@@ -1,26 +1,26 @@
 {
-  "updated_at": "2027-01-01T20:57:15+00:00",
+  "updated_at": "2027-01-01T21:32:00+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 44,
     "channel_views": 58541,
-    "video_count": 329
+    "video_count": 330
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/fmTVhu8Ng3U"
+      "https://youtube.com/shorts/-9JOH4OqLtQ"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/fmTVhu8Ng3U"
+      "https://youtube.com/shorts/-9JOH4OqLtQ"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/fmTVhu8Ng3U"
+      "https://youtube.com/shorts/-9JOH4OqLtQ"
     ]
   },
   "retention": {
@@ -90,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 330,
-  "total_views": 58566,
+  "total_videos": 331,
+  "total_views": 58564,
   "by_topic": {
     "earth": {
       "videos": 33,
@@ -119,22 +119,22 @@
       "best_views": 1082
     },
     "technology": {
-      "videos": 41,
-      "avg_views": 70,
+      "videos": 42,
+      "avg_views": 68,
       "best_views": 1052
     }
   },
   "by_style": {
     "classic": {
-      "videos": 330,
+      "videos": 331,
       "avg_views": 177,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 329,
-      "avg_views": 175
+      "videos": 330,
+      "avg_views": 174
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -6225,6 +6225,30 @@
       "url": "https://youtube.com/shorts/nSgIpRxElRE"
     },
     "fmTVhu8Ng3U": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT42S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If We Brought Back the Dire Wolf? A Company Says It Did in 2025",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if the dire wolf came back? In 2025 a company said it had. Scientists disagreed.",
+      "published_at": "2027-01-01T21:20:08Z",
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/fmTVhu8Ng3U"
+    },
+    "-9JOH4OqLtQ": {
       "upload_status": "uploaded",
       "rejection_reason": null,
       "made_for_kids": null,
@@ -6236,17 +6260,17 @@
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
-      "title": "What If We Brought Back the Dire Wolf? A Company Says It Did in 2025",
-      "topic": "animals",
+      "title": "What If a Whole Nation Boiled Its Kettles at Once? Britain Does, on Schedule",
+      "topic": "technology",
       "style": "classic",
       "voice": "en-US-AndrewNeural",
-      "hook": "What if the dire wolf came back? In 2025 a company said it had. Scientists disagreed.",
-      "published_at": "2027-01-01T20:57:09Z",
+      "hook": "What if a whole nation boiled its kettles at once? Britain does, and the grid watches TV.",
+      "published_at": "2027-01-01T21:31:54Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/fmTVhu8Ng3U"
+      "url": "https://youtube.com/shorts/-9JOH4OqLtQ"
     },
     "AjMnGdB8gjw": {
       "upload_status": "processed",
@@ -8675,7 +8699,7 @@
       "hook": "What if a Gila monster bit you? The hard part is getting it to let go.",
       "published_at": "2026-12-14T05:00:12Z",
       "privacy": "public",
-      "views": 185,
+      "views": 183,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/dhZoXlgWikU",
