@@ -1,26 +1,26 @@
 {
-  "updated_at": "2027-01-01T10:18:51+00:00",
+  "updated_at": "2027-01-01T19:12:39+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 44,
-    "channel_views": 58517,
-    "video_count": 327
+    "channel_views": 58541,
+    "video_count": 328
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/_GSNSs_XLzM"
+      "https://youtube.com/shorts/nSgIpRxElRE"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/_GSNSs_XLzM"
+      "https://youtube.com/shorts/nSgIpRxElRE"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/_GSNSs_XLzM"
+      "https://youtube.com/shorts/nSgIpRxElRE"
     ]
   },
   "retention": {
@@ -90,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 328,
-  "total_views": 58536,
+  "total_videos": 329,
+  "total_views": 58560,
   "by_topic": {
     "earth": {
       "videos": 33,
@@ -119,22 +119,22 @@
       "best_views": 1082
     },
     "technology": {
-      "videos": 40,
-      "avg_views": 71,
+      "videos": 41,
+      "avg_views": 70,
       "best_views": 1052
     }
   },
   "by_style": {
     "classic": {
-      "videos": 328,
+      "videos": 329,
       "avg_views": 178,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 327,
-      "avg_views": 176
+      "videos": 328,
+      "avg_views": 175
     },
     "en-US-EricNeural": {
       "videos": 1,
@@ -1819,7 +1819,7 @@
       "hook": "What if goats ate a whole island? In the Galapagos they nearly did. The fix was traitor goats.",
       "published_at": "2026-12-06T02:15:12Z",
       "privacy": "public",
-      "views": 107,
+      "views": 108,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/0VevH_1ufGk",
@@ -2323,7 +2323,7 @@
       "hook": "What if we brought an extinct animal back? We did, in 2003. It lived about ten minutes.",
       "published_at": "2026-11-07T14:50:17Z",
       "privacy": "public",
-      "views": 319,
+      "views": 320,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/3pXCccgL-0I",
@@ -3891,7 +3891,7 @@
       "hook": "What if a radio play convinced America that Martians had landed? The 1938 headlines lied.",
       "published_at": "2026-12-24T21:30:30Z",
       "privacy": "public",
-      "views": 21,
+      "views": 22,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/o5dkSDinJbc",
@@ -4871,7 +4871,7 @@
       "hook": "What if rats could drive cars? Scientists taught them, and the strange part came afterwards.",
       "published_at": "2026-12-28T23:50:09Z",
       "privacy": "public",
-      "views": 6,
+      "views": 7,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Ci_nkwz9YYo",
@@ -5291,7 +5291,7 @@
       "hook": "What if you bought every possible lottery ticket? In 1992, a group of investors actually tried.",
       "published_at": "2026-12-29T21:20:31Z",
       "privacy": "public",
-      "views": 2,
+      "views": 5,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/2NIimd8n8GQ",
@@ -5403,7 +5403,7 @@
       "hook": "What if a DNA test said you weren't your own children's mother? In 2002, it happened.",
       "published_at": "2026-12-30T01:10:36Z",
       "privacy": "public",
-      "views": 47,
+      "views": 48,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/euuelfCPgU8",
@@ -5807,7 +5807,7 @@
       "hook": "What if we spotted an asteroid just 19 hours before it hit Earth? In 2008, we did.",
       "published_at": "2026-12-31T01:00:17Z",
       "privacy": "public",
-      "views": 8,
+      "views": 9,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/E04AI6XjlT8"
@@ -6071,7 +6071,7 @@
       "hook": "What if you could start your own country on a rusty sea fort? In 1967, a man did.",
       "published_at": "2026-12-31T21:30:33Z",
       "privacy": "public",
-      "views": 9,
+      "views": 16,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/ZsK0HaoOVUU"
@@ -6129,14 +6129,14 @@
       "subscribers_gained": 0
     },
     "_GSNSs_XLzM": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
       "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT40S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -6145,11 +6145,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if a capsule full of Sun hit the desert at 193 miles an hour? That happened.",
-      "published_at": "2027-01-01T10:18:46Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2027-01-01T10:50:34Z",
+      "privacy": "public",
+      "views": 5,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/_GSNSs_XLzM"
     },
     "Y-KIiHslHr0": {
@@ -6179,6 +6179,30 @@
       "avg_view_percent": 62.0,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "nSgIpRxElRE": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If a Software Glitch Lost $440 Million in 45 Minutes? In 2012 One Did",
+      "topic": "technology",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if a computer threw away 440 million dollars in 45 minutes? On August 1, 2012, one did.",
+      "published_at": "2027-01-01T19:12:33Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/nSgIpRxElRE"
     },
     "AjMnGdB8gjw": {
       "upload_status": "processed",
@@ -8971,7 +8995,7 @@
       "hook": "What if a leopard seal swam up to you? It might try to feed you.",
       "published_at": "2026-12-15T11:20:25Z",
       "privacy": "public",
-      "views": 289,
+      "views": 290,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/nvizq17RORQ",
@@ -9055,7 +9079,7 @@
       "hook": "What if a giant panda attacked you? The cuddly look is very misleading.",
       "published_at": "2026-12-16T09:30:38Z",
       "privacy": "public",
-      "views": 310,
+      "views": 312,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/4PjAiJa3I_g",
