@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T05:54:36+00:00",
+  "updated_at": "2027-01-01T08:36:36+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
@@ -9,13 +9,20 @@
     "video_count": 987
   },
   "diagnosis": {
-    "not_public": [],
+    "not_public": [
+      "https://youtube.com/shorts/xbsZnJRoKKE",
+      "https://youtube.com/shorts/ObvSjhc_lE8"
+    ],
     "made_for_kids": [],
-    "not_processed": [],
+    "not_processed": [
+      "https://youtube.com/shorts/ObvSjhc_lE8"
+    ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": []
+    "sd_only": [
+      "https://youtube.com/shorts/ObvSjhc_lE8"
+    ]
   },
   "retention": {
     "videos_with_data": 918,
@@ -87,8 +94,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 984,
-  "total_views": 252915,
+  "total_videos": 986,
+  "total_views": 253202,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -101,7 +108,7 @@
       "best_views": 1648
     },
     "animals": {
-      "videos": 788,
+      "videos": 790,
       "avg_views": 279,
       "best_views": 1767
     },
@@ -138,7 +145,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 968,
+      "videos": 970,
       "avg_views": 254,
       "over_1500": 4
     },
@@ -150,7 +157,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 898,
+      "videos": 900,
       "avg_views": 239
     },
     "en-US-BrianNeural": {
@@ -4316,7 +4323,7 @@
       "hook": "Before it can fly, a dragonfly spends years underwater. Breathing through its rear.",
       "published_at": "2026-12-28T00:40:36Z",
       "privacy": "public",
-      "views": 224,
+      "views": 225,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/AM01HjsyFgM",
@@ -5268,7 +5275,7 @@
       "hook": "The biggest frog on Earth was caught moving rocks. Nobody knew why until 2019.",
       "published_at": "2026-12-29T02:50:28Z",
       "privacy": "public",
-      "views": 121,
+      "views": 123,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/n4cFCz6JMe8",
@@ -5548,7 +5555,7 @@
       "hook": "One fish. One spawning. 300 million eggs.",
       "published_at": "2026-12-29T04:20:11Z",
       "privacy": "public",
-      "views": 7,
+      "views": 8,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/wpMfLerxzWA",
@@ -5876,7 +5883,7 @@
       "hook": "Earth's most common vertebrate isn't a chicken or a rat.",
       "published_at": "2026-12-31T08:30:33Z",
       "privacy": "public",
-      "views": 96,
+      "views": 102,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/t7pvOpkCQic"
@@ -5900,7 +5907,7 @@
       "hook": "A bird spits for 35 days. Then someone eats it.",
       "published_at": "2026-12-31T08:50:28Z",
       "privacy": "public",
-      "views": 20,
+      "views": 23,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/FeSitEVQ3oE"
@@ -6064,7 +6071,7 @@
       "hook": "This furry animal bites like a venomous snake.",
       "published_at": "2027-01-01T00:50:07Z",
       "privacy": "public",
-      "views": 6,
+      "views": 13,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/FiaH84M8YLk"
@@ -6256,10 +6263,34 @@
       "hook": "This bird's wing looks broken. Watch what happens next.",
       "published_at": "2027-01-01T02:15:34Z",
       "privacy": "public",
-      "views": 27,
+      "views": 37,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/DbBIS2Q-Gts"
+    },
+    "xbsZnJRoKKE": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT38S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "A Bushbaby Jumps 7 Feet Straight Up, 12 Times Its Own Body Length",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This animal is seven inches tall. It jumps seven feet.",
+      "published_at": "2027-01-01T08:34:38Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/xbsZnJRoKKE"
     },
     "l57MjoYS9NY": {
       "upload_status": "processed",
@@ -6624,6 +6655,30 @@
       "avg_view_percent": 38.5,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "ObvSjhc_lE8": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "This Rat Wears a Poison Strong Enough to Fell an Elephant",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "One bite of this rat can stop a predator's heart.",
+      "published_at": "2027-01-01T08:36:23Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/ObvSjhc_lE8"
     },
     "LquJ2hMdwYI": {
       "upload_status": "processed",
@@ -9192,7 +9247,7 @@
       "hook": "A python swallowed an alligator. Then it burst.",
       "published_at": "2026-10-28T18:00:24Z",
       "privacy": "public",
-      "views": 502,
+      "views": 506,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/q18WSuE5NJ0",
@@ -22856,7 +22911,7 @@
       "hook": "A two-metre lizard lets termites babysit its eggs.",
       "published_at": "2026-12-20T17:00:35Z",
       "privacy": "public",
-      "views": 171,
+      "views": 172,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/7nL_aTWrk-Q",
@@ -23048,7 +23103,7 @@
       "hook": "This hawk's best hunting trick is walking behind a honey badger.",
       "published_at": "2026-12-20T20:00:01Z",
       "privacy": "public",
-      "views": 14,
+      "views": 15,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/XmnsljM1rjA",
@@ -24048,7 +24103,7 @@
       "hook": "In one rainforest, pumas live on food from the treetops. Nobody knows how they get it.",
       "published_at": "2026-12-22T03:00:39Z",
       "privacy": "public",
-      "views": 381,
+      "views": 382,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/k7H0AwuWeWc",
@@ -25504,7 +25559,7 @@
       "hook": "Most reptiles never meet their partner twice. This lizard stays for decades.",
       "published_at": "2026-12-25T00:00:36Z",
       "privacy": "public",
-      "views": 609,
+      "views": 610,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/6in7q1oeoes",
@@ -26456,7 +26511,7 @@
       "hook": "Near cities, this sea snake loses its stripes.",
       "published_at": "2026-12-26T21:40:04Z",
       "privacy": "public",
-      "views": 34,
+      "views": 36,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/ZX7b7aKei_M",
@@ -27044,7 +27099,7 @@
       "hook": "A falling cat flips over with nothing to push against.",
       "published_at": "2026-12-30T08:30:25Z",
       "privacy": "public",
-      "views": 160,
+      "views": 163,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/hev_7N15ELc"
@@ -27092,7 +27147,7 @@
       "hook": "A bat found in the Alps wore a ring saying Russia.",
       "published_at": "2026-12-30T19:00:15Z",
       "privacy": "public",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/0hocJ7pd-lk"
@@ -27116,7 +27171,7 @@
       "hook": "Number one was lying just three centimetres under the dirt.",
       "published_at": "2026-12-31T00:00:03Z",
       "privacy": "public",
-      "views": 419,
+      "views": 442,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/HBTF-g7oxTs"
@@ -27140,7 +27195,7 @@
       "hook": "Your heartbeat is only number two on this list. Number one is happening right now.",
       "published_at": "2026-12-31T21:00:22Z",
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/8_hgGR5UKNM"
@@ -27188,7 +27243,7 @@
       "hook": "Half the female elephants in one African park are born without tusks.",
       "published_at": "2026-12-30T04:20:37Z",
       "privacy": "public",
-      "views": 1001,
+      "views": 1003,
       "likes": 15,
       "comments": 1,
       "url": "https://youtube.com/shorts/-0w5nZsHYIE",
@@ -27240,7 +27295,7 @@
       "hook": "Baby cheetahs are born wearing a costume of a completely different animal.",
       "published_at": "2026-12-30T20:20:09Z",
       "privacy": "public",
-      "views": 18,
+      "views": 22,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/qRIfJkK1XfI"
@@ -27336,7 +27391,7 @@
       "hook": "Cameras watching songbird nests caught a killer nobody suspected. It's supposed to eat grass.",
       "published_at": "2026-12-31T00:20:16Z",
       "privacy": "public",
-      "views": 162,
+      "views": 167,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/uubrDQbRnb4"
@@ -27360,7 +27415,7 @@
       "hook": "Scientists studied these squirrels for 12 years. Then they saw them do something new.",
       "published_at": "2026-12-31T00:40:28Z",
       "privacy": "public",
-      "views": 360,
+      "views": 367,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/jaRmMizcCd0"
@@ -27408,7 +27463,7 @@
       "hook": "Alcatraz was built so nobody could swim away. In 2026, a coyote swam in.",
       "published_at": "2026-12-31T04:30:24Z",
       "privacy": "public",
-      "views": 48,
+      "views": 51,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Pyowd7hC7mM"
@@ -27552,7 +27607,7 @@
       "hook": "Ticks can't jump. Some still fly through the air onto their next meal.",
       "published_at": "2027-01-01T00:00:10Z",
       "privacy": "public",
-      "views": 6,
+      "views": 7,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/uD4Bms7X3iA"
@@ -27600,7 +27655,7 @@
       "hook": "For over 600 years, crocodile tears meant fake crying. The tears were real.",
       "published_at": "2027-01-01T00:30:10Z",
       "privacy": "public",
-      "views": 343,
+      "views": 508,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/0GDnRlS7C08"
@@ -27624,9 +27679,9 @@
       "hook": "In Antarctica, the most stolen thing isn't food. It's rocks.",
       "published_at": "2027-01-01T04:20:38Z",
       "privacy": "public",
-      "views": 4,
-      "likes": 0,
-      "comments": 0,
+      "views": 15,
+      "likes": 1,
+      "comments": 1,
       "url": "https://youtube.com/shorts/Nc14vzeOfac"
     },
     "p6Y217dUk7w": {
@@ -27648,9 +27703,9 @@
       "hook": "Naturalists once thought this brown bird was another species.",
       "published_at": "2027-01-01T04:40:25Z",
       "privacy": "public",
-      "views": 3,
+      "views": 24,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/p6Y217dUk7w"
     }
   }
