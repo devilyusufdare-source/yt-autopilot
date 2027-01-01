@@ -1,27 +1,21 @@
 {
-  "updated_at": "2027-01-01T00:40:21+00:00",
+  "updated_at": "2027-01-01T05:54:30+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 44,
-    "channel_views": 58501,
-    "video_count": 326
+    "channel_views": 58517,
+    "video_count": 327
   },
   "diagnosis": {
-    "not_public": [
-      "https://youtube.com/shorts/QDVaWrWTDDs"
-    ],
+    "not_public": [],
     "made_for_kids": [],
-    "not_processed": [
-      "https://youtube.com/shorts/QDVaWrWTDDs"
-    ],
+    "not_processed": [],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
-    "sd_only": [
-      "https://youtube.com/shorts/QDVaWrWTDDs"
-    ]
+    "sd_only": []
   },
   "retention": {
     "videos_with_data": 299,
@@ -91,7 +85,7 @@
   },
   "retention_note": null,
   "total_videos": 327,
-  "total_views": 58520,
+  "total_views": 58527,
   "by_topic": {
     "earth": {
       "videos": 33,
@@ -3135,7 +3129,7 @@
       "hook": "What if every spider in a valley fled a flood at once? Australia found out in 2012.",
       "published_at": "2026-11-10T02:40:25Z",
       "privacy": "public",
-      "views": 58,
+      "views": 59,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/PUuUwav27oM",
@@ -6047,7 +6041,7 @@
       "hook": "What if the entire world burned lead in its gasoline? For almost a century, it did.",
       "published_at": "2026-12-31T21:00:16Z",
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/j40_8aHE-CA"
@@ -6071,20 +6065,20 @@
       "hook": "What if you could start your own country on a rusty sea fort? In 1967, a man did.",
       "published_at": "2026-12-31T21:30:33Z",
       "privacy": "public",
-      "views": 3,
+      "views": 6,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/ZsK0HaoOVUU"
     },
     "QDVaWrWTDDs": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT38S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -6093,9 +6087,9 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if every bee vanished tomorrow? Your bread would survive. Your coffee wouldn't.",
-      "published_at": "2027-01-01T00:40:15Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2027-01-01T01:10:04Z",
+      "privacy": "public",
+      "views": 1,
       "likes": 0,
       "comments": 0,
       "url": "https://youtube.com/shorts/QDVaWrWTDDs"
@@ -8443,7 +8437,7 @@
       "hook": "What if a rhino charged you? It might not even know what you are.",
       "published_at": "2026-12-10T04:50:17Z",
       "privacy": "public",
-      "views": 198,
+      "views": 199,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/rotkayuEDsA",
