@@ -1,27 +1,28 @@
 {
-  "updated_at": "2026-12-31T23:26:33+00:00",
+  "updated_at": "2027-01-01T00:23:34+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 151,
     "channel_views": 251508,
-    "video_count": 979
+    "video_count": 980
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/uD4Bms7X3iA",
+      "https://youtube.com/shorts/FiaH84M8YLk",
+      "https://youtube.com/shorts/0ale1b6uK7k",
       "https://youtube.com/shorts/0GDnRlS7C08"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/0GDnRlS7C08"
+      "https://youtube.com/shorts/0ale1b6uK7k"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/0GDnRlS7C08"
+      "https://youtube.com/shorts/0ale1b6uK7k"
     ]
   },
   "retention": {
@@ -47,7 +48,7 @@
       {
         "title": "A Reindeer Easily Outruns This Hunter, Until the Snow Gets Deep",
         "avg_view_percent": 1143.7,
-        "views": 46
+        "views": 47
       },
       {
         "title": "A Vulture Hit a Passenger Jet at 37,000 Feet (Highest Bird Ever)",
@@ -94,8 +95,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 978,
-  "total_views": 252075,
+  "total_videos": 980,
+  "total_views": 252272,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -103,13 +104,13 @@
       "best_views": 364
     },
     "science": {
-      "videos": 53,
-      "avg_views": 160,
+      "videos": 54,
+      "avg_views": 157,
       "best_views": 1648
     },
     "animals": {
-      "videos": 784,
-      "avg_views": 280,
+      "videos": 785,
+      "avg_views": 279,
       "best_views": 1767
     },
     "human body": {
@@ -119,7 +120,7 @@
     },
     "history": {
       "videos": 36,
-      "avg_views": 87,
+      "avg_views": 91,
       "best_views": 1116
     },
     "space": {
@@ -129,7 +130,7 @@
     },
     "technology": {
       "videos": 19,
-      "avg_views": 157,
+      "avg_views": 158,
       "best_views": 331
     },
     "internet": {
@@ -145,7 +146,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 962,
+      "videos": 964,
       "avg_views": 255,
       "over_1500": 4
     },
@@ -157,8 +158,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 892,
-      "avg_views": 240
+      "videos": 894,
+      "avg_views": 239
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -4799,7 +4800,7 @@
       "hook": "Scientists split open a rotting log in a swamp. Fish fell out.",
       "published_at": "2026-12-28T09:10:34Z",
       "privacy": "public",
-      "views": 501,
+      "views": 499,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/t0dUAB3DlCM",
@@ -5639,7 +5640,7 @@
       "hook": "This fish warms up its eyes before it hunts.",
       "published_at": "2026-12-31T01:00:18Z",
       "privacy": "public",
-      "views": 62,
+      "views": 69,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/zj6dVO64CCM"
@@ -5883,7 +5884,7 @@
       "hook": "Earth's most common vertebrate isn't a chicken or a rat.",
       "published_at": "2026-12-31T08:30:33Z",
       "privacy": "public",
-      "views": 73,
+      "views": 89,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/t7pvOpkCQic"
@@ -6051,6 +6052,30 @@
       "avg_view_percent": 40.9,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "FiaH84M8YLk": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT37S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "A Mammal That Bites Like a Snake Outlived the Dinosaurs",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This furry animal bites like a venomous snake.",
+      "published_at": "2027-01-01T00:21:37Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/FiaH84M8YLk"
     },
     "YmsVWnGQ7_k": {
       "upload_status": "processed",
@@ -8395,7 +8420,7 @@
       "hook": "A chimp is twice as strong as you. It can barely throw.",
       "published_at": "2026-11-17T00:30:00Z",
       "privacy": "public",
-      "views": 916,
+      "views": 917,
       "likes": 11,
       "comments": 1,
       "url": "https://youtube.com/shorts/2REQ8iVRxag",
@@ -9935,7 +9960,7 @@
       "hook": "This male spider brings his date a present. A third of the time, it's garbage.",
       "published_at": "2026-11-20T02:40:19Z",
       "privacy": "public",
-      "views": 500,
+      "views": 501,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/rQZIO4AScUM",
@@ -21191,7 +21216,7 @@
       "hook": "This metal melts in your hand. Airlines treat it like a threat.",
       "published_at": "2026-12-28T23:30:11Z",
       "privacy": "public",
-      "views": 17,
+      "views": 18,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/O-Yp2ggfWe8",
@@ -22087,7 +22112,7 @@
       "hook": "Inside a jet engine, the metal blades should be melting.",
       "published_at": "2026-12-30T02:15:36Z",
       "privacy": "public",
-      "views": 246,
+      "views": 255,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/G7JOlnSMjsM",
@@ -22311,7 +22336,7 @@
       "hook": "On a beach in Oregon, something like a flower was swallowing a bird.",
       "published_at": "2026-12-11T08:00:20Z",
       "privacy": "public",
-      "views": 232,
+      "views": 234,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/7FZga5pb08w",
@@ -23319,6 +23344,30 @@
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/IkonFs4tLcc"
+    },
+    "0ale1b6uK7k": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Sailors Saw Their Ship's Mast Catch Fire, and Nothing Burned",
+      "topic": "science",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "In storms, sailors watched their masts catch fire. Nothing ever burned.",
+      "published_at": "2027-01-01T00:23:23Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/0ale1b6uK7k"
     },
     "B9niRCdmwsQ": {
       "upload_status": "processed",
@@ -26559,7 +26608,7 @@
       "hook": "Most male wasp spiders get eaten on their first date. A few have found a loophole.",
       "published_at": "2026-12-28T22:00:29Z",
       "privacy": "public",
-      "views": 223,
+      "views": 221,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/6zW5v9V3Dzk",
@@ -26587,7 +26636,7 @@
       "hook": "Male pigeons make milk. Not a joke, and not from where you'd think.",
       "published_at": "2026-12-28T22:20:17Z",
       "privacy": "public",
-      "views": 45,
+      "views": 47,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/ymuBZFgYfck",
@@ -26895,7 +26944,7 @@
       "hook": "In midwinter, one polar bear killed three whales.",
       "published_at": "2026-12-30T01:00:14Z",
       "privacy": "public",
-      "views": 950,
+      "views": 951,
       "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/u20aQdCGE74",
@@ -26923,7 +26972,7 @@
       "hook": "A reindeer easily outruns this hunter. Then the snow comes.",
       "published_at": "2026-12-30T01:20:06Z",
       "privacy": "public",
-      "views": 46,
+      "views": 47,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/znyILDGhy-4",
@@ -27051,7 +27100,7 @@
       "hook": "Number one was lying just three centimetres under the dirt.",
       "published_at": "2026-12-31T00:00:03Z",
       "privacy": "public",
-      "views": 261,
+      "views": 383,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/HBTF-g7oxTs"
@@ -27123,7 +27172,7 @@
       "hook": "Half the female elephants in one African park are born without tusks.",
       "published_at": "2026-12-30T04:20:37Z",
       "privacy": "public",
-      "views": 974,
+      "views": 976,
       "likes": 15,
       "comments": 1,
       "url": "https://youtube.com/shorts/-0w5nZsHYIE",
@@ -27175,7 +27224,7 @@
       "hook": "Baby cheetahs are born wearing a costume of a completely different animal.",
       "published_at": "2026-12-30T20:20:09Z",
       "privacy": "public",
-      "views": 15,
+      "views": 18,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/qRIfJkK1XfI"
@@ -27247,7 +27296,7 @@
       "hook": "Cameras watching songbird nests caught a killer nobody suspected. It's supposed to eat grass.",
       "published_at": "2026-12-31T00:20:16Z",
       "privacy": "public",
-      "views": 137,
+      "views": 144,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/uubrDQbRnb4"
@@ -27271,7 +27320,7 @@
       "hook": "Scientists studied these squirrels for 12 years. Then they saw them do something new.",
       "published_at": "2026-12-31T00:40:28Z",
       "privacy": "public",
-      "views": 305,
+      "views": 319,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/jaRmMizcCd0"
@@ -27295,7 +27344,7 @@
       "hook": "Male wasps have no stinger. This one fights its way out of a frog anyway.",
       "published_at": "2026-12-31T04:10:37Z",
       "privacy": "public",
-      "views": 21,
+      "views": 30,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/0CL3RGv5K6k"
@@ -27461,11 +27510,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "Ticks can't jump. Some still fly through the air onto their next meal.",
-      "published_at": "2026-12-31T22:40:37Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2027-01-01T00:00:10Z",
+      "privacy": "public",
+      "views": 3,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/uD4Bms7X3iA"
     },
     "LKVmHIZEHqQ": {
@@ -27493,14 +27542,14 @@
       "url": "https://youtube.com/shorts/LKVmHIZEHqQ"
     },
     "0GDnRlS7C08": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT33S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
