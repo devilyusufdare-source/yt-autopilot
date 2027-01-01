@@ -34,7 +34,9 @@ release:
   # 24 Oct: back to what the numbers proved. Animal single-facts got 250-1,000 views each this week; space/history
   # facts got 0-5; the first rankings 3-18 in their first hours. Per 10 videos: 8 animal facts, 1 fact from any
   # other topic, 1 ranking from any topic ("format:topic" keys; "*" = any topic without its own key for that format).
-  format_mix: { "fact:animals": 8, "fact:*": 1, "ranking:*": 1 }
+  # 1 Jan 2027: since 1 Dec the 320 animal facts got a median of 209 views, the other-topic facts (space, science,
+  # history, body, tech) 50-110, so the "other" slot now gets an animal fact too.
+  format_mix: { "fact:animals": 9, "ranking:*": 1 }
   # 10 Shorts a day (the owner's decision, 21 Oct). The 7:45 AM IST slot (US evening) is the one that kept
   # getting views during the 19-21 Oct collapse, so it replaces the 4 PM slot (India afternoon = US night).
   # Optional throttles, both off: `videos_per_day: N` caps uploads below YouTube's limit, `only_topics: [...]`
