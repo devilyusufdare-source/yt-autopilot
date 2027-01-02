@@ -1,27 +1,27 @@
 {
-  "updated_at": "2027-01-02T00:41:25+00:00",
+  "updated_at": "2027-01-02T01:14:03+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 151,
     "channel_views": 253702,
-    "video_count": 999
+    "video_count": 1000
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/mpJuwO9ubgM",
-      "https://youtube.com/shorts/w4IMKu3U7oM"
+      "https://youtube.com/shorts/w4IMKu3U7oM",
+      "https://youtube.com/shorts/7XY7avZfYjc"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/w4IMKu3U7oM"
+      "https://youtube.com/shorts/7XY7avZfYjc"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/w4IMKu3U7oM"
+      "https://youtube.com/shorts/7XY7avZfYjc"
     ]
   },
   "retention": {
@@ -94,8 +94,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 998,
-  "total_views": 254781,
+  "total_videos": 999,
+  "total_views": 254776,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -104,11 +104,11 @@
     },
     "science": {
       "videos": 54,
-      "avg_views": 162,
+      "avg_views": 163,
       "best_views": 1648
     },
     "animals": {
-      "videos": 801,
+      "videos": 802,
       "avg_views": 276,
       "best_views": 1767
     },
@@ -145,8 +145,8 @@
   },
   "by_style": {
     "classic": {
-      "videos": 982,
-      "avg_views": 253,
+      "videos": 983,
+      "avg_views": 252,
       "over_1500": 4
     },
     "punch": {
@@ -157,7 +157,7 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 912,
+      "videos": 913,
       "avg_views": 237
     },
     "en-US-BrianNeural": {
@@ -767,7 +767,7 @@
       "hook": "A rhino charges at 35 miles an hour.",
       "published_at": "2026-11-03T19:00:19Z",
       "privacy": "public",
-      "views": 306,
+      "views": 307,
       "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/zrF56f4voZw",
@@ -5639,7 +5639,7 @@
       "hook": "This fish warms up its eyes before it hunts.",
       "published_at": "2026-12-31T01:00:18Z",
       "privacy": "public",
-      "views": 106,
+      "views": 112,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/zj6dVO64CCM",
@@ -5891,7 +5891,7 @@
       "hook": "Earth's most common vertebrate isn't a chicken or a rat.",
       "published_at": "2026-12-31T08:30:33Z",
       "privacy": "public",
-      "views": 138,
+      "views": 139,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/t7pvOpkCQic"
@@ -6271,7 +6271,7 @@
       "hook": "This bird's wing looks broken. Watch what happens next.",
       "published_at": "2027-01-01T02:15:34Z",
       "privacy": "public",
-      "views": 342,
+      "views": 288,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/DbBIS2Q-Gts"
@@ -6295,7 +6295,7 @@
       "hook": "This animal is seven inches tall. It jumps seven feet.",
       "published_at": "2027-01-01T09:00:03Z",
       "privacy": "public",
-      "views": 21,
+      "views": 24,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/xbsZnJRoKKE"
@@ -6683,7 +6683,7 @@
       "hook": "One bite of this rat can stop a predator's heart.",
       "published_at": "2027-01-01T09:20:21Z",
       "privacy": "public",
-      "views": 16,
+      "views": 19,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/ObvSjhc_lE8"
@@ -6953,22 +6953,22 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "A Komodo dragon's teeth have orange edges. Nobody asked why.",
-      "published_at": "2027-01-02T00:39:08Z",
-      "privacy": "private",
+      "published_at": "2027-01-02T01:10:06Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/mpJuwO9ubgM"
     },
     "w4IMKu3U7oM": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT37S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -7627,6 +7627,30 @@
       "avg_view_percent": 39.3,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "7XY7avZfYjc": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "This Bat's Tongue Is Longer Than Its Body, So It Keeps It in Its Chest",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "This bat's tongue is longer than its whole body.",
+      "published_at": "2027-01-02T01:13:51Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/7XY7avZfYjc"
     },
     "vKWhAaMHuzI": {
       "upload_status": "processed",
@@ -11875,7 +11899,7 @@
       "hook": "A wild cat in Spain does something no carnivore was ever seen doing.",
       "published_at": "2026-11-25T06:20:38Z",
       "privacy": "public",
-      "views": 63,
+      "views": 62,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/otgPu858_iI",
@@ -15207,7 +15231,7 @@
       "hook": "The biggest fish on Earth has one weak spot. Orcas found it.",
       "published_at": "2026-11-25T22:30:25Z",
       "privacy": "public",
-      "views": 8,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Lcguh13-9Xk",
@@ -18063,7 +18087,7 @@
       "hook": "It already ate the treat. It kept picking the locks anyway.",
       "published_at": "2026-12-08T07:30:34Z",
       "privacy": "public",
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/3XrnZX5Qj3M",
@@ -18175,7 +18199,7 @@
       "hook": "Monkeys that survived a deadly outbreak turned into germaphobes.",
       "published_at": "2026-12-09T08:30:21Z",
       "privacy": "public",
-      "views": 271,
+      "views": 270,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/gKAad0J_iOY",
@@ -23519,8 +23543,8 @@
       "hook": "In storms, sailors watched their masts catch fire. Nothing ever burned.",
       "published_at": "2027-01-01T01:10:28Z",
       "privacy": "public",
-      "views": 262,
-      "likes": 1,
+      "views": 290,
+      "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/0ale1b6uK7k"
     },
@@ -25755,7 +25779,7 @@
       "hook": "Three miles down, scientists found spiders with glowing blue legs.",
       "published_at": "2026-12-25T03:30:19Z",
       "privacy": "public",
-      "views": 104,
+      "views": 106,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/GDCfiZwRVaY",
@@ -26707,7 +26731,7 @@
       "hook": "Once a year, a million fish get loud enough to damage a dolphin's hearing.",
       "published_at": "2026-12-27T00:30:25Z",
       "privacy": "public",
-      "views": 16,
+      "views": 17,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/ufAfRMZHoKY",
@@ -27071,7 +27095,7 @@
       "hook": "This snake lets angry mothers bite its tail. On purpose.",
       "published_at": "2026-12-30T00:30:31Z",
       "privacy": "public",
-      "views": 136,
+      "views": 134,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/qW-9l_npUrg",
@@ -27347,7 +27371,7 @@
       "hook": "Half the female elephants in one African park are born without tusks.",
       "published_at": "2026-12-30T04:20:37Z",
       "privacy": "public",
-      "views": 1012,
+      "views": 1010,
       "likes": 15,
       "comments": 1,
       "url": "https://youtube.com/shorts/-0w5nZsHYIE",
@@ -27459,7 +27483,7 @@
       "hook": "The most expensive coin ever sold was supposed to be destroyed.",
       "published_at": "2027-01-01T01:50:01Z",
       "privacy": "public",
-      "views": 40,
+      "views": 38,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/5xu_4DXVyWE"
@@ -27511,7 +27535,7 @@
       "hook": "Cameras watching songbird nests caught a killer nobody suspected. It's supposed to eat grass.",
       "published_at": "2026-12-31T00:20:16Z",
       "privacy": "public",
-      "views": 279,
+      "views": 270,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/uubrDQbRnb4",
@@ -27539,7 +27563,7 @@
       "hook": "Scientists studied these squirrels for 12 years. Then they saw them do something new.",
       "published_at": "2026-12-31T00:40:28Z",
       "privacy": "public",
-      "views": 445,
+      "views": 439,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/jaRmMizcCd0",
@@ -27591,8 +27615,8 @@
       "hook": "Male wasps have no stinger. This one fights its way out of a frog anyway.",
       "published_at": "2026-12-31T04:10:37Z",
       "privacy": "public",
-      "views": 66,
-      "likes": 3,
+      "views": 62,
+      "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/0CL3RGv5K6k",
       "avg_view_seconds": 21.0,
@@ -27743,7 +27767,7 @@
       "hook": "This shark eats nothing but plankton. So why does it leap like a hunter?",
       "published_at": "2026-12-31T22:20:17Z",
       "privacy": "public",
-      "views": 11,
+      "views": 10,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/ZlVzZtvZFaQ"
@@ -27815,7 +27839,7 @@
       "hook": "For over 600 years, crocodile tears meant fake crying. The tears were real.",
       "published_at": "2027-01-01T00:30:10Z",
       "privacy": "public",
-      "views": 518,
+      "views": 519,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/0GDnRlS7C08"
@@ -27839,7 +27863,7 @@
       "hook": "In Antarctica, the most stolen thing isn't food. It's rocks.",
       "published_at": "2027-01-01T04:20:38Z",
       "privacy": "public",
-      "views": 121,
+      "views": 123,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/Nc14vzeOfac"
@@ -27863,8 +27887,8 @@
       "hook": "Naturalists once thought this brown bird was another species.",
       "published_at": "2027-01-01T04:40:25Z",
       "privacy": "public",
-      "views": 257,
-      "likes": 3,
+      "views": 287,
+      "likes": 4,
       "comments": 1,
       "url": "https://youtube.com/shorts/p6Y217dUk7w"
     },
@@ -27887,7 +27911,7 @@
       "hook": "This crab never fights empty-handed.",
       "published_at": "2027-01-01T19:20:17Z",
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/BOt007qGSDI"
@@ -27983,7 +28007,7 @@
       "hook": "Central America's biggest land animal has a hunter half its size.",
       "published_at": "2027-01-01T21:50:14Z",
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/50sBA8kFciA"
@@ -28031,7 +28055,7 @@
       "hook": "The most expensive coffee in the world has already been through an animal.",
       "published_at": "2027-01-01T23:00:27Z",
       "privacy": "public",
-      "views": 1,
+      "views": 0,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/j32-APQqNXc"
@@ -28055,7 +28079,7 @@
       "hook": "In 2016, scientists searched the Sahara for this antelope. They found three.",
       "published_at": "2027-01-02T00:00:23Z",
       "privacy": "public",
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/MpHZBvbXM8A"
