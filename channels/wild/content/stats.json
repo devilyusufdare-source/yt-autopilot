@@ -1,26 +1,26 @@
 {
-  "updated_at": "2027-01-01T21:32:00+00:00",
+  "updated_at": "2027-01-02T00:48:24+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 44,
     "channel_views": 58541,
-    "video_count": 330
+    "video_count": 331
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/-9JOH4OqLtQ"
+      "https://youtube.com/shorts/bMREGs0iDxI"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/-9JOH4OqLtQ"
+      "https://youtube.com/shorts/bMREGs0iDxI"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/-9JOH4OqLtQ"
+      "https://youtube.com/shorts/bMREGs0iDxI"
     ]
   },
   "retention": {
@@ -85,17 +85,17 @@
       {
         "title": "What If You Lived With No Clocks or Daylight for 40 Days? 15 People Did",
         "avg_view_percent": 10.6,
-        "views": 6
+        "views": 9
       }
     ]
   },
   "retention_note": null,
-  "total_videos": 331,
-  "total_views": 58564,
+  "total_videos": 332,
+  "total_views": 58608,
   "by_topic": {
     "earth": {
-      "videos": 33,
-      "avg_views": 163,
+      "videos": 34,
+      "avg_views": 158,
       "best_views": 1274
     },
     "space": {
@@ -126,14 +126,14 @@
   },
   "by_style": {
     "classic": {
-      "videos": 331,
+      "videos": 332,
       "avg_views": 177,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 330,
+      "videos": 331,
       "avg_views": 174
     },
     "en-US-EricNeural": {
@@ -3555,7 +3555,7 @@
       "hook": "What if you had no clock, no sun, no phone for 40 days? Your days would stretch.",
       "published_at": "2026-12-23T18:50:12Z",
       "privacy": "public",
-      "views": 6,
+      "views": 9,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/rRSPSjDMwnU",
@@ -5179,7 +5179,7 @@
       "hook": "What if a monkey took a selfie? Then who owns the photo? Courts actually had to decide.",
       "published_at": "2026-12-29T10:30:20Z",
       "privacy": "public",
-      "views": 8,
+      "views": 9,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/OEuaRBrP7qk",
@@ -6115,7 +6115,7 @@
       "hook": "What if every bee vanished tomorrow? Your bread would survive. Your coffee wouldn't.",
       "published_at": "2027-01-01T01:10:04Z",
       "privacy": "public",
-      "views": 3,
+      "views": 6,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/QDVaWrWTDDs"
@@ -6167,7 +6167,7 @@
       "hook": "What if a capsule full of Sun hit the desert at 193 miles an hour? That happened.",
       "published_at": "2027-01-01T10:50:34Z",
       "privacy": "public",
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/_GSNSs_XLzM"
@@ -6243,20 +6243,20 @@
       "hook": "What if the dire wolf came back? In 2025 a company said it had. Scientists disagreed.",
       "published_at": "2027-01-01T21:20:08Z",
       "privacy": "public",
-      "views": 0,
-      "likes": 0,
+      "views": 33,
+      "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/fmTVhu8Ng3U"
     },
     "-9JOH4OqLtQ": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT51S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -6265,11 +6265,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "What if a whole nation boiled its kettles at once? Britain does, and the grid watches TV.",
-      "published_at": "2027-01-01T21:31:54Z",
-      "privacy": "private",
+      "published_at": "2027-01-01T22:00:14Z",
+      "privacy": "public",
       "views": 0,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/-9JOH4OqLtQ"
     },
     "AjMnGdB8gjw": {
@@ -6299,6 +6299,30 @@
       "avg_view_percent": 34.2,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "bMREGs0iDxI": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If the Ground Swallowed a Building? Guatemala City's Did in 2010",
+      "topic": "earth",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if the ground under a city block just vanished? In Guatemala City, it did.",
+      "published_at": "2027-01-02T00:48:19Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/bMREGs0iDxI"
     },
     "AzRKI-WYycw": {
       "upload_status": "processed",
@@ -8699,7 +8723,7 @@
       "hook": "What if a Gila monster bit you? The hard part is getting it to let go.",
       "published_at": "2026-12-14T05:00:12Z",
       "privacy": "public",
-      "views": 183,
+      "views": 185,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/dhZoXlgWikU",
@@ -9147,7 +9171,7 @@
       "hook": "What if a giant panda attacked you? The cuddly look is very misleading.",
       "published_at": "2026-12-16T09:30:38Z",
       "privacy": "public",
-      "views": 312,
+      "views": 313,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/4PjAiJa3I_g",
