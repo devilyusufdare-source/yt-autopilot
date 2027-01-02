@@ -1,26 +1,26 @@
 {
-  "updated_at": "2027-01-02T00:48:24+00:00",
+  "updated_at": "2027-01-02T09:40:53+00:00",
   "channel": {
     "title": "WHAT IF FACTZ",
     "id": "UCL0SMowAuRlVgewaLekCsRA",
     "handle": "@whatiffact0",
     "subscribers": 44,
-    "channel_views": 58541,
-    "video_count": 331
+    "channel_views": 58575,
+    "video_count": 332
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/bMREGs0iDxI"
+      "https://youtube.com/shorts/Krx_b-zNSkY"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/bMREGs0iDxI"
+      "https://youtube.com/shorts/Krx_b-zNSkY"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/bMREGs0iDxI"
+      "https://youtube.com/shorts/Krx_b-zNSkY"
     ]
   },
   "retention": {
@@ -90,8 +90,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 332,
-  "total_views": 58608,
+  "total_videos": 333,
+  "total_views": 58713,
   "by_topic": {
     "earth": {
       "videos": 34,
@@ -110,7 +110,7 @@
     },
     "animals": {
       "videos": 81,
-      "avg_views": 341,
+      "avg_views": 342,
       "best_views": 1510
     },
     "body": {
@@ -119,21 +119,21 @@
       "best_views": 1082
     },
     "technology": {
-      "videos": 42,
-      "avg_views": 68,
+      "videos": 43,
+      "avg_views": 66,
       "best_views": 1052
     }
   },
   "by_style": {
     "classic": {
-      "videos": 332,
-      "avg_views": 177,
+      "videos": 333,
+      "avg_views": 176,
       "over_1500": 1
     }
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 331,
+      "videos": 332,
       "avg_views": 174
     },
     "en-US-EricNeural": {
@@ -4871,7 +4871,7 @@
       "hook": "What if rats could drive cars? Scientists taught them, and the strange part came afterwards.",
       "published_at": "2026-12-28T23:50:09Z",
       "privacy": "public",
-      "views": 7,
+      "views": 8,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Ci_nkwz9YYo",
@@ -5683,7 +5683,7 @@
       "hook": "What if most of the cash in your wallet stopped being money tonight? In 2016, India's did.",
       "published_at": "2026-12-30T21:20:11Z",
       "privacy": "public",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/VG2oEpRK1Rs",
@@ -6067,7 +6067,7 @@
       "hook": "What if the entire world burned lead in its gasoline? For almost a century, it did.",
       "published_at": "2026-12-31T21:00:16Z",
       "privacy": "public",
-      "views": 1,
+      "views": 3,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/j40_8aHE-CA"
@@ -6091,7 +6091,7 @@
       "hook": "What if you could start your own country on a rusty sea fort? In 1967, a man did.",
       "published_at": "2026-12-31T21:30:33Z",
       "privacy": "public",
-      "views": 17,
+      "views": 18,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/ZsK0HaoOVUU"
@@ -6243,8 +6243,8 @@
       "hook": "What if the dire wolf came back? In 2025 a company said it had. Scientists disagreed.",
       "published_at": "2027-01-01T21:20:08Z",
       "privacy": "public",
-      "views": 33,
-      "likes": 2,
+      "views": 120,
+      "likes": 6,
       "comments": 1,
       "url": "https://youtube.com/shorts/fmTVhu8Ng3U"
     },
@@ -6301,6 +6301,30 @@
       "subscribers_gained": 0
     },
     "bMREGs0iDxI": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT43S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "What If the Ground Swallowed a Building? Guatemala City's Did in 2010",
+      "topic": "earth",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "What if the ground under a city block just vanished? In Guatemala City, it did.",
+      "published_at": "2027-01-02T01:10:17Z",
+      "privacy": "public",
+      "views": 8,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://youtube.com/shorts/bMREGs0iDxI"
+    },
+    "Krx_b-zNSkY": {
       "upload_status": "uploaded",
       "rejection_reason": null,
       "made_for_kids": null,
@@ -6312,17 +6336,17 @@
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
-      "title": "What If the Ground Swallowed a Building? Guatemala City's Did in 2010",
-      "topic": "earth",
+      "title": "What If One Extra Second Broke the Internet? In 2012 It Did",
+      "topic": "technology",
       "style": "classic",
       "voice": "en-US-AndrewNeural",
-      "hook": "What if the ground under a city block just vanished? In Guatemala City, it did.",
-      "published_at": "2027-01-02T00:48:19Z",
+      "hook": "What if the world's clocks gained one second? In 2012, it grounded flights.",
+      "published_at": "2027-01-02T09:40:48Z",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://youtube.com/shorts/bMREGs0iDxI"
+      "url": "https://youtube.com/shorts/Krx_b-zNSkY"
     },
     "AzRKI-WYycw": {
       "upload_status": "processed",
@@ -6679,7 +6703,7 @@
       "hook": "What if you never cleaned your belly button? You'd be growing a tiny rainforest.",
       "published_at": "2026-11-25T21:10:16Z",
       "privacy": "public",
-      "views": 991,
+      "views": 992,
       "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/xMq0LUr2j1E",
@@ -7939,7 +7963,7 @@
       "hook": "What if a skunk sprayed you? Tomato juice won't save you, and your nose will lie to you.",
       "published_at": "2026-12-06T22:30:30Z",
       "privacy": "public",
-      "views": 407,
+      "views": 408,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/-Novs_pWlhg",
@@ -9171,7 +9195,7 @@
       "hook": "What if a giant panda attacked you? The cuddly look is very misleading.",
       "published_at": "2026-12-16T09:30:38Z",
       "privacy": "public",
-      "views": 313,
+      "views": 316,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/4PjAiJa3I_g",
