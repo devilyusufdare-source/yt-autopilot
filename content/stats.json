@@ -1,27 +1,27 @@
 {
-  "updated_at": "2027-01-01T23:30:34+00:00",
+  "updated_at": "2027-01-02T00:41:25+00:00",
   "channel": {
     "title": "MIND UNLOCKED FACTS",
     "id": "UCRYbLH8KGHKxCZv6nYiuCXw",
     "handle": "@mindunlockedfacts123",
     "subscribers": 151,
     "channel_views": 253702,
-    "video_count": 997
+    "video_count": 999
   },
   "diagnosis": {
     "not_public": [
-      "https://youtube.com/shorts/B0WdQ5U3YB8",
-      "https://youtube.com/shorts/MpHZBvbXM8A"
+      "https://youtube.com/shorts/mpJuwO9ubgM",
+      "https://youtube.com/shorts/w4IMKu3U7oM"
     ],
     "made_for_kids": [],
     "not_processed": [
-      "https://youtube.com/shorts/B0WdQ5U3YB8"
+      "https://youtube.com/shorts/w4IMKu3U7oM"
     ],
     "rejected": [],
     "region_restricted": [],
     "age_restricted": [],
     "sd_only": [
-      "https://youtube.com/shorts/B0WdQ5U3YB8"
+      "https://youtube.com/shorts/w4IMKu3U7oM"
     ]
   },
   "retention": {
@@ -94,8 +94,8 @@
     ]
   },
   "retention_note": null,
-  "total_videos": 996,
-  "total_views": 254632,
+  "total_videos": 998,
+  "total_views": 254781,
   "by_topic": {
     "psychology": {
       "videos": 6,
@@ -104,12 +104,12 @@
     },
     "science": {
       "videos": 54,
-      "avg_views": 161,
+      "avg_views": 162,
       "best_views": 1648
     },
     "animals": {
-      "videos": 799,
-      "avg_views": 277,
+      "videos": 801,
+      "avg_views": 276,
       "best_views": 1767
     },
     "human body": {
@@ -145,7 +145,7 @@
   },
   "by_style": {
     "classic": {
-      "videos": 980,
+      "videos": 982,
       "avg_views": 253,
       "over_1500": 4
     },
@@ -157,8 +157,8 @@
   },
   "by_voice": {
     "en-US-AndrewNeural": {
-      "videos": 910,
-      "avg_views": 238
+      "videos": 912,
+      "avg_views": 237
     },
     "en-US-BrianNeural": {
       "videos": 29,
@@ -5639,7 +5639,7 @@
       "hook": "This fish warms up its eyes before it hunts.",
       "published_at": "2026-12-31T01:00:18Z",
       "privacy": "public",
-      "views": 105,
+      "views": 106,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/zj6dVO64CCM",
@@ -5891,7 +5891,7 @@
       "hook": "Earth's most common vertebrate isn't a chicken or a rat.",
       "published_at": "2026-12-31T08:30:33Z",
       "privacy": "public",
-      "views": 139,
+      "views": 138,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/t7pvOpkCQic"
@@ -6271,7 +6271,7 @@
       "hook": "This bird's wing looks broken. Watch what happens next.",
       "published_at": "2027-01-01T02:15:34Z",
       "privacy": "public",
-      "views": 288,
+      "views": 342,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/DbBIS2Q-Gts"
@@ -6295,7 +6295,7 @@
       "hook": "This animal is seven inches tall. It jumps seven feet.",
       "published_at": "2027-01-01T09:00:03Z",
       "privacy": "public",
-      "views": 24,
+      "views": 21,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/xbsZnJRoKKE"
@@ -6683,7 +6683,7 @@
       "hook": "One bite of this rat can stop a predator's heart.",
       "published_at": "2027-01-01T09:20:21Z",
       "privacy": "public",
-      "views": 19,
+      "views": 16,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/ObvSjhc_lE8"
@@ -6717,14 +6717,14 @@
       "subscribers_gained": 0
     },
     "B0WdQ5U3YB8": {
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "rejection_reason": null,
-      "made_for_kids": null,
+      "made_for_kids": false,
       "self_declared_made_for_kids": false,
       "embeddable": true,
       "license": "youtube",
-      "duration": "P0D",
-      "definition": "sd",
+      "duration": "PT36S",
+      "definition": "hd",
       "region_restriction": null,
       "content_rating": null,
       "category_id": "27",
@@ -6733,11 +6733,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "These caterpillars climb to the treetops in daylight to die.",
-      "published_at": "2027-01-01T23:30:21Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2027-01-02T00:20:21Z",
+      "privacy": "public",
+      "views": 1,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/B0WdQ5U3YB8"
     },
     "yQQ84ftFfg0": {
@@ -6935,6 +6935,54 @@
       "avg_view_percent": 78.9,
       "shares": 0,
       "subscribers_gained": 0
+    },
+    "mpJuwO9ubgM": {
+      "upload_status": "processed",
+      "rejection_reason": null,
+      "made_for_kids": false,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "PT41S",
+      "definition": "hd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "Komodo Dragon Teeth Have Iron Edges. Nobody Noticed Until 2024",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "A Komodo dragon's teeth have orange edges. Nobody asked why.",
+      "published_at": "2027-01-02T00:39:08Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/mpJuwO9ubgM"
+    },
+    "w4IMKu3U7oM": {
+      "upload_status": "uploaded",
+      "rejection_reason": null,
+      "made_for_kids": null,
+      "self_declared_made_for_kids": false,
+      "embeddable": true,
+      "license": "youtube",
+      "duration": "P0D",
+      "definition": "sd",
+      "region_restriction": null,
+      "content_rating": null,
+      "category_id": "27",
+      "title": "A Wild Orangutan Treated His Own Wound With a Medicinal Plant",
+      "topic": "animals",
+      "style": "classic",
+      "voice": "en-US-AndrewNeural",
+      "hook": "A wild orangutan was watched doctoring his own face.",
+      "published_at": "2027-01-02T00:41:11Z",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://youtube.com/shorts/w4IMKu3U7oM"
     },
     "Jp8rRc1JbgM": {
       "upload_status": "processed",
@@ -11827,7 +11875,7 @@
       "hook": "A wild cat in Spain does something no carnivore was ever seen doing.",
       "published_at": "2026-11-25T06:20:38Z",
       "privacy": "public",
-      "views": 62,
+      "views": 63,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/otgPu858_iI",
@@ -13199,7 +13247,7 @@
       "hook": "This spider's best escape is to stop running and turn into a wheel.",
       "published_at": "2026-11-29T04:30:09Z",
       "privacy": "public",
-      "views": 1030,
+      "views": 1031,
       "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/LWoLu-iwcPw",
@@ -15159,7 +15207,7 @@
       "hook": "The biggest fish on Earth has one weak spot. Orcas found it.",
       "published_at": "2026-11-25T22:30:25Z",
       "privacy": "public",
-      "views": 4,
+      "views": 8,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Lcguh13-9Xk",
@@ -17847,7 +17895,7 @@
       "hook": "This python swallowed a whole deer. It still went hungry.",
       "published_at": "2026-12-08T05:10:25Z",
       "privacy": "public",
-      "views": 220,
+      "views": 221,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/aZRlbn7PyeQ",
@@ -18127,7 +18175,7 @@
       "hook": "Monkeys that survived a deadly outbreak turned into germaphobes.",
       "published_at": "2026-12-09T08:30:21Z",
       "privacy": "public",
-      "views": 270,
+      "views": 271,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/gKAad0J_iOY",
@@ -18715,7 +18763,7 @@
       "hook": "The five longest stays on the Moon. The first landing doesn't even make the list.",
       "published_at": "2026-12-09T04:00:13Z",
       "privacy": "public",
-      "views": 92,
+      "views": 93,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/SvTsF6_b4Xg",
@@ -23471,7 +23519,7 @@
       "hook": "In storms, sailors watched their masts catch fire. Nothing ever burned.",
       "published_at": "2027-01-01T01:10:28Z",
       "privacy": "public",
-      "views": 207,
+      "views": 262,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/0ale1b6uK7k"
@@ -23663,7 +23711,7 @@
       "hook": "This melon hides its fruit underground. Only one animal on Earth can plant it.",
       "published_at": "2026-12-21T21:00:37Z",
       "privacy": "public",
-      "views": 621,
+      "views": 622,
       "likes": 7,
       "comments": 1,
       "url": "https://youtube.com/shorts/PnG9_b_85Yk",
@@ -24895,7 +24943,7 @@
       "hook": "Scientists checked over 5,000 bullfrog stomachs. Almost nothing was off the menu.",
       "published_at": "2026-12-24T00:30:04Z",
       "privacy": "public",
-      "views": 184,
+      "views": 185,
       "likes": 2,
       "comments": 1,
       "url": "https://youtube.com/shorts/AJ6j1zb6chE",
@@ -24979,7 +25027,7 @@
       "hook": "Dolphins off Australia eat octopus. First they throw it across the sea.",
       "published_at": "2026-12-16T13:10:09Z",
       "privacy": "public",
-      "views": 110,
+      "views": 111,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/fAFOj4gZRkk",
@@ -27023,7 +27071,7 @@
       "hook": "This snake lets angry mothers bite its tail. On purpose.",
       "published_at": "2026-12-30T00:30:31Z",
       "privacy": "public",
-      "views": 134,
+      "views": 136,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/qW-9l_npUrg",
@@ -27299,7 +27347,7 @@
       "hook": "Half the female elephants in one African park are born without tusks.",
       "published_at": "2026-12-30T04:20:37Z",
       "privacy": "public",
-      "views": 1010,
+      "views": 1012,
       "likes": 15,
       "comments": 1,
       "url": "https://youtube.com/shorts/-0w5nZsHYIE",
@@ -27411,7 +27459,7 @@
       "hook": "The most expensive coin ever sold was supposed to be destroyed.",
       "published_at": "2027-01-01T01:50:01Z",
       "privacy": "public",
-      "views": 38,
+      "views": 40,
       "likes": 1,
       "comments": 1,
       "url": "https://youtube.com/shorts/5xu_4DXVyWE"
@@ -27463,7 +27511,7 @@
       "hook": "Cameras watching songbird nests caught a killer nobody suspected. It's supposed to eat grass.",
       "published_at": "2026-12-31T00:20:16Z",
       "privacy": "public",
-      "views": 270,
+      "views": 279,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/uubrDQbRnb4",
@@ -27491,7 +27539,7 @@
       "hook": "Scientists studied these squirrels for 12 years. Then they saw them do something new.",
       "published_at": "2026-12-31T00:40:28Z",
       "privacy": "public",
-      "views": 439,
+      "views": 445,
       "likes": 5,
       "comments": 1,
       "url": "https://youtube.com/shorts/jaRmMizcCd0",
@@ -27543,8 +27591,8 @@
       "hook": "Male wasps have no stinger. This one fights its way out of a frog anyway.",
       "published_at": "2026-12-31T04:10:37Z",
       "privacy": "public",
-      "views": 62,
-      "likes": 2,
+      "views": 66,
+      "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/0CL3RGv5K6k",
       "avg_view_seconds": 21.0,
@@ -27571,7 +27619,7 @@
       "hook": "Alcatraz was built so nobody could swim away. In 2026, a coyote swam in.",
       "published_at": "2026-12-31T04:30:24Z",
       "privacy": "public",
-      "views": 62,
+      "views": 65,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/Pyowd7hC7mM",
@@ -27695,7 +27743,7 @@
       "hook": "This shark eats nothing but plankton. So why does it leap like a hunter?",
       "published_at": "2026-12-31T22:20:17Z",
       "privacy": "public",
-      "views": 10,
+      "views": 11,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/ZlVzZtvZFaQ"
@@ -27815,7 +27863,7 @@
       "hook": "Naturalists once thought this brown bird was another species.",
       "published_at": "2027-01-01T04:40:25Z",
       "privacy": "public",
-      "views": 256,
+      "views": 257,
       "likes": 3,
       "comments": 1,
       "url": "https://youtube.com/shorts/p6Y217dUk7w"
@@ -27983,7 +28031,7 @@
       "hook": "The most expensive coffee in the world has already been through an animal.",
       "published_at": "2027-01-01T23:00:27Z",
       "privacy": "public",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 1,
       "url": "https://youtube.com/shorts/j32-APQqNXc"
@@ -28005,11 +28053,11 @@
       "style": "classic",
       "voice": "en-US-AndrewNeural",
       "hook": "In 2016, scientists searched the Sahara for this antelope. They found three.",
-      "published_at": "2027-01-01T22:43:35Z",
-      "privacy": "private",
-      "views": 0,
+      "published_at": "2027-01-02T00:00:23Z",
+      "privacy": "public",
+      "views": 2,
       "likes": 0,
-      "comments": 0,
+      "comments": 1,
       "url": "https://youtube.com/shorts/MpHZBvbXM8A"
     }
   }
